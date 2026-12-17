@@ -1,15 +1,124 @@
 {
-  "news_sources": [
-    {"id": "bbc-tech", "publisher": "BBC News", "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml", "sector_hint": "AI / IT", "enabled": true},
-    {"id": "guardian-tech", "publisher": "The Guardian", "feed": "https://www.theguardian.com/uk/technology/rss", "sector_hint": "AI / IT", "enabled": true},
-    {"id": "register", "publisher": "The Register", "feed": "https://www.theregister.com/headlines.atom", "sector_hint": "IT / Cyber", "enabled": true},
-    {"id": "computer-weekly", "publisher": "Computer Weekly", "feed": "https://www.computerweekly.com/rss/All-Computer-Weekly-content.xml", "sector_hint": "IT / Cyber", "enabled": true},
-    {"id": "ncsc", "publisher": "NCSC", "feed": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml", "sector_hint": "Cyber (official)", "enabled": true},
-    {"id": "gov-dfe", "publisher": "Department for Education (GOV.UK)", "feed": "https://www.gov.uk/government/organisations/department-for-education.atom", "sector_hint": "E-learning / skills (official)", "enabled": true},
-    {"id": "gov-dsit", "publisher": "DSIT (GOV.UK)", "feed": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom", "sector_hint": "AI / digital (official)", "enabled": true},
-    {"id": "gov-skills-england", "publisher": "Skills England (GOV.UK)", "feed": "https://www.gov.uk/government/organisations/skills-england.atom", "sector_hint": "Skills (official)", "enabled": true},
-    {"id": "gov-ofqual", "publisher": "Ofqual (GOV.UK)", "feed": "https://www.gov.uk/government/organisations/ofqual.atom", "sector_hint": "Qualifications (official)", "enabled": true},
-    {"id": "fe-week", "publisher": "FE Week", "feed": "https://feweek.co.uk/feed/", "sector_hint": "FE / skills", "enabled": true},
-    {"id": "google-ai-blog", "publisher": "Google (The Keyword, AI)", "feed": "https://blog.google/technology/ai/rss/", "sector_hint": "AI launches (official)", "enabled": true}
-  ]
+ "news_sources": [
+  {
+   "id": "bbc-tech",
+   "publisher": "BBC News",
+   "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+   "sector_hint": "AI / IT",
+   "enabled": true,
+   "region": "uk"
+  },
+  {
+   "id": "guardian-tech",
+   "publisher": "The Guardian",
+   "feed": "https://www.theguardian.com/uk/technology/rss",
+   "sector_hint": "AI / IT",
+   "enabled": true,
+   "region": "uk"
+  },
+  {
+   "id": "register",
+   "publisher": "The Register",
+   "feed": "https://www.theregister.com/headlines.atom",
+   "sector_hint": "IT / Cyber",
+   "enabled": true,
+   "region": "uk"
+  },
+  {
+   "id": "computer-weekly",
+   "publisher": "Computer Weekly",
+   "feed": "https://www.computerweekly.com/rss/All-Computer-Weekly-content.xml",
+   "sector_hint": "IT / Cyber",
+   "enabled": true,
+   "region": "uk"
+  },
+  {
+   "id": "ncsc",
+   "publisher": "NCSC",
+   "feed": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
+   "sector_hint": "Cyber (official)",
+   "enabled": true,
+   "region": "uk"
+  },
+  {
+   "id": "gov-dfe",
+   "publisher": "Department for Education (GOV.UK)",
+   "feed": "https://www.gov.uk/government/organisations/department-for-education.atom",
+   "sector_hint": "E-learning / skills (official)",
+   "enabled": true,
+   "region": "uk"
+  },
+  {
+   "id": "gov-dsit",
+   "publisher": "DSIT (GOV.UK)",
+   "feed": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
+   "sector_hint": "AI / digital (official)",
+   "enabled": true,
+   "region": "uk"
+  },
+  {
+   "id": "gov-skills-england",
+   "publisher": "Skills England (GOV.UK)",
+   "feed": "https://www.gov.uk/government/organisations/skills-england.atom",
+   "sector_hint": "Skills (official)",
+   "enabled": true,
+   "region": "uk"
+  },
+  {
+   "id": "gov-ofqual",
+   "publisher": "Ofqual (GOV.UK)",
+   "feed": "https://www.gov.uk/government/organisations/ofqual.atom",
+   "sector_hint": "Qualifications (official)",
+   "enabled": true,
+   "region": "uk"
+  },
+  {
+   "id": "fe-week",
+   "publisher": "FE Week",
+   "feed": "https://feweek.co.uk/feed/",
+   "sector_hint": "FE / skills",
+   "enabled": true,
+   "region": "uk"
+  },
+  {
+   "id": "google-ai-blog",
+   "publisher": "Google (The Keyword, AI)",
+   "feed": "https://blog.google/technology/ai/rss/",
+   "sector_hint": "AI launches (official)",
+   "enabled": true,
+   "region": "global"
+  },
+  {
+   "id": "techcrunch",
+   "publisher": "TechCrunch",
+   "feed": "https://techcrunch.com/feed/",
+   "sector_hint": "AI / tech (global)",
+   "enabled": true,
+   "region": "global"
+  },
+  {
+   "id": "the-verge",
+   "publisher": "The Verge",
+   "feed": "https://www.theverge.com/rss/index.xml",
+   "sector_hint": "Tech (global)",
+   "enabled": true,
+   "region": "global"
+  },
+  {
+   "id": "ars-technica",
+   "publisher": "Ars Technica",
+   "feed": "https://feeds.arstechnica.com/arstechnica/index",
+   "sector_hint": "IT / science (global)",
+   "enabled": true,
+   "region": "global"
+  },
+  {
+   "id": "mit-tech-review",
+   "publisher": "MIT Technology Review",
+   "feed": "https://www.technologyreview.com/feed/",
+   "sector_hint": "AI (global)",
+   "enabled": true,
+   "region": "global"
+  }
+ ]
 }

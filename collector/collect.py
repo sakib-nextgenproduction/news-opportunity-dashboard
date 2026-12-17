@@ -176,17 +176,23 @@ def crawl_brand(b, qs):
         rp.parse(rr.text.splitlines() if rr.status_code == 200 else [])
     except Exception:
         rp = None
-    kids, ixs = [], 0
-    try:
-        r = get(b['sitemap_index_url'])
-        ixs = r.status_code
-        if r.status_code == 200:
-            root = ET.fromstring(r.content)
-            kids = [el.text.strip() for el in root.iter() if local(el.tag) == 'loc' and el.text
-                    and re.search(r'/(course|bundle_course|post)-sitemap\d*\.xml$', el.text.strip())]
-    except Exception as e:
-        ixs = ixs or -1
-    if not kids:  # fall back to known child sitemaps from the registry
+    kids, ixs, custom = [], 0, b.get('custom', False)
+    if b.get('sitemap_index_url'):
+        try:
+            r = get(b['sitemap_index_url'])
+            ixs = r.status_code
+            if r.status_code == 200:
+                root = ET.fromstring(r.content)
+                if local(root.tag) == 'urlset':
+                    kids = [b['sitemap_index_url']]  # a plain sitemap: classify each URL by its path
+                else:
+                    allk = [el.text.strip() for el in root.iter() if local(el.tag) == 'loc' and el.text]
+                    kids = [k for k in allk if re.search(r'/(course|bundle_course|post)-sitemap\d*\.xml$', k)]
+                    if not kids and custom:
+                        kids = [k for k in allk if not re.search(r'(attachment|author|tag|category|page|image|video)[-_]?sitemap', k)]
+        except Exception:
+            ixs = ixs or -1
+    if not kids and not custom:  # fall back to known child sitemaps from the registry
         kids = [x['url'] for x in b['course_sitemaps'] + b['blog_sitemaps']] + \
                [x['url'] for x in b.get('supplementary_sitemaps', []) if x.get('use_by_default')]
     H, C, B = [], [], []
@@ -209,12 +215,21 @@ def crawl_brand(b, qs):
     with ThreadPoolExecutor(4) as ex:
         for u, st, locs in ex.map(fetch_child, kids):
             H.append((u.rsplit('/', 1)[-1], st, len(locs)))
-            is_blog = '/post-sitemap' in u
+            fam_blog = '/post-sitemap' in u
+            fam_known = bool(re.search(r'/(course|bundle_course|post)-sitemap\d*\.xml$', u))
             for loc in locs:
                 p = urlparse(loc).path
                 segs = [x for x in p.split('/') if x]
-                if re.search(r'/(category|tag|author|page)/', p):
+                if re.search(r'/(category|tag|author|page|cart|checkout|my-account|login)/', p):
                     continue
+                if fam_known:
+                    is_blog = fam_blog
+                elif re.search(r'/(courses?|training|programmes?|programs?|qualifications?|product|bundle)/', p):
+                    is_blog = False
+                elif re.search(r'/(blogs?|news|articles?|insights?|guides?|resources)/', p):
+                    is_blog = True
+                else:
+                    continue  # unclassified page in a generic sitemap
                 if is_blog:
                     if re.fullmatch(r'/(blogs?)?/?', p):
                         continue
@@ -223,9 +238,16 @@ def crawl_brand(b, qs):
                     if len(segs) < 2:
                         continue
                     C.append(loc)
+    for it in b.get('items', []):  # rows supplied by the brand owner (CSV in the dashboard)
+        u = it.get('url', '')
+        if urlparse(u).netloc.replace('www.', '') != host.replace('www.', ''):
+            continue
+        (B if it.get('type') == 'blog' else C).append(u)
+    if b.get('items'):
+        H.append(('owner-supplied-list', 200, len(b['items'])))
     C, B = list(dict.fromkeys(C)), list(dict.fromkeys(B))
     CT = [(u, slug_toks(u)) for u in C]; BT = [(u, slug_toks(u)) for u in B]
-    R = []
+    R, NCOUNT = [], []
     for qid, kind, ps in qs:
         pool = CT if kind == 'c' else BT
         sc = []
@@ -235,6 +257,7 @@ def crawl_brand(b, qs):
             if s >= (5 if kind == 'c' else 8):
                 sc.append((s, u))
         sc.sort(reverse=True)
+        NCOUNT.append((qid, len(sc)))
         for s, u in sc[:3 if kind == 'c' else 2]:
             R.append((qid, u, s))
     uniq = list(dict.fromkeys(u for _, u, _ in R))
@@ -245,6 +268,9 @@ def crawl_brand(b, qs):
     lines = [f"BRAND\t{host}\tindex:{ixs}\tcourses:{len(C)}\tposts:{len(B)}"]
     for f, st, n in sorted(H):
         lines.append(f"H\t{f}\t{st}\t{n}")
+    for qid, n in NCOUNT:
+        if n:
+            lines.append(f"N\t{qid}\t{n}")
     for qid, u, s in R:
         v = V[u]
         path = u.replace(site, '').replace('https://' + host, '')
@@ -254,6 +280,17 @@ def crawl_brand(b, qs):
 
 def collect_catalogue():
     reg = json.load(open(ROOT / 'brand-sitemaps.json'))
+    cust_p = ROOT / 'data' / 'brands_custom.json'
+    if cust_p.exists():
+        for cb in json.load(open(cust_p)).get('brands', []):
+            if not cb.get('official_site'):
+                continue
+            ex = next((x for x in reg['brands'] if x['brand'].lower() == cb['brand'].lower()), None)
+            if ex:  # owner-supplied rows for an existing brand
+                ex['items'] = cb.get('items', [])
+            else:
+                reg['brands'].append({'brand': cb['brand'], 'official_site': cb['official_site'], 'sitemap_index_url': cb.get('sitemap_index_url', ''),
+                                      'course_sitemaps': [], 'blog_sitemaps': [], 'custom': True, 'items': cb.get('items', [])})
     qs = load_queries()
     out_dir = OUT / 'crawl'; out_dir.mkdir(parents=True, exist_ok=True)
     status = {}
@@ -319,10 +356,96 @@ def collect_trends(force=False):
     log('trends', ok, 'ok of', len(kws))
     return {'status': 'ok' if ok else 'failed_kept_previous', 'ok': ok, 'of': len(kws)}
 
+TECH = re.compile(r'\b(ai|a\.i\.|artificial intelligence|chatgpt|openai|gemini|claude|copilot|llm|nvidia|cyber|hack|ransomware|data breach|outage|microsoft|google|apple|meta|amazon|aws|tesla|robot|quantum|chip|semiconductor|software|app|iphone|android|windows|crypto|bitcoin|starlink|spacex|deepfake|algorithm|cloud|coding|python|tech)\b', re.I)
+EDU = re.compile(r'\b(school|university|exam|gcse|a-level|ofsted|ofqual|ucas|student|teacher|apprentice|course|qualification|skills|degree|college|tuition)\b', re.I)
+
+def collect_trending():
+    out = OUT / 'trends'; out.mkdir(parents=True, exist_ok=True)
+    geos = ['GB', 'US', 'IN', 'AU', 'CA']
+    res, runs = [], []
+    for g in geos:
+        try:
+            r = get(f'https://trends.google.com/trending/rss?geo={g}')
+            if r.status_code != 200:
+                raise RuntimeError(f'HTTP {r.status_code}')
+            root = ET.fromstring(r.content)
+            n = 0
+            for it in root.iter():
+                if local(it.tag) != 'item':
+                    continue
+                f = {}
+                news = []
+                for c in it:
+                    t = local(c.tag)
+                    if t == 'news_item':
+                        ni = {local(x.tag): (x.text or '').strip() for x in c}
+                        if ni.get('news_item_url', '').startswith('https://'):
+                            news.append({'title': strip_html(ni.get('news_item_title', ''))[:160], 'url': ni['news_item_url'].split('?')[0], 'source': ni.get('news_item_source', '')[:60]})
+                    else:
+                        f[t] = (c.text or '').strip()
+                title = strip_html(f.get('title', ''))
+                if not title:
+                    continue
+                blob = title + ' ' + ' '.join(x['title'] for x in news)
+                topic = 'ai_it' if TECH.search(blob) else 'education' if EDU.search(blob) else 'other'
+                d = parse_date(f.get('pubDate'))
+                res.append({'geo': g, 'query': title[:120], 'traffic': f.get('approx_traffic', ''), 'published': d.isoformat().replace('+00:00', 'Z') if d else '',
+                            'topic': topic, 'news': news[:3]})
+                n += 1
+            runs.append({'geo': g, 'status': 'ok', 'items': n})
+        except Exception as e:
+            runs.append({'geo': g, 'status': 'failed', 'error': str(e)[:120]})
+        time.sleep(2)
+    ok = any(x['status'] == 'ok' for x in runs)
+    if ok:
+        (out / 'trending.json').write_text(json.dumps({'collected_at': NOW.isoformat(timespec='seconds'), 'runs': runs, 'items': res}, ensure_ascii=False, indent=1))
+    log('trending', runs)
+    return {'status': 'ok' if ok else 'failed_kept_previous', 'runs': runs}
+
+SEEDS = ['artificial intelligence', 'ChatGPT', 'cyber security', 'machine learning', 'online courses', 'data analyst']
+
+def collect_rising():
+    out = OUT / 'trends'; out.mkdir(parents=True, exist_ok=True)
+    sess = requests.Session(); sess.headers.update({'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en-GB'})
+    try:
+        sess.get('https://trends.google.com/explore?geo=GB', timeout=20)
+    except Exception:
+        pass
+    J = lambda t: json.loads(t[t.index('{'):])
+    res, fails = [], 0
+    for geo in ['GB', '']:
+        for seed in SEEDS:
+            try:
+                req = {'comparisonItem': [{'keyword': seed, 'geo': geo, 'time': 'today 1-m'}], 'category': 0, 'property': ''}
+                r = sess.get('https://trends.google.com/trends/api/explore?hl=en-GB&tz=0&req=' + quote(json.dumps(req)), timeout=20)
+                if r.status_code != 200:
+                    raise RuntimeError(f'HTTP {r.status_code}')
+                w = next(x for x in J(r.text)['widgets'] if x['id'] == 'RELATED_QUERIES')
+                d = sess.get('https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=en-GB&tz=0&req=' + quote(json.dumps(w['request'])) + '&token=' + w['token'], timeout=20)
+                lists = J(d.text)['default']['rankedList']
+                top = [{'query': x['query'], 'value': x.get('value')} for x in (lists[0]['rankedKeyword'] if lists else [])][:10]
+                rising = [{'query': x['query'], 'growth': x.get('formattedValue', '')} for x in (lists[1]['rankedKeyword'] if len(lists) > 1 else [])][:10]
+                res.append({'seed': seed, 'geo': geo or 'Worldwide', 'top': top, 'rising': rising})
+            except Exception as e:
+                fails += 1
+                res.append({'seed': seed, 'geo': geo or 'Worldwide', 'error': str(e)[:100]})
+                if fails >= 4:
+                    break
+            time.sleep(4)
+        if fails >= 4:
+            break
+    ok = sum(1 for x in res if 'error' not in x)
+    if ok:
+        (out / 'rising.json').write_text(json.dumps({'collected_at': NOW.isoformat(timespec='seconds'), 'window': 'past 30 days', 'items': res}, ensure_ascii=False, indent=1))
+    log('rising', ok, 'of', len(res))
+    return {'status': 'ok' if ok else 'failed_kept_previous', 'ok': ok, 'of': len(res)}
+
 if __name__ == '__main__':
     OUT.mkdir(exist_ok=True)
     news = collect_news()
     cat = collect_catalogue()
     tr = collect_trends(force='--trends' in sys.argv)
-    (OUT / 'status.json').write_text(json.dumps({'collected_at': NOW.isoformat(timespec='seconds'), 'news': news, 'catalogue': cat, 'trends': tr}, indent=1))
+    tg = collect_trending()
+    rs = collect_rising()
+    (OUT / 'status.json').write_text(json.dumps({'collected_at': NOW.isoformat(timespec='seconds'), 'news': news, 'catalogue': cat, 'trends': tr, 'trending': tg, 'rising': rs}, indent=1))
     (OUT / 'run.log').write_text('\n'.join(LOG) + '\n')
