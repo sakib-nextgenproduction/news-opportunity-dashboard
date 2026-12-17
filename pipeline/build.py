@@ -28,6 +28,12 @@ def slug(s):
 # ---------------- registry ----------------
 REG = json.load(open(ROOT / 'brand-sitemaps.json'))
 BRANDS = REG['brands']
+_cust = json.load(open(DATA / 'brands_custom.json')) if (DATA / 'brands_custom.json').exists() else {'brands': []}
+for _cb in _cust.get('brands', []):
+    if _cb.get('official_site') and not any(b['brand'].lower() == _cb['brand'].lower() for b in BRANDS):
+        BRANDS.append({'brand': _cb['brand'], 'official_site': _cb['official_site'], 'sitemap_index_url': _cb.get('sitemap_index_url', ''),
+                       'course_sitemaps': [], 'blog_sitemaps': [], 'custom': True})
+SCOPE = json.load(open(DATA / 'brand_scope.json')) if (DATA / 'brand_scope.json').exists() else {}
 HOST2BRAND = {}
 for b in BRANDS:
     h = re.sub(r'^https?://', '', b['official_site']).strip('/')
@@ -37,7 +43,7 @@ for b in BRANDS:
 DATE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
 
 def parse_crawl(path):
-    out = {'host': None, 'index': None, 'courses': 0, 'posts': 0, 'files': [], 'q': []}
+    out = {'host': None, 'index': None, 'courses': 0, 'posts': 0, 'files': [], 'q': [], 'depth': {}}
     for line in open(path, encoding='utf-8'):
         line = line.rstrip('\n')
         if not line.strip():
@@ -54,6 +60,9 @@ def parse_crawl(path):
             for p in parts[2:]:
                 k, v = p.split(':')
                 out[{'index': 'index', 'courses': 'courses', 'posts': 'posts'}[k]] = int(v)
+        elif tag == 'N':
+            p = line.split()
+            out['depth'][p[1]] = int(p[2])
         elif tag == 'H':
             p = line.split()
             out['files'].append({'file': p[1], 'status': int(p[2]), 'entries': int(p[3])})
@@ -232,7 +241,7 @@ for rp in runs:
             continue  # idempotent: same URL never duplicates
         seen[nid] = True
         s = SRC[it['src']]
-        NEWS.append(dict(it, id=nid, publisher=s['publisher'], discovered=run['discovered_at']))
+        NEWS.append(dict(it, id=nid, publisher=s['publisher'], region=s.get('region', 'uk'), discovered=run['discovered_at']))
 NEWS.sort(key=lambda x: x['published'], reverse=True)
 EVENTS = {}
 for n in NEWS:
@@ -308,6 +317,60 @@ def brief(r, keys=('brand', 'url', 'title', 'published')):
     return {k: r.get(k) for k in keys}
 
 COMPLETE = [b for b, v in COVERAGE.items() if v['status'] == 'complete']
+
+def host_of(b):
+    return re.sub(r'^https?://', '', b['official_site']).strip('/')
+
+def scope_match(brand, o):
+    sc = SCOPE.get(brand) or {}
+    topics = [t.strip().lower() for t in sc.get('topics', []) if t.strip()]
+    excl = [t.strip().lower() for t in sc.get('exclude', []) if t.strip()]
+    text = ' '.join([o['keyword'], ' '.join(o['related']), o['cluster']['angle'], ' '.join(p for p, _ in o['course_terms']).replace('-', ' ')]).lower()
+    tt = toks(text)
+    if any(toks(x) and toks(x) <= tt for x in excl):
+        return 'excluded', [x for x in excl if toks(x) <= tt]
+    if not topics:
+        return None, []
+    hits = [x for x in topics if toks(x) and (toks(x) <= tt or len(toks(x) & tt) / len(toks(x)) >= 0.5)]
+    return (1.0 if hits else 0.0), hits
+
+def brand_fit(o, course_ver, blog_ver, ranked):
+    rows = []
+    maxrank = max([r['rank'] for r in course_ver] or [1]) or 1
+    depths = {b['brand']: (CRAWL.get(host_of(b)) or {}).get('depth', {}).get(o['id'] + ':c', 0) for b in BRANDS}
+    maxd = max(depths.values() or [1]) or 1
+    import math
+    for b in BRANDS:
+        name = b['brand']
+        if COVERAGE.get(name, {}).get('status') == 'not_crawled':
+            continue
+        cv = [r for r in course_ver if r['brand'] == name]
+        cq = (cv[0]['rank'] / maxrank) if cv else 0
+        dp = math.log1p(depths[name]) / math.log1p(maxd) if maxd else 0
+        sm, hits = scope_match(name, o)
+        if sm == 'excluded':
+            continue
+        art = [r for r in blog_ver if r['brand'] == name]
+        ct = 1.0 if (ranked and ranked['brand'] == name) else (0.7 if art else 0)
+        score = 0.4 * cq + 0.25 * dp + 0.2 * (0.5 if sm is None else sm) + 0.15 * ct  # undeclared scope counts as neutral
+        why = []
+        if cv:
+            why.append(f"verified course: {cv[0]['title']}")
+        if depths[name]:
+            why.append(f"{depths[name]} matching course page{'s' if depths[name] != 1 else ''} in its catalogue")
+        if sm == 1.0:
+            why.append('declared scope covers ' + ', '.join(hits[:3]))
+        elif sm == 0.0:
+            why.append('outside its declared scope')
+        if ranked and ranked['brand'] == name:
+            why.append(f"already ranks #{ranked['serp_position']} on Google UK")
+        elif art:
+            why.append(f"has a related article: {art[0]['title']}")
+        if score > 0.05:
+            rows.append({'brand': name, 'score': round(score * 100), 'reasons': why, 'scope_declared': sm is not None,
+                         'course': cv[0]['url'] if cv else None, 'depth': depths[name]})
+    rows.sort(key=lambda x: x['score'], reverse=True)
+    return rows[:5]
 _dem = sorted(glob.glob(str(DATA / 'demand_*.json')))
 DEMAND = json.load(open(_dem[-1])) if _dem else {'keywords': {}, 'checked_on': None, 'method': {}}
 
@@ -344,7 +407,8 @@ for o in OPPS:
     if ranked and pa != 'improve_course':
         publish, action, existing = ranked['brand'], 'update_article', ranked
     elif pa == 'improve_course' and course_ver:
-        c0 = choose_course(course_ver, None, pref)
+        fitc = [f for f in brand_fit(o, course_ver, blog_ver, ranked) if f['course']]
+        c0 = next((r for r in course_ver if fitc and r['brand'] == fitc[0]['brand']), None) or choose_course(course_ver, None, pref)
         publish, action = c0['brand'], 'improve_course'
     else:
         upd = None
@@ -357,8 +421,8 @@ for o in OPPS:
         if upd and pa != 'validate_course':
             publish, action, existing = upd['brand'], 'update_article', upd
         else:
-            with_course = {r['brand'] for r in course_ver if r['rank'] >= 0.6 * course_ver[0]['rank']} if course_ver else set()
-            publish = next((b for b in pref if b in with_course), pref[0])
+            fit0 = brand_fit(o, course_ver, blog_ver, ranked)
+            publish = fit0[0]['brand'] if fit0 else pref[0]
             if pa == 'validate_course' or (pa == 'new_or_validate' and not course_ver):
                 action = 'validate_course'
             else:
@@ -401,7 +465,10 @@ for o in OPPS:
     tl = trend_label(dm)
     tadj = {'rising': 1.5, 'stable': 1, 'falling': 0, 'sparse': -0.5, 'nodata': -1}.get(tl['cls'], 0) if tl else 0
     priority = round(imp * 2 + conf * 1.5 + eff + min(uk_hi, 4) * 0.5 + (1 if course else 0) + tadj + (1.5 if ranked else 0), 1)
+    fit = brand_fit(o, course_ver, blog_ver, ranked)
+    ctype = {'new_article': 'Blog (new)', 'update_article': 'Blog (update existing)', 'improve_course': 'Course page (improve)', 'validate_course': 'New course (validate first)'}[action]
     rec = {
+        'brand_fit': fit, 'content_type': ctype,
         'id': o['id'], 'keyword': o['keyword'], 'related': o['related'], 'intent': o['intent'], 'audience': o['audience'],
         'what_changed': o['what_changed'], 'why_work': o['why_work'], 'metric': o['metric'],
         'action': action, 'publish_brand': publish, 'effort': o['effort'], 'impact': o['impact'],
@@ -626,7 +693,14 @@ def main():
         rr = SRC_RUNS.get(sid_, {})
         sources.append(dict(s, status=rr.get('status', 'not_run'), error=rr.get('error', ''), kept=rr.get('kept', 0),
                             in_window=rr.get('items_in_window', 0), last_success=rr.get('last_success'), last_run=rr.get('at')))
-    bundle = {'generated_at': NOW.isoformat(timespec='seconds'), 'schedule': {'cron': '0 7 * * *', 'tz': 'Europe/London'},
+    tdir = ROOT / 'collector-data' / 'trends'
+    trending = json.load(open(tdir / 'trending.json')) if (tdir / 'trending.json').exists() else None
+    rising = json.load(open(tdir / 'rising.json')) if (tdir / 'rising.json').exists() else None
+    if rising:
+        rising['items'] = [x for x in rising['items'] if 'error' not in x]
+    scope_rows = [{'brand': b['brand'], 'scope': SCOPE.get(b['brand'], {}), 'custom': b.get('custom', False)} for b in BRANDS]
+    bundle = {'trending': trending, 'rising': rising, 'scope': scope_rows,
+              'generated_at': NOW.isoformat(timespec='seconds'), 'schedule': {'cron': '0 7 * * *', 'tz': 'Europe/London'},
               'news': NEWS, 'events': EVENTS, 'opportunities': OUT_OPPS, 'brands': brands, 'sources': sources,
               'stats': {'courses': sum(b['course_urls'] for b in brands), 'posts': sum(b['blog_urls'] for b in brands),
                         'brands_crawled': sum(1 for b in brands if b['last_crawl']), 'candidates_checked': len(CANDS),
