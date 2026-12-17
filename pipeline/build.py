@@ -7,7 +7,7 @@ Outputs (site/):
   data/bundle.json, workbooks/blog-cluster-{brand}-{kw}.xlsx
 Idempotent: stable IDs from URLs and suggestion IDs; plan version = hash of plan content.
 """
-import json, re, glob, hashlib, os, datetime, sys
+import json, re, glob, hashlib, os, datetime, sys, base64
 from pathlib import Path
 from openpyxl import Workbook
 from openpyxl.styles import Font, Alignment, PatternFill
@@ -181,7 +181,14 @@ REVIEW_REJECT = {
     '/course/advanced-diploma-in-uk-employment-law-gdpr-training/': 'Employment law bundle, weaker fit',
     '/course/gdpr-certificate-classroom-training-course/': 'Classroom delivery, not online staff training',
     '/course/chatgpt-artificial-intelligence-open-ai/': None,
+    'ai-video-tools:b|/how-to-use-pollo-ais-ai-hug-generator-to-create-hugging-videos/': 'Single-app how-to, different intent',
+    'ai-search-seo:b|/can-ai-generated-content-hurt-your-search-ranking/': 'About AI-written content and rankings, a different question',
 }
+import re as _re
+def _review(qid, path):
+    if qid.startswith('ai-governance:c') and 'project-management' in path:
+        return 'Project management course, not AI governance'
+    return None
 
 def candidates():
     """Flatten crawl results into candidate records with verification verdicts."""
@@ -205,7 +212,7 @@ def candidates():
                 ok2, r2 = substantiated(q['path'], q['title'], phrases_for(q['qid']))
                 if not ok2:
                     ok, reason = False, r2
-            rv = REVIEW_REJECT.get(q['qid'] + '|' + q['path'], REVIEW_REJECT.get(q['path']))
+            rv = REVIEW_REJECT.get(q['qid'] + '|' + q['path'], REVIEW_REJECT.get(q['path'])) or _review(q['qid'], q['path'])
             if ok and rv:  # None means reviewed and kept
                 ok, reason = False, 'Reviewed: ' + rv
             kind = 'course' if q['qid'].endswith(':c') else 'blog'
@@ -371,6 +378,21 @@ def brand_fit(o, course_ver, blog_ver, ranked):
                          'course': cv[0]['url'] if cv else None, 'depth': depths[name]})
     rows.sort(key=lambda x: x['score'], reverse=True)
     return rows[:5]
+_sem = sorted(glob.glob(str(DATA / 'semrush_*.json')))
+SEMRUSH = json.load(open(_sem[-1])) if _sem else {'available': False, 'keywords': {}, 'checked_on': None, 'database': 'uk'}
+if os.environ.get('SEMRUSH_FIXTURE'):  # test only: never committed
+    SEMRUSH = json.load(open(os.environ['SEMRUSH_FIXTURE']))
+SEM_KW = {k.lower(): v for k, v in SEMRUSH.get('keywords', {}).items()}
+PENDING = 'Pending Semrush verification'
+
+def kw_status(kw):
+    m = SEM_KW.get(kw.lower())
+    if not m or m.get('volume') is None:
+        return {'status': PENDING}
+    vol, kd = m.get('volume'), m.get('kd')
+    ok = vol is not None and vol >= 90 and kd is not None and kd < 50
+    return {'status': 'Verified' if ok else 'Below threshold', 'volume': vol, 'kd': kd, 'cpc': m.get('cpc'),
+            'intent': m.get('intent'), 'serp_features': m.get('serp_features'), 'checked_on': SEMRUSH.get('checked_on')}
 _dem = sorted(glob.glob(str(DATA / 'demand_*.json')))
 DEMAND = json.load(open(_dem[-1])) if _dem else {'keywords': {}, 'checked_on': None, 'method': {}}
 
@@ -466,14 +488,29 @@ for o in OPPS:
     tadj = {'rising': 1.5, 'stable': 1, 'falling': 0, 'sparse': -0.5, 'nodata': -1}.get(tl['cls'], 0) if tl else 0
     priority = round(imp * 2 + conf * 1.5 + eff + min(uk_hi, 4) * 0.5 + (1 if course else 0) + tadj + (1.5 if ranked else 0), 1)
     fit = brand_fit(o, course_ver, blog_ver, ranked)
+    pk_intent = 'Informational' if 'Transactional' not in o['intent'] else 'Informational (cluster angle)'
+    def mk(kw, role, intent):
+        st = kw_status(kw)
+        st['intent'] = st.get('intent') or intent  # Semrush's measured intent wins when present
+        return dict(keyword=kw, role=role, **st)
+    kws = [mk(o['cluster']['pillar']['kw'], 'Primary (pillar)', pk_intent)]
+    if o['keyword'].lower() != o['cluster']['pillar']['kw'].lower():
+        kws.append(mk(o['keyword'], 'Suggestion keyword', o['intent']))
+    for s_ in o['cluster']['supporting']:
+        kws.append(mk(s_['kw'], 'Supporting', 'Informational'))
+    for r_ in o.get('related', []):
+        if r_.lower() not in {k['keyword'].lower() for k in kws}:
+            kws.append(mk(r_, 'Related query', 'Mixed'))
+    sem_verified = kws[0]['status'] == 'Verified'
     ctype = {'new_article': 'Blog (new)', 'update_article': 'Blog (update existing)', 'improve_course': 'Course page (improve)', 'validate_course': 'New course (validate first)'}[action]
     rec = {
-        'brand_fit': fit, 'content_type': ctype,
+        'brand_fit': fit, 'content_type': ctype, 'origin': o.get('origin', 'uk'), 'uk_why': o.get('uk_why'),
+        'keywords': kws, 'semrush_verified': sem_verified, 'semrush_available': bool(SEMRUSH.get('available')), 'semrush_checked_on': SEMRUSH.get('checked_on'),
         'id': o['id'], 'keyword': o['keyword'], 'related': o['related'], 'intent': o['intent'], 'audience': o['audience'],
         'what_changed': o['what_changed'], 'why_work': o['why_work'], 'metric': o['metric'],
         'action': action, 'publish_brand': publish, 'effort': o['effort'], 'impact': o['impact'],
         'topical_confidence': o['topical_confidence'],
-        'demand': {'status': 'unverified', 'note': 'No UK search volume: the Ahrefs account is on the Free plan, which has no Keywords Explorer access. Google Trends shows relative interest only and cannot pass the volume gate.',
+        'demand': {'status': 'verified' if sem_verified else 'pending', 'note': ('Semrush UK: primary keyword passes the gate (volume 90+/month, KD below 50).' if sem_verified else PENDING + ': ' + ('the primary keyword has no Semrush UK data or misses the gate.' if SEMRUSH.get('available') else 'Semrush is not connected, so no UK volume or difficulty has been checked.')) + ' Google Trends shows relative interest only.',
                    'trend': tl, 'checked_on': DEMAND.get('checked_on'),
                    'serp': dm and dm.get('serp_kw') and {k: dm.get(k) for k in ('serp_kw', 'aio', 'top', 'paa', 'note', 'portfolio_ranking', 'serp_checked_on')}},
         'ranking_page': ranked and {**brief(ranked), 'position': ranked['serp_position']},
@@ -559,8 +596,7 @@ def workbook(r):
     dm = r['demand'].get('serp')
     tl = r['demand'].get('trend')
     missing = [
-        'UK search volume for every primary keyword (Semrush UK export or Ahrefs UK on a paid plan; gate: SEMrush 90+/month and KD < 50, or Ahrefs 100+ and Easy/Medium)',
-        'Keyword difficulty for every primary keyword',
+        'Semrush UK volume and keyword difficulty for every primary keyword (gate: 90+/month and KD below 50). Status: ' + PENDING if not r['semrush_verified'] else 'Semrush UK figures for any supporting keywords still marked ' + PENDING,
         'Google UK SERP review for the supporting-post keywords' if dm else 'Google UK SERP review and People Also Ask capture',
     ]
     if not c:
@@ -612,14 +648,17 @@ def workbook(r):
     course_url = c['url'] if c else r['course_status']
     faqs = ('People Also Ask, Google UK ' + str(r['demand'].get('checked_on')) + ':\n' + '\n'.join(dm['paa'])) if dm and dm.get('paa') else 'Editorial FAQs (not yet checked against PAA):\n' + '\n'.join(p['faqs'])
     src = (f"Google Trends UK, {r['demand'].get('checked_on')}: {tl['label'].lower()} (relative interest, not volume). Google UK SERP reviewed for '{dm['serp_kw']}'. No volume or KD source." if tl and dm else 'Not checked: no keyword provider connected')
-    rows = [['Pillar', pill_act, p['title'], p['kw'], 'Informational', pill_slug, faqs, None, None,
-             src, 'Unverified', course_url, course_url,
+    ks = {x['keyword'].lower(): x for x in r['keywords']}
+    pkx = ks.get(p['kw'].lower(), {})
+    rows = [['Pillar', pill_act, p['title'], p['kw'], 'Informational', pill_slug, faqs, pkx.get('volume'), pkx.get('kd'),
+             (f"Semrush UK, {pkx.get('checked_on')}. " if pkx.get('volume') is not None else '') + src, {'Verified': 'Verified', 'Below threshold': 'Ineligible (below gate)'}.get(pkx.get('status'), PENDING), course_url, course_url,
              (f"CTA: '{c['title']}' ({c['brand']})" if c else 'No course CTA until a verified match exists')]]
     for s_ in sup:
         u = next((x['url'] for x in s_['overlap'] if x['brand'] == r['publish_brand']), None)
         act = 'update' if s_['action'] == 'update' and u else 'new'
+        sx = ks.get(s_['kw'].lower(), {})
         rows.append(['Supporting', act, s_['title'], s_['kw'], 'Informational', u if act == 'update' else '/' + slug(s_['kw']) + '/', 'FAQ: ' + s_['q'],
-                     None, None, 'Not checked: no keyword provider connected', 'Unverified', course_url, 'Pillar: ' + p['title'],
+                     sx.get('volume'), sx.get('kd'), (f"Semrush UK, {sx.get('checked_on')}" if sx.get('volume') is not None else 'Semrush: not checked'), {'Verified': 'Verified', 'Below threshold': 'Ineligible (below gate)'}.get(sx.get('status'), PENDING), course_url, 'Pillar: ' + p['title'],
                      f"Anchor to pillar: '{p['kw']}'"])
     sheet(bc, hdr, rows, [11, 9, 42, 26, 14, 40, 44, 11, 11, 26, 13, 40, 34, 34])
     for row in bc.iter_rows(min_row=2):
@@ -629,7 +668,10 @@ def workbook(r):
     rows = []
     for n in stories[:6]:
         rows.append([r['keyword'], f"News: {n['publisher']} - {n['title']}", n['published'][:10], 'n/a', n['url'], 'Timeliness evidence for the topic, not demand evidence'])
-    rows.append([r['keyword'], 'UK search volume / KD', TODAY, 'Unavailable: Ahrefs is connected but on the Free plan (Keywords Explorer refused: "Insufficient plan"); Semrush not connected', '', 'Unverified. Metric left blank; candidate cannot pass the evidence gate.'])
+    if r['semrush_available']:
+        rows.append([r['keyword'], 'Semrush UK keyword metrics', str(r['semrush_checked_on']), 'Checked: see UK volume and difficulty columns in Blog Cluster', '', 'Rows without data are marked ' + PENDING + '.'])
+    else:
+        rows.append([r['keyword'], 'Semrush UK keyword metrics', TODAY, 'Semrush is not connected in this workspace', '', PENDING + '. Volume and difficulty left blank; rows cannot pass the evidence gate.'])
     if tl:
         rows.append([r['keyword'], 'Google Trends, UK, web search, past 12 months', r['demand'].get('checked_on'), tl['detail'], 'https://trends.google.com/explore?geo=GB&date=today%2012-m&q=' + r['keyword'].replace(' ', '%20'), tl['label'] + '. Relative interest only; not a volume figure and cannot pass the gate.'])
     if dm:
@@ -659,6 +701,43 @@ def workbook(r):
     fn = f"blog-cluster-{slug(r['publish_brand'])}-{slug(r['keyword'])}.xlsx"
     return wb, fn
 
+def keyword_workbook(r):
+    wb = Workbook()
+    s = wb.active; s.title = 'Summary'
+    c = r['course']
+    stories = [n for n in NEWS if n['id'] in r['story_ids']]
+    lead = stories[0] if stories else None
+    rows = [
+        ('Topic', r['cluster']['angle']),
+        ('Suggestion keyword', r['keyword']),
+        ('Recommended action', (r['content_type'] or '') + ' on ' + r['publish_brand']),
+        ('Why it matters to a UK audience', r.get('uk_why') or r['why_work']),
+        ('Source story', lead['title'] if lead else ''),
+        ('Source publisher and date', f"{lead['publisher']}, {lead['published'][:10]}" if lead else ''),
+        ('Source URL', lead['url'] if lead else ''),
+        ('Relevant course', c['title'] if c else r['course_status']),
+        ('Course brand', c['brand'] if c else ''),
+        ('Course URL', c['url'] if c else ''),
+        ('Semrush database', 'UK (' + str(SEMRUSH.get('database', 'uk')) + ')'),
+        ('Semrush checked on', str(SEMRUSH.get('checked_on') or '')),
+        ('Verification gate', 'UK volume 90+/month and keyword difficulty below 50 (BLOG-CLUSTERS.md)'),
+        ('Suggestion ID / plan version', f"{r['id']} / {r['plan_version']}"),
+    ]
+    sheet(s, ['Field', 'Value'], rows, [34, 100])
+    k = wb.create_sheet('Keyword Cluster')
+    hdr = ['Role', 'Keyword', 'Search intent', 'UK volume (Semrush)', 'Keyword difficulty (Semrush)', 'CPC (USD)', 'SERP features', 'Status', 'Proposed post', 'Relevant course URL']
+    posts = {r['cluster']['pillar']['kw'].lower(): r['cluster']['pillar']['title']}
+    posts.update({x['kw'].lower(): x['title'] for x in r['supporting']})
+    data = [[x['role'], x['keyword'], x.get('intent') or '', x.get('volume'), x.get('kd'), x.get('cpc'),
+             ', '.join(x.get('serp_features') or []) if isinstance(x.get('serp_features'), list) else (x.get('serp_features') or ''),
+             x['status'], posts.get(x['keyword'].lower(), ''), c['url'] if c else ''] for x in r['keywords']]
+    sheet(k, hdr, data, [20, 32, 22, 14, 14, 10, 28, 26, 44, 50])
+    for row in k.iter_rows(min_row=2):
+        if row[7].value == PENDING:
+            row[7].fill = WARN
+    fn = f"keyword-cluster-{slug(r['publish_brand'])}-{slug(r['keyword'])}.xlsx"
+    return wb, fn
+
 def main():
     (SITE / 'workbooks').mkdir(parents=True, exist_ok=True)
     (SITE / 'data').mkdir(parents=True, exist_ok=True)
@@ -668,11 +747,20 @@ def main():
         wb, fn = workbook(r)
         wb.save(SITE / 'workbooks' / fn)
         raw = (SITE / 'workbooks' / fn).read_bytes()
-        import base64
         json.dump({'filename': fn, 'suggestion_id': r['id'], 'plan_version': r['plan_version'], 'sha1': hashlib.sha1(raw).hexdigest(),
                    'mime': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'base64': base64.b64encode(raw).decode()},
                   open(SITE / 'workbooks' / (fn[:-5] + '.json'), 'w'))
-        r['workbook'] = {'file': 'workbooks/' + fn[:-5] + '.json', 'filename': fn, 'sha1': hashlib.sha1(raw).hexdigest(), 'status': 'provisional', 'missing': ['UK volume', 'Keyword difficulty'] + (['SERP for supporting posts'] if r['demand'].get('serp') else ['SERP/PAA review']) + ([] if r['course'] else ['Course match'])}
+        if r['semrush_verified']:
+            kwb, kfn = keyword_workbook(r)
+            kwb.save(SITE / 'workbooks' / kfn)
+            kraw = (SITE / 'workbooks' / kfn).read_bytes()
+            json.dump({'filename': kfn, 'suggestion_id': r['id'], 'plan_version': r['plan_version'], 'sha1': hashlib.sha1(kraw).hexdigest(),
+                       'mime': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'base64': base64.b64encode(kraw).decode()},
+                      open(SITE / 'workbooks' / (kfn[:-5] + '.json'), 'w'))
+            r['keyword_workbook'] = {'file': 'workbooks/' + kfn[:-5] + '.json', 'filename': kfn}
+        else:
+            r['keyword_workbook'] = None
+        r['workbook'] = {'file': 'workbooks/' + fn[:-5] + '.json', 'filename': fn, 'sha1': hashlib.sha1(raw).hexdigest(), 'status': 'provisional', 'missing': ([] if r['semrush_verified'] else ['Semrush UK volume and difficulty']) + (['SERP for supporting posts'] if r['demand'].get('serp') else ['SERP/PAA review']) + ([] if r['course'] else ['Course match'])}
     brands = []
     for b in BRANDS:
         h = re.sub(r'^https?://', '', b['official_site']).strip('/')
@@ -700,7 +788,7 @@ def main():
         rising['items'] = [x for x in rising['items'] if 'error' not in x]
     scope_rows = [{'brand': b['brand'], 'scope': SCOPE.get(b['brand'], {}), 'custom': b.get('custom', False)} for b in BRANDS]
     bundle = {'trending': trending, 'rising': rising, 'scope': scope_rows,
-              'generated_at': NOW.isoformat(timespec='seconds'), 'schedule': {'cron': '0 7 * * *', 'tz': 'Europe/London'},
+              'generated_at': NOW.isoformat(timespec='seconds'), 'schedule': {'cron': '0 9 * * *', 'tz': 'Europe/London'},
               'news': NEWS, 'events': EVENTS, 'opportunities': OUT_OPPS, 'brands': brands, 'sources': sources,
               'stats': {'courses': sum(b['course_urls'] for b in brands), 'posts': sum(b['blog_urls'] for b in brands),
                         'brands_crawled': sum(1 for b in brands if b['last_crawl']), 'candidates_checked': len(CANDS),

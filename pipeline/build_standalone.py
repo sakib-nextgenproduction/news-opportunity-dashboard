@@ -12,12 +12,12 @@ R = [
  ("<script>\n{\nconst $=", "<script id=\"data\" type=\"application/json\">" + payload + "</script>\n<script>\n{\nconst EMB=JSON.parse(document.getElementById('data').textContent);\nconst $="),
  ("""    const r=await fetch('data/bundle.json',{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);
     D=await r.json();""", "    D=EMB.bundle;"),
- ("""    const r=await fetch(o.workbook.file,{cache:'no-cache'});if(!r.ok)throw {code:'fetch',message:'HTTP '+r.status};
-    const j=await r.json();""", "    const j=EMB.wb[o.workbook.file];if(!j)throw {message:'workbook missing'};"),
+ ("""    const r=await fetch(wbk.file,{cache:'no-cache'});if(!r.ok)throw {code:'fetch',message:'HTTP '+r.status};
+    const j=await r.json();""", "    const j=EMB.wb[wbk.file];if(!j)throw {message:'workbook missing'};"),
  ("let D=null,status={},db=null,dl=null,", "const dl={save:async({filename,data})=>{const blob=data instanceof Blob?data:new Blob([data],{type:'text/csv'});const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);return {status:'saved'}}};\nlet D=null,status={},db=null,"),
  ("""  dl=await window.claude?.use?.('downloads').catch(()=>null)||null;
   db=await window.claude?.use?.('db').catch(()=>null)||null;""", ""),
- ("""  else rm.textContent='Sign in to request a refresh. Daily refresh runs at 07:00 UK.';""", """  else rm.textContent='This page is republished automatically after the daily 07:00 UK refresh.';"""),
+ ("""  else rm.textContent='Sign in to request a refresh. Daily refresh runs at 09:00 UK.';""", """  else rm.textContent='This page is republished automatically after the daily 09:00 UK refresh.';"""),
  ("Status changes are saved for the whole team.", "Status changes are saved in this browser."),
  ("Preview only: saving imports needs editor access.", "Preview only: imports are saved in the internal dashboard."),
 ]

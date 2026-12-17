@@ -9,7 +9,7 @@
    "trend_kw": "cyber security awareness",
    "weeks": 53,
    "avg12m": 22,
-   "last4w": 21,
+   "last4w": 20,
    "prior": 22,
    "zero_weeks": 36,
    "trends_checked_on": "2026-12-17",
@@ -38,7 +38,7 @@
    "trend_kw": "GDPR training for staff",
    "weeks": 53,
    "avg12m": 3,
-   "last4w": 41,
+   "last4w": 44,
    "prior": 0,
    "zero_weeks": 51,
    "trends_checked_on": "2026-12-17",
@@ -95,7 +95,7 @@
    "trend_kw": "what is agentic AI",
    "weeks": 53,
    "avg12m": 57,
-   "last4w": 39,
+   "last4w": 40,
    "prior": 58,
    "zero_weeks": 0,
    "trends_checked_on": "2026-12-17",
@@ -217,7 +217,7 @@
    "trend_kw": "post quantum cryptography",
    "weeks": 53,
    "avg12m": 5,
-   "last4w": 38,
+   "last4w": 39,
    "prior": 3,
    "zero_weeks": 35,
    "trends_checked_on": "2026-12-17",
@@ -246,9 +246,9 @@
    "trend_kw": "cyber incident response plan",
    "weeks": 53,
    "avg12m": 4,
-   "last4w": 56,
+   "last4w": 48,
    "prior": 0,
-   "zero_weeks": 50,
+   "zero_weeks": 51,
    "trends_checked_on": "2026-12-17",
    "serp_kw": "incident response plan",
    "aio": true,
@@ -303,7 +303,7 @@
    "trend_kw": "artificial intelligence course",
    "weeks": 53,
    "avg12m": 46,
-   "last4w": 8,
+   "last4w": 7,
    "prior": 49,
    "zero_weeks": 7,
    "trends_checked_on": "2026-12-17",
@@ -332,7 +332,7 @@
    "trend_kw": "data centre technician",
    "weeks": 53,
    "avg12m": 5,
-   "last4w": 14,
+   "last4w": 12,
    "prior": 4,
    "zero_weeks": 48,
    "trends_checked_on": "2026-12-17",
@@ -390,6 +390,51 @@
     }
    ],
    "serp_checked_on": "2026-12-17"
+  },
+  "ai-cyber-defence": {
+   "trend_kw": "AI in cyber security",
+   "weeks": 53,
+   "avg12m": 38,
+   "last4w": 21,
+   "prior": 39,
+   "zero_weeks": 10,
+   "trends_checked_on": "2026-12-17"
+  },
+  "ai-governance": {
+   "trend_kw": "AI governance",
+   "weeks": 53,
+   "avg12m": 53,
+   "last4w": 22,
+   "prior": 55,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-17"
+  },
+  "ai-search-seo": {
+   "trend_kw": "SEO for AI search",
+   "weeks": 53,
+   "avg12m": 21,
+   "last4w": 26,
+   "prior": 21,
+   "zero_weeks": 34,
+   "trends_checked_on": "2026-12-17"
+  },
+  "ai-video-tools": {
+   "trend_kw": "AI video creation",
+   "weeks": 53,
+   "avg12m": 50,
+   "last4w": 13,
+   "prior": 54,
+   "zero_weeks": 3,
+   "trends_checked_on": "2026-12-17"
+  },
+  "ai-literacy": {
+   "trend_kw": "AI literacy",
+   "weeks": 53,
+   "avg12m": 48,
+   "last4w": 12,
+   "prior": 51,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-17"
   }
  }
 }
