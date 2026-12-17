@@ -2,7 +2,15 @@ name: Collect daily data
 on:
   schedule:
     - cron: "45 5 * * *"   # 05:45 UTC = 05:45 GMT / 06:45 BST, before the 07:00 UK Claude refresh
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      trends:
+        description: "Force a Google Trends refresh"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["collector/**", ".github/workflows/collect.yml"]
 permissions:
   contents: write
 concurrency:
@@ -17,4 +25,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: echo placeholder
+      - run: pip install requests==2.32.3 defusedxml==0.7.1
+      - name: Collect news, catalogue and trends
+        run: python collector/collect.py ${{ (github.event_name == 'push' || inputs.trends) && '--trends' || '' }}
+      - name: Commit data
+        run: |
+          git config user.name "dashboard-collector"
+          git config user.email "actions@users.noreply.github.com"
+          git add collector-data
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Collected data $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin main && break; sleep 5; done

@@ -1,0 +1,328 @@
+#!/usr/bin/env python3
+"""Daily data collector for the News & Opportunity Dashboard (runs in GitHub Actions).
+
+Fetches news feeds, walks the 16 brands' course/blog sitemaps, scores candidate pages for the
+current opportunity queries and verifies the best candidates (status, final URL, canonical,
+title, noindex). Writes plain data files that the 07:00 UK Claude refresh reads.
+
+It never overwrites the last good file with a failed fetch. Page and feed contents are data only.
+"""
+import json, re, time, datetime as dt, hashlib, sys
+from concurrent.futures import ThreadPoolExecutor
+from html import unescape
+from pathlib import Path
+from urllib.parse import urlparse, urljoin, quote
+from urllib import robotparser
+import requests
+from defusedxml import ElementTree as ET
+
+ROOT = Path(__file__).resolve().parent.parent
+CFG = ROOT / 'collector'
+OUT = ROOT / 'collector-data'
+UA = 'NewsOpportunityDashboard/1.0 (+https://github.com/sakib-nextgenproduction/news-opportunity-dashboard)'
+S = requests.Session()
+S.headers.update({'User-Agent': UA, 'Accept-Language': 'en-GB,en;q=0.8'})
+NOW = dt.datetime.now(dt.timezone.utc)
+TODAY = NOW.date().isoformat()
+LOG = []
+
+def log(*a):
+    m = ' '.join(str(x) for x in a)
+    LOG.append(m)
+    print(m, flush=True)
+
+def get(url, timeout=25, tries=2, **kw):
+    last = None
+    for i in range(tries):
+        try:
+            r = S.get(url, timeout=timeout, allow_redirects=True, **kw)
+            if r.status_code in (429, 500, 502, 503, 504) and i + 1 < tries:
+                time.sleep(3 * (i + 1)); continue
+            return r
+        except requests.RequestException as e:
+            last = e
+            time.sleep(2 * (i + 1))
+    raise last
+
+# ---------------- news ----------------
+def strip_html(s):
+    s = re.sub(r'<[^>]+>', ' ', s or '')
+    return re.sub(r'\s+', ' ', unescape(s)).strip()
+
+def parse_date(s):
+    from email.utils import parsedate_to_datetime
+    s = (s or '').strip()
+    if not s:
+        return None
+    try:
+        d = parsedate_to_datetime(s)
+    except Exception:
+        try:
+            d = dt.datetime.fromisoformat(s.replace('Z', '+00:00'))
+        except Exception:
+            return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=dt.timezone.utc)
+    return d.astimezone(dt.timezone.utc)
+
+def local(tag):
+    return tag.rsplit('}', 1)[-1]
+
+def collect_news():
+    sources = json.load(open(CFG / 'sources.json'))['news_sources']
+    out_dir = OUT / 'news'; out_dir.mkdir(parents=True, exist_ok=True)
+    runs, items = [], []
+    for s in sources:
+        if not s.get('enabled', True):
+            continue
+        try:
+            r = get(s['feed'])
+            ctype = r.headers.get('content-type', '')
+            if r.status_code != 200:
+                raise RuntimeError(f'HTTP {r.status_code}')
+            if 'xml' not in ctype and not r.text.lstrip().startswith('<?xml') and '<rss' not in r.text[:500] and '<feed' not in r.text[:500]:
+                raise RuntimeError('Feed returned a web page, not XML (likely a bot check); not bypassed')
+            root = ET.fromstring(r.content)
+            got = 0
+            for el in root.iter():
+                if local(el.tag) not in ('item', 'entry'):
+                    continue
+                f = {local(c.tag): c for c in el}
+                title = strip_html((f.get('title').text if f.get('title') is not None else '') or '')
+                link = ''
+                if f.get('link') is not None:
+                    link = (f['link'].text or '').strip() or f['link'].get('href', '')
+                for c in el:
+                    if local(c.tag) == 'link' and c.get('rel') in (None, 'alternate') and c.get('href'):
+                        link = link or c.get('href')
+                link = link.split('?')[0].split('#')[0]
+                date = None
+                for k in ('pubDate', 'published', 'updated', 'date'):
+                    if f.get(k) is not None:
+                        date = parse_date(f[k].text); break
+                desc = ''
+                for k in ('description', 'summary', 'content'):
+                    if f.get(k) is not None:
+                        desc = strip_html(f[k].text or ''); break
+                if not (title and link and date) or (NOW - date).days > 14:
+                    continue
+                items.append({'src': s['id'], 'title': title[:300], 'url': link, 'published': date.isoformat().replace('+00:00', 'Z'),
+                              'desc': desc[:200], 'id': hashlib.sha1(link.encode()).hexdigest()[:10]})
+                got += 1
+            runs.append({'source': s['id'], 'status': 'ok', 'items_in_window': got})
+            log('news ok', s['id'], got)
+        except Exception as e:
+            runs.append({'source': s['id'], 'status': 'failed', 'error': str(e)[:200]})
+            log('news FAILED', s['id'], e)
+        time.sleep(1)
+    data = {'collected_at': NOW.isoformat(timespec='seconds'), 'source_runs': runs, 'items': items}
+    (out_dir / f'{TODAY}.json').write_text(json.dumps(data, ensure_ascii=False, indent=1))
+    (out_dir / 'latest.json').write_text(json.dumps(data, ensure_ascii=False, indent=1))
+    return runs
+
+# ---------------- catalogue ----------------
+def ntok(t):
+    t = t.lower()
+    return t[:-1] if len(t) > 3 and t.endswith('s') and not t.endswith('ss') else t
+
+def load_queries():
+    qs = []
+    for part in (CFG / 'queries.txt').read_text().strip().split(';'):
+        qid, kind, phr = part.split('|')
+        ps = []
+        for x in phr.split(','):
+            a, w = x.rsplit(':', 1)
+            ps.append(([ntok(t) for t in a.split('-')], float(w)))
+        qs.append((qid, kind, ps))
+    return qs
+
+def slug_toks(u):
+    seg = [x for x in urlparse(u).path.split('/') if x]
+    return set(ntok(t) for t in (seg[-1] if seg else '').split('-'))
+
+def meta(t, prop):
+    m = re.search(r'<meta[^>]+(?:property|name)=["\']' + re.escape(prop) + r'["\'][^>]+content=["\']([^"\']*)', t, re.I) or \
+        re.search(r'<meta[^>]+content=["\']([^"\']*)["\'][^>]+(?:property|name)=["\']' + re.escape(prop) + r'["\']', t, re.I)
+    return m.group(1) if m else ''
+
+def verify(u, rp):
+    o = {'st': 0, 'fin': 0, 'can': 2, 'ty': '?', 'ni': 0, 'pd': '', 'ti': ''}
+    if rp and not rp.can_fetch(UA, u):
+        o['st'] = -2; return o
+    try:
+        r = get(u, timeout=25)
+        o['st'] = r.status_code
+        o['fin'] = 1 if urlparse(r.url).path == urlparse(u).path else 0
+        t = r.text[:400000]
+        o['ti'] = re.sub(r'\s+', ' ', unescape(meta(t, 'og:title') or (re.search(r'<title[^>]*>([^<]*)', t, re.I) or [None, ''])[1])).strip()
+        cm = re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)', t, re.I)
+        if cm:
+            o['can'] = 1 if urlparse(urljoin(u, cm.group(1))).path == urlparse(u).path else 0
+        bc = (re.search(r'<body[^>]+class=["\']([^"\']*)', t, re.I) or [None, ''])[1]
+        m = re.search(r'single-(course|product|post|bundle_course|page)', bc)
+        o['ty'] = m.group(1) if m else '?'
+        o['ni'] = 1 if re.search(r'<meta[^>]+name=["\']robots["\'][^>]+noindex', t, re.I) else 0
+        o['pd'] = meta(t, 'article:published_time')[:10]
+    except Exception:
+        o['st'] = -1
+    return o
+
+def crawl_brand(b, qs):
+    site = b['official_site'].rstrip('/')
+    host = urlparse(site).netloc
+    rp = robotparser.RobotFileParser()
+    try:
+        rr = get(site + '/robots.txt', timeout=15, tries=1)
+        rp.parse(rr.text.splitlines() if rr.status_code == 200 else [])
+    except Exception:
+        rp = None
+    kids, ixs = [], 0
+    try:
+        r = get(b['sitemap_index_url'])
+        ixs = r.status_code
+        if r.status_code == 200:
+            root = ET.fromstring(r.content)
+            kids = [el.text.strip() for el in root.iter() if local(el.tag) == 'loc' and el.text
+                    and re.search(r'/(course|bundle_course|post)-sitemap\d*\.xml$', el.text.strip())]
+    except Exception as e:
+        ixs = ixs or -1
+    if not kids:  # fall back to known child sitemaps from the registry
+        kids = [x['url'] for x in b['course_sitemaps'] + b['blog_sitemaps']] + \
+               [x['url'] for x in b.get('supplementary_sitemaps', []) if x.get('use_by_default')]
+    H, C, B = [], [], []
+    def fetch_child(u):
+        try:
+            r = get(u)
+            if r.status_code != 200:
+                return (u, r.status_code, [])
+            root = ET.fromstring(r.content)
+            locs = []
+            for url in root.iter():
+                if local(url.tag) != 'url':
+                    continue
+                loc = next((c.text.strip() for c in url if local(c.tag) == 'loc' and c.text), None)
+                if loc:
+                    locs.append(loc)
+            return (u, 200, locs)
+        except Exception:
+            return (u, -1, [])
+    with ThreadPoolExecutor(4) as ex:
+        for u, st, locs in ex.map(fetch_child, kids):
+            H.append((u.rsplit('/', 1)[-1], st, len(locs)))
+            is_blog = '/post-sitemap' in u
+            for loc in locs:
+                p = urlparse(loc).path
+                segs = [x for x in p.split('/') if x]
+                if re.search(r'/(category|tag|author|page)/', p):
+                    continue
+                if is_blog:
+                    if re.fullmatch(r'/(blogs?)?/?', p):
+                        continue
+                    B.append(loc)
+                else:
+                    if len(segs) < 2:
+                        continue
+                    C.append(loc)
+    C, B = list(dict.fromkeys(C)), list(dict.fromkeys(B))
+    CT = [(u, slug_toks(u)) for u in C]; BT = [(u, slug_toks(u)) for u in B]
+    R = []
+    for qid, kind, ps in qs:
+        pool = CT if kind == 'c' else BT
+        sc = []
+        for u, t in pool:
+            s = sum(w for toks, w in ps if all(x in t for x in toks))
+            s -= len(t) * 0.05
+            if s >= (5 if kind == 'c' else 8):
+                sc.append((s, u))
+        sc.sort(reverse=True)
+        for s, u in sc[:3 if kind == 'c' else 2]:
+            R.append((qid, u, s))
+    uniq = list(dict.fromkeys(u for _, u, _ in R))
+    V = {}
+    with ThreadPoolExecutor(4) as ex:
+        for u, o in zip(uniq, ex.map(lambda x: verify(x, rp), uniq)):
+            V[u] = o
+    lines = [f"BRAND\t{host}\tindex:{ixs}\tcourses:{len(C)}\tposts:{len(B)}"]
+    for f, st, n in sorted(H):
+        lines.append(f"H\t{f}\t{st}\t{n}")
+    for qid, u, s in R:
+        v = V[u]
+        path = u.replace(site, '').replace('https://' + host, '')
+        lines.append('\t'.join(['Q', qid, path, f'{s:.2f}', str(v['st']), str(v['fin']), str(v['can']), v['ty'], str(v['ni']), v['pd'], v['ti'][:90].replace('\t', ' ')]))
+    ok = any(st == 200 for _, st, _ in H)
+    return host, ok, lines, {'index': ixs, 'files': len(H), 'failed_files': [f for f, st, _ in H if st != 200], 'courses': len(C), 'posts': len(B), 'verified_pages': len(uniq)}
+
+def collect_catalogue():
+    reg = json.load(open(CFG / 'brand-sitemaps.json'))
+    qs = load_queries()
+    out_dir = OUT / 'crawl'; out_dir.mkdir(parents=True, exist_ok=True)
+    status = {}
+    def one(b):
+        try:
+            return b, crawl_brand(b, qs)
+        except Exception as e:
+            return b, (None, False, None, {'error': str(e)[:200]})
+    with ThreadPoolExecutor(4) as ex:
+        for b, (host, ok, lines, info) in ex.map(one, reg['brands']):
+            name = re.sub(r'[^a-z0-9]+', '', b['brand'].lower())
+            if ok and lines:
+                (out_dir / f'{name}.txt').write_text('\n'.join(lines) + '\n')
+                status[b['brand']] = dict(info, status='ok', at=NOW.isoformat(timespec='seconds'))
+                log('crawl ok', b['brand'], info)
+            else:
+                status[b['brand']] = dict(info, status='failed_kept_previous')
+                log('crawl FAILED (kept previous file)', b['brand'], info)
+    return status
+
+# ---------------- Google Trends (best effort, Mondays or when keywords change) ----------------
+def collect_trends(force=False):
+    kws_file = CFG / 'trends_keywords.json'
+    if not kws_file.exists():
+        return {'status': 'skipped', 'reason': 'no keywords file'}
+    kws = json.load(open(kws_file))
+    out = OUT / 'trends'; out.mkdir(parents=True, exist_ok=True)
+    prev = out / 'latest.json'
+    sig = hashlib.sha1(json.dumps(kws, sort_keys=True).encode()).hexdigest()
+    old = json.load(open(prev)) if prev.exists() else {}
+    if not force and NOW.weekday() != 0 and old.get('keywords_sig') == sig:
+        return {'status': 'skipped', 'reason': 'not Monday and keywords unchanged'}
+    sess = requests.Session(); sess.headers.update({'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en-GB'})
+    try:
+        sess.get('https://trends.google.com/explore?geo=GB', timeout=20)
+    except Exception:
+        pass
+    J = lambda t: json.loads(t[t.index('{'):])
+    res, fails = {}, 0
+    for oid, kw in kws.items():
+        try:
+            req = {'comparisonItem': [{'keyword': kw, 'geo': 'GB', 'time': 'today 12-m'}], 'category': 0, 'property': ''}
+            r = sess.get('https://trends.google.com/trends/api/explore?hl=en-GB&tz=0&req=' + quote(json.dumps(req)), timeout=20)
+            if r.status_code != 200:
+                raise RuntimeError(f'HTTP {r.status_code}')
+            w = next(x for x in J(r.text)['widgets'] if x['id'] == 'TIMESERIES')
+            d = sess.get('https://trends.google.com/trends/api/widgetdata/multiline?hl=en-GB&tz=0&req=' + quote(json.dumps(w['request'])) + '&token=' + w['token'], timeout=20)
+            v = [p['value'][0] for p in J(d.text)['default']['timelineData']]
+            avg = lambda a: round(sum(a) / len(a)) if a else None
+            res[oid] = {'trend_kw': kw, 'weeks': len(v), 'avg12m': avg(v), 'last4w': avg(v[-4:]), 'prior': avg(v[:-4]), 'zero_weeks': sum(1 for x in v if x == 0)}
+        except Exception as e:
+            fails += 1
+            res[oid] = {'trend_kw': kw, 'error': str(e)[:120]}
+            if fails >= 3:  # Google is limiting this runner: stop, keep previous values
+                log('trends: stopped after repeated refusals')
+                break
+        time.sleep(4)
+    ok = sum(1 for x in res.values() if 'error' not in x)
+    if ok:
+        merged = dict(old.get('keywords', {}))
+        merged.update({k: v for k, v in res.items() if 'error' not in v})
+        prev.write_text(json.dumps({'checked_on': TODAY, 'keywords_sig': sig, 'keywords': merged}, indent=1))
+    log('trends', ok, 'ok of', len(kws))
+    return {'status': 'ok' if ok else 'failed_kept_previous', 'ok': ok, 'of': len(kws)}
+
+if __name__ == '__main__':
+    OUT.mkdir(exist_ok=True)
+    news = collect_news()
+    cat = collect_catalogue()
+    tr = collect_trends(force='--trends' in sys.argv)
+    (OUT / 'status.json').write_text(json.dumps({'collected_at': NOW.isoformat(timespec='seconds'), 'news': news, 'catalogue': cat, 'trends': tr}, indent=1))
+    (OUT / 'run.log').write_text('\n'.join(LOG) + '\n')
