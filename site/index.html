@@ -222,6 +222,15 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
   <p class="sub" id="cat-sub"></p>
   <div class="scroll"><table class="tbl stack" id="cat-tbl"></table></div>
   <div class="panel" id="audit"></div>
+  <h2 class="sec" id="rejected">Rejected pages</h2>
+  <p class="sub">Every course or blog page that looked like a match for a suggestion but failed checking, refreshed daily. <b>Site faults</b> are problems worth fixing on the brand's website. <b>Not a fit</b> pages work fine but suit a different audience, level or topic, so they are never recommended for that suggestion.</p>
+  <div class="ctrl" style="border-top-width:1px">
+    <label>Show<select id="rj-grp"><option value="">All rejected pages</option><option value="fault">Site faults only</option><option value="fit">Not a fit only</option></select></label>
+    <label>Brand<select id="rj-brand"><option value="">All brands</option></select></label>
+    <label>Search<input type="search" id="rj-q" placeholder="Title, URL or reason"></label>
+  </div>
+  <p class="msg" id="rj-count"></p>
+  <div class="scroll"><table class="tbl stack" id="rj-tbl"></table></div>
   <h2 class="sec">Catalogue CSV import</h2>
   <p class="sub">Add first-party course or blog URLs the sitemaps missed (for example Cambridge Open Academy while its first course sitemap fails). Columns: brand, type (course or blog), url, title. Imported rows are queued for page verification on the next refresh.</p>
   <div class="ctrl" style="border-top-width:1px">
@@ -315,7 +324,7 @@ function renderToday(){
   const upd=o.filter(x=>x.action==='update_article').length;
   $('t-today').textContent=`A UK breach wave and new DfE and Ofqual rules lead ${o.length} opportunities today`;
   $('lede-p').textContent=`${D.news.length} stories from ${D.sources.filter(x=>x.status==='ok').length} live sources became ${o.length} keyword suggestions. ${upd} are best handled by updating an article we already have, and ${ver} link to a verified course (${cross} of them on a sister brand). None has a measured UK search volume yet; Google Trends and Google UK results were checked on ${o.find(x=>x.demand.checked_on)?.demand.checked_on||'—'}.`;
-  $('nums').innerHTML=[[D.news.length,'stories in the feed'],[o.length,'keyword opportunities',1],[ver,'verified course matches'],[s.brands_crawled+'/16','brands crawled today'],[s.courses.toLocaleString('en-GB'),'course URLs read'],[s.candidates_rejected,'candidate pages rejected on checking',1]].map(([b,t,r])=>`<div class="num${r?' r':''}"><b>${E(b)}</b><span>${E(t)}</span></div>`).join('');
+  $('nums').innerHTML=[[D.news.length,'stories in the feed'],[o.length,'keyword opportunities',1],[ver,'verified course matches'],[s.brands_crawled+'/16','brands crawled today'],[s.courses.toLocaleString('en-GB'),'course URLs read'],[s.pages_rejected??s.candidates_rejected,(s.pages_rejected!=null?'pages rejected on checking · '+s.pages_with_faults+' with site faults':'candidate pages rejected on checking'),1,'#sources/rejected']].map(([b,t,r,h])=>h?`<a class="num${r?' r':''}" href="#sources" data-jump="rejected" style="text-decoration:none;color:inherit"><b>${E(b)}</b><span style="text-decoration:underline">${E(t)}</span></a>`:`<div class="num${r?' r':''}"><b>${E(b)}</b><span>${E(t)}</span></div>`).join('');
   $('top-opps').className='cards two';
   $('top-opps').innerHTML=o.filter(x=>x.origin!=='worldwide').slice(0,4).map(x=>oppCard(x)).join('');
   $('ww-opps').innerHTML=o.filter(x=>x.origin==='worldwide').map(x=>oppCard(x)).join('')||'<p class="msg">No worldwide topics today.</p>';
@@ -349,9 +358,18 @@ function renderSources(){
   $('cat-sub').textContent=`${comp} of 16 brands fully crawled; ${D.stats.courses.toLocaleString('en-GB')} course and ${D.stats.posts.toLocaleString('en-GB')} blog URLs read from live sitemaps. ${D.stats.candidates_checked} candidate pages were fetched to verify matches.`;
   $('cat-tbl').innerHTML='<thead><tr><th>Brand</th><th>Last crawl</th><th>Course sitemap files</th><th>Blog sitemap files</th><th>Course URLs</th><th>Blog URLs</th><th>Coverage</th></tr></thead><tbody>'+D.brands.map(b=>`<tr><td><a href="${U(b.site)}" target="_blank" rel="noopener"><b>${E(b.brand)}</b></a></td><td>${E(b.last_crawl||'Not crawled')}</td><td>${E(b.course_files)}${b.failed_files.length?` <span class="bad">(${b.failed_files.length} failed)</span>`:''}</td><td>${E(b.blog_files)}</td><td>${E(b.course_urls.toLocaleString('en-GB'))}</td><td>${E(b.blog_urls.toLocaleString('en-GB'))}</td><td class="${b.coverage.status==='complete'?'ok':'part'}">${b.coverage.status==='complete'?'Complete':'Partial'}${b.coverage.note?`<br><span class="msg">${E(b.coverage.note)}</span>`:''}</td></tr>`).join('')+'</tbody>';
   const can=D.brands.filter(b=>b.canonical_mismatch),tit=D.brands.filter(b=>b.title_mismatch);
+  renderRejected();
   $('audit').innerHTML=`<h3>Page checks that blocked a match</h3><p>Pages are only recommended when they return HTTP 200, keep their own canonical, and their title confirms the topic. These faults are worth fixing on the sites themselves:</p><ul>${can.map(b=>`<li><b>${E(b.brand)}</b>: ${E(b.canonical_mismatch)} of ${E(b.pages_checked)} checked pages declare a canonical URL that points elsewhere.</li>`).join('')}${tit.map(b=>`<li><b>${E(b.brand)}</b>: ${E(b.title_mismatch)} page${b.title_mismatch>1?'s':''} serve a title unrelated to the URL (for example a course slug showing another course's title).</li>`).join('')}</ul>`;
 }
 
+function renderRejected(){
+  const R=D.rejected||[];const bs=$('rj-brand');
+  if(bs.options.length===1)[...new Set(R.map(r=>r.brand))].sort().forEach(b=>bs.add(new Option(b,b)));
+  const g=$('rj-grp').value,b=bs.value,q=$('rj-q').value.trim().toLowerCase();
+  const L=R.filter(r=>(!g||r.group===g)&&(!b||r.brand===b)&&(!q||(r.title+' '+r.url+' '+r.reasons.join(' ')+' '+r.topics.join(' ')).toLowerCase().includes(q)));
+  $('rj-count').textContent=`${L.length} of ${R.length} pages · ${R.filter(r=>r.group==='fault').length} with site faults`;
+  $('rj-tbl').innerHTML=L.length?'<thead><tr><th>Brand</th><th>Page</th><th>Type</th><th>Problem</th><th>Checked for</th><th>Why it was rejected</th></tr></thead><tbody>'+L.map(r=>`<tr><td><b>${E(r.brand)}</b></td><td><a href="${U(r.url)}" target="_blank" rel="noopener">${E(r.title||r.url)}</a><br><span class="msg">${E(r.url.replace(/^https?:\/\/[^/]+/,''))}</span></td><td>${E(r.kind==='blog'?'Blog':'Course')}</td><td>${r.group==='fault'?'<span class="pill red">Site fault</span>':'<span class="pill">Not a fit</span>'}</td><td>${E(r.topics.join(', '))}</td><td>${E(r.reasons.join('; '))}</td></tr>`).join('')+'</tbody>':'<tbody><tr><td class="empty">No rejected pages in this filter.</td></tr></tbody>';
+}
 function renderTrends(){
   const T=D.trending,R=D.rising;
   if(!T){$('tr-tbl').innerHTML='';$('tr-count').textContent='Trending searches are collected at the next daily run.';}
@@ -476,6 +494,8 @@ $('d-back').onclick=()=>{const h=stack.pop();if(h!=null){$('d-body').innerHTML=h
 ['q-brand','q-act','q-conf','q-stat','q-orig','q-sem'].forEach(i=>$(i).addEventListener('input',()=>{renderQueue();ls.set('qf',['q-brand','q-act','q-conf','q-stat'].map(x=>$(x).value))}));
 $('q-csv').onclick=exportCSV;
 ['tr-topic','tr-geo'].forEach(i=>$(i).addEventListener('input',renderTrends));
+['rj-grp','rj-brand','rj-q'].forEach(i=>$(i).addEventListener('input',renderRejected));
+document.addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j){e.preventDefault();location.hash='sources';setTimeout(()=>$(j.dataset.jump).scrollIntoView(),60)}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-edit]');if(!b)return;const name=b.dataset.edit;const br=D.brands.find(x=>x.brand===name);const s=((D.scope||[]).find(x=>x.brand===name)||{}).scope||{};$('bf-name').value=name;$('bf-site').value=br?.site||'';$('bf-map').value=br?.index_url||'';$('bf-topics').value=(s.topics||[]).join(', ');$('bf-aud').value=s.audience||'';$('bf-excl').value=(s.exclude||[]).join(', ');$('br-form').scrollIntoView({behavior:'smooth'});$('bf-name').focus()});
 $('br-form').addEventListener('submit',async e=>{
   e.preventDefault();const m=$('bf-msg'),btn=$('bf-save');

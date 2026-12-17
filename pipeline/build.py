@@ -787,12 +787,33 @@ def main():
     if rising:
         rising['items'] = [x for x in rising['items'] if 'error' not in x]
     scope_rows = [{'brand': b['brand'], 'scope': SCOPE.get(b['brand'], {}), 'custom': b.get('custom', False)} for b in BRANDS]
+    kwmap = {r['id']: r.get('keyword') or r['id'] for r in OUT_OPPS}
+    FAULT = {'Canonical points to a different URL': 'Canonical tag points to a different URL',
+             'Title does not match the URL slug': 'Page served a title that does not match its URL'}
+    rej_pages = {}
+    for c in CANDS:
+        if c['verified']:
+            continue
+        reason = c['reject_reason'] or 'Failed page check'
+        e = rej_pages.setdefault(c['url'], {'brand': c['brand'], 'kind': c.get('kind'), 'url': c['url'],
+                                            'title': c.get('raw_title') or '', 'reasons': [], 'topics': [],
+                                            'group': 'fault' if reason in FAULT else 'fit'})
+        label = FAULT.get(reason, reason.replace('Reviewed: ', ''))
+        if label not in e['reasons']:
+            e['reasons'].append(label)
+        t = kwmap.get(c['qid'].split(':')[0], c['qid'].split(':')[0])
+        if t not in e['topics']:
+            e['topics'].append(t)
+        if reason in FAULT:
+            e['group'] = 'fault'
+    REJECTED = sorted(rej_pages.values(), key=lambda e: (e['group'] != 'fault', e['brand'], e['url']))
     bundle = {'trending': trending, 'rising': rising, 'scope': scope_rows,
               'generated_at': NOW.isoformat(timespec='seconds'), 'schedule': {'cron': '0 9 * * *', 'tz': 'Europe/London'},
-              'news': NEWS, 'events': EVENTS, 'opportunities': OUT_OPPS, 'brands': brands, 'sources': sources,
+              'news': NEWS, 'events': EVENTS, 'opportunities': OUT_OPPS, 'brands': brands, 'sources': sources, 'rejected': REJECTED,
               'stats': {'courses': sum(b['course_urls'] for b in brands), 'posts': sum(b['blog_urls'] for b in brands),
                         'brands_crawled': sum(1 for b in brands if b['last_crawl']), 'candidates_checked': len(CANDS),
-                        'candidates_rejected': sum(1 for c in CANDS if not c['verified'])}}
+                        'candidates_rejected': sum(1 for c in CANDS if not c['verified']),
+                        'pages_rejected': len(REJECTED), 'pages_with_faults': sum(1 for e in REJECTED if e['group'] == 'fault')}}
     json.dump(bundle, open(SITE / 'data' / 'bundle.json', 'w'), ensure_ascii=False, indent=1)
     print(f"news={len(NEWS)} opps={len(OUT_OPPS)} brands_crawled={bundle['stats']['brands_crawled']} cands={len(CANDS)} rejected={bundle['stats']['candidates_rejected']}")
     for r in OUT_OPPS:
