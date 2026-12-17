@@ -1,8 +1,20 @@
-BRAND	iomh.co.uk	index:200	courses:2366	posts:179
+BRAND	iomh.co.uk	index:200	courses:2366	posts:181
 H	course-sitemap.xml	200	995
 H	course-sitemap2.xml	200	999
 H	course-sitemap3.xml	200	373
-H	post-sitemap.xml	200	180
+H	post-sitemap.xml	200	182
+N	cyber-awareness:c	1
+N	gdpr-staff:c	7
+N	copilot-work:c	2
+N	agentic-ai:c	5
+N	ect-induction:c	26
+N	essential-digital-skills:c	3
+N	incident-response:c	1
+N	ai-course:c	10
+N	ai-course:b	1
+N	ai-course:s1	1
+N	data-centre-technician:c	16
+N	eyfs-framework:c	15
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Online Course
 Q	gdpr-staff:c	/course/data-protection-gdpr-training/	30.80	200	1	1	course	0		Data Protection (GDPR Training)
 Q	gdpr-staff:c	/course/gdpr-compliance-data-protection-cyber-security-law/	18.65	200	1	1	course	0		GDPR Compliance, Data Protection & Cyber Security Law

@@ -3,6 +3,21 @@ H	course-sitemap.xml	200	997
 H	course-sitemap2.xml	200	997
 H	course-sitemap3.xml	200	934
 H	post-sitemap.xml	200	257
+N	gdpr-staff:c	8
+N	agentic-ai:c	2
+N	ect-induction:c	9
+N	ect-induction:b	1
+N	ect-induction:s1	1
+N	essential-digital-skills:c	3
+N	essential-digital-skills:b	2
+N	essential-digital-skills:s1	1
+N	essential-digital-skills:s4	1
+N	post-quantum:c	2
+N	incident-response:c	2
+N	ai-course:c	15
+N	ai-course:s2	1
+N	data-centre-technician:c	20
+N	eyfs-framework:c	6
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training
 Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-training-course/	30.65	200	1	1	course	0		General Data Protection Regulation (GDPR) training course
 Q	gdpr-staff:c	/course/data-protection-level-3-and-data-security-gdpr-training-certification/	30.55	200	1	1	course	0		Data Protection Level 3 and Data Security (GDPR) Training Certification

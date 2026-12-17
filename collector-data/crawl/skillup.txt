@@ -4,6 +4,25 @@ H	course-sitemap2.xml	200	997
 H	course-sitemap3.xml	200	994
 H	course-sitemap4.xml	200	757
 H	post-sitemap.xml	200	201
+N	cyber-awareness:c	1
+N	gdpr-staff:c	15
+N	copilot-work:c	1
+N	agentic-ai:c	4
+N	agentic-ai:s4	1
+N	ect-induction:c	32
+N	ect-induction:b	1
+N	ect-induction:s1	1
+N	essential-digital-skills:c	5
+N	essential-digital-skills:b	1
+N	essential-digital-skills:s1	1
+N	post-quantum:c	1
+N	incident-response:c	4
+N	end-point-assessment:c	1
+N	ai-course:c	24
+N	ai-course:b	1
+N	ai-course:s1	1
+N	data-centre-technician:c	31
+N	eyfs-framework:c	12
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Best Online Course 2024 ~ Skill Up
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training ~ Skill Up
 Q	gdpr-staff:c	/course/gdpr-training-data-protection-compliance-risk-manager/	30.65	200	1	1	course	0		GDPR Training, Data Protection & Compliance Risk Manager ~ Skill Up

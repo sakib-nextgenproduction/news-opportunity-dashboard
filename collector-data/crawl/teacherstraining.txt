@@ -2,6 +2,17 @@ BRAND	theteacherstraining.com	index:200	courses:1211	posts:86
 H	course-sitemap.xml	200	1001
 H	course-sitemap2.xml	200	211
 H	post-sitemap.xml	200	87
+N	cyber-awareness:c	1
+N	gdpr-staff:c	8
+N	ai-teachers:b	1
+N	ect-induction:c	66
+N	ect-induction:b	7
+N	ect-induction:s1	3
+N	ect-induction:s2	1
+N	essential-digital-skills:c	2
+N	ai-course:c	1
+N	data-centre-technician:c	1
+N	eyfs-framework:c	26
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training • The Teachers Training
 Q	gdpr-staff:c	/course/gdpr-training-for-teachers/	21.80	200	1	1	course	0		GDPR Training for Teachers • The Teachers Training

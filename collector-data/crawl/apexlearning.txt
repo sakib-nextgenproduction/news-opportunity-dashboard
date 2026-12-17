@@ -1,4 +1,4 @@
-BRAND	apexlearning.org.uk	index:200	courses:3191	posts:293
+BRAND	apexlearning.org.uk	index:200	courses:3191	posts:296
 H	course-sitemap.xml	200	201
 H	course-sitemap10.xml	200	200
 H	course-sitemap11.xml	200	200
@@ -16,7 +16,20 @@ H	course-sitemap7.xml	200	200
 H	course-sitemap8.xml	200	200
 H	course-sitemap9.xml	200	199
 H	post-sitemap.xml	200	201
-H	post-sitemap2.xml	200	93
+H	post-sitemap2.xml	200	96
+N	cyber-awareness:c	2
+N	gdpr-staff:c	18
+N	gdpr-staff:s4	1
+N	agentic-ai:c	2
+N	ai-teachers:b	1
+N	ect-induction:c	26
+N	ect-induction:s2	1
+N	essential-digital-skills:c	4
+N	post-quantum:c	2
+N	incident-response:c	1
+N	ai-course:c	11
+N	data-centre-technician:c	25
+N	eyfs-framework:c	12
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Apex Learning
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-online-course/	34.70	200	1	1	course	0		Cyber Security Awareness Training | Online Course | Apex Learning
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training | Apex Learning

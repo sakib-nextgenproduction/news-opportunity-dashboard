@@ -4,6 +4,26 @@ H	course-sitemap2.xml	200	999
 H	course-sitemap3.xml	200	1000
 H	course-sitemap4.xml	200	178
 H	post-sitemap.xml	200	484
+N	cyber-awareness:c	2
+N	gdpr-staff:c	7
+N	gdpr-staff:s4	1
+N	agentic-ai:c	5
+N	agentic-ai:s2	1
+N	agentic-ai:s4	1
+N	ai-teachers:b	1
+N	ect-induction:c	13
+N	essential-digital-skills:c	1
+N	essential-digital-skills:b	1
+N	essential-digital-skills:s3	1
+N	essential-digital-skills:s4	1
+N	post-quantum:c	1
+N	incident-response:c	1
+N	ai-course:c	11
+N	ai-course:b	2
+N	ai-course:s1	2
+N	ai-course:s2	1
+N	data-centre-technician:c	20
+N	eyfs-framework:c	6
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training
 Q	cyber-awareness:c	/course/cyber-security-awareness-video-training-course/	34.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course
 Q	gdpr-staff:c	/course/gdpr-training-uk/	32.85	200	1	1	course	0		GDPR Training UK

@@ -1,11 +1,29 @@
-BRAND	thamescollege.org	index:200	courses:5581	posts:608
+BRAND	thamescollege.org	index:200	courses:5581	posts:609
 H	course-sitemap.xml	200	998
 H	course-sitemap2.xml	200	989
 H	course-sitemap3.xml	200	998
 H	course-sitemap4.xml	200	998
 H	course-sitemap5.xml	200	1000
 H	course-sitemap6.xml	200	605
-H	post-sitemap.xml	200	609
+H	post-sitemap.xml	200	610
+N	cyber-awareness:c	1
+N	gdpr-staff:c	18
+N	agentic-ai:s4	1
+N	ai-teachers:b	1
+N	ect-induction:c	39
+N	essential-digital-skills:c	10
+N	essential-digital-skills:b	1
+N	essential-digital-skills:s1	1
+N	essential-digital-skills:s2	1
+N	post-quantum:c	2
+N	incident-response:c	9
+N	ai-course:c	18
+N	ai-course:b	2
+N	ai-course:s1	2
+N	ai-course:s2	3
+N	data-centre-technician:c	18
+N	data-centre-technician:s3	1
+N	eyfs-framework:c	34
 Q	cyber-awareness:c	/course/cyber-security-awareness-video-training-course/	34.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course
 Q	gdpr-staff:c	/course/gdpr-training/	21.90	200	1	1	course	0		GDPR Training
 Q	gdpr-staff:c	/course/gdpr-gdpr-training/	21.90	200	1	1	course	0		GDPR (GDPR Training)

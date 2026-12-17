@@ -23,6 +23,32 @@ H	post-sitemap.xml	200	200
 H	post-sitemap2.xml	200	200
 H	post-sitemap3.xml	200	198
 H	post-sitemap4.xml	200	13
+N	cyber-awareness:c	3
+N	gdpr-staff:c	66
+N	gdpr-staff:b	1
+N	gdpr-staff:s3	2
+N	copilot-work:c	2
+N	agentic-ai:c	6
+N	ai-teachers:b	1
+N	ect-induction:c	27
+N	ect-induction:b	3
+N	essential-digital-skills:c	6
+N	essential-digital-skills:b	2
+N	essential-digital-skills:s1	1
+N	essential-digital-skills:s3	2
+N	essential-digital-skills:s4	1
+N	post-quantum:c	3
+N	post-quantum:b	1
+N	incident-response:c	3
+N	end-point-assessment:c	1
+N	ai-course:c	18
+N	ai-course:b	1
+N	ai-course:s1	1
+N	data-centre-technician:c	10
+N	eyfs-framework:c	14
+N	eyfs-framework:b	4
+N	eyfs-framework:s1	1
+N	eyfs-framework:s2	1
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training
 Q	cyber-awareness:c	/course/organisational-security-management-threat-awareness/	7.75	200	1	1	course	0		Organisational Security Management & Threat Awareness
 Q	cyber-awareness:c	/course/non-clinical-data-security-awareness/	7.75	200	1	1	course	0		Non-Clinical Data Security Awareness

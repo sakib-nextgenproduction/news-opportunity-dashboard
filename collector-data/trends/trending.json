@@ -1,0 +1,1211 @@
+{
+ "collected_at": "2026-12-17T11:42:30+00:00",
+ "runs": [
+  {
+   "geo": "GB",
+   "status": "ok",
+   "items": 10
+  },
+  {
+   "geo": "US",
+   "status": "ok",
+   "items": 10
+  },
+  {
+   "geo": "IN",
+   "status": "ok",
+   "items": 10
+  },
+  {
+   "geo": "AU",
+   "status": "ok",
+   "items": 10
+  },
+  {
+   "geo": "CA",
+   "status": "ok",
+   "items": 10
+  }
+ ],
+ "items": [
+  {
+   "geo": "GB",
+   "query": "marines",
+   "traffic": "200+",
+   "published": "2026-12-17T11:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Daniel Duggan: Former Marine accused of training Chinese military pilots has been extradited to the US",
+     "url": "https://www.cnn.com/2026/12/17/australia/daniel-duggan-us-marine-china-australia-extradited-intl-hnk",
+     "source": "CNN"
+    },
+    {
+     "title": "Ex-Marine accused of training Chinese pilots extradited to U.S. from Australia",
+     "url": "https://www.nbcnews.com/world/australia/ex-marine-accused-training-chinese-pilots-extradited-us-australia-rcna615111",
+     "source": "NBC News"
+    },
+    {
+     "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+     "source": "The Guardian"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "mohamed simakan",
+   "traffic": "200+",
+   "published": "2026-12-17T11:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+     "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Manchester United in talks to sign Al-Nassr defender Mohamed Simakan on loan",
+     "url": "https://sports.yahoo.com/soccer/articles/manchester-united-talks-sign-al-110200901.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Manchester United target Al-Nassr versatile defender Mohamed Simakan",
+     "url": "https://sports.yahoo.com/soccer/articles/manchester-united-target-al-nassr-110000197.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "what did arlene phillips say about josh widdicombe and the new strictly come dancing hosts",
+   "traffic": "200+",
+   "published": "2026-12-17T11:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Ex-Strictly judge Arlene Phillips admits fears for show’s future amid BBC cuts",
+     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/arlene-phillips-strictly-bbc-cuts-b3104393.html",
+     "source": "The Independent"
+    },
+    {
+     "title": "Strictly legend Arlene Phillips sends plea to Johannes Radebe in brutally honest verdict",
+     "url": "https://www.express.co.uk/showbiz/tv-radio/2274984/strictly-arlene-phillips-plea-Johannes-Radebe-presenters",
+     "source": "Daily Express"
+    },
+    {
+     "title": "Strictly's Arlene Phillips brands Josh Widdicombe an 'oddball'",
+     "url": "https://www.dailymail.com/tvshowbiz/article-16376389/Former-Strictly-judge-Arlene-Phillips-brands-Josh-Widdicombe-oddball-says-three-hosts-need-way-unite-takes-aim-flailing-show.html",
+     "source": "Daily Mail"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "tony blair",
+   "traffic": "200+",
+   "published": "2026-12-17T11:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Tony Blair was anxious to build relationship with Vladimir Putin, archives reveal",
+     "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
+     "source": "BBC"
+    },
+    {
+     "title": "Blair was keen to build strong relationship with Putin - newly released files reveal",
+     "url": "https://news.sky.com/story/blair-was-keen-to-build-strong-relationship-with-putin-newly-released-files-reveal-13624701",
+     "source": "Sky News"
+    },
+    {
+     "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+     "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+     "source": "The Guardian"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "sinn féin",
+   "traffic": "100+",
+   "published": "2026-12-17T11:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Blair was advised to tell Sinn Féin he had ‘turned a blind eye’ to IRA activity, documents suggest",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/17/tony-blair-sinn-fein-blind-eye-ira-national-archives-gerry-adams-martin-mcguinness",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Blair told to say he 'turned blind eye' to IRA violence, records show",
+     "url": "https://www.rte.ie/news/2026/1217/1603197-tony-blair-national-archives/",
+     "source": "RTE.ie"
+    },
+    {
+     "title": "Sir Tony Blair was urged to tell IRA he ‘turned blind eye’ to killings",
+     "url": "https://www.telegraph.co.uk/news/2026/12/17/blair-was-urged-to-tell-ira-he-turned-blind-eye-to-killings/",
+     "source": "The Telegraph"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "cbbc",
+   "traffic": "200+",
+   "published": "2026-12-17T11:10:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Stanley's Moving House with Evie and Cian",
+     "url": "https://www.bbc.co.uk/cbbc/watch/stanleys-moving-house-tx15",
+     "source": "BBC"
+    },
+    {
+     "title": "2026 expected to be UK's warmest year on record, Met Office says",
+     "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo",
+     "source": "BBC"
+    },
+    {
+     "title": "UK weather: This year will be the hottest on record, Met Office says",
+     "url": "https://news.sky.com/story/uk-weather-this-year-will-be-the-hottest-on-record-met-office-says-13624659",
+     "source": "Sky News"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "bbc top paid presenters",
+   "traffic": "200+",
+   "published": "2026-12-17T11:00:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "The top five highest-paid BBC stars – and their salaries",
+     "url": "https://www.independent.co.uk/bulletin/news/bbc-salary-list-presenters-highest-paid-b3104332.html",
+     "source": "The Independent"
+    },
+    {
+     "title": "BBC bosses told to ‘get a grip’ on stars’ inflated salaries under new plans",
+     "url": "https://www.thesun.co.uk/news/41416973/bbc-bosses-inflated-salaries-top-stars-pay-cap/",
+     "source": "The Sun"
+    },
+    {
+     "title": "BBC's highest paid stars revealed amid huge TV licence fee row",
+     "url": "https://www.express.co.uk/showbiz/tv-radio/2273134/bbc-highest-paid-stars-licence-fee",
+     "source": "Daily Express"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "merseyside police",
+   "traffic": "100+",
+   "published": "2026-12-17T10:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Woman jailed for drugs supply offence after 20kg of cocaine found in boot of car",
+     "url": "https://www.merseyside.police.uk/news/merseyside/news/2026/december/woman-jailed-for-drugs-supply-offence-after-20kg-of-cocaine-found-in-boot-of-car/",
+     "source": "Merseyside Police"
+    },
+    {
+     "title": "She 'hogged middle lane' but car boot discovery sent her to prison",
+     "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/claimed-hogging-middle-lane-visit-35061799",
+     "source": "Liverpool Echo"
+    },
+    {
+     "title": "Woman Jailed After Police Find Cocaine in Mercedes",
+     "url": "https://cwibc.co.id/en/woman-jailed-cocaine-mercedes",
+     "source": "cwibc.co.id"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "mfc",
+   "traffic": "100+",
+   "published": "2026-12-17T10:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Boro Teams Join In Christmas Festivities",
+     "url": "https://www.mfc.co.uk/news/2026/december/15/boro-teams-join-in-teesside-festivities--/",
+     "source": "Middlesbrough FC"
+    },
+    {
+     "title": "‘Incredibly strong and balanced squad’ | Middlesbrough analysed",
+     "url": "https://www.whufc.com/en/news/incredibly-strong-and-balanced-squad-or-middlesbrough-analysed",
+     "source": "West Ham United"
+    },
+    {
+     "title": "Callum Brittain names a big advantage Middlesbrough have in their quest for promotion",
+     "url": "https://www.gazettelive.co.uk/sport/football/football-news/callum-brittain-names-big-advantage-35060202",
+     "source": "Teesside Live"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "m6",
+   "traffic": "200+",
+   "published": "2026-12-17T10:10:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "M6 and M61 traffic RECAP after near hour-long delays due to two incidents",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m6-m61-traffic-live-updates-35065095",
+     "source": "Manchester Evening News"
+    },
+    {
+     "title": "M6 bedlam after lanes shut down due crash caused by medical incident",
+     "url": "https://www.blogpreston.co.uk/2026/12/m6-bedlam-after-lanes-shut-down-due-crash-caused-by-medical-incident/",
+     "source": "Blog Preston"
+    },
+    {
+     "title": "There are delays of 55 minutes on the M6 in Wigan",
+     "url": "https://www.wigantoday.net/news/traffic-and-travel/m6-wigan-closed-medical-emergency-9511033",
+     "source": "Wigan Today"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "tom cotton",
+   "traffic": "100+",
+   "published": "2026-12-17T11:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Rick Scott isn’t giving up his crusade to ‘lock the clock’",
+     "url": "https://www.politico.com/live-updates/2026/12/15/congress/scott-fails-to-lock-the-clock-01212584",
+     "source": "Politico"
+    },
+    {
+     "title": "Cotton blocks permanent daylight saving time, warns of ‘late and dangerous’ sunrises",
+     "url": "https://thehill.com/homenews/senate/6282922-cotton-blocks-scott-daylight-saving/",
+     "source": "The Hill"
+    },
+    {
+     "title": "The daylight saving time bill tanks. When do clocks spring forward?",
+     "url": "https://www.usatoday.com/story/news/politics/2026/12/16/daylight-saving-time-bill-change-2027/93262627007/",
+     "source": "USA Today"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "nascar",
+   "traffic": "100+",
+   "published": "2026-12-17T11:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Brad Keselowski expected to run Truck Series in 2027",
+     "url": "https://www.jayski.com/2026/12/15/brad-keselowski-expected-to-run-truck-series-with-front-row-motorsports/",
+     "source": "Jayski"
+    },
+    {
+     "title": "NASCAR’s Brad Keselowski, after RFK exit, nears deal for Truck Series ride: Sources - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7866759/2026/12/15/brad-keselowski-nascar-front-row-truck-series-deal/",
+     "source": "The New York Times"
+    },
+    {
+     "title": "NASCAR Analyst: Real Reason Behind Brad Keselowski’s Surprise Truck Series Move",
+     "url": "https://sports.yahoo.com/nascar/articles/nascar-analyst-real-reason-behind-194452766.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "weather new york",
+   "traffic": "100+",
+   "published": "2026-12-17T11:10:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Many flee to Florida for a mild winter. This year won’t be the same.",
+     "url": "https://www.washingtonpost.com/weather/2026/12/15/this-year-winter-florida-wont-be-same/",
+     "source": "The Washington Post"
+    },
+    {
+     "title": "Florida is known for winter sunshine. Forecasters say this year could be different",
+     "url": "https://www.syracuse.com/us-news/2026/12/floridas-winter-weather-may-not-be-what-snowbirds-signed-up-for-this-year.html",
+     "source": "Syracuse.com"
+    },
+    {
+     "title": "El Niño could make or break a snowy Northeast winter. What you should watch for",
+     "url": "https://www.cnn.com/2026/12/15/climate/el-nino-noreaster-snow-storm",
+     "source": "CNN"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "weather this week",
+   "traffic": "100+",
+   "published": "2026-12-17T11:10:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Winter storm blankets parts of New Mexico in snow",
+     "url": "https://www.kob.com/news/top-news/winter-storm-leaves-behind-messy-roads-in-new-mexico/",
+     "source": "KOB 4"
+    },
+    {
+     "title": "Bitterly cold temperatures tonight before strong winds return Wednesday",
+     "url": "https://www.krqe.com/weather/bitterly-cold-temperatures-tonight-before-strong-winds-return-wednesday/",
+     "source": "KRQE"
+    },
+    {
+     "title": "Snow Disrupts New Mexico Travel Before Frigid Air Arrives",
+     "url": "https://www.abqjournal.com/news/snow-snarls-new-mexico-traffic-as-cities-open-warming-shelters-for-frigid-temps/3180161",
+     "source": "Albuquerque Journal"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "shuai zhang",
+   "traffic": "100+",
+   "published": "2026-12-17T11:00:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Shuai Zhang vs Julia Avdeeva: Live Scores, Results, H2H & Odds",
+     "url": "https://www.365scores.com/tennis/match/limoges-6192/julia-avdeeva-shuai-zhang-4055-71376-6192",
+     "source": "365Scores"
+    },
+    {
+     "title": "Shuai Zhang Beats Avdeeva to Reach Limoges Round of 16",
+     "url": "https://demokratis.co.id/en/zhang-beats-avdeeva-limoges",
+     "source": "Demokratis.co.id"
+    },
+    {
+     "title": "Julia Avdeeva vs Shuai Zhang Prediction & Odds - Tennis",
+     "url": "https://og.com/markets/julia-avdeeva-vs-shuai-zhang-2026-12-14-qceaqc",
+     "source": "OG Prediction Markets"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "natures own bread recall",
+   "traffic": "1000+",
+   "published": "2026-12-17T11:00:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk",
+     "url": "https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "One of the country's largest producers of packaged baked goods announces recall in 12 states",
+     "url": "https://abcnews.com/GMA/Food/daves-killer-bread-brands-recalled-aluminum-concerns/story",
+     "source": "ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+     "title": "Flower Foods recalls 36 bread brands, affecting Walmart's private label, Dave's Killer Bread",
+     "url": "https://finance.yahoo.com/markets/article/flower-foods-recalls-36-bread-brands-affecting-walmarts-private-label-daves-killer-bread-160723670.html",
+     "source": "Yahoo Finance"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "cooper flagg stats",
+   "traffic": "100+",
+   "published": "2026-12-17T11:00:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Mavericks-Sixers preview: Flagg right on LeBron's heels in historical teenager race",
+     "url": "https://www.nba.com/mavs/news/mavericks-sixers-preview-flagg-right-on-lebrons-heels-in-historical-teenager-race",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Cooper Flagg getting comfortable with the uncomfortable has him playing like an All-Star in second season",
+     "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-sophomore-season-comfortability/",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "As Cooper Flagg closes out his teenage years, he adds more NBA records",
+     "url": "https://www.usatoday.com/story/sports/nba/mavericks/2026/12/14/cooper-flagg-teenage-records-stats-dallas-mavericks/93215939007/",
+     "source": "USA Today"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "ios 27.3 features",
+   "traffic": "500+",
+   "published": "2026-12-17T10:50:00Z",
+   "topic": "ai_it",
+   "news": [
+    {
+     "title": "Apple’s New Health App Determines How Well We’re Aging. I Gave It a Try.",
+     "url": "https://www.wsj.com/tech/personal-tech/apple-health-app-aging-update-cedb2484",
+     "source": "WSJ"
+    },
+    {
+     "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+     "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+     "source": "CNBC"
+    },
+    {
+     "title": "iOS 27.3 StandBy Faces: What’s New and How to Use Them",
+     "url": "https://www.techrepublic.com/article/news-ios-27-3-standby-faces-iphone-how-to/",
+     "source": "TechRepublic"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "trump approval rating",
+   "traffic": "100+",
+   "published": "2026-12-17T10:50:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Trump approval drops to all-time low in new poll",
+     "url": "https://thehill.com/homenews/6285957-trump-approval-career-low-marquette-poll/",
+     "source": "The Hill"
+    },
+    {
+     "title": "‘I’ve never seen an AP poll that low’: Joe Scarborough reacts to Trump’s 30% approval",
+     "url": "https://www.ms.now/news/trump-record-low-approval-rating-poll-immigration-russia",
+     "source": "MS NOW"
+    },
+    {
+     "title": "Every Pollster Showing Donald Trump’s Approval Rating at a Record Low",
+     "url": "https://www.newsweek.com/every-pollster-showing-donald-trumps-approval-rating-at-a-record-low-12831639",
+     "source": "Newsweek"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "wmur school closings",
+   "traffic": "200+",
+   "published": "2026-12-17T10:40:00Z",
+   "topic": "education",
+   "news": [
+    {
+     "title": "Nashua school board votes to close elementary school after years of deliberation",
+     "url": "https://www.wmur.com/article/nashua-board-votes-to-close-mount-pleasant-elementary-school/74713195",
+     "source": "WMUR"
+    },
+    {
+     "title": "Breaking News: The Board of Education vote to close Mount Pleasant Elementary School",
+     "url": "https://nashua.inklink.news/breaking-news-the-board-of-education-vote-to-close-mount-pleasant-elementary-school/",
+     "source": "Nashua Ink Link"
+    },
+    {
+     "title": "Nashua board votes to close Mount Pleasant Elementary School",
+     "url": "https://www.unionleader.com/news/local-news/nashua-board-votes-to-close-mount-pleasant-elementary-80afa4bb",
+     "source": "New Hampshire Union Leader"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "bengaluru",
+   "traffic": "200+",
+   "published": "2026-12-17T11:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Green SM Electric Cab Attacked In Bengaluru By Local Taxi Drivers",
+     "url": "https://www.ndtv.com/india-news/green-sm-cab-attacked-in-bengaluru-by-opposing-local-taxi-drivers-12473930",
+     "source": "NDTV"
+    },
+    {
+     "title": "Green SM cab vandalised, driver harassed near Bengaluru airport",
+     "url": "https://www.thehindu.com/news/cities/bangalore/green-sm-cab-vandalised-driver-harassed-near-bengaluru-airport/article71824090.ece",
+     "source": "The Hindu"
+    },
+    {
+     "title": "Green SM cab vandalised, driver allegedly assaulted near Bengaluru airport",
+     "url": "https://www.thenewsminute.com/karnataka/green-sm-cab-vandalised-driver-allegedly-assaulted-near-bengaluru-airport",
+     "source": "The News Minute"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "बैंक अवकाश",
+   "traffic": "500+",
+   "published": "2026-12-17T11:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "कल बैंक नहीं खुलेंगे, जानें क्यों RBI ने दी 18 दिसंबर की छुट्टी?",
+     "url": "https://www.abplive.com/business/bank-holiday-alert-rbi-declares-a-bank-holiday-in-meghalaya-on-the-death-anniversary-of-u-soso-tham-3228335",
+     "source": "ABP News"
+    },
+    {
+     "title": "Bank Holiday: कल शुक्रवार को बंद रहेंगे बैंक! जानिए RBI ने क्यों दी है छुट्टी",
+     "url": "https://hindi.moneycontrol.com/news/your-money/bank-holiday-tomorrow-friday-18-december-shillong-meghalaya-rbi-statewise-full-list-2488435.html",
+     "source": "Moneycontrol Hindi"
+    },
+    {
+     "title": "दिसंबर में झारखंड के बैंकों में सात दिन अवकाश, क्रिसमस के कारण 25 से 27 तक लगातार तीन दिन बंद रहेंगे बैंक",
+     "url": "https://www.jagran.com/jharkhand/ranchi-jharkhand-bank-holidays-december-christmas-impacts-services-40465595.html",
+     "source": "Jagran"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "कुमार विश्वास",
+   "traffic": "200+",
+   "published": "2026-12-17T11:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Kumar Vishwas Romantic: सालों बाद भी बरकरार है कुमार विश्वास का प्यार, पत्नी संग हुए रोमांटिक...खाई चाट, बोले- तेरा मेरा स्वाद बना रहे",
+     "url": "https://www.aajtak.in/entertainment/bollywood-news/photo/kumar-vishwas-gets-romantic-with-wife-manju-sharma-after-30-years-of-marriage-love-story-daughter-tmova-2724000-2026-12-17",
+     "source": "AajTak"
+    },
+    {
+     "title": "Kumar Vishwas Daughter Kuhu Sharma: कुमार विश्वास की छोटी बेटी संग दिखा यह खास दोस्त, हुडी में चहकते हुए फोटो वायरल",
+     "url": "https://www.aajtak.in/entertainment/news/photo/kumar-vishwas-daughter-kuhu-sharma-selfie-with-best-friend-iit-delhi-viral-photo-stunned-in-hoodie-tmovf-2722932-2026-12-16",
+     "source": "AajTak"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "মুখ্যমন্ত্রী",
+   "traffic": "200+",
+   "published": "2026-12-17T11:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "জানুয়ারি থেকে ‘এডুকেশন ট্যাব’ দেবে সরকার, শিক্ষক নিয়োগ এতটাই স্বচ্ছ হবে আদালতে যাওয়ার সুযোগ থাকবে না, বার্তা মুখ্যমন্ত্রীর",
+     "url": "https://www.anandabazar.com/education-career/chief-minister-suvendu-adhikari-announces-education-tab-distribution-from-january-promises-transparent-recruitment-dgtl/cid/1733411",
+     "source": "Anandabazar Patrika"
+    },
+    {
+     "title": "Suvendu On SSC: SSC-PSC-তে স্বাধীনভাবে নিয়োগ, সরকারি চাকরিতে রাজনৈতিক হস্তক্ষেপ বন্ধের বার্তা মুখ্যমন্ত্রীর",
+     "url": "https://bangla.asianetnews.com/west-bengal/kolkata/suvendu-on-ssc-and-psc-wb-govt-recruitment-independently-said-the-cm-anbmp/articleshow-wbeq7qu",
+     "source": "Asianet News Bangla"
+    },
+    {
+     "title": "৯ মে ২০২৭ এর মধ্যেই..., রোজগার মেলা থেকে নিয়োগ নিয়ে বিরাট দাবি শুভেন্দুর, ৯০৩ জন শিক্ষকের হাতে তুলে দেওয়া হল নিয়োগপত্র",
+     "url": "https://bengali.news18.com/news/kolkata/west-bengal-government-recruitment-rojgar-mela-cm-suvendu-adhikari-made-big-announcement-said-within-9-may-2027-1-lakh-jobs-903-teachers-have-been-handed-over-job-letters-from-the-job-fair-sanj-3000315.html",
+     "source": "News18 Bengali"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "captain america",
+   "traffic": "200+",
+   "published": "2026-12-17T11:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Captain America’s Most Iconic MCU Moment Returns in a Surprising Way Before Avengers: Doomsday",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/captain-america-most-iconic-mcu-210451290.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Hot Toys Debuts Avengers: Endgame 1/6 Captain America Battling Version",
+     "url": "https://bleedingcool.com/collectibles/hot-toys-debuts-avengers-endgame-1-6-captain-america-battling-version/",
+     "source": "Bleeding Cool News"
+    },
+    {
+     "title": "Hot Toys Avengers: Doomsday Steve Rogers 1/6 Scale Figure Wields a Light-Up Cracked Mjølnir",
+     "url": "https://www.toy-people.com/en/",
+     "source": "玩具人 TOY PEOPLE"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "avengers secret wars cast",
+   "traffic": "100+",
+   "published": "2026-12-17T11:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Marvel Boss Reveals ‘Avengers: Secret Wars’ Has Already Started Filming",
+     "url": "https://collider.com/marvel-avengers-secret-wars-production-update/",
+     "source": "Collider"
+    },
+    {
+     "title": "'Avengers: Secret Wars' Gets Big Production Update Just 4 Days Before 'Doomsday' Releases",
+     "url": "https://movieweb.com/avengers-secret-wars-filming-start-date-update/",
+     "source": "MovieWeb"
+    },
+    {
+     "title": "“Avengers: Secret Wars” Cast Rumor: New Jean Grey, Cyclops, Galactus and Silver Surfer Set to Appear — With Jean Landing the Biggest Role",
+     "url": "https://www.toy-people.com/en/",
+     "source": "玩具人 TOY PEOPLE"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "காவல்துறை",
+   "traffic": "200+",
+   "published": "2026-12-17T11:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "ஜெம் வீரமணி வழக்கை மூடி மறைக்க லஞ்சம்: பிரகாஷ் கண்ணையாவின் முன்ஜாமீன் மனு தள்ளுபடி",
+     "url": "https://www.hindutamil.in/news/tamilnadu/prakash-kannaiahs-anticipatory-bail-plea-dismissed-in-the-gem-veeramani-case",
+     "source": "Hindu Tamil Thisai"
+    },
+    {
+     "title": "Court | Gem Veeramani | ஜெம் வீரமணி கேஸ்.. கமிஷனர் முதல் இன்ஸ்பெக்டர் வரை.. கோர்ட் உச்சகட்ட ஆவேசம்",
+     "url": "https://www.thanthitv.com/news/tamilnadu/gem-veeramani-case-court-expresses-extreme-furyfrom-the-commissioner-down-to-the-inspector",
+     "source": "Thanthi TV"
+    },
+    {
+     "title": "ஜெம் வீரமணி வழக்கில் தொடர்புடைய காவல்துறை அதிகாரிகளின் விவரங்கள் நீதிமன்றத்தில் தாக்கல்",
+     "url": "https://www.etvbharat.com/ta/state/gem-granite-veermani-case-details-of-the-police-officers-involved-submitted-in-court-tns26121202936",
+     "source": "ETV Bharat"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "కుశాల్ మెండిస్",
+   "traffic": "200+",
+   "published": "2026-12-17T11:10:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Kusal Mendis: మాకు గెలిచే సత్తా ఉంది.. కానీ వారే మిమ్మల్ని ముంచేశారు.. శ్రీలంక కెప్టెన్ ఆవేదన..",
+     "url": "https://ntvtelugu.com/news/kusal-mendis-praises-dunith-wellalage-top-order-ind-vs-sl-2nd-odi-1045879.html",
+     "source": "NTV Telugu"
+    },
+    {
+     "title": "టాప్ ఆర్డర్ వైఫల్యమే కొంపముంచింది: లంక కెప్టెన్ కుశాల్ మెండిస్",
+     "url": "https://www.ap7am.com/tn/890522/kusal-mendis-says-top-order-failure-caused-the-defeat",
+     "source": "AP7AM"
+    },
+    {
+     "title": "IND vs SL: చరిత్ర సృష్టించిన శ్రీలంక బ్యాటర్లు.. 21 ఏళ్ల రికార్డ్‌ బ్రేక్‌",
+     "url": "https://www.sakshi.com/telugu-news/sports/wanindu-hasaranga-dunith-wellalage-enter-history-book-2989426",
+     "source": "Sakshi"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "air india",
+   "traffic": "1000+",
+   "published": "2026-12-17T11:10:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "First look: Inside Air India’s new A350-1000 that will fly non-stop to the US",
+     "url": "https://www.cntraveller.in/story/first-look-inside-air-indias-new-a350-1000-that-will-fly-non-stop-to-the-us/",
+     "source": "Condé Nast Traveller India"
+    },
+    {
+     "title": "Air India's First Airbus A350-1000 Flies Over Taj Mahal, Video Goes Viral",
+     "url": "https://www.ndtv.com/offbeat/air-indias-first-airbus-a350-1000-flies-over-taj-mahal-video-goes-viral-12471429",
+     "source": "NDTV"
+    },
+    {
+     "title": "Air India unveils India's first Airbus A350-1000, advances long-haul fleet expansion",
+     "url": "https://travel.economictimes.indiatimes.com/news/aviation/domestic/air-india-unveils-indias-first-airbus-a350-1000-advances-long-haul-fleet-expansion/136747432",
+     "source": "ET TravelWorld"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "కాగ్నిజెంట్",
+   "traffic": "500+",
+   "published": "2026-12-17T11:00:00Z",
+   "topic": "ai_it",
+   "news": [
+    {
+     "title": "జీతాలపై ఉద్యోగులకు తీపి కబురు చెప్పిన కాగ్నిజెంట్ !",
+     "url": "https://www.v6velugu.com/cognizant-employees-to-receive-salary-hikes-from-april-2027",
+     "source": "V6 Velugu"
+    },
+    {
+     "title": "కాగ్నిజెంట్ షాక్: AI భయాల మధ్య ఉద్యోగులకు బంపర్ ఆఫర్!",
+     "url": "https://telugu.goodreturns.in/news/cognizant-salary-hike-promotions-employees-ai-impact-tech-jobs-india-011-061293.html",
+     "source": "Goodreturns"
+    },
+    {
+     "title": "కాగ్నిజెంట్ ఉద్యోగులకు గుడ్ న్యూస్.. 2027 ఏప్రిల్ నుంచి జీతాల పెంపు, ప్రమోషన్లు!",
+     "url": "https://www.ap7am.com/tn/890582/cognizant-good-news-salary-hike-and-promotions-from-april-2027",
+     "source": "AP7AM"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "marnus labuschagne",
+   "traffic": "200+",
+   "published": "2026-12-17T11:20:00Z",
+   "topic": "other",
+   "news": []
+  },
+  {
+   "geo": "AU",
+   "query": "harry potter tv series",
+   "traffic": "100+",
+   "published": "2026-12-17T10:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Harry Potter world premiere attracts trans rights protest against J.K. Rowling",
+     "url": "https://www.smh.com.au/world/europe/harry-potter-world-premiere-attracts-trans-rights-protest-against-jk-rowling-20261217-p61n40.html",
+     "source": "SMH.com.au"
+    },
+    {
+     "title": "Harry Potter TV series premieres - but no fans or JK Rowling",
+     "url": "https://japantoday.com/category/entertainment/harry-potter-tv-series-premieres-but-no-fans-or-j.k.-rowling",
+     "source": "Japan Today"
+    },
+    {
+     "title": "HBO’s ‘Harry Potter’ Enchants London With Magical World Premiere as Crowd Cheers for Paapa Essiedu’s Snape",
+     "url": "https://variety.com/2026/tv/global/harry-potter-london-premiere-paapa-essiedu-snape-1236973705/",
+     "source": "Variety"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "foton tunland v9 ancap",
+   "traffic": "200+",
+   "published": "2026-12-17T10:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Cheap Chinese ute and SUV among new zero-star safety ratings",
+     "url": "https://www.drive.com.au/news/zero-star-safety-ratings-slapped-on-three-new-budget-cars/",
+     "source": "Drive"
+    },
+    {
+     "title": "Chinese, Korean brands slapped with zero-star safety ratings from ANCAP",
+     "url": "https://www.carexpert.com.au/car-news/chinese-korean-brands-slapped-with-zero-star-safety-ratings-from-ancap",
+     "source": "CarExpert"
+    },
+    {
+     "title": "KGM Musso EV, Foton Tunland and GAC Emzoom score zero stars",
+     "url": "https://www.carsales.com.au/editorial/details/kgm-musso-ev-foton-tunland-and-gac-emzoom-score-zero-stars-153800/",
+     "source": "Carsales"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "sean o'sullivan png chiefs signing",
+   "traffic": "200+",
+   "published": "2026-12-17T10:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Sea Eagles coach Foran backs PNG after Manly young gun's exit",
+     "url": "https://www.espn.com/nrl/story/_/id/50787093/nrl-manly-kieran-foran-png-chiefs-caleb-navale",
+     "source": "ESPN"
+    },
+    {
+     "title": "Big money move",
+     "url": "https://www.fijitimes.com.fj/big-money-move/",
+     "source": "The Fiji Times"
+    },
+    {
+     "title": "Caleb Navale Joins PNG Chiefs on Three Year Deal",
+     "url": "https://www.suaralandak.co.id/en/caleb-navale-joins-png-chiefs",
+     "source": "www.suaralandak.co.id"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "fortnite servers",
+   "traffic": "200+",
+   "published": "2026-12-17T10:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Fortnite Winterfest 2026 Downtime Details v44.10: When Will Servers Be Back Up?",
+     "url": "https://beebom.com/fortnite-winterfest-2026-downtime-details-v44-10/",
+     "source": "Beebom"
+    },
+    {
+     "title": "All Fortnite Winterfest 2026 Leaks",
+     "url": "https://www.hotspawn.com/fortnite/news/fortnite-winterfest-2026-leaks",
+     "source": "Hotspawn"
+    },
+    {
+     "title": "Fortnite Winterfest 2026 Details",
+     "url": "https://www.ign.com/wikis/fortnite/Fortnite_Winterfest_2026_Details",
+     "source": "IGN"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "marvel avengers doomsday",
+   "traffic": "1000+",
+   "published": "2026-12-17T09:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Robert Downey Jr's return to the MCU is an exasperating mess",
+     "url": "https://www.abc.net.au/news/2026-12-17/avengers-doomsday-review-robert-downey-jr/107505956",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "Avengers: Doomsday",
+     "url": "https://film-authority.com/2026/12/17/avengers-doomsday/",
+     "source": "film-authority.com"
+    },
+    {
+     "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
+     "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
+     "source": "IndieWire"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "spencer johnson",
+   "traffic": "100+",
+   "published": "2026-12-17T09:20:00Z",
+   "topic": "ai_it",
+   "news": [
+    {
+     "title": "Experts warn that cyber attackers are better equipped than ever",
+     "url": "https://www.nine.com.au/australia-news/videos/experts-warn-that-cyber-attackers-are-better-equipped-than-ever/cmxr8g1xn00030hpoe16is1q7",
+     "source": "Nine.com.au"
+    },
+    {
+     "title": "Sam Wood pleads guilty",
+     "url": "https://www.smh.com.au/national/sam-wood-pleads-guilty-20261217-p61n9c.html",
+     "source": "SMH.com.au"
+    },
+    {
+     "title": "Sports fighting for Brisbane 2032 survival",
+     "url": "https://www.theage.com.au/sport/sports-fighting-for-brisbane-2032-survival-20261216-p61n2v.html",
+     "source": "The Age"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "iea 2026 coal demand record",
+   "traffic": "200+",
+   "published": "2026-12-17T09:10:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Record global coal demand just defied every major forecast",
+     "url": "https://www.theaustralian.com.au/business/mining-energy/soaring-gas-prices-from-middle-east-war-drive-global-coal-demand-to-a-record/news-story/6dd7373a1e89addaa3241680c329461a",
+     "source": "The Australian"
+    },
+    {
+     "title": "War-driven LNG squeeze drives up Asian coal power even as China uses less",
+     "url": "https://www.reuters.com/business/energy/war-driven-lng-squeeze-drives-up-asian-coal-power-even-china-uses-less-2026-12-16/",
+     "source": "Reuters"
+    },
+    {
+     "title": "Coal Use to Hit New Record on War-Driven Gas Rally, IEA Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/coal-use-to-hit-new-record-on-war-driven-gas-rally-iea-says",
+     "source": "Bloomberg.com"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "sydney kings",
+   "traffic": "100+",
+   "published": "2026-12-17T09:10:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "'One of the worst': Legend unloads over 'horrific' NBL display as streak finally snaps",
+     "url": "https://www.foxsports.com.au/en-AU/news/basketball/nbl-2026-basketball-scores-sydney-kings-beat-new-zealand-breakers-in-auckland/s5dyncpdl5a6zy37imyyl9ba",
+     "source": "Fox Sports"
+    },
+    {
+     "title": "'I haven't had better': Goorjian hails captain Xavier Cooks",
+     "url": "https://www.basketball.com.au/news/nbl27-round-12-new-zealand-breakers-sydney-kings-match-report",
+     "source": "Basketball.com.au"
+    },
+    {
+     "title": "Recap | BNZ Breakers fall in game of big scoring runs",
+     "url": "https://www.nzbreakers.basketball/news/recap-bnz-breakers-fall-in-game-of-big-scoring-runs",
+     "source": "NZ Breakers"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "pamela smart",
+   "traffic": "200+",
+   "published": "2026-12-17T09:00:00Z",
+   "topic": "education",
+   "news": [
+    {
+     "title": "Where Is Pamela Smart Today? Inside Her Life 36 Years After Enlisting a 16-Year-Old Student to Kill Her Husband",
+     "url": "https://people.com/where-is-pamela-smart-today-12378888",
+     "source": "People.com"
+    },
+    {
+     "title": "‘A Deadly Affair: The Pamela Smart Story’ Review: Netflix Revisits a Sordid Crime",
+     "url": "https://www.wsj.com/arts-culture/television/a-deadly-affair-the-pamela-smart-story-review-netflix-revisits-a-sordid-crime-ccae6b45",
+     "source": "WSJ"
+    },
+    {
+     "title": "Judge denies Pamela Smart's motion to reconsider new trial request",
+     "url": "https://www.wmur.com/article/pamela-smart-motion-denied-1216/74719943",
+     "source": "WMUR"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "weather",
+   "traffic": "10000+",
+   "published": "2026-12-17T11:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Good morning, Sault Ste. Marie! Here's today's weather!",
+     "url": "https://www.sootoday.com/good-morning/good-morning-sault-ste-marie-heres-todays-weather-13138017",
+     "source": "SooToday.com"
+    },
+    {
+     "title": "Good morning, Elliot Lake! Here's today's weather!",
+     "url": "https://www.elliotlaketoday.com/good-morning/good-morning-elliot-lake-heres-todays-weather-13129281",
+     "source": "ElliotLakeToday.com"
+    },
+    {
+     "title": "Sault Ste Marie Forecast Calls for Rain and Snow Flurries",
+     "url": "https://demokratis.co.id/en/sault-ste-marie-weather-forecast",
+     "source": "Demokratis.co.id"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "tiempo",
+   "traffic": "100+",
+   "published": "2026-12-17T11:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Cambio radical de tiempo en Catalunya: nieve y lluvia a raudales, cojan el paraguas",
+     "url": "https://www.elnacional.cat/es/tiempo-hoy/tiempo-catalunya-jueves-17-diciembre-cambio-radical-tiempo-catalunya-nieve-lluvia-raudales-cojan-paraguas_1741320_102.html",
+     "source": "El Nacional.cat"
+    },
+    {
+     "title": "Empeora la previsión de lluvias y el Meteocat acaba de activar avisos por intensidad en 9 comarcas",
+     "url": "https://laciutat.cat/es/cataluna/empeora-prevision-lluvias-meteocat-acaba-activar-avisos-por-intensidad-en-9-comarcas_907980_102.html",
+     "source": "La Ciutat"
+    },
+    {
+     "title": "Cataluña se prepara para la llegada del frío y la nieve antes de Navidad",
+     "url": "https://www.elliberal.cat/2026/12/16/cataluna-se-prepara-para-la-llegada-del-frio-y-la-nieve-antes-de-navidad/",
+     "source": "El Liberal.cat"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "roxanne lapointe sherbrooke",
+   "traffic": "200+",
+   "published": "2026-12-17T11:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Il raconte la mort de Roxanne pour éviter d’autres drames en psychiatrie",
+     "url": "https://www.lenouvelliste.ca/actualites/sante/2026/12/17/il-raconte-la-mort-de-roxanne-pour-eviter-dautres-drames-en-psychiatrie-HO5FOL6MGVANXHH45T24GFXKC4/",
+     "source": "Le Nouvelliste"
+    },
+    {
+     "title": "« Je me suis effondré » : le conjoint de la femme morte à l’Hôtel-Dieu veut des réponses",
+     "url": "https://ici.radio-canada.ca/article/info/2307956/mort-hopital-sherbrooke-enquete",
+     "source": "Radio-Canada"
+    },
+    {
+     "title": "Une patiente meurt dans une salle d’isolement de l’urgence psychiatrique de l’Hôtel-Dieu de Sherbrooke",
+     "url": "https://www.tvanouvelles.ca/2026/12/16/une-patiente-meurt-dans-une-salle-disolement-de-lurgence-psychiatrique-de-lhotel-dieu-de-sherbrooke",
+     "source": "TVA Nouvelles"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "robin williams",
+   "traffic": "100+",
+   "published": "2026-12-17T11:10:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Child Actor from ‘Hook’ Recounts Thoughtful Gesture from Robin Williams (Exclusive)",
+     "url": "https://people.com/child-actor-from-hook-recounts-thoughtful-gesture-from-robin-williams-exclusive-12292795",
+     "source": "People.com"
+    },
+    {
+     "title": "Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
+     "url": "https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/",
+     "source": "Variety"
+    },
+    {
+     "title": "‘Hook’ child actor reveals the advice he got from ‘very kind’ Robin Williams about surviving Hollywood",
+     "url": "https://ew.com/hook-child-actor-reveals-advice-he-got-from-very-kind-robin-williams-12386842",
+     "source": "Entertainment Weekly"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "погода",
+   "traffic": "100+",
+   "published": "2026-12-17T11:10:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "За две недели до Нового года в Петербург пришла весна. Посмотрите, как город переживает оттепель",
+     "url": "https://www.fontanka.ru/2026/12/17/76839678/",
+     "source": "ФОНТАНКА.ру"
+    },
+    {
+     "title": "Санкт-Петербург сегодня оказался на пути теплого фронта",
+     "url": "https://pogoda.mail.ru/news/73497499/",
+     "source": "Погода Mail"
+    },
+    {
+     "title": "В Петербурге на выходные похолодает до 0…+2 и вернётся мокрый снег",
+     "url": "https://newsroom24.ru/spb/news/zhizn/2026/news_394634/",
+     "source": "Newsroom24"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "security",
+   "traffic": "200+",
+   "published": "2026-12-17T11:00:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation",
+     "url": "https://apnews.com/article/israel-eisenkot-netanyahu-gaza-settlers-diplomacy-f252edbf75358e1b7fb1c3653579abd6",
+     "source": "AP News"
+    },
+    {
+     "title": "Netanyahu condemns protest violence for first time, calls for backers to return to streets Saturday",
+     "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-condemns-protest-violence-for-first-time-calls-for-backers-to-return-to-streets-saturday/",
+     "source": "The Times of Israel"
+    },
+    {
+     "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+     "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+     "source": "The New York Times"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "anthropic",
+   "traffic": "200+",
+   "published": "2026-12-17T11:00:00Z",
+   "topic": "ai_it",
+   "news": [
+    {
+     "title": "Prediction: Wall Street's Largest-Ever IPO, Anthropic, Will Plunge to This Share Price in 2027",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA-Q/pressreleases/9324868/prediction-wall-street-s-largest-ever-ipo-anthropic-will-plunge-to-this-share-price-in-2027/",
+     "source": "The Globe and Mail"
+    },
+    {
+     "title": "Anthropic stock climbs 4% even as states sue to halt advanced AI development",
+     "url": "https://finance.yahoo.com/technology/article/anthropic-stock-climbs-4-even-as-states-sue-to-halt-advanced-ai-development-130647566.html",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Anthropic rises as bullish Wall St calls help offset lockup expiry concerns",
+     "url": "https://www.reuters.com/business/wall-street-bullish-anthropic-analysts-initiate-coverage-after-ipo-2026-12-14/",
+     "source": "Reuters"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "charles iii",
+   "traffic": "100+",
+   "published": "2026-12-17T10:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "En velours bleu au bras de William, Kate Middleton fait une entrée remarquée au déjeuner de Noël de Charles III",
+     "url": "https://www.parismatch.com/en-velours-bleu-bras-william-kate-middleton-fait-entree-remarquee-dejeuner-noel-charles-iii-7w0hoU7ZUpSPexbWSSraFA",
+     "source": "Paris Match"
+    },
+    {
+     "title": "Harry et Meghan, privés du déjeuner de Noël à Buckingham, ils s'offrent une sortie en famille",
+     "url": "https://www.pointdevue.fr/royal/royaume-uni/harry-et-meghan-prives-du-dejeuner-de-noel-a-buckingham-ils-soffrent-une-sortie-en-famille",
+     "source": "Point de Vue"
+    },
+    {
+     "title": "Le roi Charles III invite une cinquantaine de membres de sa famille à son lunch de pré-Noël",
+     "url": "https://histoiresroyales.fr/roi-charles-iii-invite-cinquantaine-de-membres-famille-lunch-pre-noel/",
+     "source": "Histoires Royales"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "porter airlines pilots strike update",
+   "traffic": "2000+",
+   "published": "2026-12-17T10:10:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Pilots Strike Averted at Porter Airlines",
+     "url": "https://vocm.com/2026/12/17/pilots-strike-averted-at-porter-airlines/",
+     "source": "VOCM"
+    },
+    {
+     "title": "Porter says ‘productive talks’ with union as clock ticks on strike notice",
+     "url": "https://globalnews.ca/news/12194661/porter-pilots-strike-update-dec-16/",
+     "source": "Global News"
+    },
+    {
+     "title": "Porter reaches deal with pilots, averting a holiday travel strike",
+     "url": "https://www.cbc.ca/news/canada/porter-pilots-deal-no-strike-9.7465034",
+     "source": "CBC"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "patrice roy radio canada",
+   "traffic": "500+",
+   "published": "2026-12-17T09:50:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Patrice Roy confirme qu’il ne pourra revenir en ondes avant janvier",
+     "url": "https://www.noovomoi.ca/en-vedette/actualites-potins/article/patrice-roy-confirme-quil-ne-pourra-revenir-en-ondes-avant-janvier/",
+     "source": "Noovo Moi"
+    },
+    {
+     "title": "Patrice Roy forcé de se «taire»",
+     "url": "https://hollywoodpq.com/patrice-roy-force-de-se-taire/",
+     "source": "Hollywood PQ"
+    },
+    {
+     "title": "Patrice Roy doit prolonger son absence du «Téléjournal» pour des raisons de santé",
+     "url": "https://www.7jours.ca/2026/12/14/patrice-roy-doit-prolonger-son-absence-du-telejournal-pour-des-raisons-de-sante",
+     "source": "7 Jours"
+    }
+   ]
+  }
+ ]
+}

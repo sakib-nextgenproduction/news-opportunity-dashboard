@@ -1,4 +1,4 @@
-BRAND	www.oneeducation.org.uk	index:200	courses:6138	posts:957
+BRAND	www.oneeducation.org.uk	index:200	courses:6129	posts:957
 H	course-sitemap.xml	200	199
 H	course-sitemap10.xml	200	200
 H	course-sitemap11.xml	200	200
@@ -35,6 +35,25 @@ H	post-sitemap2.xml	200	200
 H	post-sitemap3.xml	200	199
 H	post-sitemap4.xml	200	200
 H	post-sitemap5.xml	200	159
+N	cyber-awareness:c	3
+N	gdpr-staff:c	18
+N	copilot-work:c	2
+N	agentic-ai:c	5
+N	ai-teachers:b	2
+N	ect-induction:c	47
+N	ect-induction:b	1
+N	essential-digital-skills:c	8
+N	essential-digital-skills:b	2
+N	essential-digital-skills:s1	1
+N	essential-digital-skills:s4	1
+N	post-quantum:c	3
+N	incident-response:c	6
+N	ai-course:c	28
+N	ai-course:b	1
+N	ai-course:s1	1
+N	data-centre-technician:c	25
+N	eyfs-framework:c	28
+N	eyfs-framework:b	18
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4)
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-course/	34.75	200	1	1	course	0		Cyber Security Awareness Training
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training (Intermediate)

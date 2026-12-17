@@ -1,4 +1,4 @@
-BRAND	coursegate.co.uk	index:200	courses:1860	posts:143
+BRAND	coursegate.co.uk	index:200	courses:1860	posts:145
 H	course-sitemap.xml	200	201
 H	course-sitemap10.xml	200	61
 H	course-sitemap2.xml	200	200
@@ -9,7 +9,18 @@ H	course-sitemap6.xml	200	200
 H	course-sitemap7.xml	200	200
 H	course-sitemap8.xml	200	199
 H	course-sitemap9.xml	200	200
-H	post-sitemap.xml	200	144
+H	post-sitemap.xml	200	146
+N	cyber-awareness:c	2
+N	cyber-awareness:b	1
+N	gdpr-staff:c	5
+N	agentic-ai:c	1
+N	ect-induction:c	23
+N	essential-digital-skills:c	3
+N	essential-digital-skills:b	1
+N	essential-digital-skills:s1	1
+N	ai-course:c	3
+N	data-centre-technician:c	2
+N	eyfs-framework:c	6
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate
 Q	cyber-awareness:c	/course/level-4-diploma-in-cyber-security-awareness/	34.65	200	1	1	course	0		Level 4 Diploma in Cyber Security Awareness | Course Gate
 Q	cyber-awareness:b	/cyber-security-awareness/	33.85	200	1	1	post	0	2021-06-03	The Importance of Cyber Security Awareness | Course Gate

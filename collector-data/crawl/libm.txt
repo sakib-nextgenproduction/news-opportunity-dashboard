@@ -2,6 +2,15 @@ BRAND	www.libm.co.uk	index:200	courses:1075	posts:57
 H	course-sitemap.xml	200	1001
 H	course-sitemap2.xml	200	75
 H	post-sitemap.xml	200	58
+N	gdpr-staff:c	1
+N	agentic-ai:c	4
+N	ect-induction:c	10
+N	essential-digital-skills:c	2
+N	post-quantum:c	1
+N	incident-response:c	2
+N	ai-course:c	6
+N	data-centre-technician:c	7
+N	eyfs-framework:c	4
 Q	gdpr-staff:c	/course/kyc-aml-gdpr-training/	21.80	200	1	1	course	0		KYC, AML, & GDPR Training: Study It Online
 Q	agentic-ai:c	/course/chatgpt-ai-agents-and-smart-ai-tools-for-marketing-business-productivity/	14.50	200	1	1	course	0		AI Agents and Tools for Marketing, Business & Productivity ~ London Institute of Business 
 Q	agentic-ai:c	/course/artificial-intelligence-in-digital-marketing/	5.75	200	1	1	course	0		Ai - Artificial Intelligence In Digital Marketing ~ London Institute of Business and Manag

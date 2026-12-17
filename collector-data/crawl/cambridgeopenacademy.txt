@@ -1,7 +1,17 @@
-BRAND	cambridgeopenacademy.com	index:200	courses:312	posts:29
+BRAND	cambridgeopenacademy.com	index:200	courses:312	posts:30
 H	course-sitemap.xml	500	0
 H	course-sitemap2.xml	200	312
-H	post-sitemap.xml	200	30
+H	post-sitemap.xml	200	31
+N	cyber-awareness:c	2
+N	copilot-work:c	1
+N	agentic-ai:c	2
+N	agentic-ai:b	1
+N	agentic-ai:s1	1
+N	agentic-ai:s3	1
+N	ect-induction:c	2
+N	post-quantum:c	1
+N	ai-course:c	4
+N	data-centre-technician:c	5
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-intermediate/	34.75	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy
 Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT

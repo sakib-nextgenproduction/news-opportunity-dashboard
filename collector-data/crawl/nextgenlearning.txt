@@ -1,4 +1,4 @@
-BRAND	nextgenlearning.org.uk	index:200	courses:1957	posts:383
+BRAND	nextgenlearning.org.uk	index:200	courses:1957	posts:384
 H	course-sitemap.xml	200	200
 H	course-sitemap10.xml	200	163
 H	course-sitemap2.xml	200	197
@@ -10,7 +10,30 @@ H	course-sitemap7.xml	200	199
 H	course-sitemap8.xml	200	200
 H	course-sitemap9.xml	200	199
 H	post-sitemap.xml	200	198
-H	post-sitemap2.xml	200	186
+H	post-sitemap2.xml	200	187
+N	cyber-awareness:c	2
+N	gdpr-staff:c	7
+N	copilot-work:c	1
+N	agentic-ai:c	3
+N	agentic-ai:s4	1
+N	ai-teachers:b	1
+N	ect-induction:c	11
+N	ect-induction:b	1
+N	ect-induction:s2	1
+N	essential-digital-skills:c	1
+N	essential-digital-skills:b	3
+N	essential-digital-skills:s1	2
+N	essential-digital-skills:s2	1
+N	essential-digital-skills:s3	1
+N	post-quantum:c	3
+N	incident-response:c	1
+N	ai-course:c	11
+N	ai-course:b	1
+N	ai-course:s1	1
+N	ai-course:s4	1
+N	data-centre-technician:c	12
+N	data-centre-technician:s2	1
+N	eyfs-framework:c	2
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training
 Q	cyber-awareness:c	/course/cyber-essentials-awareness-training/	9.80	200	1	1	course	0		Cyber Essentials Awareness Training
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training

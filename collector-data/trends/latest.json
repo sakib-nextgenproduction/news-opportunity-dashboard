@@ -5,10 +5,10 @@
   "cyber-awareness": {
    "trend_kw": "cyber security awareness",
    "weeks": 53,
-   "avg12m": 22,
-   "last4w": 19,
-   "prior": 22,
-   "zero_weeks": 36
+   "avg12m": 19,
+   "last4w": 13,
+   "prior": 20,
+   "zero_weeks": 33
   },
   "gdpr-staff": {
    "trend_kw": "GDPR training for staff",
