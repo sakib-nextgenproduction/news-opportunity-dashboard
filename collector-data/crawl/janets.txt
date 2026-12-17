@@ -35,6 +35,13 @@ N	data-centre-technician:s2	9
 N	eyfs-framework:c	18
 N	eyfs-framework:b	2
 N	eyfs-framework:s1	1
+N	ai-cyber-defence:c	11
+N	ai-search-seo:c	10
+N	ai-video-tools:c	5
+N	ai-video-tools:s1	1
+N	ai-literacy:c	3
+N	ai-literacy:b	1
+N	ai-literacy:s4	1
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	?	0		Cyber Security Awareness Training
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	0	?	0		GDPR UK Training
 Q	gdpr-staff:c	/course/gdpr-data-protection-training-course/	30.75	200	1	1	?	0		GDPR Data Protection Training Course
@@ -68,3 +75,18 @@ Q	eyfs-framework:c	/course/eyfs-teaching-assistant-training-course/	11.75	200	1	
 Q	eyfs-framework:b	/what-are-the-7-areas-of-learning-of-the-eyfs/	11.60	200	1	1	?	0	2021-08-05	What are the 7 Areas of Learning of the EYFS?
 Q	eyfs-framework:b	/how-to-become-an-eyfs-teaching-assistant-in-the-uk/	11.50	200	1	1	?	0	2025-11-07	How to Become an EYFS Teaching Assistant in the UK: Steps, Qualifications & Career Tips
 Q	eyfs-framework:s1	/what-are-the-7-areas-of-learning-of-the-eyfs/	23.60	200	1	1	?	0	2021-08-05	What are the 7 Areas of Learning of the EYFS?
+Q	ai-cyber-defence:c	/course/cyber-security-ethical-hacking/	10.80	200	1	1	?	0		Cyber Security & Ethical Hacking
+Q	ai-cyber-defence:c	/course/cyber-security/	5.90	200	1	1	?	0		Cyber Security
+Q	ai-cyber-defence:c	/course/diploma-in-cyber-security/	5.80	200	1	0	?	0		Diploma in Cyber Security
+Q	ai-search-seo:c	/course/search-engine-optimisation-seo-training/	21.75	200	1	0	?	0		Search Engine Optimisation (SEO) Training
+Q	ai-search-seo:c	/course/diploma-in-seo-and-digital-marketing/	14.70	200	1	0	?	0		SEO and Digital Marketing Diploma
+Q	ai-search-seo:c	/course/seo/	9.95	200	1	0	?	0		SEO
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	?	0		Video Editing - DaVinci Resolve
+Q	ai-video-tools:c	/course/content-creation-and-content-marketing-certificate/	5.75	200	1	0	?	0		Content Creation and Content Marketing Certificate
+Q	ai-video-tools:c	/course/smartphone-video-editing-on-android-and-iphone/	5.65	200	1	0	?	0		Smartphone Video Editing on Android and iPhone
+Q	ai-video-tools:s1	/mastering-new-skills-with-ai-how-writing-tools-aid-online-education/	9.45	200	1	1	?	0	2025-01-13	Mastering New Skills with AI: How Writing Tools Aid Online Education
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	0	?	0		Foundations of Artificial Intelligence
+Q	ai-literacy:c	/course/robotics-engineering-artificial-intelligence-diploma/	5.75	200	1	1	?	0		Robotics Engineering & Artificial Intelligence Diploma
+Q	ai-literacy:c	/course/artificial-intelligence-in-digital-marketing/	5.75	200	1	0	?	0		Artificial Intelligence In Digital Marketing
+Q	ai-literacy:b	/mastering-new-skills-with-ai-how-writing-tools-aid-online-education/	9.45	200	1	1	?	0	2025-01-13	Mastering New Skills with AI: How Writing Tools Aid Online Education
+Q	ai-literacy:s4	/difference-between-ai-and-data-science/	9.70	200	1	1	?	0	2021-12-22	Difference Between AI and Data Science: No More Confusions

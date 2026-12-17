@@ -15,6 +15,10 @@ N	ai-course:b	1
 N	ai-course:s1	1
 N	data-centre-technician:c	16
 N	eyfs-framework:c	15
+N	ai-cyber-defence:c	8
+N	ai-search-seo:c	3
+N	ai-video-tools:c	5
+N	ai-literacy:c	2
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Online Course
 Q	gdpr-staff:c	/course/data-protection-gdpr-training/	30.80	200	1	1	course	0		Data Protection (GDPR Training)
 Q	gdpr-staff:c	/course/gdpr-compliance-data-protection-cyber-security-law/	18.65	200	1	1	course	0		GDPR Compliance, Data Protection & Cyber Security Law
@@ -42,3 +46,14 @@ Q	data-centre-technician:c	/course/data-center-training-essentials-general-intro
 Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs-montessori-child-safeguarding-and-childcare-diploma/	25.45	200	1	1	course	0		Early Years Foundation Stage - EYFS, Montessori, Child Safeguarding and Childcare Diploma
 Q	eyfs-framework:c	/course/level-3-early-years-foundation-stage-eyfs/	20.65	200	1	1	course	0		Level 3 EYFS Course Online | Early Years Foundation Stage
 Q	eyfs-framework:c	/course/nursery-nurse-eyfs-teaching-assistant/	16.75	200	1	1	course	0		Nursery Nurse, EYFS & Teaching Assistant
+Q	ai-cyber-defence:c	/course/cyber-security-law/	5.85	200	1	1	course	0		Cyber Security Law
+Q	ai-cyber-defence:c	/course/cyber-security-incident-handling/	5.80	200	1	1	course	0		Cyber Security Incident Handling Course - CPD Certified
+Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training | Online Course
+Q	ai-search-seo:c	/course/search-engine-optimisation-with-seo-expert/	21.70	200	1	1	course	0		Search Engine Optimisation with SEO Expert
+Q	ai-search-seo:c	/course/diploma-in-digital-marketing-social-media-ads-ppc-seo-with-complete-career-guide/	14.35	200	1	1	course	0		Diploma in Digital Marketing (Social Media, Ads, PPC, & SEO) With Complete Career Guide
+Q	ai-search-seo:c	/course/seo/	9.95	200	1	1	course	0		SEO (Search Engine Optimisation)
+Q	ai-video-tools:c	/course/content-creation-strategies/	5.85	200	1	1	course	0		Content Creation Strategies
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing - DaVinci Resolve
+Q	ai-video-tools:c	/course/video-editing-animation-animator/	5.80	200	1	1	course	0		Video Editing & Animation (Animator)
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
+Q	ai-literacy:c	/course/robotics-engineering-artificial-intelligence-diploma/	5.75	200	1	1	course	0		Robotics Engineering & Artificial Intelligence Diploma - CPD Accredited

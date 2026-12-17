@@ -21,6 +21,10 @@ N	essential-digital-skills:s1	1
 N	ai-course:c	3
 N	data-centre-technician:c	2
 N	eyfs-framework:c	6
+N	ai-cyber-defence:c	4
+N	ai-search-seo:c	15
+N	ai-video-tools:c	4
+N	ai-literacy:c	1
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate
 Q	cyber-awareness:c	/course/level-4-diploma-in-cyber-security-awareness/	34.65	200	1	1	course	0		Level 4 Diploma in Cyber Security Awareness | Course Gate
 Q	cyber-awareness:b	/cyber-security-awareness/	33.85	200	1	1	post	0	2021-06-03	The Importance of Cyber Security Awareness | Course Gate
@@ -44,3 +48,13 @@ Q	data-centre-technician:c	/course/comptia-security-course-certification/	5.80	2
 Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs-teaching-diploma-new/	20.60	200	1	1	course	0		Early Years Foundation Stage (EYFS) Teaching Diploma | Course Gate
 Q	eyfs-framework:c	/course/eyfs-teaching-diploma/	11.85	200	1	1	course	0		EYFS Teaching Diploma | Course Gate
 Q	eyfs-framework:c	/course/certificate-in-eyfs-teaching/	11.80	200	1	1	course	0		EYFS Course | Certificate Included
+Q	ai-cyber-defence:c	/course/diploma-in-cyber-security/	5.80	200	1	1	course	0		Diploma in Cyber Security | Course Gate
+Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate
+Q	ai-cyber-defence:c	/course/advanced-cyber-security-course/	5.80	200	1	1	course	0		Advanced Cyber Security Course | Course Gate
+Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		SEO - Search Engine Optimisation | Course Gate
+Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation/	21.75	200	1	1	course	0		SEO - Master Search Engine Optimisation | Course Gate
+Q	ai-search-seo:c	/course/search-engine-optimisation-seo-training/	21.75	200	1	1	course	0		Search Engine Optimisation (SEO) Training | Course Gate
+Q	ai-video-tools:c	/course/video-production-editing-tutorial/	5.80	200	1	1	course	0		Video Production & Editing Tutorial | Course Gate
+Q	ai-video-tools:c	/course/video-editing-tips-tricks/	5.80	200	1	1	course	0		Video Editing Tips & Tricks | Course Gate
+Q	ai-video-tools:c	/course/diploma-in-content-creation-strategies/	5.75	200	1	1	course	0		Diploma in Content Creation Strategies | Course Gate
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence-ai/	5.75	200	1	1	course	0		Foundations of Artificial Intelligence (AI) | Course Gate

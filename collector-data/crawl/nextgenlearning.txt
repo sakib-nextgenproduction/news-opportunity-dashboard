@@ -34,6 +34,15 @@ N	ai-course:s4	1
 N	data-centre-technician:c	12
 N	data-centre-technician:s2	1
 N	eyfs-framework:c	2
+N	ai-cyber-defence:c	21
+N	ai-governance:c	1
+N	ai-search-seo:c	9
+N	ai-search-seo:b	1
+N	ai-video-tools:c	3
+N	ai-video-tools:s1	4
+N	ai-literacy:c	3
+N	ai-literacy:b	1
+N	ai-literacy:s3	1
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training
 Q	cyber-awareness:c	/course/cyber-essentials-awareness-training/	9.80	200	1	1	course	0		Cyber Essentials Awareness Training
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training
@@ -73,3 +82,21 @@ Q	data-centre-technician:c	/course/data-center-training-essentials-general-intro
 Q	data-centre-technician:s2	/comptia-network-plus/	9.85	200	1	1	post	0	2026-12-09	CompTIA Network+: Exam Domains, UK Cost and Study Plan
 Q	eyfs-framework:c	/course/early-years-primary-teaching/	8.80	200	1	1	course	0		Early Years Primary Teaching
 Q	eyfs-framework:c	/course/introduction-to-early-years-foundation-stage/	8.70	200	1	1	course	0		EYFS Teaching Diploma
+Q	ai-cyber-defence:c	/course/cyber-security-advanced-training/	5.80	200	1	1	course	0		Cyber Security Advanced Training
+Q	ai-cyber-defence:c	/course/online-cyber-security-course-2/	5.75	200	1	1	course	0		Online Cyber Security Course
+Q	ai-cyber-defence:c	/course/level-3-cyber-security-course/	5.75	200	1	1	course	0		Level 3 Cyber Security Course
+Q	ai-governance:c	/course/ai-in-project-management-smarter-planning-risk-analysis/	9.60	200	1	1	course	0		AI in Project Management: Smarter Planning & Risk Analysis
+Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		SEO - Search Engine Optimisation
+Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation/	21.75	200	1	1	course	0		SEO – Master Search Engine Optimisation
+Q	ai-search-seo:c	/course/keyword-research-seo/	9.85	200	1	1	course	0		Keyword Research & SEO
+Q	ai-search-seo:b	/ai-transforming-search-engine-optimization/	17.75	200	1	1	post	0	2025-09-19	How AI Is Transforming SEO: What You Need to Know for 2027
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve-2/	5.75	200	1	1	course	0		Video Editing - DaVinci Resolve
+Q	ai-video-tools:c	/course/content-creation-strategies-level-3/	5.75	200	1	1	course	0		Content Creation Strategies Level-3
+Q	ai-video-tools:c	/course/content-creation-and-content-marketing-certificate/	5.75	200	1	1	course	0		Content Creation and Content Marketing Certificate
+Q	ai-video-tools:s1	/best-free-ai-tools/	9.80	200	1	1	post	0	2026-04-27	The 25 Best Free AI Tools (Ranked by Category)
+Q	ai-video-tools:s1	/best-ai-tools-in-healthcare/	9.75	200	1	1	post	0	2026-08-04	15 Best AI Tools in Healthcare for Better Patient Care
+Q	ai-literacy:c	/course/prompt-engineering-with-chatgpt-grok-deepseek/	8.70	200	1	1	course	0		Prompt Engineering with ChatGPT, Grok & DeepSeek
+Q	ai-literacy:c	/course/artificial-intelligence-basics/	5.85	200	1	1	course	0		Artificial Intelligence Basics
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Artificial Intelligence and Machine Learning Course
+Q	ai-literacy:b	/ai-skills/	9.90	200	1	1	post	0	2026-12-08	The 7 AI Skills Employers Actually Want in 2027
+Q	ai-literacy:s3	/prompt-engineering-course/	17.85	200	1	1	post	0	2026-12-08	Before You Pay for Prompt Engineering Training, Check These 6 Things

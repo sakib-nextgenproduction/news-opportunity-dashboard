@@ -12,6 +12,9 @@ N	ect-induction:c	2
 N	post-quantum:c	1
 N	ai-course:c	4
 N	data-centre-technician:c	5
+N	ai-cyber-defence:c	3
+N	ai-search-seo:c	1
+N	ai-literacy:c	1
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-intermediate/	34.75	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy
 Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
@@ -29,3 +32,8 @@ Q	ai-course:c	/course/python-for-data-science-machine-learning-course/	6.65	200	
 Q	data-centre-technician:c	/course/comptia-network-n10-008/	5.80	200	1	1	course	0		CompTIA Network+ N10-008 Course – Cambridge Open Academy
 Q	data-centre-technician:c	/course/comptia-a-220-1002/	5.80	200	1	1	course	0		CompTIA A+ 220-1002 Course Online | Cambridge Open Academy
 Q	data-centre-technician:c	/course/comptia-network-certification-n10-007/	5.75	200	1	1	course	0		CompTIA Network+ N10-007 Course | Cambridge Open Academy
+Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy
+Q	ai-cyber-defence:c	/course/cyber-security-law-online-course/	5.75	200	1	1	course	0		Cyber Security Law Online Course | Learn Cyber Law
+Q	ai-cyber-defence:c	/course/cyber-security-awareness-training-intermediate/	5.75	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy
+Q	ai-search-seo:c	/course/content-writing-copy-writing-for-seo-and-sales-2/	9.60	200	1	1	course	0		Content Writing & Copy Writing Course | SEO and Sales
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence-course-online/	5.70	200	1	1	course	0		Foundations of Artificial Intelligence Course Online

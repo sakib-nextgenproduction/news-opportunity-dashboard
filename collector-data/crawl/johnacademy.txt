@@ -24,6 +24,13 @@ N	ai-course:s1	2
 N	ai-course:s2	1
 N	data-centre-technician:c	20
 N	eyfs-framework:c	6
+N	ai-cyber-defence:c	8
+N	ai-governance:s2	1
+N	ai-search-seo:c	7
+N	ai-video-tools:c	1
+N	ai-video-tools:s1	1
+N	ai-literacy:c	4
+N	ai-literacy:b	1
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training
 Q	cyber-awareness:c	/course/cyber-security-awareness-video-training-course/	34.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course
 Q	gdpr-staff:c	/course/gdpr-training-uk/	32.85	200	1	1	course	0		GDPR Training UK
@@ -59,3 +66,16 @@ Q	data-centre-technician:c	/course/cisco-ccent-ccna-interconnecting-cisco-networ
 Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs-teaching-diploma/	20.65	200	1	1	course	0		Early Years Foundation Stage (EYFS) Teaching Diploma
 Q	eyfs-framework:c	/course/eyfs-teaching-diploma-level-3/	11.75	200	1	1	course	0		EYFS Teaching Diploma Level 3
 Q	eyfs-framework:c	/course/eyfs-teaching-diploma-level-3-new/	11.70	200	1	1	course	0		EYFS Teaching Diploma Level 3
+Q	ai-cyber-defence:c	/course/cyber-security-course/	5.85	200	1	1	course	0		Cyber Security Course
+Q	ai-cyber-defence:c	/course/diploma-in-cyber-security/	5.80	200	1	1	course	0		Diploma in Cyber Security
+Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training
+Q	ai-governance:s2	/the-impact-of-ai-on-uk-jobs-risks-opportunities-and-future-trends/	11.40	200	1	1	post	0	2026-06-10	The Impact of AI on UK Jobs: Risks, Opportunities, and Future Trends
+Q	ai-search-seo:c	/course/search-engine-optimisation-seo-training/	21.75	200	1	1	course	0		Search Engine Optimisation (SEO) Training
+Q	ai-search-seo:c	/course/diploma-in-seo-and-digital-marketing/	14.70	200	1	1	course	0		Diploma in SEO and Digital Marketing
+Q	ai-search-seo:c	/course/diploma-in-seo/	9.85	200	1	1	course	0		Diploma in SEO
+Q	ai-video-tools:c	/course/youtube-instagram-video-production-editing-masterclass-2021/	5.65	200	1	1	course	0		Youtube & Instagram Video Production & Editing Masterclass
+Q	ai-video-tools:s1	/10-best-chatgpt-alternatives-in-2026-ai-tools-you-should-try/	9.45	200	1	1	post	0	2026-08-14	10 Best ChatGPT Alternatives in 2026: AI Tools You Should Try
+Q	ai-literacy:c	/course/introduction-to-artificial-intelligence/	5.80	200	1	1	course	0		Introduction to Artificial Intelligence
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
+Q	ai-literacy:c	/course/artificial-intelligence-job-ready-programme/	5.75	200	1	1	course	0		Artificial Intelligence – Job Ready Programme
+Q	ai-literacy:b	/ai-and-uk-jobs-in-2026-the-skills-employers-want-most/	9.45	200	1	1	post	0	2026-07-30	AI and UK Jobs in 2026: The Skills Employers Want Most

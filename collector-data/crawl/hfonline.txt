@@ -36,6 +36,10 @@ N	incident-response:c	1
 N	ai-course:c	16
 N	data-centre-technician:c	49
 N	eyfs-framework:c	19
+N	ai-cyber-defence:c	23
+N	ai-search-seo:c	9
+N	ai-video-tools:c	8
+N	ai-literacy:c	3
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-course/	34.75	200	1	1	course	0		Cyber Security Awareness Training
 Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-uk-training/	41.65	200	1	1	course	0		General Data Protection Regulation (GDPR) UK Training
@@ -65,3 +69,15 @@ Q	data-centre-technician:c	/course/data-center-training-essentials-general-intro
 Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs/	20.75	200	1	1	course	0		Early Years Foundation Stage (EYFS)
 Q	eyfs-framework:c	/course/early-years-teaching-and-childcare/	13.75	200	1	1	course	0		Early Years Teaching and Childcare
 Q	eyfs-framework:c	/course/eyfs/	11.95	200	1	1	course	0		EYFS
+Q	ai-cyber-defence:c	/course/the-ultimate-cyber-security-15-course-bundle-ceh-comptia-chfi-and-more/	10.40	200	1	1	course	0		The Ultimate Cyber Security 15 Course Bundle ( CEH, Comptia, CHFI And More )
+Q	ai-cyber-defence:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security
+Q	ai-cyber-defence:c	/course/it-cyber-security/	5.85	200	1	1	course	0		Cyber Security
+Q	ai-search-seo:c	/course/advanced-certificate-in-seo-search-engine-optimisation-at-qls-level-4/	21.45	200	1	1	course	0		Advanced Certificate in SEO - Search Engine Optimisation at QLS Level 4
+Q	ai-search-seo:c	/course/seo-digital-marketing-specialist-bundle/	14.75	200	1	1	course	0		SEO & Digital Marketing Specialist Bundle
+Q	ai-search-seo:c	/course/seo-and-digital-marketing-diploma/	14.75	200	1	1	course	0		SEO and Digital Marketing Diploma
+Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing - DaVinci Resolve
+Q	ai-video-tools:c	/course/content-creation-and-content-marketing-certificate/	5.75	200	1	1	course	0		Content Creation and Content Marketing Certificate
+Q	ai-literacy:c	/course/artificial-intelligence/	5.90	200	1	1	course	0		Artificial Intelligence
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
+Q	ai-literacy:c	/course/artificial-intelligence-job-ready-programme-with-career-guidance/	5.60	200	1	1	course	0		Artificial Intelligence Job Ready Programme with Complete Career Guide 2026

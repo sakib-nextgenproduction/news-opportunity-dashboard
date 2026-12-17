@@ -1,4 +1,4 @@
-BRAND	www.oneeducation.org.uk	index:200	courses:6129	posts:957
+BRAND	www.oneeducation.org.uk	index:200	courses:6124	posts:957
 H	course-sitemap.xml	200	199
 H	course-sitemap10.xml	200	200
 H	course-sitemap11.xml	200	200
@@ -23,7 +23,7 @@ H	course-sitemap28.xml	200	200
 H	course-sitemap29.xml	200	199
 H	course-sitemap3.xml	200	193
 H	course-sitemap30.xml	200	200
-H	course-sitemap31.xml	200	167
+H	course-sitemap31.xml	200	158
 H	course-sitemap4.xml	200	200
 H	course-sitemap5.xml	200	200
 H	course-sitemap6.xml	200	200
@@ -54,6 +54,16 @@ N	ai-course:s1	1
 N	data-centre-technician:c	25
 N	eyfs-framework:c	28
 N	eyfs-framework:b	18
+N	ai-cyber-defence:c	12
+N	ai-cyber-defence:s1	1
+N	ai-cyber-defence:s3	2
+N	ai-search-seo:c	29
+N	ai-search-seo:b	1
+N	ai-video-tools:c	10
+N	ai-video-tools:s1	2
+N	ai-video-tools:s2	2
+N	ai-literacy:c	2
+N	ai-literacy:s4	1
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4)
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-course/	34.75	200	1	1	course	0		Cyber Security Awareness Training
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training (Intermediate)
@@ -97,3 +107,23 @@ Q	eyfs-framework:c	/course/nursery-teacher-eyfs-job-ready-program-with-money-bac
 Q	eyfs-framework:c	/course/eyfs/	11.95	200	1	1	course	0		EYFS
 Q	eyfs-framework:b	/phonics-in-the-eyfs/	11.80	200	1	1	post	0	2026-12-11	Phonics in the EYFS: A Practical Guide for Practitioners
 Q	eyfs-framework:b	/eyfs-teaching-assistant-skills/	11.80	200	1	1	post	0	2026-12-15	EYFS Teaching Assistant Skills: 8 Essentials
+Q	ai-cyber-defence:c	/course/cyber-security-ethical-hacking/	10.80	200	1	1	course	0		Cyber Security & Ethical Hacking
+Q	ai-cyber-defence:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security
+Q	ai-cyber-defence:c	/course/cyber-security-fundamentals/	5.85	200	1	1	course	0		Cyber Security Fundamentals
+Q	ai-cyber-defence:s1	/big-data-security-management-best-practices-for-threat-detection-and-mitigation/	11.45	200	1	1	post	0	2026-06-13	Big Data Security Management: Threat Detection and Mitigation
+Q	ai-cyber-defence:s3	/tips-for-starting-your-cyber-security-analyst-career/	21.60	200	1	1	post	0	2024-06-26	5 Tips for Starting Your Cyber Security Analyst Career
+Q	ai-cyber-defence:s3	/cyber-security-career-with-no-experience-a-straightforward-guide/	21.55	200	1	1	post	0	2025-07-26	Cyber Security Career with No Experience: A Straightforward Guide
+Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		Search Engine Optimisation - SEO | Online Course 2023
+Q	ai-search-seo:c	/course/seo-search-engine-optimization-specialist/	21.75	200	1	1	course	0		SEO (Search Engine Optimization) Specialist
+Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation/	21.75	200	1	1	course	0		SEO – Master Search Engine Optimisation
+Q	ai-search-seo:b	/can-ai-generated-content-hurt-your-search-ranking/	11.60	200	1	1	post	0	2023-12-17	Can AI-Generated Content Hurt Your Search Ranking?
+Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing
+Q	ai-video-tools:c	/course/video-editing-strategy/	5.85	200	1	1	course	0		Video Editing Strategy
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing - DaVinci Resolve
+Q	ai-video-tools:s1	/is-ai-paraphrase-tool-helpful-for-students-while-writing-assignments/	9.50	200	1	1	post	0	2023-09-26	Is AI Paraphrase Tool Helpful For Students While Writing Assignments?
+Q	ai-video-tools:s1	/how-to-create-quality-content-for-your-website-using-ai-tools/	9.45	200	1	1	post	0	2023-07-29	How to Create Quality Content for Your Website Using AI Tools
+Q	ai-video-tools:s2	/ai-image-color-correction-in-fashion-photography/	11.65	200	1	1	post	0	2023-07-30	AI Image Color Correction in Fashion Photography
+Q	ai-video-tools:s2	/ai-generated-artistry-pushing-boundaries-with-image-upscaling/	11.60	200	1	1	post	0	2023-08-17	AI-Generated Artistry: Pushing Boundaries with Image Upscaling
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
+Q	ai-literacy:c	/course/robotics-engineering-artificial-intelligence-diploma/	5.75	200	1	1	course	0		Robotics Engineering & Artificial Intelligence Diploma
+Q	ai-literacy:s4	/career-in-ai-vs-career-in-data-science/	9.70	200	1	1	post	0	2023-04-04	Career in AI vs Data Science - Which is Better?

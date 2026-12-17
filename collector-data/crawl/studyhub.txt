@@ -18,6 +18,10 @@ N	ai-course:c	15
 N	ai-course:s2	1
 N	data-centre-technician:c	20
 N	eyfs-framework:c	6
+N	ai-cyber-defence:c	5
+N	ai-search-seo:c	13
+N	ai-video-tools:c	3
+N	ai-literacy:c	2
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training
 Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-training-course/	30.65	200	1	1	course	0		General Data Protection Regulation (GDPR) training course
 Q	gdpr-staff:c	/course/data-protection-level-3-and-data-security-gdpr-training-certification/	30.55	200	1	1	course	0		Data Protection Level 3 and Data Security (GDPR) Training Certification
@@ -49,3 +53,14 @@ Q	data-centre-technician:c	/course/data-center-training-essentials-general-intro
 Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs-2/	20.70	200	1	1	course	0		Early Years Foundation Stage (EYFS Practitioner) - Level 2 & 3 Diploma
 Q	eyfs-framework:c	/course/eyfs-teaching-diploma-2/	11.80	200	1	1	course	0		EYFS Teaching Diploma
 Q	eyfs-framework:c	/course/early-years-primary-teaching/	8.80	200	1	1	course	0		Early Years Primary Teaching
+Q	ai-cyber-defence:c	/course/it-ethical-hacking-it-security-and-it-cyber-attacking/	10.65	200	1	1	course	0		It: Ethical Hacking, IT Security and IT Cyber Attacking
+Q	ai-cyber-defence:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security
+Q	ai-cyber-defence:c	/course/cyber-security-law/	5.85	200	1	1	course	0		Cyber Security Law
+Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		SEO - Search Engine Optimisation
+Q	ai-search-seo:c	/course/digital-marketing-seo-and-virtual-advertising-diploma/	14.65	200	1	1	course	0		Digital Marketing, SEO and Virtual Advertising Diploma
+Q	ai-search-seo:c	/course/seo-masterclass/	9.90	200	1	1	course	0		SEO Masterclass
+Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing
+Q	ai-video-tools:c	/course/smartphone-video-editing/	5.85	200	1	1	course	0		Smartphone Video Editing
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing- DaVinci Resolve
+Q	ai-literacy:c	/course/artificial-intelligence-basics/	5.85	200	1	1	course	0		Artificial Intelligence Basics
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence-building-intelligent-systems/	5.65	200	1	1	course	0		Foundations of Artificial Intelligence: Building Intelligent Systems

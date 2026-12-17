@@ -17,6 +17,13 @@ N	incident-response:c	1
 N	ai-course:c	18
 N	data-centre-technician:c	17
 N	eyfs-framework:c	5
+N	ai-cyber-defence:c	11
+N	ai-search-seo:c	21
+N	ai-search-seo:s4	1
+N	ai-video-tools:c	6
+N	ai-video-tools:b	1
+N	ai-video-tools:s1	1
+N	ai-literacy:b	1
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-diploma/	34.75	200	1	1	course	0		Cyber Security Awareness Training Diploma
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-3/	34.75	200	1	1	course	0		Cyber Security Awareness Training
@@ -50,3 +57,16 @@ Q	data-centre-technician:c	/course/cisco-ccent-ccna-interconnecting-cisco-networ
 Q	eyfs-framework:c	/course/eyfs-teaching-assistant/	11.85	200	1	1	course	0		EYFS Teaching Assistant
 Q	eyfs-framework:c	/course/course-eyfs-training-course/	11.85	200	1	1	course	0		EYFS & Phonics Teaching Diploma
 Q	eyfs-framework:c	/course/inclusivity-in-early-years/	8.80	200	1	1	course	0		Inclusivity in Early Years
+Q	ai-cyber-defence:c	/course/comptia-cysa-cyber-security-analyst-course/	10.70	200	1	1	course	0		CompTIA CySA+ Cyber Security Analyst Course
+Q	ai-cyber-defence:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security
+Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training
+Q	ai-search-seo:c	/course/diploma-in-search-engine-optimisation-seo/	21.70	200	1	1	course	0		Diploma in Search Engine Optimisation (SEO)
+Q	ai-search-seo:c	/course/search-engine-optimisation-seo-diploma-level-3/	21.65	200	1	1	course	0		Search Engine Optimisation (SEO) Diploma Level 3
+Q	ai-search-seo:c	/course/level-3-diploma-in-search-engine-optimisation-seo-training/	21.55	200	1	1	course	0		Level 3 Diploma in Search Engine Optimisation (SEO) Training
+Q	ai-search-seo:s4	/10-skills-every-seo-professional-needs-to-succeed/	15.60	200	1	1	post	0	2024-08-23	10 Skills Every SEO Professional Needs to Succeed
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing - DaVinci Resolve
+Q	ai-video-tools:c	/course/camtasia-9-video-editing-tool/	5.75	200	1	1	course	0		Camtasia 9 : Video Editing Tool
+Q	ai-video-tools:c	/course/complete-content-creation-and-content-marketing-certificate/	5.70	200	1	1	course	0		Complete Content Creation and Content Marketing Certificate
+Q	ai-video-tools:b	/how-to-use-pollo-ais-ai-hug-generator-to-create-hugging-videos/	11.45	200	1	1	post	0	2024-11-13	How to Use Pollo ai's AI Hug Generator to Create Hugging Videos
+Q	ai-video-tools:s1	/best-ai-resources-for-teachers-top-tools-to-transform-uk-classrooms/	9.45	200	1	1	post	0	2025-09-09	Best AI Resources for Teachers in 2025: Top Tools to Transform UK Classrooms
+Q	ai-literacy:b	/turn-ai-skills-into-income-23-freelance-work-ideas/	17.55	200	1	1	post	0	2026-07-09	Turn AI Skills Into Income: 23 Freelance Work Ideas

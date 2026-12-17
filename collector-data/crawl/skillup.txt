@@ -23,6 +23,11 @@ N	ai-course:b	1
 N	ai-course:s1	1
 N	data-centre-technician:c	31
 N	eyfs-framework:c	12
+N	ai-cyber-defence:c	10
+N	ai-search-seo:c	14
+N	ai-video-tools:c	11
+N	ai-literacy:c	1
+N	ai-literacy:b	1
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Best Online Course 2024 ~ Skill Up
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training ~ Skill Up
 Q	gdpr-staff:c	/course/gdpr-training-data-protection-compliance-risk-manager/	30.65	200	1	1	course	0		GDPR Training, Data Protection & Compliance Risk Manager ~ Skill Up
@@ -58,3 +63,14 @@ Q	data-centre-technician:c	/course/data-center-essentials-mechanical-cooling/	11
 Q	eyfs-framework:c	/course/level-5-diploma-in-early-years-education-and-care-eyfs-educator/	20.45	200	1	1	course	0		Level 5 Diploma in Early Years Education and Care (EYFS Educator) ~ Skill Up
 Q	eyfs-framework:c	/course/teaching-assistant-early-years-childcare-with-sen-support/	13.60	200	1	1	course	0		Teaching Assistant & Early Years Childcare with SEN Support ~ Skill Up
 Q	eyfs-framework:c	/course/eyfs-teaching-diploma/	11.85	200	1	1	course	0		EYFS Teaching Diploma ~ Skill Up
+Q	ai-cyber-defence:c	/course/cyber-security-ethical-hacking-comptia/	15.75	200	1	1	course	0		Cyber Security, Ethical Hacking & CompTIA ~ Skill Up
+Q	ai-cyber-defence:c	/course/cyber-security-ethical-hacking-online-training-cpd-accredited/	10.60	200	1	1	course	0		Cyber Security & Ethical Hacking Online Training - CPD Accredited ~ Skill Up
+Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training | Best Online Course 2024 ~ Skill Up
+Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		SEO - Search Engine Optimisation ~ Skill Up
+Q	ai-search-seo:c	/course/search-engine-optimisation-seo/	21.80	200	1	1	course	0		Search Engine Optimisation (SEO) Training ~ Skill Up
+Q	ai-search-seo:c	/course/search-engine-optimisation-seo-training/	21.75	200	1	1	course	0		Search Engine Optimisation (SEO) Training ~ Skill Up
+Q	ai-video-tools:c	/course/video-editing-job/	5.85	200	1	1	course	0		Video Editing Job Ready Programme with Money Back Guarantee ~ Skill Up
+Q	ai-video-tools:c	/course/content-creation-strategies/	5.85	200	1	1	course	0		Content Creation Strategies ~ Skill Up
+Q	ai-video-tools:c	/course/content-creation-content-marketing/	5.85	200	1	1	course	0		Content Creation & Content Marketing Online Course ~ Skill Up
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence ~ Skill Up
+Q	ai-literacy:b	/essential-ai-skills-for-beginners-a-guide-to-launching-your-tech-career/	9.40	200	1	1	post	0	2025-01-28	Essential AI Skills for Beginners A Guide to Launching Your Tech Career ~ Skill Up

@@ -49,6 +49,13 @@ N	eyfs-framework:c	14
 N	eyfs-framework:b	4
 N	eyfs-framework:s1	1
 N	eyfs-framework:s2	1
+N	ai-cyber-defence:c	8
+N	ai-governance:b	1
+N	ai-governance:s3	1
+N	ai-search-seo:c	2
+N	ai-video-tools:c	3
+N	ai-video-tools:s1	1
+N	ai-literacy:c	3
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training
 Q	cyber-awareness:c	/course/organisational-security-management-threat-awareness/	7.75	200	1	1	course	0		Organisational Security Management & Threat Awareness
 Q	cyber-awareness:c	/course/non-clinical-data-security-awareness/	7.75	200	1	1	course	0		Non-Clinical Data Security Awareness
@@ -101,3 +108,17 @@ Q	eyfs-framework:b	/the-early-years-foundation-stage-eyfs/	29.70	200	1	1	post	0	
 Q	eyfs-framework:b	/what-is-the-eyfs-framework/	11.75	200	1	1	post	0	2026-04-10	What Is the EYFS Framework? Complete Beginner’s Guide to Early Years Education
 Q	eyfs-framework:s1	/7-areas-of-learning-in-the-eyfs-framework/	23.60	200	1	1	post	0	2026-04-17	What are the 7 Areas of Learning in the EYFS Framework?
 Q	eyfs-framework:s2	/safeguarding-in-early-years-settings/	11.75	200	1	1	post	0	2026-04-24	Safeguarding in Early Years Settings: Responsibilities for EYFS Practitioners
+Q	ai-cyber-defence:c	/course/cyber-security-training/	5.85	200	1	1	course	0		Cyber Security Training Online | Get Free CPD & Get upto 60% off!
+Q	ai-cyber-defence:c	/course/cyber-security-course/	5.85	200	1	1	course	0		Food Safety Level 3 - QLS | Online Course & Certification
+Q	ai-cyber-defence:c	/course/cyber-security-3/	5.85	200	1	1	course	0		Cyber Security
+Q	ai-governance:b	/responsible-ai-in-schools-policies-to-keep-students-safe-online/	11.50	200	1	1	post	0	2026-01-13	Responsible AI in Schools: Policies to Keep Students Safe Online
+Q	ai-governance:s3	/responsible-ai-in-schools-policies-to-keep-students-safe-online/	11.50	200	1	1	post	0	2026-01-13	Responsible AI in Schools: Policies to Keep Students Safe Online
+Q	ai-search-seo:c	/course/seo-search-engine-optimisation-for-business/	21.70	200	1	1	course	0		SEO Expert Online Course 2023
+Q	ai-search-seo:c	/course/search-engine-optimisation-for-business/	11.75	200	1	1	course	0		Search Engine Optimisation for Business
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing - DaVinci Resolve
+Q	ai-video-tools:c	/course/smartphone-video-editing-on-android-and-iphone/	5.65	200	1	1	course	0		Smartphone Video Editing on Android and iPhone
+Q	ai-video-tools:c	/course/adobe-video-editing-bundleadobe-after-effects-cc-and-adobe-premiere-pro-cc/	5.50	200	1	1	course	0		Adobe Premiere Pro and After Effects Bundle
+Q	ai-video-tools:s1	/ai-tools-that-actually-save-you-money/	9.65	200	1	1	post	0	2026-09-17	AI Tools That Actually Save You Money in 2027 (And the Math to Prove It)
+Q	ai-literacy:c	/course/chatgpt-artificial-intelligence-open-ai/	8.75	200	1	1	course	0		ChatGPT: Artificial Intelligence (Open AI) with Free CPD Certificate
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence - An Ultimate Guide
+Q	ai-literacy:c	/course/diploma-in-artificial-intelligence/	5.80	200	1	1	course	0		Diploma in Artificial Intelligence

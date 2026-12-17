@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-17T11:42:30+00:00",
+ "collected_at": "2026-12-17T12:07:04+00:00",
  "source_runs": [
   {
    "source": "bbc-tech",
@@ -13,8 +13,8 @@
   },
   {
    "source": "register",
-   "status": "failed",
-   "error": "Feed returned a web page, not XML (likely a bot check); not bypassed"
+   "status": "ok",
+   "items_in_window": 50
   },
   {
    "source": "computer-weekly",
@@ -24,7 +24,7 @@
   {
    "source": "ncsc",
    "status": "ok",
-   "items_in_window": 2
+   "items_in_window": 1
   },
   {
    "source": "gov-dfe",
@@ -82,7 +82,7 @@
    "src": "bbc-tech",
    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
    "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
-   "published": "2026-12-17T11:38:23Z",
+   "published": "2026-12-17T11:56:36Z",
    "desc": "The social media platform said it strongly disagreed with the decision and would be appealing.",
    "id": "2ee5b77e09"
   },
@@ -415,6 +415,406 @@
    "id": "d3c3908bf4"
   },
   {
+   "src": "register",
+   "title": "Windows kept orphaned notification icons hanging around to shame badly behaved apps",
+   "url": "https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074",
+   "published": "2026-12-17T10:15:00Z",
+   "desc": "Must have been a lot of red faces in Redmond...",
+   "id": "37b4a0d855"
+  },
+  {
+   "src": "register",
+   "title": "Kids' card details caught up in HyperJar payment processor breach",
+   "url": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+   "published": "2026-12-17T09:30:00Z",
+   "desc": "Prepaid provider won't name affected partner or say how many customers were exposed",
+   "id": "f3a2d20212"
+  },
+  {
+   "src": "register",
+   "title": "Redis recovering after attackers creamed creds, boosted backups",
+   "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+   "published": "2026-12-17T03:56:04Z",
+   "desc": "Database outfit confident this didn’t escalate to a supply chain attack",
+   "id": "09d7dbc549"
+  },
+  {
+   "src": "register",
+   "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
+   "url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
+   "published": "2026-12-17T00:29:16Z",
+   "desc": "After cost increases hurt margins, move brings 'a sustainable cloud service infrastructure'",
+   "id": "f6dabda649"
+  },
+  {
+   "src": "register",
+   "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+   "published": "2026-12-16T22:06:52Z",
+   "desc": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
+   "id": "c32e81e0c0"
+  },
+  {
+   "src": "register",
+   "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
+   "url": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+   "published": "2026-12-16T21:21:28Z",
+   "desc": "Chipmakers earmark nearly $100B for new fab capacity",
+   "id": "48acfc70cd"
+  },
+  {
+   "src": "register",
+   "title": "Undertext promises to record whether work came from humans or bots",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
+   "published": "2026-12-16T21:03:34Z",
+   "desc": "Instead of detecting AI, we could document human work",
+   "id": "d5903c4e35"
+  },
+  {
+   "src": "register",
+   "title": "Critical Fortinet authentication bypass flaw under attack",
+   "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
+   "published": "2026-12-16T18:26:52Z",
+   "desc": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
+   "id": "41481f36ec"
+  },
+  {
+   "src": "register",
+   "title": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
+   "url": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+   "published": "2026-12-16T18:08:14Z",
+   "desc": "'Sophisticated criminal syndicate' believed to be behind Grand Theft Auto mission real-life plot to steal tractor-trailer loads of AI hardware",
+   "id": "d49ba5ac55"
+  },
+  {
+   "src": "register",
+   "title": "Democrats want AI datacenters to pay for their power habit",
+   "url": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
+   "published": "2026-12-16T16:45:00Z",
+   "desc": "Sponsors say levy could raise $440B over a decade to support workers and families",
+   "id": "7967917ea3"
+  },
+  {
+   "src": "register",
+   "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
+   "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
+   "published": "2026-12-16T16:00:00Z",
+   "desc": "Offering promises to squeeze more than 1,600 tok/s from Meta's Muse Spark Open model by making long-time rivals play nice",
+   "id": "1636ef3715"
+  },
+  {
+   "src": "register",
+   "title": "Autonomy for the Europeans: ESA given the go for astro launching",
+   "url": "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972",
+   "published": "2026-12-16T14:44:00Z",
+   "desc": "European Space Agency clambers into the pilot's seat. Or at least starts thinking about it",
+   "id": "031863304c"
+  },
+  {
+   "src": "register",
+   "title": "Microsoft extends classic Outlook's life support to at least 2035",
+   "url": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
+   "published": "2026-12-16T14:00:00Z",
+   "desc": "Automatic migration shelved as Redmond insists new client enjoys 'strong adoption'",
+   "id": "a4033fb4e2"
+  },
+  {
+   "src": "register",
+   "title": "NHS board's 5-character password minimum earns it a £103k telling off",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017",
+   "published": "2026-12-16T13:15:00Z",
+   "desc": "No MFA, poor monitoring, and 4.7TB of data gone proved too much for even the ICO, usually shy about fining public sector orgs",
+   "id": "7b440cea8c"
+  },
+  {
+   "src": "register",
+   "title": "UK government clears BT's TalkTalk takeover despite competition alarm bells",
+   "url": "https://www.theregister.com/networks/2026/12/16/uk-government-clears-bts-talktalk-takeover-despite-competition-alarm-bells/5316996",
+   "published": "2026-12-16T12:33:49Z",
+   "desc": "Ministers cite risks to vital services, while watchdog says other buyers offered a realistic alternative",
+   "id": "e2904cc88d"
+  },
+  {
+   "src": "register",
+   "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+   "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
+   "published": "2026-12-16T11:45:00Z",
+   "desc": "Retail group urges password changes as breach exposes personal, order, and limited card details",
+   "id": "fe818681d9"
+  },
+  {
+   "src": "register",
+   "title": "UK awards Rolls-Royce £600M to design reactor factories for British and Australian subs",
+   "url": "https://www.theregister.com/offbeat/2026/12/16/uk-awards-rolls-royce-600m-to-design-reactor-factories-for-british-and-australian-subs/5316757",
+   "published": "2026-12-16T11:00:00Z",
+   "desc": "Three-year deal covers four new manufacturing facilities at Derby site as part of wider £6B program",
+   "id": "3b81ee5e78"
+  },
+  {
+   "src": "register",
+   "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
+   "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+   "published": "2026-12-16T10:14:00Z",
+   "desc": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different",
+   "id": "733c287799"
+  },
+  {
+   "src": "register",
+   "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
+   "published": "2026-12-16T09:35:00Z",
+   "desc": "Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to pounce",
+   "id": "e73b1b488f"
+  },
+  {
+   "src": "register",
+   "title": "Security through obscurity is over: All software must now be open source",
+   "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+   "published": "2026-12-16T08:32:00Z",
+   "desc": "Until we adopt radical transparency, the security beatings will continue",
+   "id": "8863e1e6f3"
+  },
+  {
+   "src": "register",
+   "title": "Some RIPE Atlas location reports have been off the map for years",
+   "url": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
+   "published": "2026-12-16T06:13:40Z",
+   "desc": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip times",
+   "id": "b1aec8f624"
+  },
+  {
+   "src": "register",
+   "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
+   "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+   "published": "2026-12-16T03:50:45Z",
+   "desc": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
+   "id": "529869b172"
+  },
+  {
+   "src": "register",
+   "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+   "published": "2026-12-16T00:27:41Z",
+   "desc": "Meet 'dynamic weird machine programming'",
+   "id": "0abd2288d7"
+  },
+  {
+   "src": "register",
+   "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+   "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+   "published": "2026-12-15T22:21:04Z",
+   "desc": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
+   "id": "803a3ef1aa"
+  },
+  {
+   "src": "register",
+   "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+   "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+   "published": "2026-12-15T21:58:23Z",
+   "desc": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it",
+   "id": "a9145b123d"
+  },
+  {
+   "src": "register",
+   "title": "I spy with my little AI",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
+   "published": "2026-12-15T21:08:31Z",
+   "desc": "Bots are faster and cheaper than private investigators",
+   "id": "42b72d9d60"
+  },
+  {
+   "src": "register",
+   "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+   "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+   "published": "2026-12-15T19:44:59Z",
+   "desc": "Crims put victim discovery on autopilot",
+   "id": "0b9df5d6f5"
+  },
+  {
+   "src": "register",
+   "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+   "published": "2026-12-15T18:38:00Z",
+   "desc": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
+   "id": "581ba0cf82"
+  },
+  {
+   "src": "register",
+   "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
+   "url": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
+   "published": "2026-12-15T17:59:00Z",
+   "desc": "Wanna snoop on someone's typing? IMU data accessible without a permission prompt could help",
+   "id": "3c81b63809"
+  },
+  {
+   "src": "register",
+   "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+   "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+   "published": "2026-12-15T17:33:00Z",
+   "desc": "Email client maker patches supply chain compromise but can't rule out data theft",
+   "id": "1d17647e2b"
+  },
+  {
+   "src": "register",
+   "title": "Windows 11 throws a TPM tantrum after November update",
+   "url": "https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678",
+   "published": "2026-12-15T16:28:00Z",
+   "desc": "Missing security modules and some virtual configurations linked to CPU spikes, slow sign-ins, and freezes",
+   "id": "d052001a2b"
+  },
+  {
+   "src": "register",
+   "title": "AI agents: be prepared to fail",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/15/sponsored-ai-agents-be-prepared-to-fail/5315802",
+   "published": "2026-12-15T16:00:00Z",
+   "desc": "SPONSORED FEATURE: Getting the business process up and running again takes clear leadership, a coordinated team and a rehearsed recovery plan",
+   "id": "35bc7d34ba"
+  },
+  {
+   "src": "register",
+   "title": "Apple delays Watch features that overheard more than wearers bargained for",
+   "url": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
+   "published": "2026-12-15T15:46:00Z",
+   "desc": "Siri Recap and Live Rewind remain in beta as New Hampshire reviews consent and privacy concerns",
+   "id": "20b1a4cf70"
+  },
+  {
+   "src": "register",
+   "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
+   "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
+   "published": "2026-12-15T14:51:57Z",
+   "desc": "Customer details may have been exposed, but you'll still get your turkey, says supermarket",
+   "id": "3f7ff0ea0f"
+  },
+  {
+   "src": "register",
+   "title": "Backblaze says AI hard disk shortage limits its choice of drives",
+   "url": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
+   "published": "2026-12-15T14:07:00Z",
+   "desc": "Hyperscaler appetite for smaller models pushes storage firm toward higher capacities",
+   "id": "f67efb7f4e"
+  },
+  {
+   "src": "register",
+   "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+   "url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
+   "published": "2026-12-15T13:29:00Z",
+   "desc": "Zuckercorp faces hefty fines if it keeps competitors locked out",
+   "id": "1023500823"
+  },
+  {
+   "src": "register",
+   "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+   "url": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
+   "published": "2026-12-15T12:45:00Z",
+   "desc": "Burnham promises human oversight as government pitches cancer screening, tailored tuition, and faster planning decisions",
+   "id": "48117c5d8d"
+  },
+  {
+   "src": "register",
+   "title": "Microsoft hotpatches a hotpatch again",
+   "url": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625",
+   "published": "2026-12-15T12:02:00Z",
+   "desc": "December update left some internal enterprise devices unable to boot – fix rolls out without a restart",
+   "id": "46cff3a93a"
+  },
+  {
+   "src": "register",
+   "title": "The pundits are wrong – this year's AWS re:Invent was one of the best",
+   "url": "https://www.theregister.com/paas-and-iaas/2026/12/15/the-pundits-are-wrong-this-years-aws-reinvent-was-one-of-the-best/5316559",
+   "published": "2026-12-15T11:15:00Z",
+   "desc": "The ultra-mega cloud conference is a confusing multiheaded hydra, but this year had something for everyone",
+   "id": "536bfb93a6"
+  },
+  {
+   "src": "register",
+   "title": "Satellite sovereignty gains ground as European buyers weigh local control",
+   "url": "https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375",
+   "published": "2026-12-15T10:29:00Z",
+   "desc": "Survey puts supplier ownership and location narrowly ahead of reliability in critical comms procurement",
+   "id": "5e080199e9"
+  },
+  {
+   "src": "register",
+   "title": "AJ Bell admits intruder accessed customer account information",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+   "published": "2026-12-15T09:28:00Z",
+   "desc": "Another British investment platform falls victim to a security breach in less than a week",
+   "id": "b0e58c2880"
+  },
+  {
+   "src": "register",
+   "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
+   "url": "https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610",
+   "published": "2026-12-15T05:52:19Z",
+   "desc": "And VMware, too, natch",
+   "id": "d2d79d6aa7"
+  },
+  {
+   "src": "register",
+   "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
+   "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
+   "published": "2026-12-15T03:44:55Z",
+   "desc": "Brings its serverless platform on-prem but only for big buyers",
+   "id": "29e49d298a"
+  },
+  {
+   "src": "register",
+   "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
+   "published": "2026-12-15T00:02:29Z",
+   "desc": "We'll stream your screen to our AI model and operate your computer for you",
+   "id": "605b9112f3"
+  },
+  {
+   "src": "register",
+   "title": "AFRINIC exits receivership as court finds election results stand",
+   "url": "https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562",
+   "published": "2026-12-14T23:39:25Z",
+   "desc": "Regional internet registry still faces 40 unresolved court cases",
+   "id": "b9db1071a3"
+  },
+  {
+   "src": "register",
+   "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+   "published": "2026-12-14T22:02:00Z",
+   "desc": "Zuckercorp takes a page from Anthropic as it struggles to catch up",
+   "id": "ecf47a0424"
+  },
+  {
+   "src": "register",
+   "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+   "published": "2026-12-14T21:15:00Z",
+   "desc": "From break-in to webshell and SYSTEM-level execution in under 13 hours",
+   "id": "a02269962e"
+  },
+  {
+   "src": "register",
+   "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
+   "url": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
+   "published": "2026-12-14T20:36:27Z",
+   "desc": "The play's the thing, wherein we'll catch the model thinking",
+   "id": "55b8958df3"
+  },
+  {
+   "src": "register",
+   "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
+   "published": "2026-12-14T19:15:00Z",
+   "desc": "Chinese model house reveals DeepSeek V4.1-Flash trained on combination of Nvidia GPUs, Huawei NPUs",
+   "id": "b40f306baa"
+  },
+  {
+   "src": "register",
+   "title": "Windows Task Manager loses track of CPU speed after update",
+   "url": "https://www.theregister.com/systems/2026/12/14/windows-task-manager-loses-track-of-cpu-speed-after-update/5316436",
+   "published": "2026-12-14T18:41:58Z",
+   "desc": "Actual performance is unaffected, but the tool's original developer says the bug makes him wince",
+   "id": "2fb18c80df"
+  },
+  {
    "src": "computer-weekly",
    "title": "Meta urged to review Instagram memorialisation procedures following Noah Donohoe inquest",
    "url": "https://www.computerweekly.com/news/366655845/Meta-urged-to-review-Instagram-memorialisation-procedures-following-Noah-Donohoe-inquest",
@@ -583,12 +983,12 @@
    "id": "680ea01dc1"
   },
   {
-   "src": "ncsc",
-   "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-   "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-   "published": "2026-12-02T12:00:00Z",
-   "desc": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-   "id": "c6f89aa6a7"
+   "src": "gov-dfe",
+   "title": "Guidance: How to complete the authority proforma tool (APT)",
+   "url": "https://www.gov.uk/government/publications/how-to-complete-the-authority-proforma-tool-apt--2",
+   "published": "2026-12-17T12:00:02Z",
+   "desc": "Information to help local authorities complete and submit their APT for 2027 to 2028.",
+   "id": "b6a4fe4e45"
   },
   {
    "src": "gov-dfe",
@@ -741,14 +1141,6 @@
    "published": "2026-12-16T13:41:14Z",
    "desc": "A report on DfE expenditure and performance from 1 April 2025 to 31 March 2026, and the core tables and register of interests as of 2026.",
    "id": "bf38b5c2e3"
-  },
-  {
-   "src": "gov-dfe",
-   "title": "Statutory guidance: Early years foundation stage (EYFS) statutory framework",
-   "url": "https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2",
-   "published": "2026-12-16T13:31:20Z",
-   "desc": "The standards that school and childcare providers must meet for the learning, development and care of children from birth to 5.",
-   "id": "e1ed04428a"
   },
   {
    "src": "gov-dsit",

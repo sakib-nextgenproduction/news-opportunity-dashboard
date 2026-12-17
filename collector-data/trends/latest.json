@@ -1,20 +1,20 @@
 {
  "checked_on": "2026-12-17",
- "keywords_sig": "8c7c90f3055985a27c900d9157221af9b5803db7",
+ "keywords_sig": "2d8f9aa40af789400c0ae948fdbc1b37524d4f60",
  "keywords": {
   "cyber-awareness": {
    "trend_kw": "cyber security awareness",
    "weeks": 53,
-   "avg12m": 19,
-   "last4w": 13,
-   "prior": 20,
-   "zero_weeks": 33
+   "avg12m": 22,
+   "last4w": 20,
+   "prior": 22,
+   "zero_weeks": 36
   },
   "gdpr-staff": {
    "trend_kw": "GDPR training for staff",
    "weeks": 53,
    "avg12m": 3,
-   "last4w": 41,
+   "last4w": 44,
    "prior": 0,
    "zero_weeks": 51
   },
@@ -22,7 +22,7 @@
    "trend_kw": "Microsoft Copilot training",
    "weeks": 53,
    "avg12m": 39,
-   "last4w": 34,
+   "last4w": 35,
    "prior": 39,
    "zero_weeks": 21
   },
@@ -30,7 +30,7 @@
    "trend_kw": "what is agentic AI",
    "weeks": 53,
    "avg12m": 57,
-   "last4w": 39,
+   "last4w": 40,
    "prior": 58,
    "zero_weeks": 0
   },
@@ -38,7 +38,7 @@
    "trend_kw": "AI for teachers",
    "weeks": 53,
    "avg12m": 48,
-   "last4w": 30,
+   "last4w": 31,
    "prior": 49,
    "zero_weeks": 0
   },
@@ -62,17 +62,17 @@
    "trend_kw": "post quantum cryptography",
    "weeks": 53,
    "avg12m": 5,
-   "last4w": 38,
+   "last4w": 39,
    "prior": 3,
    "zero_weeks": 35
   },
   "incident-response": {
    "trend_kw": "cyber incident response plan",
    "weeks": 53,
-   "avg12m": 5,
-   "last4w": 62,
+   "avg12m": 4,
+   "last4w": 48,
    "prior": 0,
-   "zero_weeks": 50
+   "zero_weeks": 51
   },
   "end-point-assessment": {
    "trend_kw": "end point assessment",
@@ -86,7 +86,7 @@
    "trend_kw": "artificial intelligence course",
    "weeks": 53,
    "avg12m": 46,
-   "last4w": 8,
+   "last4w": 7,
    "prior": 49,
    "zero_weeks": 7
   },
@@ -94,7 +94,7 @@
    "trend_kw": "data centre technician",
    "weeks": 53,
    "avg12m": 5,
-   "last4w": 14,
+   "last4w": 12,
    "prior": 4,
    "zero_weeks": 48
   },
@@ -104,6 +104,46 @@
    "avg12m": 68,
    "last4w": 64,
    "prior": 68,
+   "zero_weeks": 0
+  },
+  "ai-cyber-defence": {
+   "trend_kw": "AI in cyber security",
+   "weeks": 53,
+   "avg12m": 38,
+   "last4w": 21,
+   "prior": 39,
+   "zero_weeks": 10
+  },
+  "ai-governance": {
+   "trend_kw": "AI governance",
+   "weeks": 53,
+   "avg12m": 53,
+   "last4w": 22,
+   "prior": 55,
+   "zero_weeks": 0
+  },
+  "ai-search-seo": {
+   "trend_kw": "SEO for AI search",
+   "weeks": 53,
+   "avg12m": 21,
+   "last4w": 26,
+   "prior": 21,
+   "zero_weeks": 34
+  },
+  "ai-video-tools": {
+   "trend_kw": "AI video creation",
+   "weeks": 53,
+   "avg12m": 50,
+   "last4w": 13,
+   "prior": 54,
+   "zero_weeks": 3
+  },
+  "ai-literacy": {
+   "trend_kw": "AI literacy",
+   "weeks": 53,
+   "avg12m": 48,
+   "last4w": 12,
+   "prior": 51,
    "zero_weeks": 0
   }
  }
