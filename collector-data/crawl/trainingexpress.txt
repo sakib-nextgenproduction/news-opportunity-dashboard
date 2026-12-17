@@ -1,4 +1,4 @@
-BRAND	trainingexpress.org.uk	index:200	courses:3934	posts:610
+BRAND	trainingexpress.org.uk	index:200	courses:3933	posts:610
 H	course-sitemap.xml	200	201
 H	course-sitemap10.xml	200	197
 H	course-sitemap11.xml	200	200

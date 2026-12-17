@@ -1,4 +1,4 @@
-BRAND	www.alphaacademy.org	index:200	courses:2517	posts:443
+BRAND	www.alphaacademy.org	index:200	courses:2518	posts:443
 H	course-sitemap.xml	200	997
 H	course-sitemap2.xml	200	1000
 H	course-sitemap3.xml	200	526

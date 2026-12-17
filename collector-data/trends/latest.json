@@ -6,7 +6,7 @@
    "trend_kw": "cyber security awareness",
    "weeks": 53,
    "avg12m": 22,
-   "last4w": 21,
+   "last4w": 19,
    "prior": 22,
    "zero_weeks": 36
   },
@@ -22,7 +22,7 @@
    "trend_kw": "Microsoft Copilot training",
    "weeks": 53,
    "avg12m": 39,
-   "last4w": 35,
+   "last4w": 34,
    "prior": 39,
    "zero_weeks": 21
   },
@@ -38,7 +38,7 @@
    "trend_kw": "AI for teachers",
    "weeks": 53,
    "avg12m": 48,
-   "last4w": 31,
+   "last4w": 30,
    "prior": 49,
    "zero_weeks": 0
   },
@@ -69,8 +69,8 @@
   "incident-response": {
    "trend_kw": "cyber incident response plan",
    "weeks": 53,
-   "avg12m": 4,
-   "last4w": 56,
+   "avg12m": 5,
+   "last4w": 62,
    "prior": 0,
    "zero_weeks": 50
   },
