@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>News & Opportunity Dashboard</title>
+<meta name="claude:search" content="A daily news and SEO opportunity dashboard for a UK e-learning group. People read a briefing of AI, IT and e-learning news, search the story feed, filter a queue of keyword opportunities with matched courses across sixteen brands, download an Excel blog cluster for each, and check source health. It looks like a Swiss railway timetable: white page, black type, red accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400;62..125,600;112,800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#0b0b0b,#f2f2f2);--mut:light-dark(#5f5f5f,#a3a3a3);--line:light-dark(#dcdcdc,#2c2c2c);--soft:light-dark(#f4f4f4,#181818);--red:#e4002b;--redink:light-dark(#c40025,#ff4d6a);--warn:light-dark(#fff1c2,#3a3112);--warnink:light-dark(#6b5200,#ffd666)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{overflow-x:clip}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.05;margin:0}
+a{color:inherit;text-underline-offset:3px}a:hover{color:var(--redink)}
+button,select,input{font:inherit;font-size:16px;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-size:12px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+header{border-top:10px solid var(--ink);border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+.hd{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding-block:12px}
+.brandmark{font-stretch:112%;font-weight:800;font-size:19px;letter-spacing:-.01em;margin-right:auto}
+.brandmark span{color:var(--red)}
+nav{display:flex;gap:2px;flex-wrap:wrap}
+nav a{text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;font-weight:600;border-bottom:3px solid transparent}
+nav a[aria-current=page]{border-color:var(--red)}
+.fresh{font-size:13px;color:var(--mut);width:100%}
+@media(min-width:900px){.fresh{width:auto}}
+</style>
+<header><div class="wrap hd">
+  <div class="brandmark">News &amp; Opportunity <span>Dashboard</span></div>
+  <nav aria-label="Views">
+    <a href="#today" data-v="today">Today</a><a href="#news" data-v="news">News</a><a href="#queue" data-v="queue">Opportunities</a><a href="#sources" data-v="sources">Sources</a>
+  </nav>
+  <div class="fresh" id="fresh">Loading data…</div>
+</div></header>
+
+<main class="wrap" id="main">
+<style>
+section.view{display:none;padding:28px 0 64px}section.view.on{display:block}
+.lede{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding:8px 0 28px;border-bottom:4px solid var(--ink)}
+@media(min-width:900px){.lede{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}}
+.lede h1{font-size:clamp(32px,5vw,52px)}
+.lede p{max-width:62ch;color:var(--mut);margin:14px 0 0}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;align-content:start}
+.num{padding:14px 0;border-top:1px solid var(--line)}
+.num b{display:block;font-stretch:112%;font-weight:800;font-size:clamp(36px,5vw,56px);line-height:1}
+.num span{font-size:13px;color:var(--mut)}
+.num.r b{color:var(--red)}
+h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
+.sub{color:var(--mut);margin:0 0 18px;max-width:70ch}
+</style>
+<section class="view" id="v-today" aria-labelledby="t-today">
+  <div class="lede">
+    <div><h1 id="t-today">Loading today's briefing…</h1><p id="lede-p"></p></div>
+    <div class="nums" id="nums"></div>
+  </div>
+  <h2 class="sec">Act first</h2>
+  <p class="sub">The strongest opportunities, ranked by impact, topical confidence, effort and UK relevance. Search volume stays unverified until a paid keyword tool is connected; Google Trends and live Google UK results inform the ranking.</p>
+  <div id="top-opps" class="cards"></div>
+  <h2 class="sec">Latest news</h2>
+  <p class="sub">Newest stories first across AI, IT and e-learning. Open a story to see why it matters and where it leads.</p>
+  <div id="top-news"></div>
+  <p><a href="#news">Search all stories</a></p>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+@media(min-width:900px){.cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{border-top:3px solid var(--ink);padding:16px 0 18px;display:flex;flex-direction:column;gap:10px}
+.card .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.kw{font-stretch:112%;font-weight:800;font-size:26px;line-height:1.1}
+.pill{font-size:13px;font-weight:600;padding:3px 9px;border:1px solid var(--line);border-radius:99px;white-space:nowrap}
+.pill.red{background:var(--red);border-color:var(--red);color:#fff}
+.pill.warn{background:var(--warn);border-color:transparent;color:var(--warnink)}
+.pill.x{border-color:var(--redink);color:var(--redink)}
+.pill.t-rising{border-color:light-dark(#166534,#6ee7a0);color:light-dark(#166534,#6ee7a0)}.pill.t-falling{border-color:var(--redink);color:var(--redink)}.pill.t-sparse,.pill.t-nodata{color:var(--mut)}
+.pill.rank{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pr{margin-left:auto;font-stretch:112%;font-weight:800;font-size:22px}
+.card p{margin:0}
+.lbl{font-size:12px;color:var(--mut);display:block;margin-bottom:2px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media(min-width:700px){.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.course{background:var(--soft);padding:12px 14px}
+.course a{font-weight:600}
+.dl{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-top:10px;border-top:1px dashed var(--line)}
+.btn{min-height:44px;padding:0 16px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{color:#fff}
+.btn[disabled]{opacity:.6;cursor:progress}
+.wbnote{font-size:13px;color:var(--warnink);background:var(--warn);padding:4px 8px}
+.msg{font-size:13px;color:var(--mut)}
+</style>
+
+<style>
+.ctrl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;padding:14px 0;border-top:4px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:6px}
+.ctrl label{font-size:12px;color:var(--mut);display:flex;flex-direction:column;gap:4px}
+.ctrl button{width:100%;justify-content:center;white-space:normal;text-align:center}
+.ctrl input,.ctrl select{min-height:44px;border:1px solid var(--line);background:var(--bg);padding:0 10px}
+.ctrl .q{grid-column:1/-1}
+@media(min-width:900px){.ctrl .q{grid-column:span 2}}
+.story{display:grid;grid-template-columns:88px minmax(0,1fr);gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.story:hover h3{color:var(--redink)}
+.story time{font-stretch:112%;font-weight:800;font-size:15px;line-height:1.2}
+.story time small{display:block;font-weight:400;font-stretch:100%;color:var(--mut);font-size:12px}
+.story h3{font-size:18px;font-stretch:100%;font-weight:600;line-height:1.3}
+.story .meta{grid-column:2;font-size:13px;color:var(--mut);display:flex;flex-wrap:wrap;gap:4px 10px}
+.story .why{grid-column:2;margin:0;font-size:15px}
+.tag{font-weight:600;color:var(--ink)}
+.tag.ai::before,.tag.it::before,.tag.elearning::before{content:"";display:inline-block;width:8px;height:8px;margin-right:5px;background:var(--ink)}
+.tag.it::before{background:var(--red)}.tag.elearning::before{background:var(--mut)}
+.count{font-size:13px;color:var(--mut);padding:8px 0}
+.empty{padding:28px 0;color:var(--mut)}
+</style>
+<section class="view" id="v-news" aria-labelledby="t-news">
+  <h1 id="t-news" style="font-size:clamp(32px,5vw,48px)">News explorer</h1>
+  <p class="sub">Every story keeps its publisher, publication date and original link. Duplicate reporting of one event is grouped in the story detail.</p>
+  <div class="ctrl">
+    <label class="q">Search<input id="n-q" type="search" placeholder="Headline, summary or publisher" autocomplete="off"></label>
+    <label>Sector<select id="n-cat"><option value="">All sectors</option><option value="ai">AI</option><option value="it">IT and cyber</option><option value="elearning">E-learning and skills</option></select></label>
+    <label>Published<select id="n-date"><option value="">Any time</option><option value="1">Last 24 hours</option><option value="3">Last 3 days</option><option value="7">Last 7 days</option><option value="14">Last 14 days</option></select></label>
+    <label>Publisher<select id="n-pub"><option value="">All publishers</option></select></label>
+    <label>UK relevance<select id="n-uk"><option value="">Any</option><option value="high">High</option><option value="medium">Medium or high</option></select></label>
+  </div>
+  <div class="count" id="n-count" aria-live="polite"></div>
+  <div id="n-list"></div>
+</section>
+
+<section class="view" id="v-queue" aria-labelledby="t-queue">
+  <h1 id="t-queue" style="font-size:clamp(32px,5vw,48px)">Opportunity queue</h1>
+  <p class="sub">Each keyword suggestion has its own blog-cluster workbook directly beneath it. Status changes are saved for the whole team.</p>
+  <div class="ctrl">
+    <label>Brand<select id="q-brand"><option value="">All brands</option></select></label>
+    <label>Action<select id="q-act"><option value="">All actions</option><option value="new_article">New article</option><option value="update_article">Update article</option><option value="improve_course">Improve course page</option><option value="validate_course">Validate course concept</option></select></label>
+    <label>Confidence<select id="q-conf"><option value="">Any</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option></select></label>
+    <label>Status<select id="q-stat"><option value="">Any status</option><option value="new">Not triaged</option><option value="saved">Saved</option><option value="shortlisted">Shortlisted</option><option value="in_progress">In progress</option><option value="dismissed">Dismissed</option></select></label>
+    <label>Export<button class="btn ghost" id="q-csv" type="button">Download filtered CSV</button></label>
+  </div>
+  <div class="count" id="q-count" aria-live="polite"></div>
+  <div id="q-list" class="cards"></div>
+</section>
+
+<style>
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;font-size:12px;color:var(--mut);font-weight:600;border-bottom:2px solid var(--ink);padding:8px 8px 6px 0}
+.tbl td{border-bottom:1px solid var(--line);padding:9px 8px 9px 0;vertical-align:top}
+.ok{color:light-dark(#166534,#6ee7a0);font-weight:600}.bad{color:var(--redink);font-weight:600}.part{color:var(--warnink);font-weight:600}
+.panel{background:var(--soft);padding:16px 18px;margin:14px 0}
+.panel h3{font-size:20px;margin-bottom:6px}
+.sched{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media(min-width:900px){.sched{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.sched b{display:block;font-stretch:112%;font-weight:800;font-size:34px;line-height:1}
+</style>
+<section class="view" id="v-sources" aria-labelledby="t-sources">
+  <h1 id="t-sources" style="font-size:clamp(32px,5vw,48px)">Sources &amp; catalogue</h1>
+  <p class="sub">What was fetched, when it last worked, and where coverage is incomplete. Failed sources keep their last successful data.</p>
+  <div class="sched" id="sched"></div>
+  <div class="panel" id="refresh-panel">
+    <h3>Manual refresh</h3>
+    <p class="msg" id="refresh-msg">Checking permissions…</p>
+    <button class="btn" id="refresh-btn" type="button" hidden>Request a refresh now</button>
+  </div>
+  <h2 class="sec">News sources</h2>
+  <div class="scroll"><table class="tbl stack" id="src-tbl"></table></div>
+  <h2 class="sec">16-brand catalogue</h2>
+  <p class="sub" id="cat-sub"></p>
+  <div class="scroll"><table class="tbl stack" id="cat-tbl"></table></div>
+  <div class="panel" id="audit"></div>
+  <h2 class="sec">Catalogue CSV import</h2>
+  <p class="sub">Add first-party course or blog URLs the sitemaps missed (for example Cambridge Open Academy while its first course sitemap fails). Columns: brand, type (course or blog), url, title. Imported rows are queued for page verification on the next refresh.</p>
+  <div class="ctrl" style="border-top-width:1px">
+    <label>CSV file<input type="file" id="imp-file" accept=".csv,text/csv"></label>
+  </div>
+  <p class="msg" id="imp-msg"></p>
+  <div class="scroll"><table class="tbl stack" id="imp-tbl"></table></div>
+</section>
+</main>
+
+<style>
+.scrim{position:fixed;inset:0;background:rgb(0 0 0/.45);z-index:20;display:none}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(760px,100%);background:var(--bg);z-index:21;overflow-y:auto;border-left:10px solid var(--ink);transform:translateX(100%);visibility:hidden;transition:transform .2s,visibility .2s;padding:0 22px 60px}
+.drawer.on{transform:none;visibility:visible}.scrim.on{display:block}
+@media(max-width:700px){.drawer{width:100%;border-left:0;border-top:10px solid var(--ink)}}
+.dtop{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);z-index:1}
+.drawer h2{font-size:clamp(26px,4vw,36px);margin:18px 0 8px}
+.drawer h3{font-size:18px;margin:24px 0 8px;font-stretch:100%;font-weight:800}
+.drawer p{margin:0 0 10px}
+.drawer ul{margin:0;padding-left:18px}.drawer li{margin:4px 0}
+.kv{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:6px 14px;font-size:15px}
+.kv dt{color:var(--mut);font-size:13px}.kv dd{margin:0}
+select.st{min-height:44px;border:1px solid var(--line);background:var(--bg);padding:0 10px}
+</style>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="d-title" tabindex="-1">
+  <div class="dtop"><button class="btn ghost" id="d-back" type="button" hidden>Back</button><span></span><button class="btn ghost" id="d-close" type="button">Close</button></div>
+  <div id="d-body"></div>
+</aside>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const U=u=>/^https:\/\//.test(u||'')?E(u):'#';
+const A={new_article:'New article',update_article:'Update article',improve_course:'Improve course page',validate_course:'Validate course concept'};
+const CAT={ai:'AI',it:'IT and cyber',elearning:'E-learning and skills'};
+const ST={new:'Not triaged',saved:'Saved',shortlisted:'Shortlisted',in_progress:'In progress',dismissed:'Dismissed'};
+let D=null,status={},db=null,dl=null,canAdmin=false,stack=[];
+const fmtD=iso=>{const d=new Date(iso);return d.toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'Europe/London'})};
+const fmtT=iso=>new Date(iso).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'});
+const fmtDT=iso=>iso?new Date(iso).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'})+' UK':'never';
+const ls={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+function nextRun(){const now=new Date();for(let i=0;i<3;i++){const d=new Date(now.getTime()+i*864e5);const ymd=d.toLocaleDateString('en-CA',{timeZone:'Europe/London'});const off=new Date(ymd+'T12:00:00Z').toLocaleString('en-GB',{timeZone:'Europe/London',timeZoneName:'short'}).includes('BST')?1:0;const t=new Date(ymd+'T07:00:00Z');t.setUTCHours(7-off);if(t>now)return t}}
+
+function oppCard(o,compact){
+  const st=status[o.id]?.status||'new';
+  const c=o.course;
+  const stories=o.story_ids.map(id=>D.byId[id]).filter(Boolean);
+  const lead=stories[0];
+  return `<article class="card" data-o="${E(o.id)}">
+    <div class="row"><span class="pill red">${E(A[o.action])}</span><span class="pill">${E(o.publish_brand)}</span><span class="pill warn" title="${E(o.demand.note)}">Volume unverified</span>${o.demand.trend?`<span class="pill t-${E(o.demand.trend.cls)}" title="${E(o.demand.trend.detail)}">${E(o.demand.trend.label)}</span>`:''}${o.ranking_page?`<span class="pill rank">Ranks #${E(o.ranking_page.position)} on Google UK</span>`:''}${st!=='new'?`<span class="pill">${E(ST[st])}</span>`:''}<span class="pr" title="Priority score">${E(o.priority)}</span></div>
+    <div class="kw">${E(o.keyword)}</div>
+    <div class="grid2">
+      <p><span class="lbl">Why it could work</span>${E(o.why_work)}</p>
+      <p><span class="lbl">Who is searching</span>${E(o.audience)}</p>
+    </div>
+    ${o.demand.serp?`<p class="msg"><span class="lbl">Google UK check</span>${E(o.demand.serp.note)}</p>`:''}
+    ${lead?`<p class="msg">From: <a href="#" data-s="${E(lead.id)}">${E(lead.title)}</a> · ${E(lead.publisher)}, ${E(fmtD(lead.published))}${stories.length>1?` · +${stories.length-1} more`:''}</p>`:''}
+    <div class="course">${o.existing_article?`<span class="lbl">Existing article with the same intent</span><a href="${U(o.existing_article.url)}" target="_blank" rel="noopener">${E(o.existing_article.title)}</a> <span class="msg">(${E(o.existing_article.brand)})</span><br>`:''}
+      <span class="lbl" style="margin-top:6px">Best verified course</span>${c?`<a href="${U(c.url)}" target="_blank" rel="noopener">${E(c.title)}</a> <span class="msg">${E(c.brand)}</span> ${o.match_type==='cross-brand'?'<span class="pill x">Cross-brand</span>':'<span class="pill">Internal</span>'}`:`<span class="bad">${E(o.course_status)}</span>`}</div>
+    <p><span class="lbl">Next step</span>${E(o.next_step)}</p>
+    <div class="dl">
+      <button class="btn" type="button" data-dl="${E(o.id)}">Download blog cluster (.xlsx)</button>
+      <span class="wbnote">Provisional · missing: ${E(o.workbook.missing.join(', '))}</span>
+      <button class="btn ghost" type="button" data-open="${E(o.id)}">Open detail</button>
+      <span class="msg" id="dm-${E(o.id)}" aria-live="polite"></span>
+    </div>
+  </article>`;
+}
+
+function storyRow(n){
+  return `<div class="story" tabindex="0" role="button" data-s="${E(n.id)}">
+    <time datetime="${E(n.published)}">${E(fmtD(n.published))}<small>${E(fmtT(n.published))}</small></time>
+    <h3>${E(n.title)}</h3>
+    <div class="meta"><span class="tag ${E(n.cat)}">${E(CAT[n.cat])}</span><span>${E(n.publisher)}</span><span>UK relevance: ${E(n.uk)}</span>${D.oppsByStory[n.id]?`<span class="tag">→ ${D.oppsByStory[n.id].length} opportunit${D.oppsByStory[n.id].length>1?'ies':'y'}</span>`:''}</div>
+    <p class="why">${E(n.why)}</p>
+  </div>`;
+}
+
+function renderToday(){
+  const o=D.opportunities, s=D.stats;
+  const ver=o.filter(x=>x.course).length, cross=o.filter(x=>x.match_type==='cross-brand').length;
+  const upd=o.filter(x=>x.action==='update_article').length;
+  $('t-today').textContent=`A UK breach wave and new DfE and Ofqual rules lead ${o.length} opportunities today`;
+  $('lede-p').textContent=`${D.news.length} stories from ${D.sources.filter(x=>x.status==='ok').length} live sources became ${o.length} keyword suggestions. ${upd} are best handled by updating an article we already have, and ${ver} link to a verified course (${cross} of them on a sister brand). None has a measured UK search volume yet; Google Trends and Google UK results were checked on ${o.find(x=>x.demand.checked_on)?.demand.checked_on||'—'}.`;
+  $('nums').innerHTML=[[D.news.length,'stories in the feed'],[o.length,'keyword opportunities',1],[ver,'verified course matches'],[s.brands_crawled+'/16','brands crawled today'],[s.courses.toLocaleString('en-GB'),'course URLs read'],[s.candidates_rejected,'candidate pages rejected on checking',1]].map(([b,t,r])=>`<div class="num${r?' r':''}"><b>${E(b)}</b><span>${E(t)}</span></div>`).join('');
+  $('top-opps').className='cards two';
+  $('top-opps').innerHTML=o.slice(0,4).map(x=>oppCard(x)).join('');
+  $('top-news').innerHTML=D.news.filter(n=>n.uk!=='low').slice(0,8).map(storyRow).join('');
+}
+
+function renderNews(){
+  const q=$('n-q').value.trim().toLowerCase(),cat=$('n-cat').value,days=+$('n-date').value,pub=$('n-pub').value,uk=$('n-uk').value;
+  const now=Date.now();
+  const L=D.news.filter(n=>(!q||(n.title+' '+n.summary+' '+n.publisher+' '+n.why).toLowerCase().includes(q))&&(!cat||n.cat===cat)&&(!days||now-new Date(n.published)<days*864e5)&&(!pub||n.publisher===pub)&&(!uk||(uk==='high'?n.uk==='high':n.uk!=='low')));
+  $('n-count').textContent=`${L.length} of ${D.news.length} stories`;
+  $('n-list').innerHTML=L.length?L.map(storyRow).join(''):'<p class="empty">No stories match these filters. Clear the search or widen the date range.</p>';
+}
+
+function filteredOpps(){
+  const b=$('q-brand').value,a=$('q-act').value,c=$('q-conf').value,s=$('q-stat').value;
+  return D.opportunities.filter(o=>(!b||o.publish_brand===b||(o.course&&o.course.brand===b))&&(!a||o.action===a)&&(!c||o.topical_confidence===c)&&(!s||(status[o.id]?.status||'new')===s));
+}
+function renderQueue(){
+  const L=filteredOpps();
+  $('q-count').textContent=`${L.length} of ${D.opportunities.length} opportunities`;
+  $('q-list').innerHTML=L.length?L.map(x=>oppCard(x)).join(''):'<p class="empty">Nothing matches these filters.</p>';
+}
+
+function renderSources(){
+  const nx=nextRun();
+  $('sched').innerHTML=`<div><span class="lbl">Daily refresh</span><b>07:00</b><span class="msg">Europe/London, including daylight saving</span></div><div><span class="lbl">Next scheduled run</span><b>${E(nx?nx.toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'Europe/London'}):'')}</b><span class="msg">${E(nx?nx.toLocaleString('en-GB',{weekday:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'})+' UK':'')}</span></div><div><span class="lbl">Data generated</span><b>${E(fmtD(D.generated_at))}</b><span class="msg">${E(fmtDT(D.generated_at))}</span></div>`;
+  $('src-tbl').innerHTML='<thead><tr><th>Source</th><th>Feed</th><th>Status</th><th>Stories kept</th><th>Last success</th><th>Note</th></tr></thead><tbody>'+D.sources.map(s=>`<tr><td><b>${E(s.publisher)}</b></td><td><a href="${U(s.feed)}" target="_blank" rel="noopener">feed</a></td><td class="${s.status==='ok'?'ok':'bad'}">${s.status==='ok'?'Working':'Failed'}</td><td>${E(s.kept)}</td><td>${E(fmtDT(s.last_success))}</td><td>${E(s.error)}</td></tr>`).join('')+'</tbody>';
+  const comp=D.brands.filter(b=>b.coverage.status==='complete').length;
+  $('cat-sub').textContent=`${comp} of 16 brands fully crawled; ${D.stats.courses.toLocaleString('en-GB')} course and ${D.stats.posts.toLocaleString('en-GB')} blog URLs read from live sitemaps. ${D.stats.candidates_checked} candidate pages were fetched to verify matches.`;
+  $('cat-tbl').innerHTML='<thead><tr><th>Brand</th><th>Last crawl</th><th>Course sitemap files</th><th>Blog sitemap files</th><th>Course URLs</th><th>Blog URLs</th><th>Coverage</th></tr></thead><tbody>'+D.brands.map(b=>`<tr><td><a href="${U(b.site)}" target="_blank" rel="noopener"><b>${E(b.brand)}</b></a></td><td>${E(b.last_crawl||'Not crawled')}</td><td>${E(b.course_files)}${b.failed_files.length?` <span class="bad">(${b.failed_files.length} failed)</span>`:''}</td><td>${E(b.blog_files)}</td><td>${E(b.course_urls.toLocaleString('en-GB'))}</td><td>${E(b.blog_urls.toLocaleString('en-GB'))}</td><td class="${b.coverage.status==='complete'?'ok':'part'}">${b.coverage.status==='complete'?'Complete':'Partial'}${b.coverage.note?`<br><span class="msg">${E(b.coverage.note)}</span>`:''}</td></tr>`).join('')+'</tbody>';
+  const can=D.brands.filter(b=>b.canonical_mismatch),tit=D.brands.filter(b=>b.title_mismatch);
+  $('audit').innerHTML=`<h3>Page checks that blocked a match</h3><p>Pages are only recommended when they return HTTP 200, keep their own canonical, and their title confirms the topic. These faults are worth fixing on the sites themselves:</p><ul>${can.map(b=>`<li><b>${E(b.brand)}</b>: ${E(b.canonical_mismatch)} of ${E(b.pages_checked)} checked pages declare a canonical URL that points elsewhere.</li>`).join('')}${tit.map(b=>`<li><b>${E(b.brand)}</b>: ${E(b.title_mismatch)} page${b.title_mismatch>1?'s':''} serve a title unrelated to the URL (for example a course slug showing another course's title).</li>`).join('')}</ul>`;
+}
+
+/* ---------- drawer ---------- */
+function openDrawer(html,push){
+  if(push&&$('drawer').classList.contains('on'))stack.push($('d-body').innerHTML);else if(!push)stack=[];
+  $('d-body').innerHTML=html;$('d-back').hidden=!stack.length;
+  $('drawer').classList.add('on');$('scrim').classList.add('on');$('drawer').scrollTop=0;$('drawer').focus();
+}
+function closeDrawer(){$('drawer').classList.remove('on');$('scrim').classList.remove('on');stack=[]}
+function storyDetail(id){
+  const n=D.byId[id];if(!n)return;
+  const sib=(D.events[n.event]||[]).filter(x=>x!==id).map(x=>D.byId[x]).filter(Boolean);
+  const ops=D.oppsByStory[id]||[];
+  return `<p class="msg"><span class="tag ${E(n.cat)}">${E(CAT[n.cat])}</span> · UK relevance: ${E(n.uk)}</p>
+  <h2 id="d-title">${E(n.title)}</h2>
+  <dl class="kv"><dt>Publisher</dt><dd>${E(n.publisher)}</dd><dt>Published</dt><dd>${E(fmtDT(n.published))}</dd><dt>Discovered</dt><dd>${E(fmtDT(n.discovered))}</dd><dt>Original</dt><dd><a href="${U(n.url)}" target="_blank" rel="noopener">Read at ${E(n.publisher)}</a></dd></dl>
+  <h3>Summary</h3><p>${E(n.summary)}</p>
+  <h3>Why it matters to a UK training provider</h3><p>${E(n.why)}</p>
+  ${sib.length?`<h3>Same event, other reporting</h3><ul>${sib.map(x=>`<li><a href="#" data-s="${E(x.id)}">${E(x.title)}</a> <span class="msg">${E(x.publisher)}, ${E(fmtD(x.published))}</span></li>`).join('')}</ul>`:''}
+  <h3>Opportunities from this story</h3>${ops.length?ops.map(o=>oppCard(o)).join(''):'<p class="msg">No keyword opportunity yet: either low training relevance or not enough UK search intent.</p>'}`;
+}
+function oppDetail(id){
+  const o=D.opportunities.find(x=>x.id===id);if(!o)return;
+  const st=status[o.id]?.status||'new';const c=o.course;const p=o.cluster.pillar;
+  const stories=o.story_ids.map(i=>D.byId[i]).filter(Boolean);
+  return `<div class="row" style="display:flex;flex-wrap:wrap;gap:8px"><span class="pill red">${E(A[o.action])}</span><span class="pill">${E(o.publish_brand)}</span><span class="pill warn">Volume unverified</span>${o.demand.trend?`<span class="pill t-${E(o.demand.trend.cls)}">${E(o.demand.trend.label)}</span>`:''}${o.ranking_page?`<span class="pill rank">Ranks #${E(o.ranking_page.position)} on Google UK</span>`:''}<span class="pill">Confidence: ${E(o.topical_confidence)}</span><span class="pill">Effort: ${E(o.effort)}</span></div>
+  <h2 id="d-title">${E(o.keyword)}</h2>
+  <label class="msg">Status <select class="st" data-st="${E(o.id)}">${Object.entries(ST).map(([k,v])=>`<option value="${k}"${k===st?' selected':''}>${v}</option>`).join('')}</select></label>
+  <div class="dl" style="margin-top:12px"><button class="btn" type="button" data-dl="${E(o.id)}">Download blog cluster (.xlsx)</button><span class="wbnote">Provisional · missing: ${E(o.workbook.missing.join(', '))}</span><span class="msg" id="dm-${E(o.id)}" aria-live="polite"></span></div>
+  <h3>What changed</h3><p>${E(o.what_changed)}</p>
+  <h3>Why it could work</h3><p>${E(o.why_work)}</p>
+  <dl class="kv"><dt>Who is searching</dt><dd>${E(o.audience)}</dd><dt>Intent</dt><dd>${E(o.intent)}</dd><dt>Related queries</dt><dd>${E(o.related.join(' · '))}</dd><dt>Success metric</dt><dd>${E(o.metric)}</dd><dt>Search volume</dt><dd><span class="part">Unverified.</span> ${E(o.demand.note)}</dd>${o.demand.trend?`<dt>Google Trends UK</dt><dd><b>${E(o.demand.trend.label)}.</b> ${E(o.demand.trend.detail)}</dd>`:''}</dl>
+  ${o.demand.serp?`<h3>Google UK search check (${E(o.demand.serp.serp_checked_on||o.demand.checked_on)})</h3><p>${E(o.demand.serp.note)}${o.demand.serp.aio?' An AI Overview appears above the results.':''}</p><p class="msg">Query: "${E(o.demand.serp.serp_kw)}". Top results: ${E(o.demand.serp.top.join(', '))}</p>${(o.demand.serp.paa||[]).length?`<p><span class="lbl">People also ask</span></p><ul>${o.demand.serp.paa.map(q=>`<li>${E(q)}</li>`).join('')}</ul>`:''}`:''}
+  <h3>Recommended action</h3><p><b>${E(A[o.action])} on ${E(o.publish_brand)}.</b> ${E(o.next_step)}</p>
+  ${o.existing_article?`<p><span class="lbl">Existing article</span><a href="${U(o.existing_article.url)}" target="_blank" rel="noopener">${E(o.existing_article.title)}</a> <span class="msg">${E(o.existing_article.brand)}${o.existing_article.published?', published '+E(o.existing_article.published):''}</span></p>`:''}
+  ${o.competing_pages.length?`<p><span class="lbl">Competing page on the same brand</span>${o.competing_pages.map(x=>`<a href="${U(x.url)}" target="_blank" rel="noopener">${E(x.title)}</a>`).join('<br>')}</p>`:''}
+  ${o.concept?`<div class="panel"><h3 style="margin-top:0">Course concept to validate</h3><dl class="kv"><dt>Working title</dt><dd>${E(o.concept.title)}</dd><dt>Audience</dt><dd>${E(o.concept.audience)}</dd><dt>Outcome</dt><dd>${E(o.concept.outcome)}</dd><dt>Validation</dt><dd>${E(o.concept.validation)}</dd></dl></div>`:''}
+  <h3>Matched course</h3>
+  <div class="course">${c?`<a href="${U(c.url)}" target="_blank" rel="noopener">${E(c.title)}</a> <span class="msg">${E(c.brand)}</span> ${o.match_type==='cross-brand'?'<span class="pill x">Cross-brand</span>':'<span class="pill">Internal</span>'}<p class="msg" style="margin:6px 0 0">${E(o.course_fit)}</p>`:`<span class="bad">${E(o.course_status)}</span>`}</div>
+  ${o.course_alternatives.length?`<p class="msg" style="margin-top:8px">Other verified options: ${o.course_alternatives.map(x=>`<a href="${U(x.url)}" target="_blank" rel="noopener">${E(x.title)}</a> (${E(x.brand)})`).join(' · ')}</p>`:''}
+  <h3>Blog cluster plan</h3>
+  <div class="scroll"><table class="tbl stack"><thead><tr><th>Role</th><th>Action</th><th>Title</th><th>Primary keyword</th></tr></thead><tbody>
+  <tr><td>Pillar</td><td>${o.action==='update_article'?'Update':'New'}</td><td>${E(p.title)}</td><td>${E(p.kw)}</td></tr>
+  ${o.supporting.map(s=>`<tr><td>Supporting</td><td>${s.action==='update'?`<a href="${U(s.update_url)}" target="_blank" rel="noopener">Update</a>`:'New'}</td><td>${E(s.title)}</td><td>${E(s.kw)}</td></tr>`).join('')}</tbody></table></div>
+  <p class="msg">Cluster angle: ${E(o.cluster.angle)}. Brands with same-intent pages: ${E(o.overlap_brands.join(', ')||'none')}.</p>
+  ${o.site_issues.length?`<h3>Fix first</h3><ul>${o.site_issues.map(x=>`<li><a href="${U(x.url)}" target="_blank" rel="noopener">${E(x.brand)}</a>: ${E(x.issue)}. Served title: "${E(x.served_title)}"</li>`).join('')}</ul>`:''}
+  ${o.course_rejected.length?`<h3>Rejected course candidates</h3><ul>${o.course_rejected.map(x=>`<li>${E(x.brand)}: <a href="${U(x.url)}" target="_blank" rel="noopener">${E(x.title)}</a> <span class="msg">${E(x.reason)}</span></li>`).join('')}</ul>`:''}
+  <h3>Evidence</h3><ul>${stories.map(n=>`<li><a href="#" data-s="${E(n.id)}">${E(n.title)}</a> <span class="msg">${E(n.publisher)}, ${E(fmtD(n.published))}</span></li>`).join('')}</ul>
+  <p class="msg">Suggestion ${E(o.id)} · plan version ${E(o.plan_version)}</p>`;
+}
+
+/* ---------- actions ---------- */
+async function download(id,btn){
+  const o=D.opportunities.find(x=>x.id===id);const m=document.querySelectorAll('#dm-'+CSS.escape(id));
+  const say=t=>m.forEach(x=>x.textContent=t);
+  btn.disabled=true;say('Preparing workbook…');
+  try{
+    const r=await fetch(o.workbook.file,{cache:'no-cache'});if(!r.ok)throw {code:'fetch',message:'HTTP '+r.status};
+    const j=await r.json();const name=j.filename;
+    if(j.suggestion_id!==o.id)throw {message:'workbook does not belong to this suggestion'};
+    const bin=atob(j.base64),u8=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u8[i]=bin.charCodeAt(i);
+    const blob=new Blob([u8],{type:j.mime});
+    if(!dl){say('Downloads are not available in this view. Open the dashboard in Claude while signed in.');return}
+    await dl.save({filename:name,data:blob});say('Saved '+name);
+  }catch(e){say(e.code==='declined'?'Download cancelled.':e.code==='rate_limited'?'Another download is open. Try again in a moment.':'Could not prepare the workbook ('+(e.message||e.code||'error')+'). Try again.')}
+  finally{btn.disabled=false}
+}
+async function exportCSV(){
+  const rows=[['priority','keyword','action','publishing_brand','status','confidence','effort','volume','google_trends_uk','course_title','course_brand','course_url','match_type','existing_article','next_step','workbook']];
+  for(const o of filteredOpps())rows.push([o.priority,o.keyword,A[o.action],o.publish_brand,ST[status[o.id]?.status||'new'],o.topical_confidence,o.effort,'unverified',o.demand.trend?.label||'',o.course?.title||o.course_status,o.course?.brand||'',o.course?.url||'',o.match_type||'',o.existing_article?.url||'',o.next_step,o.workbook.filename]);
+  const csv=rows.map(r=>r.map(v=>{v=String(v??'');if(/^[=+\-@]/.test(v))v="'"+v;return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}).join(',')).join('\n');
+  const b=$('q-csv');
+  if(!dl){b.textContent='Downloads unavailable here';return}
+  try{await dl.save({filename:'opportunities-'+new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'})+'.csv',data:csv});b.textContent='CSV saved'}catch(e){b.textContent=e.code==='declined'?'Export cancelled':'Export failed, try again'}
+  setTimeout(()=>b.textContent='Download filtered CSV',2500);
+}
+async function setStatus(id,val){
+  status[id]={status:val,updated:Date.now()};ls.set('opp-status',status);
+  if(db){try{await db.doc('status/'+id).set({status:val,updated:Date.now()})}catch(e){}}
+  render();
+}
+
+/* ---------- routing & events ---------- */
+const views=['today','news','queue','sources'];
+function route(){const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'today';views.forEach(x=>{$('v-'+x).classList.toggle('on',x===v)});document.querySelectorAll('nav a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===v)||a.dataset.v===v&&a.setAttribute('aria-current','page'));window.scrollTo(0,0)}
+function render(){if(!D)return;renderToday();renderNews();renderQueue();renderSources()}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-dl],[data-open],[data-s]');if(!t)return;
+  if(t.dataset.dl){e.preventDefault();download(t.dataset.dl,t)}
+  else if(t.dataset.open){e.preventDefault();openDrawer(oppDetail(t.dataset.open),$('drawer').contains(t))}
+  else if(t.dataset.s){e.preventDefault();openDrawer(storyDetail(t.dataset.s),$('drawer').contains(t))}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer();if((e.key==='Enter'||e.key===' ')&&e.target.matches('.story')){e.preventDefault();openDrawer(storyDetail(e.target.dataset.s),$('drawer').contains(e.target))}});
+document.addEventListener('change',e=>{if(e.target.matches('[data-st]'))setStatus(e.target.dataset.st,e.target.value)});
+$('d-close').onclick=closeDrawer;$('scrim').onclick=closeDrawer;
+$('d-back').onclick=()=>{const h=stack.pop();if(h!=null){$('d-body').innerHTML=h;$('d-back').hidden=!stack.length}};
+['n-q','n-cat','n-date','n-pub','n-uk'].forEach(i=>$(i).addEventListener('input',()=>{renderNews();ls.set('nf',['n-q','n-cat','n-date','n-pub','n-uk'].map(x=>$(x).value))}));
+['q-brand','q-act','q-conf','q-stat'].forEach(i=>$(i).addEventListener('input',()=>{renderQueue();ls.set('qf',['q-brand','q-act','q-conf','q-stat'].map(x=>$(x).value))}));
+$('q-csv').onclick=exportCSV;
+window.addEventListener('hashchange',route);
+
+/* CSV import */
+$('imp-file').addEventListener('change',async e=>{
+  const f=e.target.files[0];if(!f)return;const txt=await f.text();
+  const lines=txt.split(/\r?\n/).filter(Boolean);const rows=[];
+  for(const [i,l] of lines.entries()){const c=l.split(',').map(x=>x.trim().replace(/^"|"$/g,''));if(i===0&&/brand/i.test(c[0]))continue;
+    const [brand,type,url,title]=c;const okB=D.brands.find(b=>b.brand.toLowerCase()===String(brand).toLowerCase());
+    let host='';try{host=new URL(url).host}catch(_){}
+    const okH=okB&&host&&okB.site.includes(host.replace(/^www\./,''));
+    rows.push({brand,type,url,title:title||'',valid:!!(okB&&okH&&/^(course|blog)$/i.test(type))});}
+  const good=rows.filter(r=>r.valid);
+  $('imp-tbl').innerHTML='<thead><tr><th>Brand</th><th>Type</th><th>URL</th><th>Check</th></tr></thead><tbody>'+rows.map(r=>`<tr><td>${E(r.brand)}</td><td>${E(r.type)}</td><td>${E(r.url)}</td><td class="${r.valid?'ok':'bad'}">${r.valid?'Queued for verification':'Rejected: brand, type or host does not match the registry'}</td></tr>`).join('')+'</tbody>';
+  if(db&&canAdmin&&good.length){try{for(const r of good)await db.doc('imports/'+btoa(r.url).replace(/[^a-z0-9]/gi,'').slice(0,60)).set({brand:r.brand,type:r.type.toLowerCase(),url:r.url,title:r.title,added:Date.now()});$('imp-msg').textContent=`${good.length} row(s) saved for the next refresh to verify.`}catch(err){$('imp-msg').textContent='Could not save the import: only the owner and editors can add catalogue rows.'}}
+  else $('imp-msg').textContent=good.length?'Preview only: saving imports needs editor access.':'No valid rows found.';
+});
+
+/* boot */
+(async()=>{
+  route();
+  try{
+    const r=await fetch('data/bundle.json',{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);
+    D=await r.json();
+  }catch(e){$('t-today').textContent='The data bundle could not be loaded';$('lede-p').textContent='Reload the page. If this persists, the last refresh did not publish its data.';$('fresh').textContent='Data unavailable';return}
+  D.byId=Object.fromEntries(D.news.map(n=>[n.id,n]));D.oppsByStory={};
+  for(const o of D.opportunities)for(const s of o.story_ids)(D.oppsByStory[s]||=[]).push(o);
+  const pubs=[...new Set(D.news.map(n=>n.publisher))].sort();$('n-pub').innerHTML+=pubs.map(p=>`<option>${E(p)}</option>`).join('');
+  const brands=[...new Set(D.opportunities.flatMap(o=>[o.publish_brand,o.course?.brand]).filter(Boolean))].sort();$('q-brand').innerHTML+=brands.map(b=>`<option>${E(b)}</option>`).join('');
+  const age=(Date.now()-new Date(D.generated_at))/36e5;
+  $('fresh').innerHTML=`Updated ${E(fmtDT(D.generated_at))}${age>26?' · <b class="bad">Stale: the last daily refresh did not publish</b>':''} · next refresh 07:00 UK`;
+  status=ls.get('opp-status')||{};
+  const nf=ls.get('nf');if(nf)['n-q','n-cat','n-date','n-pub','n-uk'].forEach((x,i)=>$(x).value=nf[i]||'');
+  const qf=ls.get('qf');if(qf)['q-brand','q-act','q-conf','q-stat'].forEach((x,i)=>$(x).value=qf[i]||'');
+  render();
+  dl=await window.claude?.use?.('downloads').catch(()=>null)||null;
+  db=await window.claude?.use?.('db').catch(()=>null)||null;
+  if(db){
+    const tm=setTimeout(()=>{},10000);
+    try{db.collection('status').onSnapshot(snap=>{clearTimeout(tm);for(const d of snap.docs)status[d.id]=d.data();ls.set('opp-status',status);render()},()=>clearTimeout(tm))}catch(e){}
+    try{await db.doc('refresh_requests/probe').get();canAdmin=true}catch(e){}
+  }
+  const rb=$('refresh-btn'),rm=$('refresh-msg');
+  if(db){rm.textContent='Requests a full refresh (news, 16-brand catalogue, matching and workbooks). The owner\'s scheduled task picks it up; it otherwise runs daily at 07:00 UK. Only the owner and editors can request one.';rb.hidden=false;
+    rb.onclick=async()=>{rb.disabled=true;try{await db.doc('refresh_requests/latest').set({requested:Date.now()});rm.textContent='Refresh requested at '+new Date().toLocaleTimeString('en-GB',{timeZone:'Europe/London'})+' UK. Ask Claude to "run the dashboard refresh now" to start it immediately.'}catch(e){rm.textContent='Only the owner and editors can request a refresh.'}rb.disabled=false}}
+  else rm.textContent='Sign in to request a refresh. Daily refresh runs at 07:00 UK.';
+})();
+}
+</script>
+</body>
+</html>

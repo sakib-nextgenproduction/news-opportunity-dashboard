@@ -69,7 +69,7 @@ def local(tag):
     return tag.rsplit('}', 1)[-1]
 
 def collect_news():
-    sources = json.load(open(CFG / 'sources.json'))['news_sources']
+    sources = json.load(open(ROOT / 'data' / 'sources.json'))['news_sources']
     out_dir = OUT / 'news'; out_dir.mkdir(parents=True, exist_ok=True)
     runs, items = [], []
     for s in sources:
@@ -127,7 +127,7 @@ def ntok(t):
 
 def load_queries():
     qs = []
-    for part in (CFG / 'queries.txt').read_text().strip().split(';'):
+    for part in (ROOT / 'data' / 'queries.txt').read_text().strip().split(';'):
         qid, kind, phr = part.split('|')
         ps = []
         for x in phr.split(','):
@@ -253,7 +253,7 @@ def crawl_brand(b, qs):
     return host, ok, lines, {'index': ixs, 'files': len(H), 'failed_files': [f for f, st, _ in H if st != 200], 'courses': len(C), 'posts': len(B), 'verified_pages': len(uniq)}
 
 def collect_catalogue():
-    reg = json.load(open(CFG / 'brand-sitemaps.json'))
+    reg = json.load(open(ROOT / 'brand-sitemaps.json'))
     qs = load_queries()
     out_dir = OUT / 'crawl'; out_dir.mkdir(parents=True, exist_ok=True)
     status = {}
@@ -276,7 +276,7 @@ def collect_catalogue():
 
 # ---------------- Google Trends (best effort, Mondays or when keywords change) ----------------
 def collect_trends(force=False):
-    kws_file = CFG / 'trends_keywords.json'
+    kws_file = ROOT / 'data' / 'trends_keywords.json'
     if not kws_file.exists():
         return {'status': 'skipped', 'reason': 'no keywords file'}
     kws = json.load(open(kws_file))

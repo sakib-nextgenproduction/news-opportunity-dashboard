@@ -1,0 +1,1776 @@
+[
+ {
+  "id": "cyber-awareness",
+  "keyword": "cyber security awareness",
+  "related": [
+   "cyber security awareness training",
+   "phishing awareness",
+   "staff cyber training"
+  ],
+  "intent": "Informational, with commercial follow-on",
+  "audience": "SME owners, office and retail managers, HR and compliance leads, and employees asked to complete awareness training",
+  "events": [
+   "uk-retail-breaches",
+   "ico-nhs-fine",
+   "uk-pm-ai-cyber-warning",
+   "cyber-pressure-uk"
+  ],
+  "what_changed": "A run of UK breaches (The Range/Homebase/Wilko, Sainsbury's, a Premier League club's supplier), an ICO fine over weak passwords and no MFA, and a prime-ministerial cyber warning all landed in the same week.",
+  "why_work": "Breach headlines push employers to refresh staff training and push employees to search for what 'good' looks like. Most courses in the portfolio already sell this outcome, so an article can pass readers straight to a course.",
+  "preferred_action": "update_or_new",
+  "brand_pref": [
+   "Training Express",
+   "One Education",
+   "Janets"
+  ],
+  "effort": "M",
+  "impact": "high",
+  "topical_confidence": "high",
+  "metric": "Blog-to-course click-through on the cyber security awareness course",
+  "course_terms": [
+   [
+    "cyber-security-awareness",
+    12
+   ],
+   [
+    "cyber-awareness",
+    10
+   ],
+   [
+    "information-security-awareness",
+    9
+   ],
+   [
+    "security-awareness",
+    8
+   ],
+   [
+    "cyber-security",
+    5
+   ],
+   [
+    "phishing",
+    4
+   ]
+  ],
+  "blog_terms": [
+   [
+    "cyber-security-awareness",
+    12
+   ],
+   [
+    "cyber-awareness",
+    10
+   ],
+   [
+    "security-awareness",
+    8
+   ],
+   [
+    "cyber-security",
+    4
+   ],
+   [
+    "phishing",
+    4
+   ]
+  ],
+  "cluster": {
+   "angle": "What every employee needs to know about cyber security",
+   "pillar": {
+    "title": "Cyber security awareness: what every employee needs to know",
+    "kw": "cyber security awareness",
+    "faqs": [
+     "What is cyber security awareness training?",
+     "How often should staff do cyber training?",
+     "Is cyber awareness training a legal requirement in the UK?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "Phishing email examples and how to spot them",
+     "kw": "phishing email examples",
+     "q": "How do I tell if an email is a phishing attempt?",
+     "terms": [
+      [
+       "phishing",
+       10
+      ],
+      [
+       "phishing-email",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Multi-factor authentication explained for staff",
+     "kw": "multi factor authentication",
+     "q": "What is MFA and why does my employer require it?",
+     "terms": [
+      [
+       "multi-factor",
+       12
+      ],
+      [
+       "two-factor",
+       10
+      ],
+      [
+       "mfa",
+       10
+      ],
+      [
+       "authentication",
+       5
+      ]
+     ]
+    },
+    {
+     "title": "What to do after a data breach at work",
+     "kw": "data breach response",
+     "q": "What should an employee do if they cause or spot a breach?",
+     "terms": [
+      [
+       "data-breach",
+       12
+      ],
+      [
+       "breach",
+       5
+      ]
+     ]
+    },
+    {
+     "title": "Social engineering attacks and the tactics behind them",
+     "kw": "social engineering attacks",
+     "q": "What is social engineering in cyber security?",
+     "terms": [
+      [
+       "social-engineering",
+       12
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "gdpr-staff",
+  "keyword": "GDPR training for staff",
+  "related": [
+   "UK GDPR training",
+   "data protection training",
+   "GDPR course"
+  ],
+  "intent": "Transactional (training purchase)",
+  "audience": "Employers, office managers and data protection leads arranging staff training; employees told to complete GDPR training",
+  "events": [
+   "ico-nhs-fine",
+   "uk-retail-breaches"
+  ],
+  "what_changed": "The ICO fined an NHS board £103k after weak password rules and missing MFA contributed to a large data loss, while several UK retailers disclosed customer-data breaches.",
+  "why_work": "A UK regulator fine is the clearest trigger for employers to check that staff have done data protection training. The searcher already wants a course, so the strongest move is a better course page with an informational cluster feeding it.",
+  "preferred_action": "improve_course",
+  "brand_pref": [
+   "Training Express",
+   "Janets",
+   "One Education"
+  ],
+  "effort": "S",
+  "impact": "high",
+  "topical_confidence": "high",
+  "metric": "Enrolments on the GDPR course page from organic search",
+  "course_terms": [
+   [
+    "gdpr",
+    10
+   ],
+   [
+    "uk-gdpr",
+    11
+   ],
+   [
+    "data-protection",
+    9
+   ],
+   [
+    "gdpr-training",
+    12
+   ]
+  ],
+  "blog_terms": [
+   [
+    "gdpr",
+    8
+   ],
+   [
+    "data-protection",
+    8
+   ],
+   [
+    "uk-gdpr",
+    9
+   ]
+  ],
+  "cluster": {
+   "angle": "Data protection at work, in plain English",
+   "pillar": {
+    "title": "UK GDPR explained: a plain-English guide for employees",
+    "kw": "UK GDPR explained",
+    "faqs": [
+     "Who does UK GDPR apply to?",
+     "What are the seven data protection principles?",
+     "What happens if an employee breaches GDPR?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "What counts as a personal data breach?",
+     "kw": "personal data breach",
+     "q": "When must a breach be reported to the ICO?",
+     "terms": [
+      [
+       "personal-data-breach",
+       12
+      ],
+      [
+       "data-breach",
+       8
+      ]
+     ]
+    },
+    {
+     "title": "How to handle a subject access request",
+     "kw": "subject access request",
+     "q": "How long do you have to respond to a SAR?",
+     "terms": [
+      [
+       "subject-access",
+       12
+      ],
+      [
+       "sar",
+       8
+      ]
+     ]
+    },
+    {
+     "title": "ICO fines explained: who gets fined and why",
+     "kw": "ICO fines",
+     "q": "How much can the ICO fine an organisation?",
+     "terms": [
+      [
+       "ico",
+       10
+      ],
+      [
+       "gdpr-fine",
+       10
+      ],
+      [
+       "fine",
+       3
+      ]
+     ]
+    },
+    {
+     "title": "The data protection principles, with workplace examples",
+     "kw": "data protection principles",
+     "q": "What are the GDPR principles in practice?",
+     "terms": [
+      [
+       "data-protection-principle",
+       12
+      ],
+      [
+       "gdpr-principle",
+       12
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "copilot-work",
+  "keyword": "Microsoft Copilot training",
+  "related": [
+   "how to use Microsoft Copilot",
+   "Copilot course",
+   "Copilot prompts"
+  ],
+  "intent": "Transactional (training purchase)",
+  "audience": "Office and public-sector staff whose employers are rolling out Microsoft 365 Copilot; managers planning AI adoption",
+  "events": [
+   "hmrc-copilot",
+   "agentic-ai-enterprise"
+  ],
+  "what_changed": "HMRC reported positive results from phase 4 of its Copilot trial, and Microsoft deepened enterprise AI partnerships.",
+  "why_work": "Public-sector pilots usually lead to wider rollouts and to staff being told to 'get up to speed'. Searchers want practical, task-based help. If the portfolio has no Copilot-specific course, this is a course concept to validate.",
+  "preferred_action": "new_or_validate",
+  "brand_pref": [
+   "Janets",
+   "One Education",
+   "Training Express"
+  ],
+  "effort": "M",
+  "impact": "medium",
+  "topical_confidence": "medium",
+  "metric": "Qualified organic clicks to the Copilot guide; click-through to an AI-at-work course",
+  "course_terms": [
+   [
+    "microsoft-copilot",
+    12
+   ],
+   [
+    "copilot",
+    10
+   ],
+   [
+    "chatgpt",
+    3
+   ],
+   [
+    "generative-ai",
+    3
+   ],
+   [
+    "prompt-engineering",
+    3
+   ]
+  ],
+  "blog_terms": [
+   [
+    "copilot",
+    10
+   ],
+   [
+    "microsoft-copilot",
+    12
+   ]
+  ],
+  "cluster": {
+   "angle": "Using Microsoft Copilot for everyday work",
+   "pillar": {
+    "title": "How to use Microsoft Copilot at work",
+    "kw": "Microsoft Copilot guide",
+    "faqs": [
+     "What can Microsoft Copilot do in Word, Excel and Outlook?",
+     "Do I need a licence to use Copilot?",
+     "Is Copilot the same as ChatGPT?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "Copilot prompts for everyday office tasks",
+     "kw": "Copilot prompts",
+     "q": "What should I type into Copilot to get useful results?",
+     "terms": [
+      [
+       "copilot-prompt",
+       12
+      ],
+      [
+       "prompt",
+       4
+      ]
+     ]
+    },
+    {
+     "title": "Copilot in Excel: what it can and cannot do",
+     "kw": "Copilot in Excel",
+     "q": "Can Copilot write Excel formulas?",
+     "terms": [
+      [
+       "copilot-excel",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Copilot vs ChatGPT for work",
+     "kw": "Copilot vs ChatGPT",
+     "q": "Which AI assistant is better for office work?",
+     "terms": [
+      [
+       "copilot-chatgpt",
+       12
+      ],
+      [
+       "chatgpt",
+       4
+      ]
+     ]
+    },
+    {
+     "title": "Is Microsoft Copilot safe for company data?",
+     "kw": "Copilot data security",
+     "q": "Does Copilot share company data?",
+     "terms": [
+      [
+       "copilot-security",
+       12
+      ],
+      [
+       "copilot-data",
+       12
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "agentic-ai",
+  "keyword": "what is agentic AI",
+  "related": [
+   "agentic AI",
+   "AI agents",
+   "AI agents vs chatbots"
+  ],
+  "intent": "Informational",
+  "audience": "Managers, IT staff and career changers trying to understand the next wave of workplace AI",
+  "events": [
+   "agentic-ai-trust",
+   "agentic-ai-enterprise",
+   "enterprise-ai-demand"
+  ],
+  "what_changed": "Computer Weekly ran a Security Think Tank series on trusting agentic AI, and vendors announced agent partnerships tied to business outcomes.",
+  "why_work": "'Agentic AI' is moving from vendor jargon into mainstream workplace language. Searchers need a plain-English definition and its risks, and an AI course is the natural next step.",
+  "preferred_action": "new",
+  "brand_pref": [
+   "Janets",
+   "One Education",
+   "Training Express"
+  ],
+  "effort": "M",
+  "impact": "medium",
+  "topical_confidence": "medium",
+  "metric": "Qualified organic clicks; click-through to an AI course",
+  "course_terms": [
+   [
+    "agentic",
+    12
+   ],
+   [
+    "ai-agent",
+    12
+   ],
+   [
+    "artificial-intelligence",
+    6
+   ],
+   [
+    "generative-ai",
+    6
+   ],
+   [
+    "machine-learning",
+    4
+   ],
+   [
+    "prompt-engineering",
+    4
+   ],
+   [
+    "chatgpt",
+    3
+   ]
+  ],
+  "blog_terms": [
+   [
+    "agentic",
+    12
+   ],
+   [
+    "ai-agent",
+    11
+   ],
+   [
+    "artificial-intelligence",
+    3
+   ]
+  ],
+  "cluster": {
+   "angle": "Agentic AI for UK businesses, explained",
+   "pillar": {
+    "title": "What is agentic AI? A plain-English guide",
+    "kw": "agentic AI",
+    "faqs": [
+     "What is the difference between agentic AI and generative AI?",
+     "What can AI agents do at work?",
+     "Are AI agents safe to use?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "AI agents vs chatbots: what's the difference?",
+     "kw": "AI agents vs chatbots",
+     "q": "Is ChatGPT an AI agent?",
+     "terms": [
+      [
+       "ai-agent",
+       10
+      ],
+      [
+       "chatbot",
+       8
+      ]
+     ]
+    },
+    {
+     "title": "Agentic AI risks and how organisations manage them",
+     "kw": "agentic AI risks",
+     "q": "What can go wrong when AI acts on its own?",
+     "terms": [
+      [
+       "ai-risk",
+       10
+      ],
+      [
+       "agentic",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "Examples of AI agents in the workplace",
+     "kw": "AI agent examples",
+     "q": "Where are businesses using AI agents today?",
+     "terms": [
+      [
+       "ai-agent",
+       10
+      ],
+      [
+       "ai-workplace",
+       8
+      ]
+     ]
+    },
+    {
+     "title": "Skills you need to work alongside AI agents",
+     "kw": "AI skills for work",
+     "q": "What AI skills do employers want?",
+     "terms": [
+      [
+       "ai-skill",
+       12
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ai-teachers",
+  "keyword": "AI for teachers",
+  "related": [
+   "AI in education",
+   "school AI policy",
+   "ChatGPT for teachers"
+  ],
+  "intent": "Informational",
+  "audience": "Teachers, teaching assistants and school leaders in England deciding how to use AI safely",
+  "events": [
+   "google-ai-schools-settlement",
+   "bsl-ai-terms"
+  ],
+  "what_changed": "Google agreed a $1bn US settlement over pushing AI tools on pupils and now lets schools switch AI features off. New BSL signs were created for 100 AI terms.",
+  "why_work": "UK schools face the same safety and policy questions. Teachers want practical, safe uses, which fits teacher-focused brands and AI-in-education courses.",
+  "preferred_action": "new",
+  "brand_pref": [
+   "Teachers Training",
+   "One Education",
+   "Apex Learning"
+  ],
+  "effort": "M",
+  "impact": "medium",
+  "topical_confidence": "high",
+  "metric": "Organic clicks from teaching audiences; click-through to an AI-in-education course",
+  "course_terms": [
+   [
+    "ai-teacher",
+    12
+   ],
+   [
+    "ai-education",
+    12
+   ],
+   [
+    "chatgpt-teacher",
+    12
+   ],
+   [
+    "ai-classroom",
+    12
+   ],
+   [
+    "artificial-intelligence-education",
+    12
+   ],
+   [
+    "chatgpt",
+    3
+   ],
+   [
+    "edtech",
+    5
+   ]
+  ],
+  "blog_terms": [
+   [
+    "ai-teacher",
+    12
+   ],
+   [
+    "ai-education",
+    12
+   ],
+   [
+    "ai-classroom",
+    12
+   ],
+   [
+    "chatgpt-teacher",
+    12
+   ],
+   [
+    "ai-school",
+    10
+   ]
+  ],
+  "cluster": {
+   "angle": "Safe, practical AI use for teachers in England",
+   "pillar": {
+    "title": "AI for teachers: practical and safe uses in the classroom",
+    "kw": "AI for teachers",
+    "faqs": [
+     "Can teachers use ChatGPT for lesson planning?",
+     "What does DfE say about AI in schools?",
+     "How do you stop pupils misusing AI?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "How to write a school AI policy",
+     "kw": "school AI policy",
+     "q": "What should a school AI policy include?",
+     "terms": [
+      [
+       "ai-policy",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "AI lesson planning: tools and limits",
+     "kw": "AI lesson planning",
+     "q": "Which AI tools help with lesson planning?",
+     "terms": [
+      [
+       "lesson-plan",
+       8
+      ],
+      [
+       "ai-lesson",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Teaching pupils about AI and deepfakes",
+     "kw": "teaching AI literacy",
+     "q": "How do you teach children about deepfakes?",
+     "terms": [
+      [
+       "deepfake",
+       12
+      ],
+      [
+       "ai-literacy",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Safeguarding and AI in schools",
+     "kw": "AI safeguarding",
+     "q": "What are the safeguarding risks of AI for pupils?",
+     "terms": [
+      [
+       "ai-safeguarding",
+       12
+      ],
+      [
+       "safeguarding-ai",
+       12
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ect-induction",
+  "keyword": "early career teacher induction",
+  "related": [
+   "ECT induction",
+   "qualified teacher status",
+   "QTS requirements"
+  ],
+  "intent": "Informational",
+  "audience": "Trainee teachers, newly qualified teachers, mentors and career changers researching teaching in England",
+  "events": [
+   "dfe-ect-induction"
+  ],
+  "what_changed": "DfE updated the statutory guidance on induction for early career teachers in England, the appropriate-bodies guidance and the QTS requirements guidance on 16 December 2026.",
+  "why_work": "Official guidance updates trigger searches from people who need to know what changed. Teacher-focused brands can own the explainer. Course links must be honest: CPD and teaching-assistant courses support the journey but do not award QTS.",
+  "preferred_action": "new",
+  "brand_pref": [
+   "Teachers Training",
+   "One Education",
+   "Apex Learning"
+  ],
+  "effort": "S",
+  "impact": "medium",
+  "topical_confidence": "high",
+  "metric": "Organic clicks; click-through to teaching CPD or teaching assistant courses",
+  "course_terms": [
+   [
+    "early-career",
+    12
+   ],
+   [
+    "qts",
+    12
+   ],
+   [
+    "pgce",
+    8
+   ],
+   [
+    "teacher-training",
+    6
+   ],
+   [
+    "teaching-assistant",
+    6
+   ],
+   [
+    "classroom-management",
+    5
+   ]
+  ],
+  "blog_terms": [
+   [
+    "early-career-teacher",
+    12
+   ],
+   [
+    "ect",
+    11
+   ],
+   [
+    "qts",
+    12
+   ],
+   [
+    "qualified-teacher",
+    12
+   ],
+   [
+    "become-teacher",
+    9
+   ],
+   [
+    "become-a-teacher",
+    9
+   ]
+  ],
+  "cluster": {
+   "angle": "ECT induction and QTS in England, explained",
+   "pillar": {
+    "title": "Early career teacher induction in England explained",
+    "kw": "ECT induction",
+    "faqs": [
+     "How long is ECT induction?",
+     "What happens if you fail ECT induction?",
+     "Who is your appropriate body?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "How to get qualified teacher status (QTS)",
+     "kw": "qualified teacher status",
+     "q": "Can you get QTS without a PGCE?",
+     "terms": [
+      [
+       "qts",
+       12
+      ],
+      [
+       "qualified-teacher",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Teaching assistant to teacher: your next steps",
+     "kw": "teaching assistant to teacher",
+     "q": "How can a teaching assistant become a teacher?",
+     "terms": [
+      [
+       "teaching-assistant-teacher",
+       12
+      ],
+      [
+       "become-teacher",
+       8
+      ],
+      [
+       "teaching-assistant",
+       4
+      ]
+     ]
+    },
+    {
+     "title": "The Early Career Framework explained",
+     "kw": "early career framework",
+     "q": "What does the Early Career Framework cover?",
+     "terms": [
+      [
+       "early-career-framework",
+       12
+      ],
+      [
+       "early-career",
+       8
+      ]
+     ]
+    },
+    {
+     "title": "Changing career to teaching",
+     "kw": "career change to teaching",
+     "q": "Is it too late to become a teacher?",
+     "terms": [
+      [
+       "career-change-teach",
+       12
+      ],
+      [
+       "career-teaching",
+       8
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "essential-digital-skills",
+  "keyword": "essential digital skills",
+  "related": [
+   "essential digital skills qualification",
+   "basic computer skills",
+   "digital skills for work"
+  ],
+  "intent": "Informational",
+  "audience": "Adults returning to work, job seekers, and employers and adult education teams supporting digital inclusion",
+  "events": [
+   "ofqual-edsq"
+  ],
+  "what_changed": "Ofqual moved Essential Digital Skills Qualifications to regulation under its General Conditions and published an updated handbook.",
+  "why_work": "The regulatory change prompts explainer searches, and the underlying need (basic computer skills for work) is a long-running, high-intent theme that ICT and computer-skills courses serve.",
+  "preferred_action": "update_or_new",
+  "brand_pref": [
+   "Apex Learning",
+   "One Education",
+   "Janets"
+  ],
+  "effort": "S",
+  "impact": "medium",
+  "topical_confidence": "medium",
+  "metric": "Click-through to computer and ICT skills courses",
+  "course_terms": [
+   [
+    "essential-digital-skill",
+    12
+   ],
+   [
+    "digital-skill",
+    9
+   ],
+   [
+    "computer-skill",
+    8
+   ],
+   [
+    "basic-computer",
+    8
+   ],
+   [
+    "computer-literacy",
+    8
+   ],
+   [
+    "it-skill",
+    6
+   ],
+   [
+    "ict",
+    5
+   ]
+  ],
+  "blog_terms": [
+   [
+    "digital-skill",
+    10
+   ],
+   [
+    "computer-skill",
+    10
+   ],
+   [
+    "essential-digital",
+    12
+   ]
+  ],
+  "cluster": {
+   "angle": "Everyday digital skills for work and life",
+   "pillar": {
+    "title": "Essential digital skills: what they are and how to build them",
+    "kw": "essential digital skills",
+    "faqs": [
+     "What are the five essential digital skills?",
+     "Is there a free essential digital skills course?",
+     "What level is an essential digital skills qualification?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "Basic computer skills employers expect",
+     "kw": "basic computer skills",
+     "q": "What computer skills should I put on my CV?",
+     "terms": [
+      [
+       "computer-skill",
+       12
+      ],
+      [
+       "basic-computer",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Essential Digital Skills qualifications explained",
+     "kw": "digital skills qualification",
+     "q": "Who can take an Essential Digital Skills qualification?",
+     "terms": [
+      [
+       "essential-digital",
+       12
+      ],
+      [
+       "digital-skills-qualification",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Staying safe online: basics for adults",
+     "kw": "online safety tips",
+     "q": "How can adults stay safe online?",
+     "terms": [
+      [
+       "online-safety",
+       10
+      ],
+      [
+       "internet-safety",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "Digital skills for job seekers",
+     "kw": "digital skills for jobs",
+     "q": "Which digital skills help you get a job?",
+     "terms": [
+      [
+       "digital-skill",
+       10
+      ],
+      [
+       "job-seeker",
+       8
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "post-quantum",
+  "keyword": "post quantum cryptography",
+  "related": [
+   "PQC migration",
+   "quantum safe encryption",
+   "NCSC post-quantum"
+  ],
+  "intent": "Informational (professional)",
+  "audience": "IT managers, security engineers and architects in UK organisations following NCSC migration timelines",
+  "events": [
+   "ncsc-pqc"
+  ],
+  "what_changed": "NCSC urged organisations to act on post-quantum migration, citing its own timelines, and restated its advice after new research.",
+  "why_work": "This is an emerging professional skills need with official UK backing and very little short-course supply. It suits a course-concept validation before any big build.",
+  "preferred_action": "validate_course",
+  "brand_pref": [
+   "Janets",
+   "Training Express",
+   "IOMH"
+  ],
+  "effort": "L",
+  "impact": "medium",
+  "topical_confidence": "medium",
+  "metric": "Waitlist sign-ups or pre-orders for a post-quantum readiness short course",
+  "course_terms": [
+   [
+    "post-quantum",
+    12
+   ],
+   [
+    "quantum",
+    8
+   ],
+   [
+    "cryptography",
+    10
+   ],
+   [
+    "encryption",
+    6
+   ]
+  ],
+  "blog_terms": [
+   [
+    "quantum",
+    10
+   ],
+   [
+    "cryptography",
+    10
+   ],
+   [
+    "encryption",
+    6
+   ]
+  ],
+  "concept": {
+   "title": "Post-quantum readiness for IT teams (short course)",
+   "audience": "UK IT and security staff responsible for encryption, certificates and supplier risk",
+   "outcome": "Build a cryptographic inventory and a migration plan aligned with NCSC timelines",
+   "validation": "Publish the pillar article with a waitlist CTA and measure sign-ups over four weeks; check whether any of the 16 brands already sells a cryptography course to extend instead."
+  },
+  "cluster": {
+   "angle": "Preparing UK organisations for post-quantum cryptography",
+   "pillar": {
+    "title": "Post-quantum cryptography: what UK organisations need to know",
+    "kw": "post-quantum cryptography",
+    "faqs": [
+     "When should organisations migrate to post-quantum cryptography?",
+     "What does NCSC recommend?",
+     "Will quantum computers break today's encryption?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "Quantum computing explained for IT professionals",
+     "kw": "quantum computing explained",
+     "q": "How does quantum computing threaten encryption?",
+     "terms": [
+      [
+       "quantum-computing",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Cryptography basics for IT teams",
+     "kw": "cryptography basics",
+     "q": "What is the difference between symmetric and asymmetric encryption?",
+     "terms": [
+      [
+       "cryptography",
+       10
+      ],
+      [
+       "encryption",
+       8
+      ]
+     ]
+    },
+    {
+     "title": "Building a cryptographic inventory",
+     "kw": "cryptographic inventory",
+     "q": "How do you find where encryption is used in your organisation?",
+     "terms": [
+      [
+       "cryptographic-inventory",
+       12
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "incident-response",
+  "keyword": "cyber incident response plan",
+  "related": [
+   "incident response plan",
+   "ransomware response",
+   "business continuity plan"
+  ],
+  "intent": "Informational",
+  "audience": "SME owners, IT managers and junior security staff preparing for ransomware and fast-moving exploits",
+  "events": [
+   "uk-ransomware",
+   "exploited-vulns-dec",
+   "uk-energy-cyber"
+  ],
+  "what_changed": "Computer Weekly reported that ransomware gangs are evolving, a worm began infecting unpatched IIS servers, and NCSC urged action on an actively exploited ASP.NET flaw.",
+  "why_work": "Organisations that have just seen peers hit want a plan they can write this week. The topic links to cyber security and business continuity courses.",
+  "preferred_action": "new",
+  "brand_pref": [
+   "Training Express",
+   "Janets",
+   "One Education"
+  ],
+  "effort": "M",
+  "impact": "medium",
+  "topical_confidence": "high",
+  "metric": "Organic clicks; click-through to cyber security courses",
+  "course_terms": [
+   [
+    "incident-response",
+    12
+   ],
+   [
+    "ransomware",
+    8
+   ],
+   [
+    "business-continuity",
+    6
+   ],
+   [
+    "disaster-recovery",
+    6
+   ],
+   [
+    "cyber-security",
+    4
+   ],
+   [
+    "ethical-hacking",
+    3
+   ]
+  ],
+  "blog_terms": [
+   [
+    "incident-response",
+    12
+   ],
+   [
+    "ransomware",
+    9
+   ],
+   [
+    "business-continuity",
+    6
+   ],
+   [
+    "cyber-attack",
+    5
+   ]
+  ],
+  "cluster": {
+   "angle": "Planning for a cyber incident before it happens",
+   "pillar": {
+    "title": "How to write a cyber incident response plan",
+    "kw": "incident response plan",
+    "faqs": [
+     "What should an incident response plan include?",
+     "Who should be on an incident response team?",
+     "How often should you test the plan?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "Ransomware attack: what to do in the first 24 hours",
+     "kw": "ransomware attack response",
+     "q": "Should you pay a ransomware demand?",
+     "terms": [
+      [
+       "ransomware",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Business continuity vs disaster recovery",
+     "kw": "business continuity plan",
+     "q": "What is the difference between business continuity and disaster recovery?",
+     "terms": [
+      [
+       "business-continuity",
+       12
+      ],
+      [
+       "disaster-recovery",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "Patch management basics for small IT teams",
+     "kw": "patch management",
+     "q": "How quickly should critical patches be applied?",
+     "terms": [
+      [
+       "patch-management",
+       12
+      ],
+      [
+       "patch",
+       6
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "end-point-assessment",
+  "keyword": "end point assessment",
+  "related": [
+   "EPA apprenticeship",
+   "apprenticeship gateway",
+   "EPA grading"
+  ],
+  "intent": "Informational",
+  "audience": "Apprentices approaching gateway, their line managers and training coordinators",
+  "events": [
+   "ofqual-epa"
+  ],
+  "what_changed": "Ofqual updated its qualification-level conditions and requirements for regulated apprenticeship end-point assessments.",
+  "why_work": "Apprentices search for what EPA involves and how it is graded. This tests whether the portfolio can serve the reader: if no relevant course exists, the article should say so rather than force a link.",
+  "preferred_action": "new",
+  "brand_pref": [
+   "One Education",
+   "Training Express",
+   "Janets"
+  ],
+  "effort": "S",
+  "impact": "low",
+  "topical_confidence": "medium",
+  "metric": "Organic clicks; assessor-course click-through only if a relevant course exists",
+  "course_terms": [
+   [
+    "end-point-assessment",
+    12
+   ],
+   [
+    "epa",
+    10
+   ],
+   [
+    "apprenticeship",
+    8
+   ],
+   [
+    "end-point",
+    10
+   ]
+  ],
+  "blog_terms": [
+   [
+    "end-point-assessment",
+    12
+   ],
+   [
+    "end-point",
+    10
+   ],
+   [
+    "epa",
+    10
+   ],
+   [
+    "apprenticeship",
+    6
+   ]
+  ],
+  "cluster": {
+   "angle": "End-point assessment for apprentices",
+   "pillar": {
+    "title": "End-point assessment explained for apprentices",
+    "kw": "end-point assessment",
+    "faqs": [
+     "What happens at end-point assessment?",
+     "Can you fail an end-point assessment?",
+     "Who carries out the assessment?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "Apprenticeship gateway explained",
+     "kw": "apprenticeship gateway",
+     "q": "What do you need to pass gateway?",
+     "terms": [
+      [
+       "gateway",
+       10
+      ],
+      [
+       "apprenticeship-gateway",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "How end-point assessment is graded",
+     "kw": "EPA grading",
+     "q": "What is a distinction in EPA?",
+     "terms": [
+      [
+       "epa-grade",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Preparing for an EPA professional discussion",
+     "kw": "EPA professional discussion",
+     "q": "What questions are asked in a professional discussion?",
+     "terms": [
+      [
+       "professional-discussion",
+       12
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ai-course",
+  "keyword": "artificial intelligence course",
+  "related": [
+   "AI course UK",
+   "AI career change",
+   "machine learning course"
+  ],
+  "intent": "Transactional (course search)",
+  "audience": "Career changers, including tech workers laid off in AI-driven restructures, and employees asked to build AI skills",
+  "events": [
+   "ai-layoffs-reskilling",
+   "ai-pace",
+   "enterprise-ai-demand",
+   "ai-economy-atlas"
+  ],
+  "what_changed": "The Guardian reported laid-off tech workers retraining for AI-era roles, Skills England published its 2026 occupations-in-demand data, and enterprise AI usage keeps climbing.",
+  "why_work": "Course searchers are close to enrolment. The best move is to strengthen the AI course page that should rank, and build an informational 'career change into AI' cluster that links to it without competing for the same query.",
+  "preferred_action": "improve_course",
+  "brand_pref": [
+   "Janets",
+   "One Education",
+   "Training Express"
+  ],
+  "effort": "M",
+  "impact": "high",
+  "topical_confidence": "medium",
+  "metric": "Enrolments from organic search on the primary AI course page",
+  "course_terms": [
+   [
+    "artificial-intelligence",
+    10
+   ],
+   [
+    "machine-learning",
+    7
+   ],
+   [
+    "deep-learning",
+    5
+   ],
+   [
+    "generative-ai",
+    6
+   ],
+   [
+    "ai",
+    3
+   ]
+  ],
+  "blog_terms": [
+   [
+    "ai-career",
+    12
+   ],
+   [
+    "career-ai",
+    12
+   ],
+   [
+    "ai-job",
+    10
+   ],
+   [
+    "artificial-intelligence",
+    4
+   ]
+  ],
+  "cluster": {
+   "angle": "Changing career into AI (informational cluster supporting the course page)",
+   "pillar": {
+    "title": "How to move into an AI career without a tech background",
+    "kw": "AI career change",
+    "faqs": [
+     "Can you get into AI without a degree?",
+     "How long does it take to learn AI?",
+     "What AI jobs are in demand in the UK?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "AI jobs in demand in the UK",
+     "kw": "AI jobs UK",
+     "q": "Which AI roles are UK employers hiring for?",
+     "terms": [
+      [
+       "ai-job",
+       12
+      ],
+      [
+       "ai-career",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "Machine learning vs AI: what's the difference?",
+     "kw": "machine learning vs AI",
+     "q": "Is machine learning the same as AI?",
+     "terms": [
+      [
+       "machine-learning",
+       10
+      ],
+      [
+       "ai-vs",
+       8
+      ]
+     ]
+    },
+    {
+     "title": "Can you learn AI without coding?",
+     "kw": "AI without coding",
+     "q": "Do you need Python to work in AI?",
+     "terms": [
+      [
+       "no-code",
+       10
+      ],
+      [
+       "without-coding",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Prompt engineering for beginners",
+     "kw": "prompt engineering basics",
+     "q": "What is prompt engineering?",
+     "terms": [
+      [
+       "prompt-engineering",
+       12
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "data-centre-technician",
+  "keyword": "data centre technician",
+  "related": [
+   "data centre jobs",
+   "data center technician UK",
+   "IT infrastructure career"
+  ],
+  "intent": "Informational (career)",
+  "audience": "Career changers and IT support staff exploring infrastructure roles as UK data-centre capacity grows",
+  "events": [
+   "uk-data-centres",
+   "enterprise-ai-demand"
+  ],
+  "what_changed": "DSIT published regional estimates of Great Britain's data-centre capacity, while AI demand drives continued data-centre expansion.",
+  "why_work": "Infrastructure growth creates entry-level technical roles that people research before retraining. Existing IT support and networking courses may fit; a dedicated data-centre course is a concept to validate.",
+  "preferred_action": "new_or_validate",
+  "brand_pref": [
+   "Janets",
+   "Training Express",
+   "One Education"
+  ],
+  "effort": "M",
+  "impact": "low",
+  "topical_confidence": "low",
+  "metric": "Organic clicks; click-through to IT support or networking courses",
+  "course_terms": [
+   [
+    "data-centre",
+    12
+   ],
+   [
+    "data-center",
+    12
+   ],
+   [
+    "comptia",
+    6
+   ],
+   [
+    "it-support",
+    6
+   ],
+   [
+    "networking",
+    5
+   ],
+   [
+    "ccna",
+    5
+   ],
+   [
+    "server",
+    4
+   ]
+  ],
+  "blog_terms": [
+   [
+    "data-centre",
+    12
+   ],
+   [
+    "data-center",
+    12
+   ],
+   [
+    "it-support",
+    5
+   ],
+   [
+    "comptia",
+    5
+   ]
+  ],
+  "concept": {
+   "title": "Data centre technician foundations",
+   "audience": "Career changers and IT support staff",
+   "outcome": "Understand data-centre infrastructure, power, cooling, cabling and safe working, ready for entry-level technician roles",
+   "validation": "Check UK job-board volume for 'data centre technician' and run the pillar article with a waitlist CTA before building."
+  },
+  "cluster": {
+   "angle": "Getting into data-centre work in the UK",
+   "pillar": {
+    "title": "How to become a data centre technician in the UK",
+    "kw": "data centre technician",
+    "faqs": [
+     "What qualifications do data centre technicians need?",
+     "How much do data centre technicians earn in the UK?",
+     "Is data centre work shift-based?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "Data centre jobs in the UK: roles and entry routes",
+     "kw": "data centre jobs",
+     "q": "What entry-level jobs exist in data centres?",
+     "terms": [
+      [
+       "data-centre",
+       12
+      ],
+      [
+       "data-center",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "CompTIA A+ vs Network+ for infrastructure roles",
+     "kw": "CompTIA A+ vs Network+",
+     "q": "Which CompTIA certificate should I take first?",
+     "terms": [
+      [
+       "comptia",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "Networking basics for beginners",
+     "kw": "networking basics",
+     "q": "What is the difference between a switch and a router?",
+     "terms": [
+      [
+       "networking-basic",
+       12
+      ],
+      [
+       "computer-network",
+       10
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "eyfs-framework",
+  "keyword": "EYFS framework",
+  "related": [
+   "EYFS statutory framework",
+   "early years foundation stage",
+   "EYFS changes"
+  ],
+  "intent": "Informational",
+  "audience": "Early years practitioners, nursery managers, childminders and learners on early years courses",
+  "events": [
+   "dfe-eyfs"
+  ],
+  "what_changed": "DfE republished the early years foundation stage statutory framework on 16 December 2026.",
+  "why_work": "Practitioners must follow the current framework and search when it changes. Several brands already publish EYFS explainers, so updating the strongest existing article is likely better than adding another.",
+  "preferred_action": "update_or_new",
+  "brand_pref": [
+   "One Education",
+   "Apex Learning",
+   "Training Express"
+  ],
+  "effort": "S",
+  "impact": "medium",
+  "topical_confidence": "high",
+  "metric": "Recovered or grown organic clicks to the updated EYFS article; click-through to early years courses",
+  "course_terms": [
+   [
+    "eyfs",
+    12
+   ],
+   [
+    "early-years",
+    9
+   ],
+   [
+    "childcare",
+    5
+   ],
+   [
+    "nursery",
+    5
+   ]
+  ],
+  "blog_terms": [
+   [
+    "eyfs",
+    12
+   ],
+   [
+    "early-years-foundation",
+    12
+   ],
+   [
+    "early-years",
+    6
+   ]
+  ],
+  "cluster": {
+   "angle": "The EYFS framework for practitioners",
+   "pillar": {
+    "title": "The EYFS framework explained for early years practitioners",
+    "kw": "EYFS framework",
+    "faqs": [
+     "What are the seven areas of learning in the EYFS?",
+     "Who has to follow the EYFS?",
+     "What changed in the latest EYFS framework?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "The seven EYFS areas of learning, with examples",
+     "kw": "EYFS areas of learning",
+     "q": "What are the prime and specific areas?",
+     "terms": [
+      [
+       "areas-of-learning",
+       12
+      ],
+      [
+       "eyfs-area",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "EYFS safeguarding and welfare requirements",
+     "kw": "EYFS safeguarding",
+     "q": "What are the EYFS safeguarding requirements?",
+     "terms": [
+      [
+       "eyfs-safeguarding",
+       12
+      ],
+      [
+       "safeguarding-early-years",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Early years qualifications explained",
+     "kw": "early years qualifications",
+     "q": "What qualification do you need to work in a nursery?",
+     "terms": [
+      [
+       "early-years-qualification",
+       12
+      ],
+      [
+       "level-3-early-years",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "Observation and assessment in the EYFS",
+     "kw": "EYFS observations",
+     "q": "How do you write an EYFS observation?",
+     "terms": [
+      [
+       "eyfs-observation",
+       12
+      ],
+      [
+       "observation",
+       6
+      ]
+     ]
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,640 @@
+#!/usr/bin/env python3
+"""Build the News & Opportunity Dashboard data bundle and per-suggestion workbooks.
+
+Inputs (data/):
+  sources.json, news_ingest_*.json, opportunities.json, crawl/*.txt|tsv, ../brand-sitemaps.json
+Outputs (site/):
+  data/bundle.json, workbooks/blog-cluster-{brand}-{kw}.xlsx
+Idempotent: stable IDs from URLs and suggestion IDs; plan version = hash of plan content.
+"""
+import json, re, glob, hashlib, os, datetime, sys
+from pathlib import Path
+from openpyxl import Workbook
+from openpyxl.styles import Font, Alignment, PatternFill
+from openpyxl.utils import get_column_letter
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / 'data'
+SITE = ROOT / 'site'
+NOW = datetime.datetime.now(datetime.timezone.utc)
+TODAY = NOW.date().isoformat()
+
+def sid(s, n=10):
+    return hashlib.sha1(s.encode()).hexdigest()[:n]
+
+def slug(s):
+    return re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', s.lower())).strip('-')
+
+# ---------------- registry ----------------
+REG = json.load(open(ROOT / 'brand-sitemaps.json'))
+BRANDS = REG['brands']
+HOST2BRAND = {}
+for b in BRANDS:
+    h = re.sub(r'^https?://', '', b['official_site']).strip('/')
+    HOST2BRAND[h] = b
+
+# ---------------- crawl parsing ----------------
+DATE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
+
+def parse_crawl(path):
+    out = {'host': None, 'index': None, 'courses': 0, 'posts': 0, 'files': [], 'q': []}
+    for line in open(path, encoding='utf-8'):
+        line = line.rstrip('\n')
+        if not line.strip():
+            continue
+        if '\t' in line:
+            parts = line.split('\t')
+        else:
+            parts = line.split(' ')
+        tag = parts[0]
+        if tag == 'BRAND':
+            if '\t' not in line:
+                parts = line.split()
+            out['host'] = parts[1]
+            for p in parts[2:]:
+                k, v = p.split(':')
+                out[{'index': 'index', 'courses': 'courses', 'posts': 'posts'}[k]] = int(v)
+        elif tag == 'H':
+            p = line.split()
+            out['files'].append({'file': p[1], 'status': int(p[2]), 'entries': int(p[3])})
+        elif tag == 'Q':
+            if '\t' in line:
+                f = parts[1:]
+                qid, path_, score, st, fin, can, ty, ni, pd, title = (f + [''] * 10)[:10]
+            else:
+                f = line.split(' ')[1:]
+                qid, path_, score, st, fin, can, ty, ni = f[:8]
+                rest = f[8:]
+                pd = ''
+                if rest and DATE.match(rest[0]):
+                    pd, rest = rest[0], rest[1:]
+                title = ' '.join(rest)
+            out['q'].append({'qid': qid, 'path': path_, 'score': float(score), 'status': int(st or 0),
+                             'final_ok': fin == '1', 'canonical': {'1': 'self', '0': 'other', '2': 'missing'}.get(can, '?'),
+                             'type': ty, 'noindex': ni == '1', 'published': pd, 'title': title.strip()})
+    return out
+
+CRAWL = {}
+CRAWL_DIR = ROOT / 'collector-data' / 'crawl' if (ROOT / 'collector-data' / 'crawl').exists() else DATA / 'crawl'
+for p in sorted(glob.glob(str(CRAWL_DIR / '*'))):
+    c = parse_crawl(p)
+    if c['host']:
+        CRAWL[c['host']] = c
+
+# ---------------- verification ----------------
+STOP = set('the a an and or of for in to with your you how what is are uk online course training level diploma certificate complete guide program programme job ready career at on by from this that'.split())
+
+def norm_tok(t):
+    t = t.lower()
+    return t[:-1] if len(t) > 3 and t.endswith('s') and not t.endswith('ss') else t
+
+def toks(s):
+    return {norm_tok(t) for t in re.findall(r'[a-z0-9]+', s.lower())} - STOP
+
+def substantiated(slug_path, title, phrases):
+    """The page title must contain the tokens of at least one matched query phrase, and share
+    most of the slug's distinctive words. Catches slugs that resolve to unrelated pages."""
+    tt = toks(title)
+    if not tt:
+        return False, 'No title on page'
+    st = toks(slug_path.strip('/').split('/')[-1].replace('-', ' '))
+    phrase_hit = any(set(norm_tok(x) for x in p.split('-')) - STOP <= tt for p, _ in phrases if set(norm_tok(x) for x in p.split('-')) - STOP)
+    overlap = len(st & tt) / max(1, len(st))
+    if overlap < 0.4:
+        return False, 'Title does not match the URL slug'
+    if not phrase_hit:
+        return False, 'Title does not mention the matched topic'
+    return True, ''
+
+OPPS = json.load(open(DATA / 'opportunities.json'))
+OPP_BY = {o['id']: o for o in OPPS}
+
+def phrases_for(qid):
+    oid, part = qid.split(':')
+    o = OPP_BY.get(oid)
+    if not o:
+        return []
+    if part == 'c':
+        return o['course_terms']
+    if part == 'b':
+        return o['blog_terms']
+    i = int(part[1:]) - 1
+    return o['cluster']['supporting'][i]['terms']
+
+# Manual relevance exclusions recorded during review (page verified but wrong audience/topic).
+REVIEW_REJECT = {
+    # Java programming courses that mention generative AI are not an AI-at-work or agentic AI match.
+    '/course/java-programming-with-chatgpt-learn-using-generative-ai/': 'Programming course, wrong audience for this intent',
+    '/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/': 'Programming course, wrong audience for this intent',
+    '/course/artificial-intelligence-in-digital-marketing/': 'Marketing-specific AI course',
+    '/course/digital-marketing-advanced-skills/': 'Marketing course, not basic digital skills',
+    '/course/digital-skills-digital-marketing/': 'Marketing course, not basic digital skills',
+    '/course/level-3-diploma-in-digital-photography-skills/': 'Photography course',
+    '/course/personal-development-quantum-leap-strategy/': 'Personal development, unrelated to quantum computing',
+    '/online-chainsaw-safety-course/': 'Unrelated safety topic',
+    '/reasons-to-become-a-nursery-teacher/': 'Nursery career post, not ECT induction',
+    '/8-principles-of-data-protection/': 'Covers the repealed Data Protection Act 1998 principles; partial overlap only',
+    '/early-years-practitioner-job-ready-programme-with-career-guidance/': 'Early years, not school teaching',
+    '/course/early-years-practitioner-job-ready-programme-with-career-guidance/': 'Early years, not school teaching',
+    '/turn-ai-skills-into-income-23-freelance-work-ideas/': 'Freelancing angle, different intent',
+    '/how-ai-and-technology-are-reshaping-health-and-social-care-education/': 'Health and social care education, different audience',
+    '/digital-skills-assistive-technology-how-the-updated-care-certificate-prepares-you-for-future-care/': 'Care Certificate angle, different intent',
+    '/mastering-new-skills-with-ai-how-writing-tools-aid-online-education/': 'AI writing tools for learners, not teachers',
+    '/revolutionising-e-learning-the-best-ai-tools-to-enhance-online-education/': 'Online learners, not classroom teachers',
+    '/adapting-to-the-digital-era-how-ai-can-support-online-education/': 'Online learners, not classroom teachers',
+    '/the-leading-10-ai-tutors-and-homework-helpers-revolutionizing-education/': 'Pupil homework tools, partial overlap',
+    '/how-chat-gpt-ai-is-useful-for-education-on-daily-life/': 'General audience, partial overlap',
+    '/how-to-become-a-teacher-assistant/': 'Teaching assistant route, not ECT induction',
+    '/eyfs-phonics-assessment-methods/': 'Phonics assessment, narrower intent',
+    '/how-to-become-an-eyfs-teaching-assistant-in-the-uk/': 'Career route, different intent',
+    '/course/computer-security-basics-training-certificate/': 'Security course, not general digital skills',
+    '/course/digital-skills-for-teachers/': 'Teacher audience only',
+    '/course/teaching-assistant-level-3-early-years-teaching-child-care-with-complete-career-guide/': 'Matched "early" and "career" from separate words (early years, career guide)',
+    '/course/teaching-assistant-level-3-early-years-and-child-care-with-complete-career-guide/': 'Matched "early" and "career" from separate words (early years, career guide)',
+    '/course/level-3-diploma-for-early-years-care-and-education-with-complete-career-guide/': 'Early years course, not school teaching',
+    '/course/python-tensorflow-deep-dive-into-machine-learning-ai/': 'Programming-heavy; wrong level for career changers',
+    '/course/python-tensorflow-deep-dive-into-machine-learning/': 'Programming-heavy; wrong level for career changers',
+    '/essential-digital-tools-international-students-uk/': 'International-student tools, different intent',
+    '/online-safety-for-kids/': "Children's online safety, different audience",
+    '/online-safety-for-children/': "Children's online safety, different audience",
+    '/health-safety-online-training-to-reduce-workplace-accidents/': 'Health and safety, unrelated',
+    '/the-essentials-of-digital-marketing-strategies-channels-and-core-principles/': 'Digital marketing, different intent',
+    'essential-digital-skills:s1|/the-basics-of-computer-networking-understanding-how-networks-communicate/': 'Networking, not basic computer skills',
+    '/course/digital-marketing-manager-job-ready-skills-with-career-guide/': 'Marketing course, not basic digital skills',
+    '/course/retail-apprenticeship-program-for-sales-associates-cpd-certified/': 'Retail course, not end-point assessment',
+    '/course/electrician-apprenticeships-training/': 'Trade course, not end-point assessment',
+    '/how-to-become-a-pe-teacher/': 'PE-specific career route',
+    '/course/java-certification-cryptography-architecture/': 'Java developer course, wrong audience',
+    '/course/java-cryptography-architecture-messagedigest-mac-pbkdf2/': 'Java developer course, wrong audience',
+    '/course/tech-skills-mastery-bundle-machine-learning-web-design-chatgpt-keyword-research/': 'Mixed bundle, weak fit',
+    '/course/kyc-aml-gdpr-training/': 'Financial compliance bundle, weaker fit for staff GDPR',
+    '/course/gdpr-training-for-data-protection-officers/': 'DPO-level course, too advanced for general staff',
+    '/course/advanced-diploma-in-uk-employment-law-gdpr-training/': 'Employment law bundle, weaker fit',
+    '/course/gdpr-certificate-classroom-training-course/': 'Classroom delivery, not online staff training',
+    '/course/chatgpt-artificial-intelligence-open-ai/': None,
+}
+
+def candidates():
+    """Flatten crawl results into candidate records with verification verdicts."""
+    rows = []
+    for host, c in CRAWL.items():
+        b = HOST2BRAND.get(host)
+        if not b:
+            continue
+        for q in c['q']:
+            ok = q['status'] == 200 and q['final_ok'] and not q['noindex']
+            reason = ''
+            if q['status'] != 200:
+                reason = f"HTTP {q['status']}"
+            elif not q['final_ok']:
+                reason = 'Redirects elsewhere'
+            elif q['noindex']:
+                reason = 'Page is noindex'
+            if ok and q['canonical'] == 'other':
+                ok, reason = False, 'Canonical points to a different URL'
+            if ok:
+                ok2, r2 = substantiated(q['path'], q['title'], phrases_for(q['qid']))
+                if not ok2:
+                    ok, reason = False, r2
+            rv = REVIEW_REJECT.get(q['qid'] + '|' + q['path'], REVIEW_REJECT.get(q['path']))
+            if ok and rv:  # None means reviewed and kept
+                ok, reason = False, 'Reviewed: ' + rv
+            kind = 'course' if q['qid'].endswith(':c') else 'blog'
+            if kind == 'course' and '/course/' not in q['path'] and '/bundle' not in q['path']:
+                ok, reason = False, 'Not a course URL'
+            title = re.split(r'\s+[|~•]\s+', q['title'])[0]
+            title = re.sub(r'\s+[–-]\s+(Training Express|Cambridge Open Academy|The Teachers Train.*|Course Ga.*)$', '', title).strip()
+            rows.append({'qid': q['qid'], 'brand': b['brand'], 'host': host, 'url': 'https://' + host + q['path'],
+                         'path': q['path'], 'score': q['score'], 'title': title, 'raw_title': q['title'], 'kind': kind,
+                         'published': q['published'], 'verified': ok, 'reject_reason': reason,
+                         'canonical': q['canonical']})
+    return rows
+
+CANDS = candidates()
+
+# ---------------- news ----------------
+SRC = {s['id']: s for s in json.load(open(DATA / 'sources.json'))['news_sources']}
+runs = sorted(glob.glob(str(DATA / 'news_ingest_*.json')))
+NEWS, SRC_RUNS, seen = [], {}, {}
+for rp in runs:
+    run = json.load(open(rp))
+    for sr in run['source_runs']:
+        prev = SRC_RUNS.get(sr['source'])
+        rec = dict(sr, run_id=run['run_id'], at=run['discovered_at'])
+        if sr['status'] == 'ok':
+            rec['last_success'] = run['discovered_at']
+        elif prev and prev.get('last_success'):
+            rec['last_success'] = prev['last_success']
+        SRC_RUNS[sr['source']] = rec
+    for it in run['items']:
+        nid = sid(it['url'])
+        if nid in seen:
+            continue  # idempotent: same URL never duplicates
+        seen[nid] = True
+        s = SRC[it['src']]
+        NEWS.append(dict(it, id=nid, publisher=s['publisher'], discovered=run['discovered_at']))
+NEWS.sort(key=lambda x: x['published'], reverse=True)
+EVENTS = {}
+for n in NEWS:
+    EVENTS.setdefault(n['event'], []).append(n['id'])
+
+# ---------------- opportunities ----------------
+BRAND_ORDER = [b['brand'] for b in BRANDS]
+COVERAGE = {}
+for b in BRANDS:
+    h = re.sub(r'^https?://', '', b['official_site']).strip('/')
+    c = CRAWL.get(h)
+    if not c:
+        COVERAGE[b['brand']] = {'status': 'not_crawled', 'note': 'No crawl result this run; last successful data retained if any.'}
+    else:
+        bad = [f for f in c['files'] if f['status'] != 200]
+        st = 'partial' if bad or c['index'] != 200 else 'complete'
+        note = ''
+        if b.get('coverage_status') == 'partial':
+            note = b.get('coverage_note', '')
+        if bad:
+            note = (note + ' ' if note else '') + 'Failed: ' + ', '.join(f"{f['file']} (HTTP {f['status']})" for f in bad)
+        COVERAGE[b['brand']] = {'status': st, 'note': note.strip()}
+
+
+def kw_toks(s):
+    return toks(s) - {'what', 'why', 'which', 'explained', 'guide', 'staff'}
+
+def title_rank(r, oid, extra_kw):
+    """Relevance from the page title, not the slug: phrase weights found in the title,
+    plus a boost when the title carries every core word of the suggestion keyword."""
+    tt = toks(r['title'])
+    sc = 0
+    for p_, w in phrases_for(r['qid']):
+        need = set(norm_tok(x) for x in p_.split('-')) - STOP
+        if need and need <= tt:
+            sc += w
+    core = kw_toks(extra_kw)
+    if core and core <= tt:
+        sc += 6
+    return sc
+
+def overlap(title, kw):
+    k = kw_toks(kw)
+    return len(k & toks(title)) / max(1, len(k))
+
+def pick(oid, part, kw):
+    qid = f'{oid}:{part}'
+    rows = [r for r in CANDS if r['qid'] == qid]
+    for r in rows:
+        r['rank'] = title_rank(r, oid, kw) if r['verified'] else 0
+    ver = sorted([r for r in rows if r['verified']], key=lambda r: (r['rank'], r['score']), reverse=True)
+    rej = [r for r in rows if not r['verified']]
+    return ver, rej
+
+def plan_version(o):
+    return sid(json.dumps(o, sort_keys=True), 8)
+
+def choose_course(course_ver, publish, pref):
+    if not course_ver:
+        return None
+    best = course_ver[0]['rank']
+    same = [r for r in course_ver if r['brand'] == publish and r['rank'] >= 0.4 * best]
+    if same:
+        return same[0]
+    near = [r for r in course_ver if r['rank'] >= 0.85 * best]
+    for b in pref:
+        for r in near:
+            if r['brand'] == b:
+                return r
+    return course_ver[0]
+
+def brief(r, keys=('brand', 'url', 'title', 'published')):
+    return {k: r.get(k) for k in keys}
+
+COMPLETE = [b for b, v in COVERAGE.items() if v['status'] == 'complete']
+_dem = sorted(glob.glob(str(DATA / 'demand_*.json')))
+DEMAND = json.load(open(_dem[-1])) if _dem else {'keywords': {}, 'checked_on': None, 'method': {}}
+
+def trend_label(k):
+    if not k:
+        return None
+    if k.get('weeks') is None and not k.get('trend_kw'):
+        return None
+    if not k.get('weeks'):
+        return {'cls': 'nodata', 'label': 'No UK Trends data', 'detail': 'Google Trends returned no UK data for this phrase: likely very low search interest.'}
+    if k['zero_weeks'] >= 26:
+        return {'cls': 'sparse', 'label': 'Sparse UK interest', 'detail': f"Zero relative interest in {k['zero_weeks']} of {k['weeks']} weeks; the recent figure ({k['last4w']}) is not a reliable trend."}
+    r = (k['last4w'] or 0) / max(1, k['prior'] or 0)
+    cls = 'rising' if r >= 1.25 else 'falling' if r <= 0.8 else 'stable'
+    return {'cls': cls, 'label': {'rising': 'Rising UK interest', 'falling': 'Falling UK interest', 'stable': 'Steady UK interest'}[cls],
+            'detail': f"Google Trends UK, last 4 weeks averaged {k['last4w']} against {k['prior']} for the prior 48 weeks (relative 0-100, not volume)."}
+OUT_OPPS = []
+for o in OPPS:
+    pref = o['brand_pref']
+    pk = o['cluster']['pillar']['kw']
+    course_ver, course_rej = pick(o['id'], 'c', o['keyword'])
+    blog_ver, blog_rej = pick(o['id'], 'b', pk)
+    # same-intent articles: title must carry most of the pillar or suggestion keyword
+    same_intent = [r for r in blog_ver if max(overlap(r['title'], pk), overlap(r['title'], o['keyword'])) >= 0.66]
+    pa = o['preferred_action']
+    action, existing = None, None
+    dm = DEMAND['keywords'].get(o['id'])
+    ranked = None
+    for pr in (dm or {}).get('portfolio_ranking', []):
+        ranked = next((r for r in blog_ver if r['brand'] == pr['brand'] and overlap(r['title'], pr['title']) >= 0.5), None)
+        if ranked:
+            ranked = dict(ranked, serp_position=pr['position'])
+            break
+    if ranked and pa != 'improve_course':
+        publish, action, existing = ranked['brand'], 'update_article', ranked
+    elif pa == 'improve_course' and course_ver:
+        c0 = choose_course(course_ver, None, pref)
+        publish, action = c0['brand'], 'improve_course'
+    else:
+        upd = None
+        for b in pref:
+            upd = next((r for r in same_intent if r['brand'] == b), None)
+            if upd:
+                break
+        if not upd and same_intent and pa in ('update_or_new',):
+            upd = same_intent[0]
+        if upd and pa != 'validate_course':
+            publish, action, existing = upd['brand'], 'update_article', upd
+        else:
+            with_course = {r['brand'] for r in course_ver if r['rank'] >= 0.6 * course_ver[0]['rank']} if course_ver else set()
+            publish = next((b for b in pref if b in with_course), pref[0])
+            if pa == 'validate_course' or (pa == 'new_or_validate' and not course_ver):
+                action = 'validate_course'
+            else:
+                action = 'new_article'
+    course = choose_course(course_ver, publish, pref)
+    match_type = None if not course else ('internal' if course['brand'] == publish else 'cross-brand')
+    incomplete = [b for b, v in COVERAGE.items() if v['status'] != 'complete']
+    if course:
+        course_status = 'Verified'
+    elif incomplete:
+        course_status = f"No relevant course found in {len(COMPLETE)} fully crawled catalogues; catalogue coverage incomplete for {', '.join(incomplete)}"
+    else:
+        course_status = 'No relevant course found'
+    # competing same-intent pages on the publishing brand
+    competing = [r for r in blog_ver if r['brand'] == publish and (not existing or r['url'] != existing['url'])
+                 and (r in same_intent or r['score'] >= 20)]
+    related = [r for r in blog_ver if (not existing or r['url'] != existing['url']) and r not in competing][:5]
+    sup = []
+    for i, s_ in enumerate(o['cluster']['supporting']):
+        v, rj = pick(o['id'], f's{i+1}', s_['kw'])
+        upd = next((r for r in v if r['brand'] == publish and overlap(r['title'], s_['kw']) >= 0.66), None)
+        sup.append({'title': s_['title'], 'kw': s_['kw'], 'q': s_['q'], 'action': 'update' if upd else 'new',
+                    'update_url': upd['url'] if upd else None, 'update_title': upd['title'] if upd else None,
+                    'overlap': [brief(r) for r in v[:3]],
+                    'rejected': [dict(brief(r, ('brand', 'url')), title=r['raw_title'], reason=r['reject_reason']) for r in rj[:3]]})
+    # pages to fix first: strong slug matches whose page metadata contradicts them
+    issues = []
+    for r in course_rej + blog_rej:
+        if r['reject_reason'] in ('Title does not match the URL slug', 'Canonical points to a different URL') and r['score'] >= 5:
+            issues.append({'brand': r['brand'], 'url': r['url'], 'served_title': r['raw_title'], 'issue': r['reject_reason']})
+    for i, s_ in enumerate(o['cluster']['supporting']):
+        for r in [c for c in CANDS if c['qid'] == f"{o['id']}:s{i+1}" and not c['verified']]:
+            if r['reject_reason'] == 'Title does not match the URL slug' and r['score'] >= 9 and r['url'] not in [x['url'] for x in issues]:
+                issues.append({'brand': r['brand'], 'url': r['url'], 'served_title': r['raw_title'], 'issue': r['reject_reason']})
+    stories = [n for n in NEWS if n['event'] in o['events']]
+    imp = {'high': 3, 'medium': 2, 'low': 1}[o['impact']]
+    conf = {'high': 3, 'medium': 2, 'low': 1}[o['topical_confidence']]
+    eff = {'S': 3, 'M': 2, 'L': 1}[o['effort']]
+    uk_hi = sum(1 for n in stories if n['uk'] == 'high')
+    tl = trend_label(dm)
+    tadj = {'rising': 1.5, 'stable': 1, 'falling': 0, 'sparse': -0.5, 'nodata': -1}.get(tl['cls'], 0) if tl else 0
+    priority = round(imp * 2 + conf * 1.5 + eff + min(uk_hi, 4) * 0.5 + (1 if course else 0) + tadj + (1.5 if ranked else 0), 1)
+    rec = {
+        'id': o['id'], 'keyword': o['keyword'], 'related': o['related'], 'intent': o['intent'], 'audience': o['audience'],
+        'what_changed': o['what_changed'], 'why_work': o['why_work'], 'metric': o['metric'],
+        'action': action, 'publish_brand': publish, 'effort': o['effort'], 'impact': o['impact'],
+        'topical_confidence': o['topical_confidence'],
+        'demand': {'status': 'unverified', 'note': 'No UK search volume: the Ahrefs account is on the Free plan, which has no Keywords Explorer access. Google Trends shows relative interest only and cannot pass the volume gate.',
+                   'trend': tl, 'checked_on': DEMAND.get('checked_on'),
+                   'serp': dm and dm.get('serp_kw') and {k: dm.get(k) for k in ('serp_kw', 'aio', 'top', 'paa', 'note', 'portfolio_ranking', 'serp_checked_on')}},
+        'ranking_page': ranked and {**brief(ranked), 'position': ranked['serp_position']},
+        'priority': priority, 'events': o['events'], 'story_ids': [n['id'] for n in stories],
+        'course': course and brief(course, ('brand', 'url', 'title')),
+        'course_alternatives': [brief(r, ('brand', 'url', 'title')) for r in course_ver if not course or r['url'] != course['url']][:5],
+        'course_rejected': [dict(brief(r, ('brand', 'url')), title=r['raw_title'], reason=r['reject_reason']) for r in course_rej][:8],
+        'course_status': course_status, 'match_type': match_type,
+        'existing_article': existing and brief(existing),
+        'competing_pages': [brief(r) for r in competing][:3],
+        'other_articles': [brief(r) for r in related],
+        'article_rejected': [dict(brief(r, ('brand', 'url')), title=r['raw_title'], reason=r['reject_reason']) for r in blog_rej][:5],
+        'overlap_brands': sorted({r['brand'] for r in blog_ver + course_ver}),
+        'cluster': o['cluster'], 'supporting': sup, 'concept': o.get('concept'), 'site_issues': issues[:5],
+        'plan_version': plan_version(o), 'unchecked_brands': incomplete,
+    }
+    OUT_OPPS.append(rec)
+
+def course_fit_text(r):
+    c = r['course']
+    if not c:
+        return None
+    if r['match_type'] == 'cross-brand':
+        lead = f"Cross-brand: {r['publish_brand']} has no verified course that fits as well, so the link goes to {c['brand']}. "
+    else:
+        lead = f"Same brand ({c['brand']}), so the link stays internal. "
+    return lead + f"Its page title, '{c['title']}', confirms it teaches what a reader searching '{r['keyword']}' would want to do next."
+
+for r in OUT_OPPS:
+    r['course_fit'] = course_fit_text(r)
+    a, ea = r['action'], r['existing_article']
+    if a == 'update_article':
+        extra = f" Consolidate {r['competing_pages'][0]['url']} into it so the brand has one primary URL for this intent." if r['competing_pages'] else ''
+        rk = f" It already ranks #{r['ranking_page']['position']} on Google UK, so protect what works while refreshing it." if r.get('ranking_page') else ''
+        r['next_step'] = f"Update {ea['url']} with the new angle and add the course link.{rk}{extra}"
+    elif a == 'improve_course':
+        r['next_step'] = f"Improve the course page {r['course']['url']}: answer the search intent above the fold, add FAQs, and point the informational cluster at it."
+    elif a == 'validate_course':
+        r['next_step'] = 'Run the low-cost validation before building: publish the pillar with a waitlist CTA and measure sign-ups for four weeks.'
+    else:
+        r['next_step'] = f"Write the new pillar on {r['publish_brand']} and link it to the matched course." if r['course'] else f"Write the new pillar on {r['publish_brand']}. There is no verified course to link, so use a newsletter or guide CTA."
+OUT_OPPS.sort(key=lambda r: r['priority'], reverse=True)
+
+# ---------------- workbooks ----------------
+HDR = Font(bold=True, color='FFFFFF')
+HFILL = PatternFill('solid', fgColor='111111')
+WARN = PatternFill('solid', fgColor='FFF1C2')
+WRAP = Alignment(wrap_text=True, vertical='top')
+
+def lit(v):
+    """Store external text as a literal value (never a formula)."""
+    if isinstance(v, str) and v[:1] in ('=', '+', '-', '@'):
+        return "'" + v
+    return v
+
+def sheet(ws, header, rows, widths):
+    ws.append(header)
+    for c in ws[1]:
+        c.font, c.fill, c.alignment = HDR, HFILL, Alignment(wrap_text=True, vertical='center')
+    for r in rows:
+        ws.append([lit(x) for x in r])
+    for i, w in enumerate(widths, 1):
+        ws.column_dimensions[get_column_letter(i)].width = w
+    for row in ws.iter_rows(min_row=2):
+        for c in row:
+            c.alignment = WRAP
+            if isinstance(c.value, str) and c.value.startswith('https://'):
+                c.hyperlink = c.value
+                c.font = Font(color='0B57D0', underline='single')
+    ws.auto_filter.ref = ws.dimensions
+    ws.freeze_panes = 'A2'
+
+def workbook(r):
+    wb = Workbook()
+    s = wb.active
+    s.title = 'Summary'
+    c = r['course']
+    ea = r['existing_article']
+    stories = [n for n in NEWS if n['id'] in r['story_ids']]
+    lead = stories[0] if stories else None
+    sup = r['supporting']
+    n_posts = 1 + len(sup)
+    dm = r['demand'].get('serp')
+    tl = r['demand'].get('trend')
+    missing = [
+        'UK search volume for every primary keyword (Semrush UK export or Ahrefs UK on a paid plan; gate: SEMrush 90+/month and KD < 50, or Ahrefs 100+ and Easy/Medium)',
+        'Keyword difficulty for every primary keyword',
+        'Google UK SERP review for the supporting-post keywords' if dm else 'Google UK SERP review and People Also Ask capture',
+    ]
+    if not c:
+        missing.append(f"Course match: {r['course_status']}")
+    if r['unchecked_brands']:
+        missing.append('Catalogue coverage incomplete for: ' + ', '.join(r['unchecked_brands']))
+    action_label = {'new_article': 'Publish a new article', 'update_article': 'Update an existing article', 'improve_course': 'Improve an existing course page', 'validate_course': 'Validate a new course concept'}[r['action']]
+    rows = [
+        ('Status', 'PROVISIONAL: demand evidence missing. Do not publish as verified.'),
+        ('Primary article action', action_label),
+        ('Original suggestion keyword', r['keyword']),
+        ('Suggestion intent', r['intent']),
+        ('Cluster angle', r['cluster']['angle'] + (' (informational angle; the original keyword is transactional and is served by the course page)' if 'Transactional' in r['intent'] else '')),
+        ('Publishing brand', r['publish_brand']),
+        ('Linked news source', lead['title'] if lead else ''),
+        ('News publisher and date', f"{lead['publisher']}, {lead['published'][:10]}" if lead else ''),
+        ('News URL', lead['url'] if lead else ''),
+        ('What changed', r['what_changed']),
+        ('Audience', r['audience']),
+        ('Why it could work', r['why_work']),
+        ('Google Trends (UK, relative)', (tl['label'] + ': ' + tl['detail']) if tl else 'Not checked'),
+        ('Google UK SERP', (dm['note'] + (' AI Overview shown.' if dm.get('aio') else '')) if dm else 'Not checked'),
+        ('Portfolio page already ranking', f"{r['ranking_page']['url']} (#{r['ranking_page']['position']} on Google UK)" if r.get('ranking_page') else 'None in the top results checked'),
+        ('Existing article (same intent)', ea['url'] if ea else 'None found in 16-brand blog indexes'),
+        ('Competing page to consolidate', r['competing_pages'][0]['url'] if r['competing_pages'] else 'None'),
+        ('Matched course', c['title'] if c else r['course_status']),
+        ('Course brand', c['brand'] if c else ''),
+        ('Course URL', c['url'] if c else ''),
+        ('Match type', (r['match_type'] or '').replace('-', ' ').capitalize() if c else ''),
+        ('Why the course fits', r['course_fit'] or ''),
+        ('Verified rows', '0'),
+        ('Provisional rows', str(n_posts)),
+        ('Missing evidence', '\n'.join('• ' + m for m in missing)),
+        ('Next action', r['next_step']),
+        ('Suggestion ID / plan version', f"{r['id']} / {r['plan_version']}"),
+        ('Generated', NOW.strftime('%Y-%m-%d %H:%M UTC')),
+    ]
+    sheet(s, ['Field', 'Value'], rows, [30, 100])
+    s['B2'].fill = WARN
+    s['B2'].font = Font(bold=True)
+    s['B3'].font = Font(bold=True)
+    # Blog Cluster
+    bc = wb.create_sheet('Blog Cluster')
+    hdr = ['Role', 'Action', 'Title', 'Primary keyword', 'Intent', 'Proposed slug or existing URL', 'Supporting keywords / FAQs',
+           'UK volume', 'Difficulty', 'Data source and date', 'Evidence status', 'Related course URL', 'Internal-link target', 'Anchor / CTA']
+    p = r['cluster']['pillar']
+    pill_act = 'update' if r['action'] == 'update_article' else 'new'
+    pill_slug = ea['url'] if (ea and pill_act == 'update') else '/' + slug(p['kw']) + '/'
+    course_url = c['url'] if c else r['course_status']
+    faqs = ('People Also Ask, Google UK ' + str(r['demand'].get('checked_on')) + ':\n' + '\n'.join(dm['paa'])) if dm and dm.get('paa') else 'Editorial FAQs (not yet checked against PAA):\n' + '\n'.join(p['faqs'])
+    src = (f"Google Trends UK, {r['demand'].get('checked_on')}: {tl['label'].lower()} (relative interest, not volume). Google UK SERP reviewed for '{dm['serp_kw']}'. No volume or KD source." if tl and dm else 'Not checked: no keyword provider connected')
+    rows = [['Pillar', pill_act, p['title'], p['kw'], 'Informational', pill_slug, faqs, None, None,
+             src, 'Unverified', course_url, course_url,
+             (f"CTA: '{c['title']}' ({c['brand']})" if c else 'No course CTA until a verified match exists')]]
+    for s_ in sup:
+        u = next((x['url'] for x in s_['overlap'] if x['brand'] == r['publish_brand']), None)
+        act = 'update' if s_['action'] == 'update' and u else 'new'
+        rows.append(['Supporting', act, s_['title'], s_['kw'], 'Informational', u if act == 'update' else '/' + slug(s_['kw']) + '/', 'FAQ: ' + s_['q'],
+                     None, None, 'Not checked: no keyword provider connected', 'Unverified', course_url, 'Pillar: ' + p['title'],
+                     f"Anchor to pillar: '{p['kw']}'"])
+    sheet(bc, hdr, rows, [11, 9, 42, 26, 14, 40, 44, 11, 11, 26, 13, 40, 34, 34])
+    for row in bc.iter_rows(min_row=2):
+        row[10].fill = WARN
+    # Evidence
+    ev = wb.create_sheet('Evidence')
+    rows = []
+    for n in stories[:6]:
+        rows.append([r['keyword'], f"News: {n['publisher']} - {n['title']}", n['published'][:10], 'n/a', n['url'], 'Timeliness evidence for the topic, not demand evidence'])
+    rows.append([r['keyword'], 'UK search volume / KD', TODAY, 'Unavailable: Ahrefs is connected but on the Free plan (Keywords Explorer refused: "Insufficient plan"); Semrush not connected', '', 'Unverified. Metric left blank; candidate cannot pass the evidence gate.'])
+    if tl:
+        rows.append([r['keyword'], 'Google Trends, UK, web search, past 12 months', r['demand'].get('checked_on'), tl['detail'], 'https://trends.google.com/explore?geo=GB&date=today%2012-m&q=' + r['keyword'].replace(' ', '%20'), tl['label'] + '. Relative interest only; not a volume figure and cannot pass the gate.'])
+    if dm:
+        rows.append([dm['serp_kw'], 'Google UK SERP (google.co.uk, gl=uk)', r['demand'].get('checked_on'), 'Top results: ' + ', '.join(dm['top']) + ('. AI Overview present.' if dm.get('aio') else '.'), '', dm['note']])
+        rows.append([dm['serp_kw'], 'People Also Ask (Google UK)', r['demand'].get('checked_on'), ' | '.join(dm.get('paa') or []), '', 'Used as pillar FAQs / headings.'])
+    else:
+        rows.append([r['keyword'], 'Google UK SERP and People Also Ask', TODAY, 'Unavailable in this run', '', 'FAQs listed are editorial proposals to be checked against live PAA.'])
+    if ea:
+        rows.append([p['kw'], f"Overlap: {ea['brand']} article", ea.get('published') or '', 'Page fetched and title checked', ea['url'], 'Same intent; recommend updating this URL rather than publishing a competing post.' if r['action'] == 'update_article' else 'Related article on another brand; keep angles distinct.'])
+    for a in r['competing_pages']:
+        rows.append([p['kw'], f"Competing page on {a['brand']}", a.get('published') or '', 'Page fetched and title checked', a['url'], 'Same brand, same intent: consolidate into the primary URL and redirect.'])
+    for a in r['other_articles']:
+        rows.append([p['kw'], f"Related article: {a['brand']}", a.get('published') or '', 'Page fetched and title checked', a['url'], 'Cross-brand overlap to monitor.'])
+    for s_ in sup:
+        for x in s_['overlap']:
+            rows.append([s_['kw'], f"Overlap: {x['brand']}", '', 'Page fetched and title checked', x['url'], 'Existing post covers this question.'])
+        for x in s_['rejected']:
+            rows.append([s_['kw'], f"Rejected candidate: {x['brand']}", '', x['reason'], x['url'], 'Not used.'])
+    if c:
+        rows.append([r['keyword'], f"Course match: {c['brand']}", TODAY, 'Page fetched: HTTP 200, canonical self, title checked', c['url'], (r['match_type'] or '') + ' match'])
+    for x in r['course_rejected']:
+        rows.append([r['keyword'], f"Rejected course: {x['brand']}", TODAY, x['reason'], x['url'], 'Not used.'])
+    if r.get('concept'):
+        cc = r['concept']
+        rows.append([r['keyword'], 'Course concept to validate', TODAY, cc['title'], '', f"Audience: {cc['audience']}. Outcome: {cc['outcome']}. Validation: {cc['validation']}"])
+    sheet(ev, ['Keyword', 'Source or record', 'Lookup date', 'UK SERP observations / availability', 'URL', 'Decision or caveat'], rows, [26, 44, 12, 40, 50, 60])
+    fn = f"blog-cluster-{slug(r['publish_brand'])}-{slug(r['keyword'])}.xlsx"
+    return wb, fn
+
+def main():
+    (SITE / 'workbooks').mkdir(parents=True, exist_ok=True)
+    (SITE / 'data').mkdir(parents=True, exist_ok=True)
+    for f in list((SITE / 'workbooks').glob('*.xlsx')) + list((SITE / 'workbooks').glob('*.json')):
+        f.unlink()
+    for r in OUT_OPPS:
+        wb, fn = workbook(r)
+        wb.save(SITE / 'workbooks' / fn)
+        raw = (SITE / 'workbooks' / fn).read_bytes()
+        import base64
+        json.dump({'filename': fn, 'suggestion_id': r['id'], 'plan_version': r['plan_version'], 'sha1': hashlib.sha1(raw).hexdigest(),
+                   'mime': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'base64': base64.b64encode(raw).decode()},
+                  open(SITE / 'workbooks' / (fn[:-5] + '.json'), 'w'))
+        r['workbook'] = {'file': 'workbooks/' + fn[:-5] + '.json', 'filename': fn, 'sha1': hashlib.sha1(raw).hexdigest(), 'status': 'provisional', 'missing': ['UK volume', 'Keyword difficulty'] + (['SERP for supporting posts'] if r['demand'].get('serp') else ['SERP/PAA review']) + ([] if r['course'] else ['Course match'])}
+    brands = []
+    for b in BRANDS:
+        h = re.sub(r'^https?://', '', b['official_site']).strip('/')
+        c = CRAWL.get(h)
+        files = c['files'] if c else []
+        brands.append({'brand': b['brand'], 'site': b['official_site'], 'index_url': b['sitemap_index_url'],
+                       'last_crawl': TODAY if c else None, 'index_status': c['index'] if c else None,
+                       'course_files': sum(1 for f in files if 'course' in f['file']), 'blog_files': sum(1 for f in files if f['file'].startswith('post')),
+                       'course_urls': c['courses'] if c else 0, 'blog_urls': c['posts'] if c else 0,
+                       'failed_files': [f for f in files if f['status'] != 200],
+                       'registry_course_files': len(b['course_sitemaps']), 'registry_blog_files': len(b['blog_sitemaps']),
+                       'coverage': COVERAGE[b['brand']], 'registry_note': b.get('coverage_note', ''),
+                       'pages_checked': sum(1 for x in CANDS if x['brand'] == b['brand']),
+                       'canonical_mismatch': sum(1 for x in CANDS if x['brand'] == b['brand'] and x['reject_reason'] == 'Canonical points to a different URL'),
+                       'title_mismatch': sum(1 for x in CANDS if x['brand'] == b['brand'] and x['reject_reason'] == 'Title does not match the URL slug')})
+    sources = []
+    for sid_, s in SRC.items():
+        rr = SRC_RUNS.get(sid_, {})
+        sources.append(dict(s, status=rr.get('status', 'not_run'), error=rr.get('error', ''), kept=rr.get('kept', 0),
+                            in_window=rr.get('items_in_window', 0), last_success=rr.get('last_success'), last_run=rr.get('at')))
+    bundle = {'generated_at': NOW.isoformat(timespec='seconds'), 'schedule': {'cron': '0 7 * * *', 'tz': 'Europe/London'},
+              'news': NEWS, 'events': EVENTS, 'opportunities': OUT_OPPS, 'brands': brands, 'sources': sources,
+              'stats': {'courses': sum(b['course_urls'] for b in brands), 'posts': sum(b['blog_urls'] for b in brands),
+                        'brands_crawled': sum(1 for b in brands if b['last_crawl']), 'candidates_checked': len(CANDS),
+                        'candidates_rejected': sum(1 for c in CANDS if not c['verified'])}}
+    json.dump(bundle, open(SITE / 'data' / 'bundle.json', 'w'), ensure_ascii=False, indent=1)
+    print(f"news={len(NEWS)} opps={len(OUT_OPPS)} brands_crawled={bundle['stats']['brands_crawled']} cands={len(CANDS)} rejected={bundle['stats']['candidates_rejected']}")
+    for r in OUT_OPPS:
+        print(f"  {r['priority']:>5} {r['id']:<26} {r['action']:<15} {r['publish_brand']:<18} course={r['course']['brand'] + ' ' + r['course']['title'] if r['course'] else r['course_status']} [{r['match_type']}] art={r['existing_article']['url'] if r['existing_article'] else '-'}")
+
+if __name__ == '__main__':
+    main()

@@ -10,7 +10,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["collector/**", ".github/workflows/collect.yml"]
+    paths: ["collector/**", ".github/workflows/collect.yml", "data/queries.txt", "data/trends_keywords.json"]
 permissions:
   contents: write
 concurrency:
