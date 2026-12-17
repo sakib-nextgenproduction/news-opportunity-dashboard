@@ -305,6 +305,50 @@
    "event": "ai-in-research",
    "summary": "Google and MIT research describes how scientists actually use AI in their work.",
    "why": "Evidence for 'AI at work' explainers aimed at professionals."
+  },
+  {
+   "src": "techcrunch",
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "published": "2026-12-17T04:53:24Z",
+   "cat": "ai",
+   "uk": "low",
+   "event": "ai-video-creative",
+   "summary": "AI video start-up Higgsfield explains what is driving its rapid growth.",
+   "why": "Shows demand for AI video tools among creators and marketers, a skills gap UK teams are facing."
+  },
+  {
+   "src": "techcrunch",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "published": "2026-12-17T01:09:22Z",
+   "cat": "ai",
+   "uk": "low",
+   "event": "ai-video-creative",
+   "summary": "Meta's Muse agent can now generate images and video for sharing across its apps.",
+   "why": "Mainstream AI video creation raises questions about quality, copyright and brand safety for UK marketing teams."
+  },
+  {
+   "src": "ars-technica",
+   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+   "published": "2026-12-15T18:00:31Z",
+   "cat": "ai",
+   "uk": "low",
+   "event": "ai-video-creative",
+   "summary": "Google DeepMind announces Lyria 4, a music-generation model with more creative control.",
+   "why": "AI audio tools are entering everyday content production."
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "published": "2026-12-15T18:00:00Z",
+   "cat": "ai",
+   "uk": "low",
+   "event": "ai-video-creative",
+   "summary": "Google's Flow creative agent enters experimental preview to turn briefs into finished video.",
+   "why": "Agent-led video workflows signal new skills for creative and marketing roles."
   }
  ]
 }

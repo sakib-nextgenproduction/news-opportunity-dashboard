@@ -152,7 +152,8 @@
      ]
     }
    ]
-  }
+  },
+  "origin": "uk"
  },
  {
   "id": "gdpr-staff",
@@ -289,7 +290,8 @@
      ]
     }
    ]
-  }
+  },
+  "origin": "uk"
  },
  {
   "id": "copilot-work",
@@ -418,7 +420,8 @@
      ]
     }
    ]
-  }
+  },
+  "origin": "uk"
  },
  {
   "id": "agentic-ai",
@@ -560,7 +563,8 @@
      ]
     }
    ]
-  }
+  },
+  "origin": "uk"
  },
  {
   "id": "ai-teachers",
@@ -709,7 +713,8 @@
      ]
     }
    ]
-  }
+  },
+  "origin": "uk"
  },
  {
   "id": "ect-induction",
@@ -865,7 +870,8 @@
      ]
     }
    ]
-  }
+  },
+  "origin": "uk"
  },
  {
   "id": "essential-digital-skills",
@@ -1009,7 +1015,8 @@
      ]
     }
    ]
-  }
+  },
+  "origin": "uk"
  },
  {
   "id": "post-quantum",
@@ -1124,7 +1131,8 @@
      ]
     }
    ]
-  }
+  },
+  "origin": "uk"
  },
  {
   "id": "incident-response",
@@ -1251,7 +1259,8 @@
      ]
     }
    ]
-  }
+  },
+  "origin": "uk"
  },
  {
   "id": "end-point-assessment",
@@ -1364,7 +1373,8 @@
      ]
     }
    ]
-  }
+  },
+  "origin": "uk"
  },
  {
   "id": "ai-course",
@@ -1503,7 +1513,8 @@
      ]
     }
    ]
-  }
+  },
+  "origin": "uk"
  },
  {
   "id": "data-centre-technician",
@@ -1639,7 +1650,8 @@
      ]
     }
    ]
-  }
+  },
+  "origin": "uk"
  },
  {
   "id": "eyfs-framework",
@@ -1767,6 +1779,674 @@
       [
        "observation",
        6
+      ]
+     ]
+    }
+   ]
+  },
+  "origin": "uk"
+ },
+ {
+  "id": "ai-cyber-defence",
+  "origin": "worldwide",
+  "keyword": "AI in cyber security",
+  "related": [
+   "AI cyber security tools",
+   "AI threat detection",
+   "AI security jobs"
+  ],
+  "intent": "Informational, with career and training follow-on",
+  "audience": "UK IT and security staff, SOC analysts and career changers into cyber security",
+  "events": [
+   "ai-cyber-defence",
+   "uk-ransomware",
+   "ai-vuln-discovery"
+  ],
+  "what_changed": "Google launched Titanium, its first frontier AI model built for cyber defence; Cognition (maker of the Devin coding agent) bought a second cyber start-up; and AI-driven vulnerability discovery is shortening the time attackers need.",
+  "uk_why": "UK organisations are already under heavy attack (retail breaches, NemesIIS, NCSC warnings). Security teams and job seekers will want to know how AI changes defence work and which skills employers now expect.",
+  "why_work": "AI and cyber security are two of the strongest training themes, and their overlap is newly newsworthy. Existing cyber security and ethical hacking courses give a natural next step.",
+  "preferred_action": "new",
+  "brand_pref": [
+   "Training Express",
+   "Janets",
+   "One Education"
+  ],
+  "effort": "M",
+  "impact": "high",
+  "topical_confidence": "medium",
+  "metric": "Organic clicks; click-through to cyber security courses",
+  "course_terms": [
+   [
+    "ai-cyber",
+    12
+   ],
+   [
+    "cyber-security",
+    6
+   ],
+   [
+    "ethical-hacking",
+    5
+   ],
+   [
+    "artificial-intelligence",
+    3
+   ],
+   [
+    "comptia-security",
+    5
+   ]
+  ],
+  "blog_terms": [
+   [
+    "ai-cyber",
+    12
+   ],
+   [
+    "ai-security",
+    12
+   ],
+   [
+    "cyber-security",
+    4
+   ]
+  ],
+  "cluster": {
+   "angle": "How AI is changing cyber security work",
+   "pillar": {
+    "title": "AI in cyber security: how it is changing defence and jobs",
+    "kw": "AI in cyber security",
+    "faqs": [
+     "How is AI used in cyber security?",
+     "Will AI replace cyber security jobs?",
+     "What AI skills do security analysts need?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "AI threat detection explained",
+     "kw": "AI threat detection",
+     "q": "How does AI detect cyber threats?",
+     "terms": [
+      [
+       "threat-detection",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "AI-powered cyber attacks and how to defend against them",
+     "kw": "AI cyber attacks",
+     "q": "How do attackers use AI?",
+     "terms": [
+      [
+       "ai-attack",
+       12
+      ],
+      [
+       "cyber-attack",
+       6
+      ]
+     ]
+    },
+    {
+     "title": "Cyber security careers in the age of AI",
+     "kw": "cyber security career",
+     "q": "Is cyber security still a good career with AI?",
+     "terms": [
+      [
+       "cyber-security-career",
+       12
+      ],
+      [
+       "cyber-career",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "AI cyber security tools for small IT teams",
+     "kw": "AI security tools",
+     "q": "Which AI security tools suit a small business?",
+     "terms": [
+      [
+       "security-tool",
+       10
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ai-governance",
+  "origin": "worldwide",
+  "keyword": "AI governance",
+  "related": [
+   "AI risk management",
+   "responsible AI",
+   "AI policy for business"
+  ],
+  "intent": "Informational (professional)",
+  "audience": "UK managers, compliance and data protection leads, and boards adopting AI tools",
+  "events": [
+   "ai-safety-standards",
+   "us-states-sue-ai-labs",
+   "agentic-ai-security",
+   "uk-ai-safety-pact"
+  ],
+  "what_changed": "Former OpenAI and Anthropic researchers alleged safety standards were relaxed; US state attorneys general argue existing law already covers frontier AI; and Cyera raised $1B to help companies control what AI agents can access.",
+  "uk_why": "The UK is pursuing an international AI safety agreement, and UK employers adopting Copilot-style tools need workable internal AI policies, risk controls and data protection alignment.",
+  "why_work": "Governance moves from labs and courts into everyday workplace decisions. A plain-English explainer can lead managers to GDPR, data protection or AI courses; no dedicated AI governance course may exist yet.",
+  "preferred_action": "new_or_validate",
+  "brand_pref": [
+   "Training Express",
+   "Janets",
+   "LIBM"
+  ],
+  "effort": "M",
+  "impact": "medium",
+  "topical_confidence": "medium",
+  "metric": "Organic clicks; waitlist or course click-through",
+  "course_terms": [
+   [
+    "ai-governance",
+    12
+   ],
+   [
+    "ai-ethic",
+    10
+   ],
+   [
+    "responsible-ai",
+    12
+   ],
+   [
+    "ai-risk",
+    10
+   ],
+   [
+    "ai-compliance",
+    12
+   ],
+   [
+    "data-protection",
+    3
+   ]
+  ],
+  "blog_terms": [
+   [
+    "ai-governance",
+    12
+   ],
+   [
+    "ai-ethic",
+    10
+   ],
+   [
+    "responsible-ai",
+    12
+   ],
+   [
+    "ai-policy",
+    10
+   ]
+  ],
+  "concept": {
+   "title": "AI governance essentials for UK managers",
+   "audience": "Managers, compliance and data protection leads",
+   "outcome": "Write a proportionate AI use policy, assess AI risks and align AI use with UK GDPR",
+   "validation": "Publish the pillar with a short waitlist CTA and check Semrush demand for 'AI governance course' before building."
+  },
+  "cluster": {
+   "angle": "Practical AI governance for UK organisations",
+   "pillar": {
+    "title": "AI governance: a practical guide for UK organisations",
+    "kw": "AI governance",
+    "faqs": [
+     "What is AI governance?",
+     "Does the UK regulate AI?",
+     "Who is responsible for AI in an organisation?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "How to write an AI use policy for staff",
+     "kw": "AI use policy",
+     "q": "What should an AI policy include?",
+     "terms": [
+      [
+       "ai-policy",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "AI risk management: a step-by-step approach",
+     "kw": "AI risk management",
+     "q": "How do you assess AI risk?",
+     "terms": [
+      [
+       "ai-risk",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Responsible AI principles explained",
+     "kw": "responsible AI",
+     "q": "What are the principles of responsible AI?",
+     "terms": [
+      [
+       "responsible-ai",
+       12
+      ],
+      [
+       "ai-ethic",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "AI and UK GDPR: what organisations must check",
+     "kw": "AI and GDPR",
+     "q": "Is using AI tools GDPR compliant?",
+     "terms": [
+      [
+       "ai-gdpr",
+       12
+      ],
+      [
+       "gdpr",
+       4
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ai-search-seo",
+  "origin": "worldwide",
+  "keyword": "SEO for AI search",
+  "related": [
+   "AI Overviews SEO",
+   "generative engine optimisation",
+   "answer engine optimisation"
+  ],
+  "intent": "Informational",
+  "audience": "UK marketers, small business owners and learners on digital marketing courses",
+  "events": [
+   "google-search-signin",
+   "bot-traffic",
+   "google-ai-schools-settlement"
+  ],
+  "what_changed": "Google began limiting Search results for signed-out users, data shows bots now generate a large share of web traffic, and AI Overviews keep spreading across results.",
+  "uk_why": "UK businesses that rely on Google traffic are seeing fewer clicks and noisier analytics. Marketers need to understand how AI search finds and cites content.",
+  "why_work": "Search marketing skills are changing fast and many digital marketing courses predate AI search. A practical explainer can lead to digital marketing and SEO courses across the portfolio.",
+  "preferred_action": "new",
+  "brand_pref": [
+   "One Education",
+   "Janets",
+   "Training Express"
+  ],
+  "effort": "M",
+  "impact": "medium",
+  "topical_confidence": "medium",
+  "metric": "Organic clicks; click-through to SEO and digital marketing courses",
+  "course_terms": [
+   [
+    "seo",
+    10
+   ],
+   [
+    "search-engine-optimisation",
+    12
+   ],
+   [
+    "search-engine-optimization",
+    12
+   ],
+   [
+    "digital-marketing",
+    5
+   ]
+  ],
+  "blog_terms": [
+   [
+    "seo",
+    8
+   ],
+   [
+    "ai-search",
+    12
+   ],
+   [
+    "ai-overview",
+    12
+   ],
+   [
+    "search-engine",
+    6
+   ]
+  ],
+  "cluster": {
+   "angle": "How search is changing as AI answers questions",
+   "pillar": {
+    "title": "SEO for AI search: how to stay visible as Google changes",
+    "kw": "SEO for AI search",
+    "faqs": [
+     "Do AI Overviews reduce clicks?",
+     "How do you get cited in AI answers?",
+     "Is SEO still worth learning?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "Google AI Overviews: what they mean for your traffic",
+     "kw": "AI Overviews SEO",
+     "q": "How do AI Overviews choose sources?",
+     "terms": [
+      [
+       "ai-overview",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Generative engine optimisation explained",
+     "kw": "generative engine optimisation",
+     "q": "What is GEO in marketing?",
+     "terms": [
+      [
+       "generative-engine",
+       12
+      ],
+      [
+       "geo",
+       6
+      ]
+     ]
+    },
+    {
+     "title": "Spotting bot traffic in Google Analytics",
+     "kw": "bot traffic analytics",
+     "q": "How do you filter bot traffic?",
+     "terms": [
+      [
+       "bot-traffic",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "SEO skills employers want now",
+     "kw": "SEO skills",
+     "q": "What SEO skills are in demand?",
+     "terms": [
+      [
+       "seo-skill",
+       12
+      ],
+      [
+       "seo",
+       4
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ai-video-tools",
+  "origin": "worldwide",
+  "keyword": "AI video creation",
+  "related": [
+   "AI video generator",
+   "AI tools for content creators",
+   "AI image generation"
+  ],
+  "intent": "Informational, with commercial follow-on",
+  "audience": "UK content creators, social media and marketing staff, and small business owners",
+  "events": [
+   "ai-video-creative"
+  ],
+  "what_changed": "AI video start-ups such as Higgsfield are growing fast, Meta's Muse agent now generates images and video, Google launched Lyria 4 for music and a creative agent in Flow.",
+  "uk_why": "UK marketing teams and freelancers are being asked to produce more video with AI tools, and need to know what works, the copyright risks and how to keep quality up.",
+  "why_work": "Practical creative-AI skills are in demand, and video editing and social media courses across the portfolio can be refreshed with AI modules.",
+  "preferred_action": "new",
+  "brand_pref": [
+   "One Education",
+   "Alpha Academy",
+   "Janets"
+  ],
+  "effort": "M",
+  "impact": "medium",
+  "topical_confidence": "low",
+  "metric": "Organic clicks; click-through to video editing and social media courses",
+  "course_terms": [
+   [
+    "ai-video",
+    12
+   ],
+   [
+    "video-editing",
+    6
+   ],
+   [
+    "content-creation",
+    6
+   ],
+   [
+    "social-media",
+    3
+   ],
+   [
+    "generative-ai",
+    4
+   ]
+  ],
+  "blog_terms": [
+   [
+    "ai-video",
+    12
+   ],
+   [
+    "ai-tool",
+    6
+   ],
+   [
+    "video-editing",
+    5
+   ]
+  ],
+  "cluster": {
+   "angle": "Using AI to create video and images responsibly",
+   "pillar": {
+    "title": "AI video creation: tools, workflow and limits",
+    "kw": "AI video creation",
+    "faqs": [
+     "What is the best AI video generator?",
+     "Can you use AI video commercially?",
+     "Will AI replace video editors?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "AI tools for content creators",
+     "kw": "AI tools for creators",
+     "q": "Which AI tools do creators use?",
+     "terms": [
+      [
+       "ai-tool",
+       10
+      ],
+      [
+       "content-creator",
+       8
+      ]
+     ]
+    },
+    {
+     "title": "AI image generation for marketing",
+     "kw": "AI image generation",
+     "q": "Can AI images be used in ads?",
+     "terms": [
+      [
+       "ai-image",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Copyright and AI-generated content in the UK",
+     "kw": "AI copyright UK",
+     "q": "Who owns AI-generated content in the UK?",
+     "terms": [
+      [
+       "ai-copyright",
+       12
+      ],
+      [
+       "copyright",
+       5
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ai-literacy",
+  "origin": "worldwide",
+  "keyword": "AI literacy",
+  "related": [
+   "AI literacy training",
+   "AI skills for work",
+   "AI training for employees"
+  ],
+  "intent": "Informational",
+  "audience": "UK employers, L&D managers and employees asked to use AI at work",
+  "events": [
+   "ai-year-review",
+   "ai-in-research",
+   "ai-economy-atlas",
+   "hmrc-copilot"
+  ],
+  "what_changed": "MIT Technology Review's review of AI in 2026 and new Google research on how professionals use AI show AI moving into everyday work, while HMRC reports gains from its Copilot pilots.",
+  "uk_why": "UK employers are rolling out AI tools faster than staff are trained; basic AI literacy (what AI can and cannot do, safe use, checking outputs) is becoming a baseline workplace skill.",
+  "why_work": "AI literacy is a broad, employer-friendly entry point that links to the portfolio's AI foundations and prompt engineering courses.",
+  "preferred_action": "new",
+  "brand_pref": [
+   "Janets",
+   "One Education",
+   "Training Express"
+  ],
+  "effort": "S",
+  "impact": "high",
+  "topical_confidence": "medium",
+  "metric": "Organic clicks; click-through to AI foundations courses",
+  "course_terms": [
+   [
+    "ai-literacy",
+    12
+   ],
+   [
+    "artificial-intelligence",
+    6
+   ],
+   [
+    "prompt-engineering",
+    6
+   ],
+   [
+    "ai-skill",
+    8
+   ],
+   [
+    "chatgpt",
+    3
+   ]
+  ],
+  "blog_terms": [
+   [
+    "ai-literacy",
+    12
+   ],
+   [
+    "ai-skill",
+    10
+   ],
+   [
+    "ai-work",
+    8
+   ]
+  ],
+  "cluster": {
+   "angle": "The AI basics every UK employee now needs",
+   "pillar": {
+    "title": "AI literacy: what every employee needs to know",
+    "kw": "AI literacy",
+    "faqs": [
+     "What is AI literacy?",
+     "Why does AI literacy matter at work?",
+     "How do you train staff in AI?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "AI training for employees: where to start",
+     "kw": "AI training for employees",
+     "q": "How should companies train staff on AI?",
+     "terms": [
+      [
+       "ai-training",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "How to check AI outputs for accuracy",
+     "kw": "checking AI outputs",
+     "q": "How do you fact-check AI answers?",
+     "terms": [
+      [
+       "ai-hallucination",
+       12
+      ],
+      [
+       "fact-check",
+       8
+      ]
+     ]
+    },
+    {
+     "title": "Prompt writing basics for office work",
+     "kw": "prompt writing tips",
+     "q": "How do you write a good AI prompt?",
+     "terms": [
+      [
+       "prompt",
+       8
+      ],
+      [
+       "prompt-engineering",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "Using AI safely with company data",
+     "kw": "AI data privacy",
+     "q": "Is it safe to put company data into AI tools?",
+     "terms": [
+      [
+       "ai-data",
+       10
+      ],
+      [
+       "ai-privacy",
+       12
       ]
      ]
     }
