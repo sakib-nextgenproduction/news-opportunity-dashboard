@@ -1,0 +1,38 @@
+BRAND	www.alphaacademy.org	index:200	courses:2517	posts:443
+H	course-sitemap.xml	200	997
+H	course-sitemap2.xml	200	1000
+H	course-sitemap3.xml	200	526
+H	post-sitemap.xml	200	444
+Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training
+Q	cyber-awareness:c	/course/cyber-security-awareness-training-diploma/	34.75	200	1	1	course	0		Cyber Security Awareness Training Diploma
+Q	cyber-awareness:c	/course/cyber-security-awareness-training-3/	34.75	200	1	1	course	0		Cyber Security Awareness Training
+Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training
+Q	gdpr-staff:c	/course/gdpr-uk-training-2/	32.80	200	1	1	course	0		GDPR UK Training
+Q	gdpr-staff:c	/course/gdpr-data-protection-training-course/	30.75	200	1	1	course	0		GDPR Data Protection Training Course
+Q	copilot-work:c	/course/microsoft-copilot-at-work/	21.80	200	1	1	course	0		Microsoft Copilot at Work Complete Course | Alpha Academy
+Q	copilot-work:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	5.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
+Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
+Q	agentic-ai:c	/course/agentic-ai-course/	11.85	200	1	1	course	0		Agentic AI Course Online – Build and Ship AI Agents
+Q	agentic-ai:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
+Q	agentic-ai:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
+Q	agentic-ai:s4	/turn-ai-skills-into-income-23-freelance-work-ideas/	11.55	200	1	1	post	0	2026-07-09	Turn AI Skills Into Income: 23 Freelance Work Ideas
+Q	ai-teachers:b	/best-ai-resources-for-teachers-top-tools-to-transform-uk-classrooms/	23.45	200	1	1	post	0	2025-09-09	Best AI Resources for Teachers in 2025: Top Tools to Transform UK Classrooms
+Q	ai-teachers:b	/the-leading-10-ai-tutors-and-homework-helpers-revolutionizing-education/	11.50	200	1	1	post	0	2024-07-24	The Leading 10 AI Tutors and Homework Helpers Revolutionizing Education
+Q	ect-induction:c	/course/level-3-diploma-in-teacher-training-teaching-assistant/	11.60	200	1	1	course	0		Level 3 Diploma in Teacher Training & Teaching Assistant
+Q	ect-induction:c	/course/teacher-training-skills/	5.85	200	1	1	course	0		Teacher Training Skills
+Q	ect-induction:c	/course/sen-teaching-assistant/	5.85	200	1	1	course	0		SEN Teaching Assistant
+Q	ect-induction:b	/how-to-become-a-teacher-assistant/	17.70	200	1	1	post	0	2024-10-23	How to Become a Teacher Assistant?
+Q	essential-digital-skills:c	/course/level-3-diploma-in-digital-photography-skills/	8.65	200	1	1	course	0		Level 3 Diploma in Digital Photography Skills
+Q	essential-digital-skills:c	/course/computer-security-basics-training-certificate/	7.75	200	1	1	course	0		Computer Security Basics Training Certificate
+Q	essential-digital-skills:c	/course/computer-operating-system-skills-training-diploma/	7.70	200	1	1	course	0		Computer Operating System Skills Training Diploma
+Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption
+Q	incident-response:c	/course/business-continuity-crisis-management/	5.80	200	1	1	course	0		Business Continuity & Crisis Management
+Q	ai-course:c	/course/python-tensorflow-deep-dive-into-machine-learning/	11.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning
+Q	ai-course:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
+Q	ai-course:c	/course/generative-ai-for-beginners-future-of-innovation-unlocked/	8.60	200	1	1	course	0		Generative AI for Beginners Future of Innovation Unlocked
+Q	data-centre-technician:c	/course/ccna-networking-essentials-a-comprehensive-cisco-course/	9.65	200	1	1	course	0		CCNA Networking Essentials: A Comprehensive Cisco Course
+Q	data-centre-technician:c	/course/cisco-ccna-interconnecting-cisco-networking-devices-part-2-video-training-course/	9.50	200	1	1	course	0		Cisco CCNA Interconnecting Cisco Networking Devices Part 2 Video Training Course
+Q	data-centre-technician:c	/course/cisco-ccent-ccna-interconnecting-cisco-networking-devices-part-1-advanced-diploma/	9.50	200	1	1	course	0		Cisco CCENT/CCNA Interconnecting Cisco Networking Devices Part 1 Advanced Diploma
+Q	eyfs-framework:c	/course/eyfs-teaching-assistant/	11.85	200	1	1	course	0		EYFS Teaching Assistant
+Q	eyfs-framework:c	/course/course-eyfs-training-course/	11.85	200	1	1	course	0		EYFS & Phonics Teaching Diploma
+Q	eyfs-framework:c	/course/inclusivity-in-early-years/	8.80	200	1	1	course	0		Inclusivity in Early Years

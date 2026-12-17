@@ -1,0 +1,54 @@
+BRAND	uk.hfonline.org	index:200	courses:4153	posts:350
+H	bundle_course-sitemap.xml	200	11
+H	course-sitemap.xml	200	201
+H	course-sitemap10.xml	200	199
+H	course-sitemap11.xml	200	200
+H	course-sitemap12.xml	200	200
+H	course-sitemap13.xml	200	200
+H	course-sitemap14.xml	200	200
+H	course-sitemap15.xml	200	200
+H	course-sitemap16.xml	200	199
+H	course-sitemap17.xml	200	200
+H	course-sitemap18.xml	200	200
+H	course-sitemap19.xml	200	198
+H	course-sitemap2.xml	200	200
+H	course-sitemap20.xml	200	199
+H	course-sitemap21.xml	200	151
+H	course-sitemap3.xml	200	200
+H	course-sitemap4.xml	200	200
+H	course-sitemap5.xml	200	199
+H	course-sitemap6.xml	200	200
+H	course-sitemap7.xml	200	200
+H	course-sitemap8.xml	200	198
+H	course-sitemap9.xml	200	200
+H	post-sitemap.xml	200	201
+H	post-sitemap2.xml	200	150
+Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training
+Q	cyber-awareness:c	/course/cyber-security-awareness-training-course/	34.75	200	1	1	course	0		Cyber Security Awareness Training
+Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-uk-training/	41.65	200	1	1	course	0		General Data Protection Regulation (GDPR) UK Training
+Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training
+Q	gdpr-staff:c	/course/gdpr-training/	21.90	200	1	1	course	0		GDPR Training
+Q	agentic-ai:c	/course/artificial-intelligence/	5.90	200	1	1	course	0		Artificial Intelligence
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
+Q	agentic-ai:c	/course/artificial-intelligence-job-ready-programme-with-career-guidance/	5.60	200	1	1	course	0		Artificial Intelligence Job Ready Programme with Complete Career Guide 2026
+Q	ai-teachers:b	/how-ai-and-technology-are-reshaping-health-and-social-care-education/	11.50	200	1	1	post	0	2025-08-15	How AI and Technology Are Reshaping Health and Social Care Education
+Q	ect-induction:c	/course/early-years-practitioner-job-ready-programme-with-career-guidance/	11.55	200	1	1	course	0		Early Years Practitioner Job Ready Programme with Complete Career Guide 2026
+Q	ect-induction:c	/course/teaching-assistant-certificate/	5.85	200	1	1	course	0		Teaching Assistant Certificate
+Q	ect-induction:c	/course/teaching-assistant-2/	5.85	200	1	1	course	0		Teaching Assistant
+Q	essential-digital-skills:c	/course/digital-skills-digital-marketing/	8.85	200	1	1	course	0		Digital Skills: Digital Marketing
+Q	essential-digital-skills:c	/course/computer-skills-job-ready-programme-with-career-guidance/	7.60	200	1	1	course	0		Computer Skills Job Ready Programme with Complete Career Guide 2026
+Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills IT
+Q	essential-digital-skills:b	/digital-skills-assistive-technology-how-the-updated-care-certificate-prepares-you-for-future-care/	9.35	200	1	1	post	0	2025-12-01	Digital Skills & Assistive Technology: How the Updated Care Certificate Prepares You for F
+Q	essential-digital-skills:s4	/digital-skills-assistive-technology-how-the-updated-care-certificate-prepares-you-for-future-care/	9.35	200	1	1	post	0	2025-12-01	Digital Skills & Assistive Technology: How the Updated Care Certificate Prepares You for F
+Q	post-quantum:c	/course/cryptography/	9.95	200	1	1	course	0		Cryptography
+Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption
+Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response
+Q	ai-course:c	/course/artificial-intelligence/	9.90	200	1	1	course	0		Artificial Intelligence
+Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence
+Q	ai-course:c	/course/artificial-intelligence-job-ready-programme-with-career-guidance/	9.60	200	1	1	course	0		Artificial Intelligence Job Ready Programme with Complete Career Guide 2026
+Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical
+Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling
+Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction
+Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs/	20.75	200	1	1	course	0		Early Years Foundation Stage (EYFS)
+Q	eyfs-framework:c	/course/early-years-teaching-and-childcare/	13.75	200	1	1	course	0		Early Years Teaching and Childcare
+Q	eyfs-framework:c	/course/eyfs/	11.95	200	1	1	course	0		EYFS

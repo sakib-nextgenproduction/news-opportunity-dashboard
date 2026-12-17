@@ -1,0 +1,28 @@
+news ok bbc-tech 17
+news ok guardian-tech 25
+news ok register 50
+news ok computer-weekly 20
+news ok ncsc 2
+news ok gov-dfe 20
+news ok gov-dsit 9
+news ok gov-skills-england 7
+news ok gov-ofqual 20
+news FAILED fe-week HTTP 403
+news ok google-ai-blog 17
+crawl ok Janets {'index': 200, 'files': 21, 'failed_files': [], 'courses': 3581, 'posts': 226, 'verified_pages': 28}
+crawl ok One Education {'index': 200, 'files': 36, 'failed_files': [], 'courses': 6138, 'posts': 957, 'verified_pages': 37}
+crawl ok Apex Learning {'index': 200, 'files': 18, 'failed_files': [], 'courses': 3191, 'posts': 293, 'verified_pages': 26}
+crawl ok HF Online {'index': 200, 'files': 24, 'failed_files': [], 'courses': 4153, 'posts': 350, 'verified_pages': 25}
+crawl ok Alpha Academy {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2517, 'posts': 443, 'verified_pages': 30}
+crawl ok Teachers Training {'index': 200, 'files': 3, 'failed_files': [], 'courses': 1211, 'posts': 86, 'verified_pages': 19}
+crawl ok John Academy {'index': 200, 'files': 5, 'failed_files': [], 'courses': 3177, 'posts': 483, 'verified_pages': 28}
+crawl ok NextGen Learning {'index': 200, 'files': 12, 'failed_files': [], 'courses': 1957, 'posts': 383, 'verified_pages': 32}
+crawl ok StudyHub {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2927, 'posts': 256, 'verified_pages': 26}
+crawl ok IOMH {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2366, 'posts': 179, 'verified_pages': 22}
+crawl ok Thames College {'index': 200, 'files': 7, 'failed_files': [], 'courses': 5581, 'posts': 608, 'verified_pages': 32}
+crawl ok Coursegate {'index': 200, 'files': 11, 'failed_files': [], 'courses': 1860, 'posts': 143, 'verified_pages': 21}
+crawl ok Skill Up {'index': 200, 'files': 5, 'failed_files': [], 'courses': 3746, 'posts': 200, 'verified_pages': 28}
+crawl ok Cambridge Open Academy {'index': 200, 'files': 3, 'failed_files': ['course-sitemap.xml'], 'courses': 312, 'posts': 29, 'verified_pages': 12}
+crawl ok LIBM {'index': 200, 'files': 3, 'failed_files': [], 'courses': 1075, 'posts': 57, 'verified_pages': 20}
+crawl ok Training Express {'index': 200, 'files': 24, 'failed_files': [], 'courses': 3934, 'posts': 610, 'verified_pages': 46}
+trends 13 ok of 13

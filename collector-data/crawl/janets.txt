@@ -1,0 +1,55 @@
+BRAND	www.janets.org.uk	index:200	courses:3581	posts:226
+H	bundle_course-sitemap.xml	200	156
+H	course-sitemap.xml	200	201
+H	course-sitemap10.xml	200	200
+H	course-sitemap11.xml	200	200
+H	course-sitemap12.xml	200	200
+H	course-sitemap13.xml	200	200
+H	course-sitemap14.xml	200	200
+H	course-sitemap15.xml	200	200
+H	course-sitemap16.xml	200	199
+H	course-sitemap17.xml	200	200
+H	course-sitemap18.xml	200	27
+H	course-sitemap2.xml	200	200
+H	course-sitemap3.xml	200	200
+H	course-sitemap4.xml	200	200
+H	course-sitemap5.xml	200	200
+H	course-sitemap6.xml	200	200
+H	course-sitemap7.xml	200	200
+H	course-sitemap8.xml	200	200
+H	course-sitemap9.xml	200	200
+H	post-sitemap.xml	200	201
+H	post-sitemap2.xml	200	26
+Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	?	0		Cyber Security Awareness Training
+Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	0	?	0		GDPR UK Training
+Q	gdpr-staff:c	/course/gdpr-data-protection-training-course/	30.75	200	1	1	?	0		GDPR Data Protection Training Course
+Q	gdpr-staff:c	/course/gdpr-training/	21.90	200	1	1	?	0		GDPR Training
+Q	copilot-work:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	5.60	200	1	0	?	0		Java Programming with ChatGPT Learn using Generative AI
+Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	?	0		Generative AI for Dynamic Java Web Applications with ChatGPT
+Q	agentic-ai:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	0	?	0		Java Programming with ChatGPT Learn using Generative AI
+Q	agentic-ai:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	1	?	0		Generative AI for Dynamic Java Web Applications with ChatGPT
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	0	?	0		Foundations of Artificial Intelligence
+Q	agentic-ai:s4	/mastering-new-skills-with-ai-how-writing-tools-aid-online-education/	11.45	200	1	1	?	0	2025-01-13	Mastering New Skills with AI: How Writing Tools Aid Online Education
+Q	ai-teachers:b	/mastering-new-skills-with-ai-how-writing-tools-aid-online-education/	11.45	200	1	1	?	0	2025-01-13	Mastering New Skills with AI: How Writing Tools Aid Online Education
+Q	ect-induction:c	/course/teaching-assistant-2/	5.85	200	1	1	?	0		Teaching Assistant
+Q	ect-induction:c	/course/teacher-training-diploma/	5.85	200	1	1	?	0		Teacher Training Diploma
+Q	ect-induction:c	/course/sen-teaching-assistant/	5.85	200	1	1	?	0		SEN Teaching Assistant
+Q	essential-digital-skills:c	/course/computer-administrator-and-essential-it-skills/	13.70	200	1	0	?	0		Computer Administrator and Essential IT Skills
+Q	essential-digital-skills:c	/course/essential-it-skills/	5.85	200	1	1	?	0		Essential IT Skills
+Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	?	0		Cyber Security Incident Handling and Incident Response
+Q	incident-response:c	/course/cyber-security-ethical-hacking/	6.80	200	1	1	?	0		Cyber Security & Ethical Hacking
+Q	incident-response:c	/course/disaster-recovery/	5.90	200	1	0	?	0		Disaster Recovery
+Q	ai-course:c	/course/python-tensorflow-deep-dive-into-machine-learning-ai/	14.60	200	1	1	?	0		Python & TensorFlow: Deep Dive into Machine Learning & AI
+Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	0	?	0		Foundations of Artificial Intelligence
+Q	ai-course:c	/course/robotics-engineering-artificial-intelligence-diploma/	9.75	200	1	1	?	0		Robotics Engineering & Artificial Intelligence Diploma
+Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	0	?	0		Data Center Training Essentials: Power & Electrical
+Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	0	?	0		Data Center Training Essentials: General Introduction
+Q	data-centre-technician:c	/course/ccna-networking-essentials-a-comprehensive-cisco-course/	9.65	200	1	0	?	0		CCNA Networking Essentials: A Comprehensive Cisco Course
+Q	data-centre-technician:s2	/comptia-security-plus/	9.85	200	1	1	?	0	2026-12-10	CompTIA Security+: 5 Questions to Ask Before You Boo
+Q	data-centre-technician:s2	/comptia-certification-path/	9.85	200	1	1	?	0	2026-11-18	CompTIA Certification Path for Beginners: From IT Support to Security
+Q	eyfs-framework:c	/course/early-years-eyfs-teaching-techniques/	20.75	200	1	1	?	0		Early Years - EYFS Teaching Techniques
+Q	eyfs-framework:c	/course/eyfs-teaching-diploma/	11.85	200	1	1	?	0		EYFS Teaching Diploma
+Q	eyfs-framework:c	/course/eyfs-teaching-assistant-training-course/	11.75	200	1	1	?	0		EYFS Teaching Assistant Training Course
+Q	eyfs-framework:b	/what-are-the-7-areas-of-learning-of-the-eyfs/	11.60	200	1	1	?	0	2021-08-05	What are the 7 Areas of Learning of the EYFS?
+Q	eyfs-framework:b	/how-to-become-an-eyfs-teaching-assistant-in-the-uk/	11.50	200	1	1	?	0	2025-11-07	How to Become an EYFS Teaching Assistant in the UK: Steps, Qualifications & Career Tips
+Q	eyfs-framework:s1	/what-are-the-7-areas-of-learning-of-the-eyfs/	23.60	200	1	1	?	0	2021-08-05	What are the 7 Areas of Learning of the EYFS?

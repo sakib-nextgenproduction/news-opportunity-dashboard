@@ -1,0 +1,52 @@
+BRAND	nextgenlearning.org.uk	index:200	courses:1957	posts:383
+H	course-sitemap.xml	200	200
+H	course-sitemap10.xml	200	163
+H	course-sitemap2.xml	200	197
+H	course-sitemap3.xml	200	200
+H	course-sitemap4.xml	200	200
+H	course-sitemap5.xml	200	200
+H	course-sitemap6.xml	200	200
+H	course-sitemap7.xml	200	199
+H	course-sitemap8.xml	200	200
+H	course-sitemap9.xml	200	199
+H	post-sitemap.xml	200	198
+H	post-sitemap2.xml	200	186
+Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training
+Q	cyber-awareness:c	/course/cyber-essentials-awareness-training/	9.80	200	1	1	course	0		Cyber Essentials Awareness Training
+Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training
+Q	gdpr-staff:c	/course/gdpr-training-for-data-protection-officers/	30.70	200	1	1	course	0		GDPR Training for Data Protection Officers
+Q	gdpr-staff:c	/course/kyc-aml-gdpr-training/	21.80	200	1	1	course	0		KYC, AML, & GDPR Training
+Q	copilot-work:c	/course/prompt-engineering-with-chatgpt-grok-deepseek/	5.70	200	1	1	course	0		Prompt Engineering with ChatGPT, Grok & DeepSeek
+Q	agentic-ai:c	/course/prompt-engineering-with-chatgpt-grok-deepseek/	6.70	200	1	1	course	0		Prompt Engineering with ChatGPT, Grok & DeepSeek
+Q	agentic-ai:c	/course/artificial-intelligence-basics/	5.85	200	1	1	course	0		Artificial Intelligence Basics
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Artificial Intelligence and Machine Learning Course
+Q	agentic-ai:s4	/ai-skills/	11.90	200	1	1	post	0	2026-12-08	The 7 AI Skills Employers Actually Want in 2027
+Q	ai-teachers:b	/best-ai-tools-for-teachers/	11.75	200	1	1	post	0	2026-06-03	Top 10 AI Tools for Teachers: Best AI Teaching Tools for Lesson Planning, Grading, Creativ
+Q	ect-induction:c	/course/sen-teaching-assistant/	5.85	200	1	1	course	0		SEN Teaching Assistant
+Q	ect-induction:c	/course/primary-teacher-training/	5.85	200	1	1	course	0		Primary Teacher Training
+Q	ect-induction:c	/course/level-3-teaching-assistant-course/	5.75	200	1	1	course	0		Level 3 Teaching Assistant Course
+Q	ect-induction:b	/work-jobs-training-and-advice-training-to-become-a-teacher-training-to-become-a-teaching-assistant-ta/	17.40	200	1	1	post	0	2026-07-14	Career Switch? Become a Teaching Assistant in Manchester: Complete 2027 Guide
+Q	ect-induction:s2	/work-jobs-training-and-advice-training-to-become-a-teacher-training-to-become-a-teaching-assistant-ta/	23.40	200	1	1	post	0	2026-07-14	Career Switch? Become a Teaching Assistant in Manchester: Complete 2027 Guide
+Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills - IT
+Q	essential-digital-skills:b	/essential-digital-tools-international-students-uk/	11.70	200	1	1	post	0	2026-09-17	Essential Digital Tools for International Students in the UK
+Q	essential-digital-skills:b	/computer-literacy-skills-for-resume/	9.75	200	1	1	post	0	2026-02-19	25 Computer Literacy Skills for Resume
+Q	essential-digital-skills:s1	/computer-literacy-skills-for-resume/	11.75	200	1	1	post	0	2026-02-19	25 Computer Literacy Skills for Resume
+Q	essential-digital-skills:s1	/essential-computer-skills-for-cv-top-15-with-examples/	11.55	200	1	1	post	0	2024-05-22	Essential Computer Skills For CV: Top 15 with Examples
+Q	essential-digital-skills:s2	/essential-digital-tools-international-students-uk/	11.70	200	1	1	post	0	2026-09-17	Essential Digital Tools for International Students in the UK
+Q	essential-digital-skills:s3	/online-safety-for-children/	9.80	200	1	1	post	0	2026-11-05	Online Safety for Children: A Practical Guide for Parents and Staff
+Q	post-quantum:c	/course/cryptography/	9.95	200	1	1	course	0		Cryptography
+Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Certification Cryptography Architecture
+Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption
+Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Response Course
+Q	ai-course:c	/course/artificial-intelligence-basics/	9.85	200	1	1	course	0		Artificial Intelligence Basics
+Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Artificial Intelligence and Machine Learning Course
+Q	ai-course:c	/course/azure-machine-learning/	6.85	200	1	1	course	0		azure machine learning course
+Q	ai-course:b	/will-ai-take-my-job/	9.75	200	1	1	post	0	2026-12-08	Worried AI will take your job? Check your tasks first
+Q	ai-course:s1	/will-ai-take-my-job/	11.75	200	1	1	post	0	2026-12-08	Worried AI will take your job? Check your tasks first
+Q	ai-course:s4	/prompt-engineering-course/	11.85	200	1	1	post	0	2026-12-08	Before You Pay for Prompt Engineering Training, Check These 6 Things
+Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical
+Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling
+Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction
+Q	data-centre-technician:s2	/comptia-network-plus/	9.85	200	1	1	post	0	2026-12-09	CompTIA Network+: Exam Domains, UK Cost and Study Plan
+Q	eyfs-framework:c	/course/early-years-primary-teaching/	8.80	200	1	1	course	0		Early Years Primary Teaching
+Q	eyfs-framework:c	/course/introduction-to-early-years-foundation-stage/	8.70	200	1	1	course	0		EYFS Teaching Diploma

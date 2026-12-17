@@ -1,0 +1,35 @@
+BRAND	coursegate.co.uk	index:200	courses:1860	posts:143
+H	course-sitemap.xml	200	201
+H	course-sitemap10.xml	200	61
+H	course-sitemap2.xml	200	200
+H	course-sitemap3.xml	200	200
+H	course-sitemap4.xml	200	200
+H	course-sitemap5.xml	200	200
+H	course-sitemap6.xml	200	200
+H	course-sitemap7.xml	200	200
+H	course-sitemap8.xml	200	199
+H	course-sitemap9.xml	200	200
+H	post-sitemap.xml	200	144
+Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate
+Q	cyber-awareness:c	/course/level-4-diploma-in-cyber-security-awareness/	34.65	200	1	1	course	0		Level 4 Diploma in Cyber Security Awareness | Course Gate
+Q	cyber-awareness:b	/cyber-security-awareness/	33.85	200	1	1	post	0	2021-06-03	The Importance of Cyber Security Awareness | Course Gate
+Q	gdpr-staff:c	/course/gdpr-certificate/	9.90	200	1	1	course	0		GDPR Certificate | Course Gate
+Q	gdpr-staff:c	/course/gdpr-administrator/	9.90	200	1	1	course	0		GDPR Administrator | Course Gate
+Q	gdpr-staff:c	/course/diploma-in-gdpr-certificate/	9.80	200	1	1	course	0		Diploma in GDPR Certificate | Course Gate
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence-ai/	5.75	200	1	1	course	0		Foundations of Artificial Intelligence (AI) | Course Gate
+Q	ect-induction:c	/course/teacher-training-teaching-assistant-course/	11.75	200	1	1	course	0		Teacher Training & Teaching Assistant Course | Course Gate
+Q	ect-induction:c	/course/teaching-assistant/	5.90	200	1	1	course	0		Teaching Assistant | Course Gate
+Q	ect-induction:c	/course/teaching-assistant-diploma/	5.85	200	1	1	course	0		Teaching Assistant Diploma Level 5 | Course Gate
+Q	essential-digital-skills:c	/course/basic-computer-literacy-training/	15.80	200	1	1	course	0		Computer Literacy Course for Beginners
+Q	essential-digital-skills:c	/course/basic-computer-literacy-online-course/	15.75	200	1	1	course	0		Computer Literacy Course for Beginners
+Q	essential-digital-skills:c	/course/functional-skills-it-level-2/	5.75	200	1	1	course	0		Functional Skills IT Level 2 | Course Gate
+Q	essential-digital-skills:b	/admin-assistant-computer-skills/	9.80	200	1	1	post	0	2026-12-02	Admin Assistant Computer Skills UK Employers Want
+Q	essential-digital-skills:s1	/admin-assistant-computer-skills/	11.80	200	1	1	post	0	2026-12-02	Admin Assistant Computer Skills UK Employers Want
+Q	ai-course:c	/course/foundations-of-artificial-intelligence-ai/	12.75	200	1	1	course	0		Foundations of Artificial Intelligence (AI) | Course Gate
+Q	ai-course:c	/course/python-for-machine-learning-data-science/	6.70	200	1	1	course	0		Python for Machine Learning & Data Science | Course Gate
+Q	ai-course:c	/course/machine-learning-project-auto-image-captioning-for-social-media/	6.55	200	1	1	course	0		Machine Learning Project - Auto Image Captioning for Social Media | Course Gate
+Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling | Course Gate
+Q	data-centre-technician:c	/course/comptia-security-course-certification/	5.80	200	1	1	course	0		CompTIA Security+ Course Certification | Course Gate
+Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs-teaching-diploma-new/	20.60	200	1	1	course	0		Early Years Foundation Stage (EYFS) Teaching Diploma | Course Gate
+Q	eyfs-framework:c	/course/eyfs-teaching-diploma/	11.85	200	1	1	course	0		EYFS Teaching Diploma | Course Gate
+Q	eyfs-framework:c	/course/certificate-in-eyfs-teaching/	11.80	200	1	1	course	0		EYFS Course | Certificate Included

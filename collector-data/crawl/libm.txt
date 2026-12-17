@@ -1,0 +1,25 @@
+BRAND	www.libm.co.uk	index:200	courses:1075	posts:57
+H	course-sitemap.xml	200	1001
+H	course-sitemap2.xml	200	75
+H	post-sitemap.xml	200	58
+Q	gdpr-staff:c	/course/kyc-aml-gdpr-training/	21.80	200	1	1	course	0		KYC, AML, & GDPR Training: Study It Online
+Q	agentic-ai:c	/course/chatgpt-ai-agents-and-smart-ai-tools-for-marketing-business-productivity/	14.50	200	1	1	course	0		AI Agents and Tools for Marketing, Business & Productivity ~ London Institute of Business 
+Q	agentic-ai:c	/course/artificial-intelligence-in-digital-marketing/	5.75	200	1	1	course	0		Ai - Artificial Intelligence In Digital Marketing ~ London Institute of Business and Manag
+Q	agentic-ai:c	/course/diploma-in-artificial-intelligence-and-robotics/	5.70	200	1	1	course	0		Diploma in Artificial Intelligence and Robotics ~ London Institute of Business and Managem
+Q	ect-induction:c	/course/sen-teaching-assistant/	5.85	200	1	1	course	0		SEN Teaching Assistant ~ London Institute of Business and Management
+Q	ect-induction:c	/course/teaching-assistant-level-3/	5.80	200	1	1	course	0		Teaching Assistant Level 3 ~ London Institute of Business and Management
+Q	ect-induction:c	/course/teaching-assistant-with-autism-essential/	5.75	200	1	1	course	0		Teaching Assistant with Autism Essential ~ London Institute of Business and Management
+Q	essential-digital-skills:c	/course/functional-skills-it-level-2/	5.75	200	1	1	course	0		Functional Skills IT Level 2 ~ London Institute of Business and Management
+Q	essential-digital-skills:c	/course/diploma-in-essential-it-skills/	5.75	200	1	1	course	0		Diploma in Essential IT Skills ~ London Institute of Business and Management
+Q	post-quantum:c	/course/cryptography-for-beginners/	9.85	200	1	1	course	0		Cryptography for Beginners ~ London Institute of Business and Management
+Q	incident-response:c	/course/cyber-security-incident-handling-response-training/	15.70	200	1	1	course	0		Cyber Security Incident Handling & Response Training ~ London Institute of Business and Ma
+Q	incident-response:c	/course/business-continuity-and-crisis-management/	5.75	200	1	1	course	0		Business Continuity and Crisis Management ~ London Institute of Business and Management
+Q	ai-course:c	/course/artificial-intelligence-ai-foundations-for-everyone/	12.70	200	1	1	course	0		Artificial intelligence (AI) Foundations for Everyone ~ London Institute of Business and M
+Q	ai-course:c	/course/machine-learning-and-deep-learning-certification/	11.75	200	1	1	course	0		Machine Learning and Deep Learning Certification ~ London Institute of Business and Manage
+Q	ai-course:c	/course/artificial-intelligence-in-digital-marketing/	9.75	200	1	1	course	0		Ai - Artificial Intelligence In Digital Marketing ~ London Institute of Business and Manag
+Q	data-centre-technician:c	/course/ccna-networking-essentials/	9.85	200	1	1	course	0		CCNA Networking Essentials ~ London Institute of Business and Management
+Q	data-centre-technician:c	/course/it-support-technician/	5.85	200	1	1	course	0		IT Support Technician ~ London Institute of Business and Management
+Q	data-centre-technician:c	/course/comptia-security-course-certification/	5.80	200	1	1	course	0		CompTIA Security+ Course Certification ~ London Institute of Business and Management
+Q	eyfs-framework:c	/course/nursery-early-years-teaching-course/	13.75	200	1	1	course	0		Nursery & Early Years Teaching Course ~ London Institute of Business and Management
+Q	eyfs-framework:c	/course/eyfs-teaching-diploma-level-3/	11.75	200	1	1	course	0		EYFS Teaching Diploma - Level 3 ~ London Institute of Business and Management
+Q	eyfs-framework:c	/course/eyfs-and-phonics-teaching-diploma/	11.75	200	1	1	course	0		EYFS and Phonics Teaching Diploma ~ London Institute of Business and Management

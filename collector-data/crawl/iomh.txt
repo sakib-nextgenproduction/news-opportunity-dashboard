@@ -1,0 +1,32 @@
+BRAND	iomh.co.uk	index:200	courses:2366	posts:179
+H	course-sitemap.xml	200	995
+H	course-sitemap2.xml	200	999
+H	course-sitemap3.xml	200	373
+H	post-sitemap.xml	200	180
+Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Online Course
+Q	gdpr-staff:c	/course/data-protection-gdpr-training/	30.80	200	1	1	course	0		Data Protection (GDPR Training)
+Q	gdpr-staff:c	/course/gdpr-compliance-data-protection-cyber-security-law/	18.65	200	1	1	course	0		GDPR Compliance, Data Protection & Cyber Security Law
+Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-cyber-security-management/	18.60	200	1	1	course	0		General Data Protection Regulation (GDPR) & Cyber Security Management
+Q	copilot-work:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	5.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
+Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
+Q	agentic-ai:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
+Q	agentic-ai:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
+Q	ect-induction:c	/course/teaching-assistant-level-3-early-years-teaching-child-care-with-complete-career-guide/	17.40	200	1	1	course	0		Teaching Assistant Level 3 + Early Years, Teaching, Child Care With Complete Career Guide
+Q	ect-induction:c	/course/teaching-assistant-level-3-early-years-and-child-care-with-complete-career-guide/	17.35	200	1	1	course	0		Teaching Assistant Level 3, Early Years and Child Care With Complete Career Guide
+Q	ect-induction:c	/course/level-3-diploma-for-early-years-care-and-education-with-complete-career-guide/	11.35	200	1	1	course	0		Level 3 Diploma for Early Years Care and Education With Complete Career Guide
+Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Level 2 Functional Skills IT | Online Course
+Q	essential-digital-skills:c	/course/functional-skills-maths-level-2-english-level-2-it-with-complete-career-guide/	5.45	200	1	1	course	0		Functional Skills Maths Level 2, English Level 2, & IT With Complete Career Guide
+Q	essential-digital-skills:c	/course/functional-skills-maths-english-it-level-2-with-complete-career-guide/	5.45	200	1	1	course	0		Functional Skills: Maths , English & IT Level 2 With Complete Career Guide
+Q	incident-response:c	/course/ransomware-uncovered/	7.90	200	1	1	course	0		RANSOMWARE UNCOVERED
+Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence
+Q	ai-course:c	/course/robotics-engineering-artificial-intelligence-diploma/	9.75	200	1	1	course	0		Robotics Engineering & Artificial Intelligence Diploma - CPD Accredited
+Q	ai-course:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
+Q	ai-course:b	/ai-proof-jobs-health-social-care/	9.70	200	1	1	post	0	2026-12-01	AI-Proof Jobs: Why Health and Social Care Is Safe from Automation
+Q	ai-course:s1	/ai-proof-jobs-health-social-care/	11.70	200	1	1	post	0	2026-12-01	AI-Proof Jobs: Why Health and Social Care Is Safe from Automation
+Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical
+Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling
+Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction
+Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs-montessori-child-safeguarding-and-childcare-diploma/	25.45	200	1	1	course	0		Early Years Foundation Stage - EYFS, Montessori, Child Safeguarding and Childcare Diploma
+Q	eyfs-framework:c	/course/level-3-early-years-foundation-stage-eyfs/	20.65	200	1	1	course	0		Level 3 EYFS Course Online | Early Years Foundation Stage
+Q	eyfs-framework:c	/course/nursery-nurse-eyfs-teaching-assistant/	16.75	200	1	1	course	0		Nursery Nurse, EYFS & Teaching Assistant

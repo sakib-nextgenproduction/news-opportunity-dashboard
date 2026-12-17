@@ -1,0 +1,36 @@
+BRAND	studyhub.org.uk	index:200	courses:2927	posts:256
+H	course-sitemap.xml	200	997
+H	course-sitemap2.xml	200	997
+H	course-sitemap3.xml	200	934
+H	post-sitemap.xml	200	257
+Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training
+Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-training-course/	30.65	200	1	1	course	0		General Data Protection Regulation (GDPR) training course
+Q	gdpr-staff:c	/course/data-protection-level-3-and-data-security-gdpr-training-certification/	30.55	200	1	1	course	0		Data Protection Level 3 and Data Security (GDPR) Training Certification
+Q	agentic-ai:c	/course/artificial-intelligence-basics/	5.85	200	1	1	course	0		Artificial Intelligence Basics
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence-building-intelligent-systems/	5.65	200	1	1	course	0		Foundations of Artificial Intelligence: Building Intelligent Systems
+Q	ect-induction:c	/course/pgce-fundamentals-in-early-years-and-secondary-education/	7.60	200	1	1	course	0		PGCE Fundamentals in Early Years and Secondary Education
+Q	ect-induction:c	/course/teaching-assistant-complete-course/	5.80	200	1	1	course	0		Teaching Assistant Complete Course
+Q	ect-induction:c	/course/sen-teaching-assistant-course/	5.80	200	1	1	course	0		SEN Teaching Assistant
+Q	ect-induction:b	/how-to-get-qts-qualified-teacher-status-certification/	23.60	200	1	1	post	0	2023-12-01	How to Get QTS (Qualified Teacher Status) Certification
+Q	ect-induction:s1	/how-to-get-qts-qualified-teacher-status-certification/	23.60	200	1	1	post	0	2023-12-01	How to Get QTS (Qualified Teacher Status) Certification
+Q	essential-digital-skills:c	/course/basic-computer-literacy/	15.85	200	1	1	course	0		Basic Computer Literacy
+Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills IT/ ICT Level 2
+Q	essential-digital-skills:c	/course/it-skills-for-it-non-it-professionals/	5.75	200	1	1	course	0		IT Skills for IT / Non - IT Professionals
+Q	essential-digital-skills:b	/20-basic-computer-literacy-skills-for-your-resume/	9.60	200	1	1	post	0	2024-04-12	20 Basic Computer Literacy Skills for Your Resume
+Q	essential-digital-skills:b	/the-top-10-digital-skills-you-need-for-career-success/	9.50	200	1	1	post	0	2024-06-05	The Top 10 Digital Skills You Need for Career Success
+Q	essential-digital-skills:s1	/20-basic-computer-literacy-skills-for-your-resume/	23.60	200	1	1	post	0	2024-04-12	20 Basic Computer Literacy Skills for Your Resume
+Q	essential-digital-skills:s4	/the-top-10-digital-skills-you-need-for-career-success/	9.50	200	1	1	post	0	2024-06-05	The Top 10 Digital Skills You Need for Career Success
+Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Certification Cryptography Architecture
+Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption
+Q	incident-response:c	/course/ransomware-uncovered-specialist-certificate/	7.80	200	1	1	course	0		Ransomware Uncovered Specialist Certificate
+Q	incident-response:c	/course/it-ethical-hacking-it-security-and-it-cyber-attacking/	6.65	200	1	1	course	0		It: Ethical Hacking, IT Security and IT Cyber Attacking
+Q	ai-course:c	/course/python-tensorflow-deep-dive-into-machine-learning/	11.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning
+Q	ai-course:c	/course/artificial-intelligence-basics/	9.85	200	1	1	course	0		Artificial Intelligence Basics
+Q	ai-course:c	/course/foundations-of-artificial-intelligence-building-intelligent-systems/	9.65	200	1	1	course	0		Foundations of Artificial Intelligence: Building Intelligent Systems
+Q	ai-course:s2	/machine-learning-applications-the-future-of-industry/	9.65	200	1	1	post	0	2023-07-24	Machine Learning Applications: The Future of Industry
+Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical
+Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling
+Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction
+Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs-2/	20.70	200	1	1	course	0		Early Years Foundation Stage (EYFS Practitioner) - Level 2 & 3 Diploma
+Q	eyfs-framework:c	/course/eyfs-teaching-diploma-2/	11.80	200	1	1	course	0		EYFS Teaching Diploma
+Q	eyfs-framework:c	/course/early-years-primary-teaching/	8.80	200	1	1	course	0		Early Years Primary Teaching

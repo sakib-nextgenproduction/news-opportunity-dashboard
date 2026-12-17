@@ -1,0 +1,80 @@
+BRAND	www.oneeducation.org.uk	index:200	courses:6138	posts:957
+H	course-sitemap.xml	200	199
+H	course-sitemap10.xml	200	200
+H	course-sitemap11.xml	200	200
+H	course-sitemap12.xml	200	200
+H	course-sitemap13.xml	200	196
+H	course-sitemap14.xml	200	199
+H	course-sitemap15.xml	200	200
+H	course-sitemap16.xml	200	197
+H	course-sitemap17.xml	200	200
+H	course-sitemap18.xml	200	200
+H	course-sitemap19.xml	200	200
+H	course-sitemap2.xml	200	192
+H	course-sitemap20.xml	200	200
+H	course-sitemap21.xml	200	200
+H	course-sitemap22.xml	200	200
+H	course-sitemap23.xml	200	200
+H	course-sitemap24.xml	200	200
+H	course-sitemap25.xml	200	200
+H	course-sitemap26.xml	200	200
+H	course-sitemap27.xml	200	200
+H	course-sitemap28.xml	200	200
+H	course-sitemap29.xml	200	199
+H	course-sitemap3.xml	200	193
+H	course-sitemap30.xml	200	200
+H	course-sitemap31.xml	200	167
+H	course-sitemap4.xml	200	200
+H	course-sitemap5.xml	200	200
+H	course-sitemap6.xml	200	200
+H	course-sitemap7.xml	200	200
+H	course-sitemap8.xml	200	200
+H	course-sitemap9.xml	200	200
+H	post-sitemap.xml	200	200
+H	post-sitemap2.xml	200	200
+H	post-sitemap3.xml	200	199
+H	post-sitemap4.xml	200	200
+H	post-sitemap5.xml	200	159
+Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4)
+Q	cyber-awareness:c	/course/cyber-security-awareness-training-course/	34.75	200	1	1	course	0		Cyber Security Awareness Training
+Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training (Intermediate)
+Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training
+Q	gdpr-staff:c	/course/gdpr-data-protection-training-for-receptionist/	30.70	200	1	1	course	0		GDPR/Data Protection Training for Receptionist
+Q	gdpr-staff:c	/course/gdpr-certificate-classroom-training-course/	21.75	200	1	1	course	0		GDPR Certificate - Classroom Training Course
+Q	copilot-work:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	5.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
+Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
+Q	agentic-ai:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
+Q	agentic-ai:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
+Q	ai-teachers:b	/ai-in-education-advantages-of-modern-technologies/	11.65	200	1	1	post	0	2024-06-11	AI in Education – Advantages of Modern Technologies
+Q	ai-teachers:b	/how-chat-gpt-ai-is-useful-for-education-on-daily-life/	11.45	200	1	1	post	0	2024-02-05	How ChatGPT (AI) is Useful for Education on Daily Life (You Won't Believe!)
+Q	ect-induction:c	/course/teaching-assistant/	5.90	200	1	1	course	0		Teaching Assistant
+Q	ect-induction:c	/course/teacher-training/	5.90	200	1	1	course	0		Teacher Training
+Q	ect-induction:c	/course/teaching-assistant-2/	5.85	200	1	1	course	0		Teaching Assistant
+Q	ect-induction:b	/reasons-to-become-a-nursery-teacher/	17.70	200	1	1	post	0	2026-02-03	Top 10 Reasons To Become A Nursery Teacher In 2025
+Q	essential-digital-skills:c	/course/digital-skills-for-teachers/	8.80	200	1	1	course	0		Digital Skills for Teachers
+Q	essential-digital-skills:c	/course/digital-marketing-advanced-skills/	8.80	200	1	1	course	0		Digital Marketing Advanced Skills
+Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills - IT
+Q	essential-digital-skills:b	/digital-skills/	9.90	200	1	1	post	0	2026-02-17	Digital Skills: The Ultimate Guide to Grow Your Career
+Q	essential-digital-skills:b	/basic-computer-skills/	9.85	200	1	1	post	0	2026-02-02	Basic Computer Skills You Must Have in 2023 - One Education
+Q	essential-digital-skills:s1	/basic-computer-skills/	23.85	200	1	1	post	0	2026-02-02	Basic Computer Skills You Must Have in 2023 - One Education
+Q	essential-digital-skills:s4	/digital-skills/	9.90	200	1	1	post	0	2026-02-17	Digital Skills: The Ultimate Guide to Grow Your Career
+Q	post-quantum:c	/course/cryptography/	9.95	200	1	1	course	0		Cryptography
+Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Certification Cryptography Architecture
+Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption
+Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response
+Q	incident-response:c	/course/cyber-security-ethical-hacking/	6.80	200	1	1	course	0		Cyber Security & Ethical Hacking
+Q	incident-response:c	/course/disaster-recovery/	5.90	200	1	1	course	0		Disaster Recovery
+Q	ai-course:c	/course/python-tensorflow-deep-dive-into-machine-learning/	11.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning
+Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence
+Q	ai-course:c	/course/robotics-engineering-artificial-intelligence-diploma/	9.75	200	1	1	course	0		Robotics Engineering & Artificial Intelligence Diploma
+Q	ai-course:b	/career-in-ai-vs-career-in-data-science/	23.70	200	1	1	post	0	2023-04-04	Career in AI vs Data Science - Which is Better?
+Q	ai-course:s1	/career-in-ai-vs-career-in-data-science/	9.70	200	1	1	post	0	2023-04-04	Career in AI vs Data Science - Which is Better?
+Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical
+Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling
+Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction
+Q	eyfs-framework:c	/course/eyfs-early-years-foundation-stage-teaching-assistant-diploma/	20.60	200	1	1	course	0		EYFS – Early Years Foundation Stage Teaching Assistant Diploma
+Q	eyfs-framework:c	/course/nursery-teacher-eyfs-job-ready-program-with-money-back-guarantee/	16.50	200	1	1	course	0		Nursery Teacher & EYFS Job Ready Program with Money Back Guarantee
+Q	eyfs-framework:c	/course/eyfs/	11.95	200	1	1	course	0		EYFS
+Q	eyfs-framework:b	/phonics-in-the-eyfs/	11.80	200	1	1	post	0	2026-12-11	Phonics in the EYFS: A Practical Guide for Practitioners
+Q	eyfs-framework:b	/eyfs-teaching-assistant-skills/	11.80	200	1	1	post	0	2026-12-15	EYFS Teaching Assistant Skills: 8 Essentials

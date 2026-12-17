@@ -1,0 +1,77 @@
+BRAND	trainingexpress.org.uk	index:200	courses:3934	posts:610
+H	course-sitemap.xml	200	201
+H	course-sitemap10.xml	200	197
+H	course-sitemap11.xml	200	200
+H	course-sitemap12.xml	200	199
+H	course-sitemap13.xml	200	187
+H	course-sitemap14.xml	200	196
+H	course-sitemap15.xml	200	197
+H	course-sitemap16.xml	200	195
+H	course-sitemap17.xml	200	193
+H	course-sitemap18.xml	200	195
+H	course-sitemap19.xml	200	199
+H	course-sitemap2.xml	200	199
+H	course-sitemap20.xml	200	183
+H	course-sitemap3.xml	200	200
+H	course-sitemap4.xml	200	199
+H	course-sitemap5.xml	200	200
+H	course-sitemap6.xml	200	197
+H	course-sitemap7.xml	200	199
+H	course-sitemap8.xml	200	199
+H	course-sitemap9.xml	200	200
+H	post-sitemap.xml	200	200
+H	post-sitemap2.xml	200	200
+H	post-sitemap3.xml	200	198
+H	post-sitemap4.xml	200	13
+Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training
+Q	cyber-awareness:c	/course/organisational-security-management-threat-awareness/	7.75	200	1	1	course	0		Organisational Security Management & Threat Awareness
+Q	cyber-awareness:c	/course/non-clinical-data-security-awareness/	7.75	200	1	1	course	0		Non-Clinical Data Security Awareness
+Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training Online | With Free CPD Certificate
+Q	gdpr-staff:c	/course/advanced-diploma-in-uk-employment-law-gdpr-training/	32.60	200	1	1	course	0		Advanced Diploma in UK Employment Law & GDPR Training
+Q	gdpr-staff:c	/course/gdpr-training-for-data-protection-officers/	30.70	200	1	1	course	0		GDPR Training for Data Protection Officers – Training Express
+Q	gdpr-staff:b	/general-data-protection-regulation-gdpr-compliant/	15.70	200	1	1	post	0	2020-08-07	General Data Protection Regulation (GDPR): What You Need to Know to Stay Compliant
+Q	gdpr-staff:s3	/gdpr-compliance-training-for-teams-protect-your-company-from-fines/	12.50	200	1	1	post	0	2025-12-10	GDPR Compliance Training for Teams – Stop Costly Fines!
+Q	gdpr-staff:s3	/ico-data-protection-is-it-mandatory-for-all-businesses/	9.55	200	1	1	post	0	2021-07-27	ICO Data Protection: Is it Mandatory for All Businesses?
+Q	copilot-work:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	5.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
+Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
+Q	agentic-ai:c	/course/chatgpt-artificial-intelligence-open-ai/	8.75	200	1	1	course	0		ChatGPT: Artificial Intelligence (Open AI) with Free CPD Certificate
+Q	agentic-ai:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
+Q	agentic-ai:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
+Q	ai-teachers:b	/responsible-ai-in-schools-policies-to-keep-students-safe-online/	9.50	200	1	1	post	0	2026-01-13	Responsible AI in Schools: Policies to Keep Students Safe Online
+Q	ect-induction:c	/course/teaching-assistant/	5.90	200	1	1	course	0		Teaching Assistant Training Course Online | CPD Certified
+Q	ect-induction:c	/course/teaching-teacher-training/	5.85	200	1	1	course	0		Teaching: Teacher Training
+Q	ect-induction:c	/course/teaching-assistant-training/	5.85	200	1	1	course	0		Teaching Assistant Training
+Q	ect-induction:b	/how-to-become-a-pe-teacher/	17.70	200	1	1	post	0	2023-02-01	How to become a PE Teacher: A Beginner Guide
+Q	ect-induction:b	/how-to-become-a-certified-teacher/	17.70	200	1	1	post	0	2021-05-09	How To Become A Certified Teacher | 4 Easy Steps
+Q	essential-digital-skills:c	/course/complete-it-and-computer-skills-masterclass/	13.70	200	1	1	course	0		Complete IT and Computer Skills Masterclass
+Q	essential-digital-skills:c	/course/functional-skills-it-level-2/	5.75	200	1	1	course	0		Functional Skills IT Level 2 – Training Express
+Q	essential-digital-skills:c	/course/it-skills-for-business-complete-bundle/	5.70	200	1	1	course	0		IT Skills For Business Complete Bundle
+Q	essential-digital-skills:b	/basic-computer-skills/	9.85	200	1	1	post	0	2025-06-27	25 Essential Basic Computer Skills You Must Know in 2026/27
+Q	essential-digital-skills:b	/digital-skills-you-need-to-learn-now/	9.65	200	1	1	post	0	2023-05-31	8 Digital Skills You Need to Learn Now!
+Q	essential-digital-skills:s1	/basic-computer-skills/	23.85	200	1	1	post	0	2025-06-27	25 Essential Basic Computer Skills You Must Know in 2026/27
+Q	essential-digital-skills:s3	/online-safety-for-kids/	9.80	200	1	1	post	0	2021-02-19	Online Safety for Kids: A Complete Guide for Guardian
+Q	essential-digital-skills:s3	/health-safety-online-training-to-reduce-workplace-accidents/	9.60	200	1	1	post	0	2025-12-11	Health & Safety Online Training to Reduce Workplace Accidents
+Q	essential-digital-skills:s4	/digital-skills-you-need-to-learn-now/	9.65	200	1	1	post	0	2023-05-31	8 Digital Skills You Need to Learn Now!
+Q	post-quantum:c	/course/cryptography/	9.95	200	1	1	course	0		Cryptography
+Q	post-quantum:c	/course/diploma-in-cryptology-cryptography/	9.80	200	1	1	course	0		Diploma in Cryptology & Cryptography
+Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption
+Q	post-quantum:b	/can-quantum-computers-break-bitcoin/	9.75	200	1	1	post	0	2026-12-04	Can Quantum Computers Break Bitcoin? The Real Risk
+Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response
+Q	incident-response:c	/course/ransomware-uncovered-cybersecurity-essentials/	7.80	200	1	1	course	0		Food Safety Level 3 - QLS | Online Course & Certification
+Q	incident-response:c	/course/business-continuity-crisis-management/	5.80	200	1	1	course	0		Business Continuity & Crisis Management
+Q	end-point-assessment:c	/course/electrician-apprenticeships-training/	7.85	200	1	1	course	0		Electrician Apprenticeships Training
+Q	ai-course:c	/course/chatgpt-artificial-intelligence-open-ai/	12.75	200	1	1	course	0		ChatGPT: Artificial Intelligence (Open AI) with Free CPD Certificate
+Q	ai-course:c	/course/certification-in-machine-learning-and-deep-learning/	11.70	200	1	1	course	0		Certification in Machine Learning and Deep Learning – Training Express
+Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence - An Ultimate Guide
+Q	ai-course:b	/which-jobs-are-safest-from-ai/	9.70	200	1	1	post	0	2026-08-04	Which Jobs Are Safest From AI in 2026?: Backed by Labor Market
+Q	ai-course:s1	/which-jobs-are-safest-from-ai/	11.70	200	1	1	post	0	2026-08-04	Which Jobs Are Safest From AI in 2026?: Backed by Labor Market
+Q	data-centre-technician:c	/course/ccna-networking-essentials-a-comprehensive-cisco-course/	9.65	200	1	1	course	0		Food Safety Level 3 - QLS | Online Course & Certification
+Q	data-centre-technician:c	/course/it-support-technician/	5.85	200	1	1	course	0		IT support Technician Training Online | Accredited by CPD
+Q	data-centre-technician:c	/course/it-support-technician-essentials/	5.80	200	1	1	course	0		Food Safety Level 3 - QLS | Online Course & Certification
+Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs/	20.75	200	1	1	course	0		Early Years Foundation Stage (EYFS)
+Q	eyfs-framework:c	/course/diploma-in-early-years-foundation-stage-eyfs-level-3/	20.55	200	1	1	course	0		Diploma in Early Years Foundation Stage (EYFS) Level 3
+Q	eyfs-framework:c	/course/eyfs-teaching-diploma/	11.85	200	1	1	course	0		Level 3 EYFS Course Online | Free CPD Certification | For £7.40!
+Q	eyfs-framework:b	/the-early-years-foundation-stage-eyfs/	29.70	200	1	1	post	0	2024-04-25	The Early Years Foundation Stage (EYFS) – Training Express
+Q	eyfs-framework:b	/what-is-the-eyfs-framework/	11.75	200	1	1	post	0	2026-04-10	What Is the EYFS Framework? Complete Beginner’s Guide to Early Years Education
+Q	eyfs-framework:s1	/7-areas-of-learning-in-the-eyfs-framework/	23.60	200	1	1	post	0	2026-04-17	What are the 7 Areas of Learning in the EYFS Framework?
+Q	eyfs-framework:s2	/safeguarding-in-early-years-settings/	11.75	200	1	1	post	0	2026-04-24	Safeguarding in Early Years Settings: Responsibilities for EYFS Practitioners
