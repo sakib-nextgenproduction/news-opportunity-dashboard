@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>News & Opportunity Dashboard</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400;62..125,600;112,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#0b0b0b,#f2f2f2);--mut:light-dark(#5f5f5f,#a3a3a3);--line:light-dark(#dcdcdc,#2c2c2c);--soft:light-dark(#f4f4f4,#181818);--red:#e4002b;--redink:light-dark(#c40025,#ff4d6a);--warn:light-dark(#fff1c2,#3a3112);--warnink:light-dark(#6b5200,#ffd666)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
-html{overflow-x:clip}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.05;margin:0}
+html{overflow-x:clip}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
 a{color:inherit;text-underline-offset:3px}a:hover{color:var(--redink)}
 button,select,input{font:inherit;font-size:16px;color:inherit}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
@@ -27,7 +27,7 @@ pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
 <style>
 header{border-top:10px solid var(--ink);border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
 .hd{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding-block:12px}
-.brandmark{font-stretch:112%;font-weight:800;font-size:19px;letter-spacing:-.01em;margin-right:auto}
+.brandmark{font-weight:800;font-size:19px;letter-spacing:-.01em;margin-right:auto}
 .brandmark span{color:var(--red)}
 nav{display:flex;gap:2px;flex-wrap:wrap}
 nav a{text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;font-weight:600;border-bottom:3px solid transparent}
@@ -52,7 +52,7 @@ section.view{display:none;padding:28px 0 64px}section.view.on{display:block}
 .lede p{max-width:62ch;color:var(--mut);margin:14px 0 0}
 .nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;align-content:start}
 .num{padding:14px 0;border-top:1px solid var(--line)}
-.num b{display:block;font-stretch:112%;font-weight:800;font-size:clamp(36px,5vw,56px);line-height:1}
+.num b{display:block;font-weight:800;font-size:clamp(36px,5vw,56px);line-height:1}
 .num span{font-size:13px;color:var(--mut)}
 .num.r b{color:var(--red)}
 h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
@@ -83,7 +83,7 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 @media(min-width:900px){.cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .card{border-top:3px solid var(--ink);padding:16px 0 18px;display:flex;flex-direction:column;gap:10px}
 .card .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.kw{font-stretch:112%;font-weight:800;font-size:26px;line-height:1.1}
+.kw{font-weight:800;font-size:26px;line-height:1.1}
 .pill{font-size:13px;font-weight:600;padding:3px 9px;border:1px solid var(--line);border-radius:99px;white-space:nowrap}
 .pill.red{background:var(--red);border-color:var(--red);color:#fff}
 .pill.warn{background:var(--warn);border-color:transparent;color:var(--warnink)}
@@ -92,7 +92,7 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 .pill.ver{background:light-dark(#166534,#6ee7a0);border-color:transparent;color:light-dark(#fff,#0b0b0b)}
 .kwl{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 0;padding:0;list-style:none}.kwl li{font-size:13px;border:1px solid var(--line);padding:2px 8px}.kwl li.p{border-color:var(--ink);font-weight:600}.kwl li i{font-style:normal;color:var(--warnink)}.kwl li b{font-weight:600;color:light-dark(#166534,#6ee7a0)}
 .pill.rank{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.pr{margin-left:auto;font-stretch:112%;font-weight:800;font-size:22px}
+.pr{margin-left:auto;font-weight:800;font-size:22px}
 .card p{margin:0}
 .lbl{font-size:12px;color:var(--mut);display:block;margin-bottom:2px}
 .grid2{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
@@ -118,9 +118,9 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 @media(min-width:900px){.ctrl .q{grid-column:span 2}}
 .story{display:grid;grid-template-columns:88px minmax(0,1fr);gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
 .story:hover h3{color:var(--redink)}
-.story time{font-stretch:112%;font-weight:800;font-size:15px;line-height:1.2}
-.story time small{display:block;font-weight:400;font-stretch:100%;color:var(--mut);font-size:12px}
-.story h3{font-size:18px;font-stretch:100%;font-weight:600;line-height:1.3}
+.story time{font-weight:800;font-size:15px;line-height:1.2}
+.story time small{display:block;font-weight:400;color:var(--mut);font-size:12px}
+.story h3{font-size:18px;font-weight:600;line-height:1.3}
 .story .meta{grid-column:2;font-size:13px;color:var(--mut);display:flex;flex-wrap:wrap;gap:4px 10px}
 .story .why{grid-column:2;margin:0;font-size:15px}
 .tag{font-weight:600;color:var(--ink)}
@@ -130,7 +130,7 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 .empty{padding:28px 0;color:var(--mut)}
 </style>
 <section class="view" id="v-news" aria-labelledby="t-news">
-  <h1 id="t-news" style="font-size:clamp(32px,5vw,48px)">News explorer</h1>
+  <h1 id="t-news" class="ph">News explorer</h1>
   <p class="sub">Every story keeps its publisher, publication date and original link. Duplicate reporting of one event is grouped in the story detail.</p>
   <div class="ctrl">
     <label class="q">Search<input id="n-q" type="search" placeholder="Headline, summary or publisher" autocomplete="off"></label>
@@ -145,7 +145,7 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 </section>
 
 <section class="view" id="v-queue" aria-labelledby="t-queue">
-  <h1 id="t-queue" style="font-size:clamp(32px,5vw,48px)">Opportunity queue</h1>
+  <h1 id="t-queue" class="ph">Opportunity queue</h1>
   <p class="sub">Each keyword suggestion has its own blog-cluster workbook directly beneath it. Status changes are saved in this browser.</p>
   <div class="ctrl">
     <label>Brand<select id="q-brand"><option value="">All brands</option></select></label>
@@ -161,7 +161,7 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 </section>
 
 <section class="view" id="v-trends" aria-labelledby="t-trends">
-  <h1 id="t-trends" style="font-size:clamp(32px,5vw,48px)">Worldwide trends</h1>
+  <h1 id="t-trends" class="ph">Worldwide trends</h1>
   <p class="sub" id="tr-sub">What people are searching for today in five English-speaking markets, and which AI, IT and learning searches are rising. Google Trends shows relative interest, not search volume.</p>
   <div class="ctrl" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">
     <label>Show<select id="tr-topic"><option value="ai_it">AI and tech only</option><option value="education">Education only</option><option value="">Everything trending</option></select></label>
@@ -175,7 +175,7 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 </section>
 
 <section class="view" id="v-brands" aria-labelledby="t-brands">
-  <h1 id="t-brands" style="font-size:clamp(32px,5vw,48px)">Brands and scope</h1>
+  <h1 id="t-brands" class="ph">Brands and scope</h1>
   <p class="sub">Tell the dashboard what each brand sells and who it is for. Scope is 20% of the brand-fit score used to choose where new content goes; the rest comes from verified courses, catalogue depth and existing articles. Changes are picked up at the next daily refresh.</p>
   <div class="panel" id="br-perm"></div>
   <div class="scroll"><table class="tbl stack" id="br-tbl"></table></div>
@@ -204,10 +204,10 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 .panel h3{font-size:20px;margin-bottom:6px}
 .sched{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
 @media(min-width:900px){.sched{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.sched b{display:block;font-stretch:112%;font-weight:800;font-size:34px;line-height:1}
+.sched b{display:block;font-weight:800;font-size:34px;line-height:1}
 </style>
 <section class="view" id="v-sources" aria-labelledby="t-sources">
-  <h1 id="t-sources" style="font-size:clamp(32px,5vw,48px)">Sources &amp; catalogue</h1>
+  <h1 id="t-sources" class="ph">Sources &amp; catalogue</h1>
   <p class="sub">What was fetched, when it last worked, and where coverage is incomplete. Failed sources keep their last successful data.</p>
   <div class="sched" id="sched"></div>
   <div class="panel" id="refresh-panel">
@@ -247,13 +247,116 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 @media(max-width:700px){.drawer{width:100%;border-left:0;border-top:10px solid var(--ink)}}
 .dtop{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);z-index:1}
 .drawer h2{font-size:clamp(26px,4vw,36px);margin:18px 0 8px}
-.drawer h3{font-size:18px;margin:24px 0 8px;font-stretch:100%;font-weight:800}
+.drawer h3{font-size:18px;margin:24px 0 8px;font-weight:800}
 .drawer p{margin:0 0 10px}
 .drawer ul{margin:0;padding-left:18px}.drawer li{margin:4px 0}
 .kv{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:6px 14px;font-size:15px}
 .kv dt{color:var(--mut);font-size:13px}.kv dd{margin:0}
 select.st{min-height:44px;border:1px solid var(--line);background:var(--bg);padding:0 10px}
 </style>
+<style id="type-system">
+/* ---- Typography & readability system ---- */
+:root{
+  --font-ui:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  --font-head:"Inter Tight",Inter,"Segoe UI",system-ui,sans-serif;
+  --ink:light-dark(#111418,#eef0f2);
+  --ink2:light-dark(#2f353b,#d0d4d8);   /* body copy, descriptions */
+  --mut:light-dark(#525a62,#a9b0b7);    /* labels, meta: 7:1 on white */
+  --line:light-dark(#d9dde1,#30353a);
+  --soft:light-dark(#f4f6f8,#171a1d);
+  --bg:light-dark(#fff,#0d0f11);
+  --fs-display:clamp(28px,3.6vw,42px);
+  --fs-h1:clamp(26px,3vw,36px);
+  --fs-h2:clamp(20px,2.2vw,26px);
+  --fs-h3:18px;
+  --fs-body:16px;
+  --fs-sm:14.5px;
+  --fs-xs:13px;
+  --fs-label:12px;
+}
+body{font-family:var(--font-ui);font-size:var(--fs-body);line-height:1.6;color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-feature-settings:"cv11","ss01"}
+h1,h2,h3,.brandmark,.kw{font-family:var(--font-head);font-weight:700;letter-spacing:-.008em;line-height:1.18;color:var(--ink)}
+p,li{color:var(--ink2)}
+b,strong{font-weight:600}
+/* hierarchy */
+.lede h1{font-size:var(--fs-display);line-height:1.15;letter-spacing:-.012em;max-width:22ch}
+h1.ph{font-size:var(--fs-h1);margin-bottom:6px}
+h2.sec{font-size:var(--fs-h2);margin:48px 0 6px;padding-top:2px}
+.panel h3,.drawer h3{font-size:var(--fs-h3);font-weight:700}
+.drawer h2{font-size:clamp(22px,3vw,30px);line-height:1.2}
+.sub,.lede p{color:var(--ink2);font-size:15.5px;line-height:1.6;max-width:72ch}
+.lede p{font-size:16px}
+/* labels: one consistent style */
+.lbl,.ctrl label,.tbl th,.kv dt,.num span,.sched .lbl{font-size:var(--fs-label);font-weight:600;letter-spacing:.045em;text-transform:uppercase;color:var(--mut);line-height:1.4}
+.lbl{margin-bottom:4px}
+.msg,.count,.fresh,.story .meta,.story time small{font-size:var(--fs-xs);color:var(--mut);line-height:1.5}
+.empty{color:var(--mut)}
+/* header */
+.brandmark{font-size:18px;letter-spacing:-.01em}
+nav a{font-weight:500;font-size:15px;color:var(--ink2)}
+nav a:hover{color:var(--ink)}
+nav a[aria-current=page]{font-weight:600;color:var(--ink)}
+/* metrics */
+.num{padding:16px 16px 16px 0}
+.num b,.sched b,.pr{font-family:var(--font-head);font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums lining-nums}
+.num b{font-size:clamp(30px,3.6vw,42px);line-height:1.05;margin-bottom:6px}
+.num span{display:block;text-transform:none;letter-spacing:0;font-size:13.5px;font-weight:500;color:var(--ink2)}
+.sched b{font-size:28px;margin:2px 0 4px}
+/* cards */
+.card{gap:12px;padding:18px 0 20px}
+.kw{font-size:22px;line-height:1.25}
+.pr{font-size:20px;color:var(--ink2);display:inline-flex;align-items:baseline;gap:6px}.pr::before{content:'Priority';font-family:var(--font-ui);font-size:var(--fs-label);font-weight:600;letter-spacing:.045em;text-transform:uppercase;color:var(--mut)}
+.kr{font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-right:6px}
+.kwp{font-size:13px;color:var(--warnink)!important;margin:2px 0 0!important}
+.card p{font-size:15.5px;line-height:1.6}
+.grid2{gap:14px 24px}
+.grid2 p{font-size:15px}
+.course{padding:14px 16px;border-left:3px solid var(--ink)}
+.course a{font-weight:600}
+.pill{font-size:12.5px;font-weight:600;padding:4px 10px;line-height:1.25;letter-spacing:.005em}
+.kwl{gap:6px}
+.kwl li{font-size:13px;padding:3px 9px;line-height:1.4;color:var(--ink);border-radius:3px}
+.kwl li i{color:var(--warnink);font-weight:500}
+.wbnote{font-size:13px;line-height:1.45;padding:6px 10px;border-radius:3px}
+.btn{font-weight:600;font-size:15px;letter-spacing:.005em}
+/* news */
+.story{padding:16px 0;gap:6px 18px}
+.story time{font-family:var(--font-head);font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+.story h3{font-family:var(--font-ui);font-size:17px;font-weight:600;line-height:1.4;letter-spacing:-.005em}
+.story .why{font-size:15px;line-height:1.55;color:var(--ink2)}
+.tag{font-weight:600;color:var(--ink2)}
+/* tables */
+.tbl{font-size:var(--fs-sm);line-height:1.5;font-variant-numeric:tabular-nums}
+.tbl th{padding:10px 14px 8px 0;vertical-align:bottom;white-space:nowrap}
+.tbl td{padding:12px 14px 12px 0;color:var(--ink2)}
+.tbl td b,.tbl td a{color:var(--ink)}
+.tbl td.ok,.ok{color:light-dark(#166534,#6ee7a0)}.tbl td.bad,.bad{color:var(--redink)}.tbl td.part,.part{color:var(--warnink)}
+.tbl tbody tr:hover td{background:var(--soft)}
+.tbl td .msg{display:inline-block;margin-top:2px}
+/* forms */
+.ctrl{gap:12px 14px}
+.ctrl label{gap:6px}
+.ctrl input,.ctrl select,select.st{font-weight:400;text-transform:none;letter-spacing:0;font-size:15px;color:var(--ink);border-color:light-dark(#c3c9cf,#3a4046);border-radius:3px}
+.ctrl input::placeholder{color:var(--mut)}
+/* drawer */
+.kv{font-size:15px;gap:8px 16px}
+.kv dd{color:var(--ink)}
+.drawer p,.drawer li{font-size:15.5px;line-height:1.6}
+/* mobile */
+@media(max-width:600px){
+  body{font-size:15.5px}
+  h2.sec{margin-top:36px}
+  .kw{font-size:20px}
+  .num{padding-right:10px}
+  table,.tbl{font-size:14px}
+  .stack td{padding-inline-start:8.5em}
+  .stack td::before{width:8em;margin-inline-start:-8.5em;font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mut)}
+  .story{grid-template-columns:72px minmax(0,1fr)}
+  .story h3{font-size:16px}
+  nav a{padding:8px 9px;min-height:40px;font-size:14.5px}
+}
+</style>
+
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="d-title" tabindex="-1">
   <div class="dtop"><button class="btn ghost" id="d-back" type="button" hidden>Back</button><span></span><button class="btn ghost" id="d-close" type="button">Close</button></div>
@@ -309,7 +412,7 @@ function oppCard(o,compact){
   </article>`;
 }
 
-function kwList(ks){return `<ul class="kwl">${ks.map(k=>`<li class="${k.role.startsWith('Primary')?'p':''}" title="${E(k.role+' · '+k.intent)}">${E(k.keyword)} ${k.status==='Verified'?`<b>${E(k.volume)}/mo · KD ${E(k.kd)}</b>`:k.status==='Below threshold'?`<i>${E(k.volume)}/mo · KD ${E(k.kd)} · below gate</i>`:'<i>Pending Semrush verification</i>'}</li>`).join('')}</ul>`}
+function kwList(ks){const allP=ks.length&&ks.every(k=>k.status!=='Verified'&&k.status!=='Below threshold');return `<ul class="kwl">${ks.map(k=>`<li class="${k.role.startsWith('Primary')?'p':''}" title="${E(k.role+' · '+k.intent)}">${k.role.startsWith('Primary')?'<span class="kr">Primary</span>':''}${E(k.keyword)}${k.status==='Verified'?` <b>${E(k.volume)}/mo · KD ${E(k.kd)}</b>`:k.status==='Below threshold'?` <i>${E(k.volume)}/mo · KD ${E(k.kd)} · below gate</i>`:allP?'':' <i>Pending Semrush verification</i>'}</li>`).join('')}</ul>${allP?'<p class="kwp">All keywords: Pending Semrush verification</p>':''}`}
 function kwButton(o){return o.keyword_workbook?`<div class="dl"><button class="btn" type="button" data-kdl="${E(o.id)}">Download keyword cluster (.xlsx)</button><span class="msg">Semrush UK, ${E(o.semrush_checked_on||'')}</span><span class="msg" id="km-${E(o.id)}" aria-live="polite"></span></div>`:`<p class="msg" style="margin:0">Keyword cluster download appears once Semrush verifies the primary keyword.</p>`}
 function storyRow(n){
   return `<div class="story" tabindex="0" role="button" data-s="${E(n.id)}">
