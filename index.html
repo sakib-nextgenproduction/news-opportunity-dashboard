@@ -67,7 +67,10 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 .sub{color:var(--mut);margin:0 0 18px;max-width:70ch}
 </style>
 <section class="view" id="v-today" aria-labelledby="t-today">
-  <h1 id="t-today" class="today-h">Loading today's briefing…</h1>
+  <div class="lede today-top">
+    <div><h1 id="t-today">Loading today's briefing…</h1><p id="lede-p"></p></div>
+    <div class="nums" id="nums"></div>
+  </div>
   <div class="tstories">
     <div class="ts-hd"><h2 class="sec" id="ts-h">Top stories</h2><span class="msg" id="ts-win"></span><a href="#news" class="more">All news →</a></div>
     <div class="ts-grid"><div id="ts-lead"></div><div class="ts-side"><h3 class="ts-lh">Latest headlines</h3><div id="ts-latest"></div></div></div>
@@ -75,10 +78,6 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
   <div class="act3">
     <div class="ts-hd"><h2 class="sec">Act first</h2><span class="msg">Three highest-priority opportunities today</span><a href="#queue" class="more">Full queue →</a></div>
     <div id="act3" class="act3-grid"></div>
-  </div>
-  <div class="lede">
-    <div><h2 class="sec lede-h">Today in numbers</h2><p id="lede-p"></p></div>
-    <div class="nums" id="nums"></div>
   </div>
   <div class="insights" id="insights" aria-label="Key daily insights"></div>
   <h2 class="sec">Top opportunities in detail</h2>
@@ -676,7 +675,17 @@ a.num span::after{content:" →";color:var(--accent)}
 .a3k{font-size:17px;font-weight:600;line-height:1.3;color:var(--ink)}
 .a3m{font-size:13.5px;color:var(--ink2)}
 .a3n{font-size:13px;color:var(--mut);line-height:1.45}
-#v-today .lede{margin-top:30px}
+#v-today .today-top{margin:0 0 22px;padding:0;gap:24px;align-items:center}
+#v-today .today-top h1{font-size:clamp(22px,2.4vw,30px);line-height:1.22;letter-spacing:-.015em;max-width:30ch}
+#v-today .today-top p{font-size:15px;margin-top:8px;line-height:1.55}
+#v-today .today-top .nums{grid-template-columns:repeat(3,minmax(0,1fr))}
+#v-today .today-top .num{padding:10px 14px}
+#v-today .today-top .num:nth-child(odd){border-right:0}
+#v-today .today-top .num:not(:nth-child(3n)){border-right:1px solid var(--line)}
+#v-today .today-top .num:nth-last-child(-n+2){border-bottom:1px solid var(--line)}
+#v-today .today-top .num:nth-last-child(-n+3){border-bottom:0}
+#v-today .today-top .num b{font-size:24px}
+#v-today .today-top .num span{font-size:12.5px}
 #v-today .insights{margin-top:14px}
 #v-today .ins-grid{grid-template-columns:minmax(0,1fr)}
 @media(min-width:900px){#v-today .ins-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -734,7 +743,11 @@ button.bar.on .bl{color:var(--ink);font-weight:600}
 .gaps small{display:block;font-size:12.5px;color:var(--mut)}
 @media(max-width:700px){
   #v-today{padding-top:12px}
-  .today-h{font-size:19px;margin-bottom:10px}
+  #v-today .today-top h1{font-size:20px}
+  #v-today .today-top p{font-size:14px}
+  #v-today .today-top .num{padding:8px 10px}
+  #v-today .today-top .num b{font-size:19px}
+  #v-today .today-top .num span{font-size:11.5px}
   .limg{max-height:none}
   .hrow{grid-template-columns:96px minmax(0,1fr);padding:8px}
   .hrow img,.hfb{width:96px}
