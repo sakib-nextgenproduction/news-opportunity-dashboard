@@ -741,6 +741,7 @@ def keyword_workbook(r):
     return wb, fn
 
 import insights
+import marketing
 
 def main():
     (SITE / 'workbooks').mkdir(parents=True, exist_ok=True)
@@ -832,6 +833,7 @@ def main():
               'featured': FEATURED, 'competitors': COMP, 'trend_series': TSER,
               'briefing': (lambda b: b if b.get('date') == NOW.astimezone(__import__('zoneinfo').ZoneInfo('Europe/London')).date().isoformat() else None)(insights._load(DATA / 'briefing.json', {})),
               'collector': insights._load(ROOT / 'collector-data' / 'status.json', {}),
+              'marketing': marketing.build(DATA, NEWS, OUT_OPPS, rising, trending, TSER, NOW),
               'stats': {'courses': sum(b['course_urls'] for b in brands), 'posts': sum(b['blog_urls'] for b in brands),
                         'brands_crawled': sum(1 for b in brands if b['last_crawl']), 'candidates_checked': len(CANDS),
                         'candidates_rejected': sum(1 for c in CANDS if not c['verified']),
