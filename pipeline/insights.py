@@ -1,0 +1,239 @@
+"""Derived views for the dashboard: featured news, competitor ranking opportunities,
+Google Trends series and source health. Imported by build.py; reads only repository data.
+
+Nothing here invents numbers: every figure comes from a collector file, a curated news
+ingest file or a dated SERP evidence file. Missing evidence is reported as missing.
+"""
+import datetime as dt
+import glob
+import json
+import re
+import shutil
+from pathlib import Path
+from urllib.parse import urlparse, quote_plus
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / 'data'
+CD = ROOT / 'collector-data'
+
+
+def _load(p, default):
+    try:
+        return json.load(open(p))
+    except Exception:
+        return default
+
+
+def _ts(s):
+    try:
+        return dt.datetime.fromisoformat(s.replace('Z', '+00:00'))
+    except Exception:
+        return None
+
+
+def host(u):
+    return urlparse(u).netloc.lower().removeprefix('www.')
+
+
+# ---------------------------------------------------------------- images
+def attach_images(news, site_dir):
+    """Give each story its publisher's own image when the collector saved one."""
+    idx = _load(CD / 'news' / 'images.json', {})
+    out = Path(site_dir) / 'media' / 'news'
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True, exist_ok=True)
+    n = 0
+    for it in news:
+        rec = idx.get(it['url'])
+        if rec and rec.get('file') and (ROOT / rec['file']).exists():
+            it['img'] = rec['file']
+            it['img_ratio'] = round(rec.get('w', 16) / max(rec.get('h', 9), 1), 3)
+            shutil.copy(ROOT / rec['file'], out / Path(rec['file']).name)
+            n += 1
+    return {'with_image': n, 'checked': len(idx), 'without_image': sum(1 for r in idx.values() if r.get('error'))}
+
+
+# ---------------------------------------------------------------- featured news
+def featured_news(news, opps, now):
+    """Pick a lead and supporting stories across AI, IT and e-learning.
+
+    Window: 24 hours, widened to 72 hours (then 7 days) when there are too few stories.
+    Momentum: independent publishers covering the same development (curated event groups).
+    Impact: global source, the story feeds a keyword suggestion, curator's relevance rating.
+    One card per development; at least one card per sector where the window allows."""
+    by_event = {}
+    for n in news:
+        by_event.setdefault(n.get('event') or n['id'], []).append(n)
+    linked = {e for o in opps for e in o.get('events', [])}
+    chosen_window = None
+    pool = []
+    for hours in (24, 72, 168):
+        pool = [n for n in news if (now - (_ts(n['published']) or now)).total_seconds() <= hours * 3600]
+        events = {n.get('event') or n['id'] for n in pool}
+        if len(events) >= 6 and len({n['cat'] for n in pool}) >= 2:
+            chosen_window = hours
+            break
+    chosen_window = chosen_window or 168
+    cards = []
+    for ev in {n.get('event') or n['id'] for n in pool}:
+        members = [n for n in pool if (n.get('event') or n['id']) == ev]
+        group = by_event.get(ev, members)
+        pubs = sorted({g['publisher'] for g in group})
+        rep = sorted(members, key=lambda n: (1 if n.get('img') else 0, 1 if n['region'] == 'global' else 0, n['published']), reverse=True)[0]
+        age_h = (now - _ts(rep['published'])).total_seconds() / 3600
+        score = (3 * min(len(pubs), 4)
+                 + (2 if any(g['region'] == 'global' for g in group) else 0)
+                 + (3 if age_h <= 24 else 2 if age_h <= 48 else 1 if age_h <= 72 else 0)
+                 + (2 if ev in linked else 0)
+                 + {'high': 1, 'medium': 0.5}.get(rep.get('uk'), 0)
+                 + (1 if rep.get('img') else 0))
+        why = []
+        if len(pubs) > 1:
+            why.append(f'{len(pubs)} publishers covered it')
+        if any(g['region'] == 'global' for g in group):
+            why.append('worldwide development')
+        if ev in linked:
+            why.append('feeds a keyword suggestion')
+        cards.append({'id': rep['id'], 'event': ev, 'score': round(score, 1), 'coverage': len(pubs),
+                      'publishers': pubs[:6], 'related': [g['id'] for g in group if g['id'] != rep['id']][:6],
+                      'why': ', '.join(why) or 'recent and relevant', 'cat': rep['cat']})
+    cards.sort(key=lambda c: (-c['score'], c['id']))
+    picked, cats = [], set()
+    if cards:
+        lead = next((c for c in cards if any(n['id'] == c['id'] and n.get('img') for n in news)), cards[0])
+        picked.append(lead); cats.add(lead['cat'])
+    for c in cards:  # one per remaining sector first
+        if len(picked) >= 4:
+            break
+        if c not in picked and c['cat'] not in cats:
+            picked.append(c); cats.add(c['cat'])
+    for c in cards:
+        if len(picked) >= 4:
+            break
+        if c not in picked:
+            picked.append(c)
+    return {'window_hours': chosen_window, 'selected_at': now.isoformat(timespec='seconds'),
+            'method': 'Recency window 24h, widened to 72h or 7 days when fewer than six developments; momentum = independent publishers per development; one card per development, sector balance across AI, IT and e-learning.',
+            'items': picked}
+
+
+# ---------------------------------------------------------------- competitor rankings
+OFFICIAL = re.compile(r'(\.gov\.uk$|\.gov$|\.nhs\.uk$|ico\.org\.uk$|ncsc\.gov\.uk$|europa\.eu$|wikipedia\.org$|\.ac\.uk$|\.edu$|legislation\.gov\.uk$|ofqual|parliament\.uk$)')
+FORUM = re.compile(r'(reddit\.com|quora\.com|youtube\.com|linkedin\.com|facebook\.com|x\.com|twitter\.com|medium\.com|tiktok\.com)$')
+ARTICLE = re.compile(r'/(blog|blogs|news|article|articles|insights?|guides?|resources|learn|learning-centre|knowledge|hub|library|explained|what-is|topics?|academy|post|posts|magazine|stories)(/|$)|/what-is-|/how-to-|/\d{4}/\d{2}/', re.I)
+PRODUCT = re.compile(r'/(courses?|training|product|products|pricing|shop|qualifications?|certifications?|solutions?|services?)(/|$)', re.I)
+
+
+def page_kind(u):
+    h, p = host(u), urlparse(u).path
+    if OFFICIAL.search(h):
+        return 'Official or reference'
+    if FORUM.search(h):
+        return 'Forum or social'
+    if ARTICLE.search(p):
+        return 'Blog or article'
+    if PRODUCT.search(p):
+        return 'Course or product page'
+    return 'Other page'
+
+
+def competitor_opportunities(opps, brands_registry, demand):
+    brand_hosts = {}
+    for b in brands_registry:
+        brand_hosts[host(b['official_site'])] = b['brand']
+    def our_brand(u):
+        h = host(u)
+        for bh, name in brand_hosts.items():
+            if h == bh or h.endswith('.' + bh):
+                return name
+        return None
+    # Full SERP evidence files: data/serp_<date>.json (provider, query, depth, positions, URLs, titles)
+    serp = {}
+    for f in sorted(glob.glob(str(DATA / 'serp_*.json'))):
+        d = _load(f, {})
+        for kw, rec in d.get('keywords', {}).items():
+            serp[kw.lower()] = dict(rec, source=d.get('source'), engine=d.get('engine'), params=d.get('params'),
+                                    checked_on=rec.get('checked_on') or d.get('checked_on'), file=Path(f).name)
+    # Domain-level evidence carried from the Google UK check recorded in demand files
+    partial = {}
+    for oid, k in demand.get('keywords', {}).items():
+        if k.get('serp_kw') and k.get('top'):
+            partial[k['serp_kw'].lower()] = {'top': k['top'], 'checked_on': k.get('serp_checked_on'), 'note': k.get('note', '')}
+    rows, existing = [], []
+    for o in opps:
+        for k in o.get('keywords', []):
+            if k['role'] == 'Related query' or 'Transactional' in (k.get('intent') or ''):
+                continue
+            kw = k['keyword']
+            base = {'id': 'cmp-' + re.sub(r'[^a-z0-9]+', '-', (o['id'] + '-' + kw).lower()).strip('-')[:70],
+                    'opportunity': o['id'], 'topic': o['keyword'], 'origin': o.get('origin', 'uk'),
+                    'story_ids': o.get('story_ids', [])[:3], 'keyword': kw, 'role': k['role'],
+                    'intent': k.get('intent') or 'Informational', 'intent_source': 'Semrush' if k.get('status') in ('Verified', 'Below threshold') else 'Estimated from the topic and results',
+                    'recommended_brand': o['publish_brand'],
+                    'google_url': 'https://www.google.co.uk/search?q=' + quote_plus(kw) + '&gl=uk&hl=en-GB'}
+            full = serp.get(kw.lower())
+            if full:
+                res = full.get('results', [])
+                ours = [dict(r, brand=our_brand(r['url'])) for r in res if our_brand(r['url'])]
+                comp = [dict(r, domain=host(r['url']), kind=page_kind(r['url'])) for r in res if not our_brand(r['url'])]
+                ev = {'verification': 'Verified', 'checked_on': full.get('checked_on'), 'depth': full.get('depth'),
+                      'source': full.get('source'), 'query': kw, 'engine': full.get('engine') or 'google.co.uk', 'file': full.get('file')}
+                if ours:
+                    existing.append(dict(base, **ev, brand_rankings=[{'brand': r['brand'], 'position': r['pos'], 'url': r['url'], 'title': r.get('title', '')} for r in ours]))
+                    continue
+                blogs = [c for c in comp if c['kind'] == 'Blog or article']
+                rows.append(dict(base, **ev, status_note=f"No configured brand in the top {full.get('depth')} Google UK organic results checked",
+                                 competitors=[{'position': c['pos'], 'domain': c['domain'], 'title': c.get('title', ''), 'url': c['url'], 'kind': c['kind']} for c in comp],
+                                 competitor_blogs=len(blogs),
+                                 action='Create a content cluster (pillar and supporting posts)' if len(blogs) >= 3 else 'Create a new blog post'))
+                continue
+            part = partial.get(kw.lower())
+            if part:
+                ours = [(i + 1, d) for i, d in enumerate(part['top']) if our_brand('https://' + d)]
+                ev = {'verification': 'Domains only', 'checked_on': part['checked_on'], 'depth': len(part['top']),
+                      'source': 'Google UK results page viewed in Chrome (gl=uk); domains recorded in order, page URLs and titles not recorded',
+                      'query': kw, 'engine': 'google.co.uk'}
+                if ours:
+                    existing.append(dict(base, **ev, brand_rankings=[{'brand': our_brand('https://' + d), 'position': None, 'order': i, 'url': '', 'title': ''} for i, d in ours]))
+                    continue
+                rows.append(dict(base, **ev, status_note=f"No configured brand among the {len(part['top'])} domains recorded; deeper results not checked",
+                                 competitors=[{'position': None, 'order': i + 1, 'domain': d, 'title': '', 'url': '', 'kind': page_kind('https://' + d + '/')} for i, d in enumerate(part['top'])],
+                                 competitor_blogs=None, serp_note=part['note'],
+                                 action='Verify page-level rankings before writing'))
+                continue
+            rows.append(dict(base, verification='Not checked', checked_on=None, depth=0, source=None, query=kw, engine='google.co.uk',
+                             status_note='No Google UK ranking data yet: needs a SERP data provider', competitors=[], competitor_blogs=None,
+                             action='Check Google UK rankings first'))
+    order = {'Verified': 0, 'Domains only': 1, 'Not checked': 2}
+    rows.sort(key=lambda r: (order[r['verification']], -(r['competitor_blogs'] or 0), r['topic'], r['keyword']))
+    return {'rows': rows, 'existing_brand_rankings': existing,
+            'provider': {'full_serp_files': sorted({r.get('file') for r in rows + existing if r.get('file')}),
+                         'note': 'Page-level Google UK rankings (positions, URLs, titles, top 100) need an authorised SERP data provider: '
+                                 'the Semrush connector (Organic Results report, UK database), an Ahrefs plan with SERP Overview, or a SERP API key for the collector. '
+                                 'None is connected, so only domain-level evidence from the 17 December Google UK check is shown.'}}
+
+
+# ---------------------------------------------------------------- trends series
+def trend_series(opps):
+    d = _load(CD / 'trends' / 'latest.json', {})
+    out = {}
+    for o in opps:
+        k = d.get('keywords', {}).get(o['id'])
+        s = (k or {}).get('series')
+        if not s or not s.get('values'):
+            continue
+        months = {}
+        for day, v in zip(s['dates'], s['values']):
+            months.setdefault(day[:7], []).append(v)
+        mk = sorted(months)
+        out[o['id']] = {'keyword': k['trend_kw'], 'geo': s.get('geo', 'GB'), 'checked_on': d.get('checked_on'),
+                        'weekly_dates': s['dates'][-52:], 'weekly': s['values'][-52:],
+                        'months': mk, 'monthly': [round(sum(months[m]) / len(months[m]), 1) for m in mk]}
+    return out
+
+
+# ---------------------------------------------------------------- source health
+def collector_sources():
+    d = _load(CD / 'news' / 'latest.json', {})
+    return {r['source']: dict(r, at=d.get('collected_at')) for r in d.get('source_runs', [])}

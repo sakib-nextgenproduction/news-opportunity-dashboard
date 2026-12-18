@@ -69,7 +69,7 @@ def parse_crawl(path):
         elif tag == 'Q':
             if '\t' in line:
                 f = parts[1:]
-                qid, path_, score, st, fin, can, ty, ni, pd, title = (f + [''] * 10)[:10]
+                qid, path_, score, st, fin, can, ty, ni, pd, title, ogf = (f + [''] * 11)[:11]
             else:
                 f = line.split(' ')[1:]
                 qid, path_, score, st, fin, can, ty, ni = f[:8]
@@ -78,9 +78,11 @@ def parse_crawl(path):
                 if rest and DATE.match(rest[0]):
                     pd, rest = rest[0], rest[1:]
                 title = ' '.join(rest)
+                ogf = ''
             out['q'].append({'qid': qid, 'path': path_, 'score': float(score), 'status': int(st or 0),
                              'final_ok': fin == '1', 'canonical': {'1': 'self', '0': 'other', '2': 'missing'}.get(can, '?'),
-                             'type': ty, 'noindex': ni == '1', 'published': pd, 'title': title.strip()})
+                             'type': ty, 'noindex': ni == '1', 'published': pd, 'title': title.strip(),
+                             'og_title_differs': ogf == 'og-differs'})
     return out
 
 CRAWL = {}
@@ -223,7 +225,7 @@ def candidates():
             rows.append({'qid': q['qid'], 'brand': b['brand'], 'host': host, 'url': 'https://' + host + q['path'],
                          'path': q['path'], 'score': q['score'], 'title': title, 'raw_title': q['title'], 'kind': kind,
                          'published': q['published'], 'verified': ok, 'reject_reason': reason,
-                         'canonical': q['canonical']})
+                         'canonical': q['canonical'], 'og_title_differs': q.get('og_title_differs', False)})
     return rows
 
 CANDS = candidates()
@@ -738,6 +740,8 @@ def keyword_workbook(r):
     fn = f"keyword-cluster-{slug(r['publish_brand'])}-{slug(r['keyword'])}.xlsx"
     return wb, fn
 
+import insights
+
 def main():
     (SITE / 'workbooks').mkdir(parents=True, exist_ok=True)
     (SITE / 'data').mkdir(parents=True, exist_ok=True)
@@ -775,12 +779,26 @@ def main():
                        'coverage': COVERAGE[b['brand']], 'registry_note': b.get('coverage_note', ''),
                        'pages_checked': sum(1 for x in CANDS if x['brand'] == b['brand']),
                        'canonical_mismatch': sum(1 for x in CANDS if x['brand'] == b['brand'] and x['reject_reason'] == 'Canonical points to a different URL'),
+                       'depth': {k[:-2]: v for k, v in (c['depth'] if c else {}).items() if k.endswith(':c')},
                        'title_mismatch': sum(1 for x in CANDS if x['brand'] == b['brand'] and x['reject_reason'] == 'Title does not match the URL slug')})
+    COLL_SRC = insights.collector_sources()
+    img_stats = insights.attach_images(NEWS, SITE)
+    FEATURED = insights.featured_news(NEWS, OUT_OPPS, NOW)
+    COMP = insights.competitor_opportunities(OUT_OPPS, BRANDS, DEMAND)
+    TSER = insights.trend_series(OUT_OPPS)
     sources = []
     for sid_, s in SRC.items():
         rr = SRC_RUNS.get(sid_, {})
-        sources.append(dict(s, status=rr.get('status', 'not_run'), error=rr.get('error', ''), kept=rr.get('kept', 0),
-                            in_window=rr.get('items_in_window', 0), last_success=rr.get('last_success'), last_run=rr.get('at')))
+        cr = COLL_SRC.get(sid_)
+        rec = dict(s, status=rr.get('status', 'not_run'), error=rr.get('error', ''),
+                   kept=sum(1 for n in NEWS if n['src'] == sid_),
+                   kept_7d=sum(1 for n in NEWS if n['src'] == sid_ and (NOW - datetime.datetime.fromisoformat(n['published'].replace('Z', '+00:00'))).days < 7),
+                   in_window=rr.get('items_in_window', 0), last_success=rr.get('last_success'), last_run=rr.get('at'))
+        if cr and (not rec['last_run'] or cr['at'] > rec['last_run']):  # the collector's own fetch is newer
+            rec.update(status=cr['status'], error=cr.get('error', ''), in_window=cr.get('items_in_window', 0), last_run=cr['at'])
+            if cr['status'] == 'ok':
+                rec['last_success'] = cr['at']
+        sources.append(rec)
     tdir = ROOT / 'collector-data' / 'trends'
     trending = json.load(open(tdir / 'trending.json')) if (tdir / 'trending.json').exists() else None
     rising = json.load(open(tdir / 'rising.json')) if (tdir / 'rising.json').exists() else None
@@ -810,10 +828,14 @@ def main():
     bundle = {'trending': trending, 'rising': rising, 'scope': scope_rows,
               'generated_at': NOW.isoformat(timespec='seconds'), 'schedule': {'cron': '0 9 * * *', 'tz': 'Europe/London'},
               'news': NEWS, 'events': EVENTS, 'opportunities': OUT_OPPS, 'brands': brands, 'sources': sources, 'rejected': REJECTED,
+              'featured': FEATURED, 'competitors': COMP, 'trend_series': TSER,
+              'collector': insights._load(ROOT / 'collector-data' / 'status.json', {}),
               'stats': {'courses': sum(b['course_urls'] for b in brands), 'posts': sum(b['blog_urls'] for b in brands),
                         'brands_crawled': sum(1 for b in brands if b['last_crawl']), 'candidates_checked': len(CANDS),
                         'candidates_rejected': sum(1 for c in CANDS if not c['verified']),
-                        'pages_rejected': len(REJECTED), 'pages_with_faults': sum(1 for e in REJECTED if e['group'] == 'fault')}}
+                        'pages_rejected': len(REJECTED), 'pages_with_faults': sum(1 for e in REJECTED if e['group'] == 'fault'),
+                        'og_title_differs': sum(1 for c in CANDS if c.get('og_title_differs')),
+                        'news_images': img_stats}}
     json.dump(bundle, open(SITE / 'data' / 'bundle.json', 'w'), ensure_ascii=False, indent=1)
     print(f"news={len(NEWS)} opps={len(OUT_OPPS)} brands_crawled={bundle['stats']['brands_crawled']} cands={len(CANDS)} rejected={bundle['stats']['candidates_rejected']}")
     for r in OUT_OPPS:
