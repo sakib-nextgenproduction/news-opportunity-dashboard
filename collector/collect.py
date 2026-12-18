@@ -120,6 +120,89 @@ def collect_news():
     (out_dir / 'latest.json').write_text(json.dumps(data, ensure_ascii=False, indent=1))
     return runs
 
+# ---------------- news images ----------------
+MEDIA = ROOT / 'media' / 'news'
+
+def collect_news_images(limit=40, keep_days=10):
+    """Download the publisher's own featured image (og:image / twitter:image) for recent stories.
+
+    Only stories from the last 72 hours, curated stories first. Each image is the article's own
+    image, resized to 640px wide WebP. Robots rules are respected; failures are recorded, never faked."""
+    try:
+        from PIL import Image
+    except Exception:
+        return {'status': 'skipped', 'reason': 'Pillow not installed'}
+    import io, glob
+    MEDIA.mkdir(parents=True, exist_ok=True)
+    idx_f = OUT / 'news' / 'images.json'
+    idx = json.load(open(idx_f)) if idx_f.exists() else {}
+    latest = json.load(open(OUT / 'news' / 'latest.json'))['items']
+    curated = set()
+    for f in glob.glob(str(ROOT / 'data' / 'news_ingest_*.json')):
+        try:
+            d = json.load(open(f)); curated.update(i['url'] for i in (d['items'] if isinstance(d, dict) else d))
+        except Exception:
+            pass
+    def age_h(i):
+        try:
+            return (NOW - dt.datetime.fromisoformat(i['published'].replace('Z', '+00:00'))).total_seconds() / 3600
+        except Exception:
+            return 1e9
+    cand = [i for i in latest if age_h(i) <= 72 and i['url'] not in idx]
+    cand.sort(key=lambda i: (i['url'] not in curated, age_h(i)))
+    robots = {}
+    def allowed(u):
+        h = urlparse(u).scheme + '://' + urlparse(u).netloc
+        if h not in robots:
+            rp = robotparser.RobotFileParser()
+            try:
+                rr = get(h + '/robots.txt', timeout=10, tries=1)
+                rp.parse(rr.text.splitlines() if rr.status_code == 200 else [])
+            except Exception:
+                rp.parse([])
+            robots[h] = rp
+        return robots[h].can_fetch(UA, u)
+    got = fail = 0
+    for i in cand[:limit]:
+        rec = {'page': i['url'], 'checked': NOW.isoformat(timespec='seconds')}
+        try:
+            if not allowed(i['url']):
+                raise RuntimeError('robots.txt disallows the article page')
+            r = get(i['url'], timeout=20, tries=1)
+            if r.status_code != 200:
+                raise RuntimeError(f'article HTTP {r.status_code}')
+            t = r.text[:500000]
+            img = meta(t, 'og:image') or meta(t, 'og:image:url') or meta(t, 'twitter:image') or meta(t, 'twitter:image:src')
+            if not img:
+                raise RuntimeError('no og:image or twitter:image on the article')
+            img = urljoin(r.url, unescape(img))
+            ir = get(img, timeout=20, tries=1)
+            if ir.status_code != 200 or not ir.headers.get('content-type', '').startswith('image/'):
+                raise RuntimeError(f'image HTTP {ir.status_code}')
+            im = Image.open(io.BytesIO(ir.content)).convert('RGB')
+            if im.width < 300 or im.height < 150:
+                raise RuntimeError('image too small to use')
+            w = 640; h = round(im.height * w / im.width)
+            im = im.resize((w, h), Image.LANCZOS)
+            name = hashlib.sha1(i['url'].encode()).hexdigest()[:12] + '.webp'
+            im.save(MEDIA / name, 'WEBP', quality=62, method=4)
+            rec.update({'file': 'media/news/' + name, 'source_image': img, 'w': w, 'h': h})
+            got += 1
+        except Exception as e:
+            rec['error'] = str(e)[:160]; fail += 1
+        idx[i['url']] = rec
+        time.sleep(0.5)
+    # forget images older than keep_days so the repository stays small
+    cutoff = (NOW - dt.timedelta(days=keep_days)).isoformat()
+    for u, rec in list(idx.items()):
+        if rec.get('checked', '') < cutoff:
+            if rec.get('file'):
+                (ROOT / rec['file']).unlink(missing_ok=True)
+            del idx[u]
+    idx_f.write_text(json.dumps(idx, indent=1))
+    log('news images', got, 'saved,', fail, 'without image')
+    return {'status': 'ok', 'saved': got, 'without_image': fail, 'checked': got + fail}
+
 # ---------------- catalogue ----------------
 def ntok(t):
     t = t.lower()
@@ -146,7 +229,7 @@ def meta(t, prop):
     return m.group(1) if m else ''
 
 def verify(u, rp):
-    o = {'st': 0, 'fin': 0, 'can': 2, 'ty': '?', 'ni': 0, 'pd': '', 'ti': ''}
+    o = {'st': 0, 'fin': 0, 'can': 2, 'ty': '?', 'ni': 0, 'pd': '', 'ti': '', 'og': 0}
     if rp and not rp.can_fetch(UA, u):
         o['st'] = -2; return o
     try:
@@ -154,7 +237,14 @@ def verify(u, rp):
         o['st'] = r.status_code
         o['fin'] = 1 if urlparse(r.url).path == urlparse(u).path else 0
         t = r.text[:400000]
-        o['ti'] = re.sub(r'\s+', ' ', unescape(meta(t, 'og:title') or (re.search(r'<title[^>]*>([^<]*)', t, re.I) or [None, ''])[1])).strip()
+        # Page title for checks comes from <title> (then <h1>); og:title is recorded only for
+        # information and never decides whether a page passes (stale og:title is not an error).
+        ht = (re.search(r'<title[^>]*>([^<]*)', t, re.I) or [None, ''])[1]
+        h1 = (re.search(r'<h1[^>]*>(.*?)</h1>', t, re.I | re.S) or [None, ''])[1]
+        og = meta(t, 'og:title')
+        clean = lambda x: re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]+>', ' ', x or ''))).strip()
+        o['ti'] = clean(ht) or clean(h1) or clean(og)
+        o['og'] = 1 if og and clean(og) and clean(og).lower()[:40] not in o['ti'].lower() else 0
         cm = re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)', t, re.I)
         if cm:
             o['can'] = 1 if urlparse(urljoin(u, cm.group(1))).path == urlparse(u).path else 0
@@ -274,7 +364,7 @@ def crawl_brand(b, qs):
     for qid, u, s in R:
         v = V[u]
         path = u.replace(site, '').replace('https://' + host, '')
-        lines.append('\t'.join(['Q', qid, path, f'{s:.2f}', str(v['st']), str(v['fin']), str(v['can']), v['ty'], str(v['ni']), v['pd'], v['ti'][:90].replace('\t', ' ')]))
+        lines.append('\t'.join(['Q', qid, path, f'{s:.2f}', str(v['st']), str(v['fin']), str(v['can']), v['ty'], str(v['ni']), v['pd'], v['ti'][:90].replace('\t', ' '), 'og-differs' if v.get('og') else '']))
     ok = any(st == 200 for _, st, _ in H)
     return host, ok, lines, {'index': ixs, 'files': len(H), 'failed_files': [f for f, st, _ in H if st != 200], 'courses': len(C), 'posts': len(B), 'verified_pages': len(uniq)}
 
@@ -332,15 +422,19 @@ def collect_trends(force=False):
     res, fails = {}, 0
     for oid, kw in kws.items():
         try:
-            req = {'comparisonItem': [{'keyword': kw, 'geo': 'GB', 'time': 'today 12-m'}], 'category': 0, 'property': ''}
+            req = {'comparisonItem': [{'keyword': kw, 'geo': 'GB', 'time': 'today 5-y'}], 'category': 0, 'property': ''}
             r = sess.get('https://trends.google.com/trends/api/explore?hl=en-GB&tz=0&req=' + quote(json.dumps(req)), timeout=20)
             if r.status_code != 200:
                 raise RuntimeError(f'HTTP {r.status_code}')
             w = next(x for x in J(r.text)['widgets'] if x['id'] == 'TIMESERIES')
             d = sess.get('https://trends.google.com/trends/api/widgetdata/multiline?hl=en-GB&tz=0&req=' + quote(json.dumps(w['request'])) + '&token=' + w['token'], timeout=20)
-            v = [p['value'][0] for p in J(d.text)['default']['timelineData']]
+            tl = J(d.text)['default']['timelineData']
+            allv = [p['value'][0] for p in tl]
+            alld = [dt.datetime.fromtimestamp(int(p['time']), dt.timezone.utc).date().isoformat() for p in tl]
+            v = allv[-52:]
             avg = lambda a: round(sum(a) / len(a)) if a else None
-            res[oid] = {'trend_kw': kw, 'weeks': len(v), 'avg12m': avg(v), 'last4w': avg(v[-4:]), 'prior': avg(v[:-4]), 'zero_weeks': sum(1 for x in v if x == 0)}
+            res[oid] = {'trend_kw': kw, 'weeks': len(v), 'avg12m': avg(v), 'last4w': avg(v[-4:]), 'prior': avg(v[:-4]), 'zero_weeks': sum(1 for x in v if x == 0),
+                        'series': {'geo': 'GB', 'window': 'past 5 years, weekly', 'start': alld[0] if alld else None, 'dates': alld, 'values': allv}}
         except Exception as e:
             fails += 1
             res[oid] = {'trend_kw': kw, 'error': str(e)[:120]}
@@ -443,9 +537,13 @@ def collect_rising():
 if __name__ == '__main__':
     OUT.mkdir(exist_ok=True)
     news = collect_news()
+    try:
+        imgs = collect_news_images()
+    except Exception as e:
+        imgs = {'status': 'failed', 'error': str(e)[:200]}
     cat = collect_catalogue()
     tr = collect_trends(force='--trends' in sys.argv)
     tg = collect_trending()
     rs = collect_rising()
-    (OUT / 'status.json').write_text(json.dumps({'collected_at': NOW.isoformat(timespec='seconds'), 'news': news, 'catalogue': cat, 'trends': tr, 'trending': tg, 'rising': rs}, indent=1))
+    (OUT / 'status.json').write_text(json.dumps({'collected_at': NOW.isoformat(timespec='seconds'), 'news': news, 'news_images': imgs, 'catalogue': cat, 'trends': tr, 'trending': tg, 'rising': rs}, indent=1))
     (OUT / 'run.log').write_text('\n'.join(LOG) + '\n')

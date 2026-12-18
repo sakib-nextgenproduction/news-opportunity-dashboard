@@ -119,6 +119,54 @@
    "sector_hint": "AI (global)",
    "enabled": true,
    "region": "global"
+  },
+  {
+   "id": "openai-news",
+   "publisher": "OpenAI (News)",
+   "feed": "https://openai.com/news/rss.xml",
+   "sector_hint": "AI launches (official)",
+   "enabled": true,
+   "region": "global"
+  },
+  {
+   "id": "microsoft-blog",
+   "publisher": "Microsoft (Official Blog)",
+   "feed": "https://blogs.microsoft.com/feed/",
+   "sector_hint": "AI / cloud (official)",
+   "enabled": true,
+   "region": "global"
+  },
+  {
+   "id": "aws-news",
+   "publisher": "AWS News Blog",
+   "feed": "https://aws.amazon.com/blogs/aws/feed/",
+   "sector_hint": "Cloud (official)",
+   "enabled": true,
+   "region": "global"
+  },
+  {
+   "id": "edsurge",
+   "publisher": "EdSurge",
+   "feed": "https://www.edsurge.com/articles_rss",
+   "sector_hint": "EdTech (global)",
+   "enabled": true,
+   "region": "global"
+  },
+  {
+   "id": "elearning-industry",
+   "publisher": "eLearning Industry",
+   "feed": "https://elearningindustry.com/feed",
+   "sector_hint": "eLearning / L&D (global)",
+   "enabled": true,
+   "region": "global"
+  },
+  {
+   "id": "class-central",
+   "publisher": "Class Central",
+   "feed": "https://www.classcentral.com/report/feed/",
+   "sector_hint": "Online learning platforms (global)",
+   "enabled": true,
+   "region": "global"
   }
  ]
 }
