@@ -1,5 +1,6 @@
 {
  "date": "2026-12-18",
- "headline": "Google's $1bn schools settlement and a surge in UK cyber-attacks lead today's 20 opportunities",
- "note": "Written by the daily run from the day's top developments; ignored once the date is not today."
+ "lead_event": "nvidia-chip-theft",
+ "headline": "California police arrest suspects over a $200m Nvidia chip theft and recover the chips",
+ "note": "Written by the daily run about the lead featured story. Used only while it is dated today and lead_event matches the story leading the featured section; otherwise the build writes the headline from the lead story's summary."
 }

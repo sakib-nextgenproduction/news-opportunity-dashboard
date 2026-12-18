@@ -266,6 +266,7 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 .upl{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:8px}
 .upl li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:8px;font-size:14px;line-height:1.35}
 .upl li b{font-variant-numeric:tabular-nums}
+#t-today .hl-link{color:inherit;text-decoration:none}#t-today .hl-link:hover{color:var(--redink)}
 button.tile{text-align:left;font:inherit;cursor:pointer;width:100%;color:inherit}button.tile:hover{border-color:var(--ink)}.upl li small{display:block;color:var(--mut);font-size:12.5px}
 </style>
 <section class="view" id="v-ads" aria-labelledby="t-ads">
@@ -947,7 +948,9 @@ function renderToday(){
   const ver=o.filter(x=>x.course).length, cross=o.filter(x=>x.match_type==='cross-brand').length;
   const upd=o.filter(x=>x.action==='update_article').length;
   {const lead=(D.featured?.items||[])[0],ln=lead&&D.byId[lead.id];
-   $('t-today').textContent=D.briefing?.headline||(ln?`${o.length} opportunities today, led by “${o[0].keyword}”, as ${CAT[ln.cat]} news is led by: ${ln.title}`:`${o.length} opportunities today, led by “${o[0]?.keyword||'—'}”`);}
+   const H=D.headline&&D.headline.lead_id===lead?.id?D.headline:null;
+   if(H){$('t-today').innerHTML=`<a href="#" data-s="${E(H.lead_id)}" class="hl-link">${E(H.text)}</a>`;$('t-today').title='Lead story: '+H.lead_title}
+   else $('t-today').textContent=ln?(ln.summary||ln.title):`${o.length} opportunities today, led by “${o[0]?.keyword||'—'}”`;}
   $('lede-p').textContent=`${D.news.length} stories from ${D.sources.filter(x=>x.status==='ok').length} live sources became ${o.length} keyword suggestions. ${upd} are best handled by updating an article we already have, and ${ver} link to a verified course (${cross} of them on a sister brand). None has a measured UK search volume yet; Google Trends and Google UK results were checked on ${o.find(x=>x.demand.checked_on)?.demand.checked_on||'—'}.`;
   $('nums').innerHTML=[[D.news.length,'stories in the feed'],[o.length,'keyword opportunities',1],[ver,'verified course matches'],[s.brands_crawled+'/16','brands crawled today'],[s.courses.toLocaleString('en-GB'),'course URLs read'],[s.pages_rejected??s.candidates_rejected,(s.pages_rejected!=null?'pages rejected on checking · '+s.pages_with_faults+' with site faults':'candidate pages rejected on checking'),1,'#sources/rejected']].map(([b,t,r,h])=>h?`<a class="num${r?' r':''}" href="#sources" data-jump="rejected" style="text-decoration:none;color:inherit"><b>${E(b)}</b><span style="text-decoration:underline">${E(t)}</span></a>`:`<div class="num${r?' r':''}"><b>${E(b)}</b><span>${E(t)}</span></div>`).join('');
   

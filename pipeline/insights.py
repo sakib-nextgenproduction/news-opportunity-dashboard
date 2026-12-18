@@ -298,3 +298,31 @@ def attach_competitor_images(comp, site_dir):
                 shutil.copy(ROOT / rec['file'], out / Path(rec['file']).name)
                 n += 1
     comp['images'] = {'with_image': n, 'checked': len(idx)}
+
+
+def daily_headline(featured, news, briefing, today):
+    """The Today headline always describes the lead featured story.
+
+    A headline written by the daily run (data/briefing.json) is used only when it is dated today
+    and names the same lead development (lead_event) that the featured section shows; otherwise
+    the headline is built from the lead story's own summary, which was written in our words when
+    the story was ingested. Runs on every build, so the collector's rebuilds keep it current too.
+    """
+    items = (featured or {}).get('items') or []
+    if not items:
+        return None
+    lead = items[0]
+    by = {n['id']: n for n in news}
+    n = by.get(lead['id'])
+    if not n:
+        return None
+    ev = n.get('event') or n['id']
+    out = {'date': today, 'lead_id': n['id'], 'lead_event': ev, 'lead_title': n['title'],
+           'publishers': lead.get('publishers') or [n['publisher']], 'selected_at': featured.get('selected_at')}
+    b = briefing or {}
+    if b.get('date') == today and b.get('lead_event') == ev and (b.get('headline') or '').strip():
+        return dict(out, text=b['headline'].strip(), source='daily run')
+    s = (n.get('summary') or '').strip()
+    first = re.split(r'(?<=[a-z0-9%)])[.;]\s+', s)[0].rstrip('.;') if s else ''
+    text = first if 30 <= len(first) <= 170 else (s[:167].rsplit(' ', 1)[0] + '…' if len(s) > 170 else s) or n['title']
+    return dict(out, text=text, source='lead story summary')
