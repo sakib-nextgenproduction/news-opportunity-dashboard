@@ -13,7 +13,10 @@
    "uk-retail-breaches",
    "ico-nhs-fine",
    "uk-pm-ai-cyber-warning",
-   "cyber-pressure-uk"
+   "cyber-pressure-uk",
+   "ai-hacking-surge",
+   "yotpo-breach",
+   "ai-surveillance-risk"
   ],
   "what_changed": "A run of UK breaches (The Range/Homebase/Wilko, Sainsbury's, a Premier League club's supplier), an ICO fine over weak passwords and no MFA, and a prime-ministerial cyber warning all landed in the same week.",
   "why_work": "Breach headlines push employers to refresh staff training and push employees to search for what 'good' looks like. Most courses in the portfolio already sell this outcome, so an article can pass readers straight to a course.",
@@ -167,7 +170,9 @@
   "audience": "Employers, office managers and data protection leads arranging staff training; employees told to complete GDPR training",
   "events": [
    "ico-nhs-fine",
-   "uk-retail-breaches"
+   "uk-retail-breaches",
+   "yotpo-breach",
+   "data-breach-advice"
   ],
   "what_changed": "The ICO fined an NHS board £103k after weak password rules and missing MFA contributed to a large data loss, while several UK retailers disclosed customer-data breaches.",
   "why_work": "A UK regulator fine is the clearest trigger for employers to check that staff have done data protection training. The searcher already wants a course, so the strongest move is a better course page with an informational cluster feeding it.",
@@ -1147,9 +1152,13 @@
   "events": [
    "uk-ransomware",
    "exploited-vulns-dec",
-   "uk-energy-cyber"
+   "uk-energy-cyber",
+   "ai-hacking-surge",
+   "cisco-firewall-cve",
+   "oracle-db-flaw",
+   "cyber-resilience-prep"
   ],
-  "what_changed": "Computer Weekly reported that ransomware gangs are evolving, a worm began infecting unpatched IIS servers, and NCSC urged action on an actively exploited ASP.NET flaw.",
+  "what_changed": "The BBC reports an AI-fuelled surge in hacking, a 10.0-rated Cisco firewall flaw and a critical Oracle database bug are being exploited (NHS England has warned), and UK guidance now asks households to prepare for cyber disruption.",
   "why_work": "Organisations that have just seen peers hit want a plan they can write this week. The topic links to cyber security and business continuity courses.",
   "preferred_action": "new",
   "brand_pref": [
@@ -1933,7 +1942,9 @@
    "ai-safety-standards",
    "us-states-sue-ai-labs",
    "agentic-ai-security",
-   "uk-ai-safety-pact"
+   "uk-ai-safety-pact",
+   "agentic-ai-trust",
+   "agentic-ai-enterprise"
   ],
   "what_changed": "Former OpenAI and Anthropic researchers alleged safety standards were relaxed; US state attorneys general argue existing law already covers frontier AI; and Cyera raised $1B to help companies control what AI agents can access.",
   "uk_why": "The UK is pursuing an international AI safety agreement, and UK employers adopting Copilot-style tools need workable internal AI policies, risk controls and data protection alignment.",
@@ -2447,6 +2458,259 @@
       [
        "ai-privacy",
        12
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "regulated-qualifications",
+  "origin": "uk",
+  "keyword": "Ofqual regulated qualifications",
+  "related": [
+   "regulated qualifications",
+   "how to check a qualification is genuine",
+   "accredited vs regulated courses",
+   "qualification fraud"
+  ],
+  "intent": "Informational",
+  "audience": "UK adult learners comparing online courses, and employers or HR teams checking candidates' certificates",
+  "events": [
+   "ofqual-qualification-fraud",
+   "lle-qualifications"
+  ],
+  "what_changed": "Ofqual published a strengthened action plan to find and tackle qualification fraud, alongside new malpractice statistics, and DfE listed the qualifications moving to Lifelong Learning Entitlement funding.",
+  "uk_why": "Learners and employers in the UK will increasingly ask whether a certificate is regulated, accredited or neither, and how to check it.",
+  "why_work": "A clear explainer builds trust in the portfolio's regulated and CPD-accredited courses and links naturally to qualification course pages.",
+  "preferred_action": "new",
+  "brand_pref": [
+   "Janets",
+   "One Education",
+   "Apex Learning"
+  ],
+  "effort": "S",
+  "impact": "medium",
+  "topical_confidence": "high",
+  "metric": "Organic clicks; click-through to regulated qualification courses",
+  "course_terms": [
+   [
+    "regulated",
+    10
+   ],
+   [
+    "ofqual",
+    12
+   ],
+   [
+    "level-3",
+    4
+   ],
+   [
+    "qualification",
+    4
+   ],
+   [
+    "diploma",
+    3
+   ]
+  ],
+  "blog_terms": [
+   [
+    "regulated-qualification",
+    12
+   ],
+   [
+    "ofqual",
+    10
+   ],
+   [
+    "accredited",
+    8
+   ],
+   [
+    "cpd",
+    5
+   ]
+  ],
+  "cluster": {
+   "angle": "How to tell a genuine, regulated UK qualification from the rest",
+   "pillar": {
+    "title": "Ofqual regulated qualifications explained",
+    "kw": "Ofqual regulated qualifications",
+    "faqs": [
+     "What does Ofqual regulated mean?",
+     "Is a CPD course a regulated qualification?",
+     "How do I check a qualification on the Ofqual register?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "How to check a qualification is genuine",
+     "kw": "check qualification",
+     "q": "How can employers verify a certificate?",
+     "terms": [
+      [
+       "verify-qualification",
+       12
+      ],
+      [
+       "fake-certificate",
+       8
+      ]
+     ]
+    },
+    {
+     "title": "Accredited vs regulated courses: what is the difference?",
+     "kw": "accredited courses",
+     "q": "Is an accredited course the same as a regulated qualification?",
+     "terms": [
+      [
+       "accredited",
+       12
+      ],
+      [
+       "cpd-accredited",
+       8
+      ]
+     ]
+    },
+    {
+     "title": "RQF levels explained for adult learners",
+     "kw": "RQF levels",
+     "q": "What level is a Level 3 qualification equivalent to?",
+     "terms": [
+      [
+       "rqf",
+       12
+      ],
+      [
+       "qualification-level",
+       10
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "open-source-ai",
+  "origin": "worldwide",
+  "keyword": "open source AI models",
+  "related": [
+   "open weight models",
+   "open source LLM",
+   "self-hosted AI"
+  ],
+  "intent": "Informational",
+  "audience": "UK IT managers, developers and data teams choosing which AI models to run",
+  "events": [
+   "open-weight-models",
+   "uk-plan-for-britain-ai"
+  ],
+  "what_changed": "Mistral released two new smaller open-weight models, and an Ars Technica explainer set out how open models differ from open-source software.",
+  "uk_why": "UK organisations weighing data privacy, cost and sovereign AI (a theme in the 10-Year Plan for Britain) need to understand when an open-weight model they can host themselves is the better choice.",
+  "why_work": "A practical explainer bridges news interest and the portfolio's AI, machine learning and Python courses.",
+  "preferred_action": "new",
+  "brand_pref": [
+   "Training Express",
+   "Janets",
+   "One Education"
+  ],
+  "effort": "M",
+  "impact": "medium",
+  "topical_confidence": "medium",
+  "metric": "Organic clicks; click-through to machine learning and AI courses",
+  "course_terms": [
+   [
+    "machine-learning",
+    8
+   ],
+   [
+    "artificial-intelligence",
+    6
+   ],
+   [
+    "large-language-model",
+    12
+   ],
+   [
+    "python",
+    3
+   ],
+   [
+    "deep-learning",
+    6
+   ]
+  ],
+  "blog_terms": [
+   [
+    "open-source-ai",
+    12
+   ],
+   [
+    "llm",
+    8
+   ],
+   [
+    "machine-learning",
+    5
+   ]
+  ],
+  "cluster": {
+   "angle": "Open-weight AI models in plain English for UK teams",
+   "pillar": {
+    "title": "Open source AI models: a practical guide",
+    "kw": "open source AI models",
+    "faqs": [
+     "What is an open-weight model?",
+     "Are open source AI models free to use commercially?",
+     "Is it safer to host an AI model yourself?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "Open vs closed AI models: how to choose",
+     "kw": "open vs closed AI",
+     "q": "Should a business use an open or closed AI model?",
+     "terms": [
+      [
+       "open-source-ai",
+       10
+      ],
+      [
+       "ai-model",
+       8
+      ]
+     ]
+    },
+    {
+     "title": "What is a large language model?",
+     "kw": "large language model",
+     "q": "How does a large language model work?",
+     "terms": [
+      [
+       "large-language-model",
+       12
+      ],
+      [
+       "llm",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "Running AI locally: what you need",
+     "kw": "run AI locally",
+     "q": "Can you run an AI model on your own computer?",
+     "terms": [
+      [
+       "local-ai",
+       10
+      ],
+      [
+       "self-hosted",
+       8
       ]
      ]
     }
