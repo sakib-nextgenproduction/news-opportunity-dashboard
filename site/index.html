@@ -73,8 +73,8 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
     <div class="nums" id="nums"></div>
   </div>
   <div class="tstories">
-    <div class="ts-hd"><h2 class="sec" id="ts-h">Top stories</h2><span class="msg" id="ts-win"></span><a href="#news" class="more">All news →</a></div>
     <div class="ts-grid"><div id="ts-lead"></div><div class="ts-side"><h3 class="ts-lh">Latest headlines</h3><div id="ts-latest"></div></div></div>
+    <div class="ts-hd ts-foot"><h2 class="sec" id="ts-h">Top stories</h2><span class="msg" id="ts-win"></span><a href="#news" class="more">All news →</a></div>
   </div>
   <div class="act3">
     <div class="ts-hd"><h2 class="sec">Act first</h2><span class="msg">Three highest-priority opportunities today</span><a href="#queue" class="more">Full queue →</a></div>
@@ -642,6 +642,8 @@ a.num span::after{content:" →";color:var(--accent)}
 .lede-h{margin:0 0 4px}
 .ts-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:10px}
 .ts-hd h2.sec{margin:0}
+.ts-foot{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line)}
+.ts-foot h2.sec{font-size:15px}
 .ts-hd .msg{flex:1 1 260px;font-size:13px}
 .ts-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
 @media(min-width:900px){.ts-grid{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:start}}
