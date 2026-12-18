@@ -1,7 +1,7 @@
-BRAND	theteacherstraining.com	index:200	courses:1220	posts:88
+BRAND	theteacherstraining.com	index:200	courses:1226	posts:90
 H	course-sitemap.xml	200	1001
-H	course-sitemap2.xml	200	220
-H	post-sitemap.xml	200	89
+H	course-sitemap2.xml	200	226
+H	post-sitemap.xml	200	91
 N	cyber-awareness:c	1
 N	gdpr-staff:c	8
 N	ai-teachers:b	2
@@ -12,14 +12,11 @@ N	ect-induction:s2	1
 N	essential-digital-skills:c	2
 N	ai-course:c	1
 N	data-centre-technician:c	1
-N	eyfs-framework:c	30
+N	eyfs-framework:c	31
 N	ai-cyber-defence:c	4
 N	ai-search-seo:c	1
 N	ai-video-tools:c	1
 N	ai-video-tools:s1	1
-N	regulated-qualifications:c	10
-N	regulated-qualifications:b	1
-N	regulated-qualifications:s3	1
 N	open-source-ai:c	1
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training • The Teachers Training	
@@ -48,9 +45,4 @@ Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	cou
 Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation-in-2021/	21.65	200	1	1	course	0		SEO - Master Search Engine Optimisation in 2021 • The Teachers Training	
 Q	ai-video-tools:c	/course/content-creation-strategies/	5.85	200	1	1	course	0		Content Creation Strategies • The Teachers Training	
 Q	ai-video-tools:s1	/ai-in-the-classroom-supercharging-teachers-with-powerful-tools/	9.55	200	1	1	post	0	2024-04-18	AI in the Classroom: Supercharging Teachers with Powerful Tools • The Teachers Training	
-Q	regulated-qualifications:c	/course/level-3-trainer-qualification-level-3-aet/	7.75	200	1	1	course	0		Level 3 Trainer Qualification (Level 3 AET) • The Teachers Training	
-Q	regulated-qualifications:c	/course/level-3-teaching-assistant-rqf-qualification/	7.70	200	1	1	course	0		Level 3 Teaching Assistant (RQF Qualification) • The Teachers Training	
-Q	regulated-qualifications:c	/course/childcare-diploma-level-3/	6.80	200	1	1	course	0		Childcare Diploma (Level 3) | The Teachers Training	
-Q	regulated-qualifications:b	/regulated-qualifications-framework-rqf/	11.80	200	1	1	post	0	2024-10-14	The Teachers Training Regulated Qualifications Explained | A Complete Guide to UK Educatio	
-Q	regulated-qualifications:s3	/regulated-qualifications-framework-rqf/	11.80	200	1	1	post	0	2024-10-14	The Teachers Training Regulated Qualifications Explained | A Complete Guide to UK Educatio	
 Q	open-source-ai:c	/course/machine-learning-with-python/	10.80	200	1	1	course	0		Machine Learning with Python • The Teachers Training	

@@ -1525,5 +1525,109 @@
   "page": "https://www.gov.uk/government/publications/ofqual-workforce-management-information",
   "checked": "2026-12-18T12:22:11+00:00",
   "error": "publisher default image, not article-specific"
+ },
+ "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o": {
+  "page": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://elearningindustry.com/lms-positioning-strategy-how-to-differentiate-your-platform-in-a-crowded-market": {
+  "page": "https://elearningindustry.com/lms-positioning-strategy-how-to-differentiate-your-platform-in-a-crowded-market",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "file": "media/news/40dd476c26c4.webp",
+  "source_image": "https://cdn.elearningindustry.com/wp-content/uploads/2026/12/LMS-Positioning-Strategy_How-to-Differentiate-Your-Platform-in-a-Crowded-Market.png",
+  "w": 640,
+  "h": 359
+ },
+ "https://elearningindustry.com/extended-enterprise-learning-how-to-grow-revenue-with-customer-partner-and-member-training": {
+  "page": "https://elearningindustry.com/extended-enterprise-learning-how-to-grow-revenue-with-customer-partner-and-member-training",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development": {
+  "page": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "file": "media/news/fdc91593f392.webp",
+  "source_image": "https://i.guim.co.uk/img/media/9dd3538778503aa26c46570594f71fe6d1075036/215_0_1350_1080/master/1350.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=303fbf659792ec14629429e09395758b",
+  "w": 640,
+  "h": 336
+ },
+ "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review": {
+  "page": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year": {
+  "page": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "file": "media/news/c6dacd8825f0.webp",
+  "source_image": "https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cd96519ce53747e6a200c426c726f4ef",
+  "w": 640,
+  "h": 336
+ },
+ "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696": {
+  "page": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/": {
+  "page": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "file": "media/news/927f00e688e8.webp",
+  "source_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_LongevityHollywood.jpg?resize=1200,600",
+  "w": 640,
+  "h": 320
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": {
+  "page": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "file": "media/news/2d01740fb775.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai": {
+  "page": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619": {
+  "page": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo": {
+  "page": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "file": "media/news/e2ef6912a0fd.webp",
+  "source_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day": {
+  "page": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "file": "media/news/6691b520a264.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309066915.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639": {
+  "page": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members": {
+  "page": "https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.computerweekly.com/news/366656072/AstraZeneca-pushes-forward-with-MS-Copilot-automation": {
+  "page": "https://www.computerweekly.com/news/366656072/AstraZeneca-pushes-forward-with-MS-Copilot-automation",
+  "checked": "2026-12-18T14:13:02+00:00",
+  "file": "media/news/213eb0ee8667.webp",
+  "source_image": "https://www.computerweekly.com/visuals/ComputerWeekly/Hero Images/phamaceutical-drugs-medicine-pills-2-adobe.jpeg",
+  "w": 640,
+  "h": 213
  }
 }

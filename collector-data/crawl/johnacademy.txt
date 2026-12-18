@@ -14,8 +14,8 @@ N	ai-teachers:b	1
 N	ect-induction:c	13
 N	essential-digital-skills:c	1
 N	essential-digital-skills:b	1
+N	essential-digital-skills:s2	1
 N	essential-digital-skills:s3	1
-N	essential-digital-skills:s4	1
 N	post-quantum:c	1
 N	incident-response:c	1
 N	ai-course:c	11
@@ -31,9 +31,6 @@ N	ai-video-tools:c	1
 N	ai-video-tools:s1	1
 N	ai-literacy:c	4
 N	ai-literacy:b	1
-N	regulated-qualifications:c	72
-N	regulated-qualifications:b	2
-N	regulated-qualifications:s2	2
 N	open-source-ai:c	10
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training	
 Q	cyber-awareness:c	/course/cyber-security-awareness-video-training-course/	34.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course | John Academy	
@@ -52,8 +49,8 @@ Q	ect-induction:c	/course/primary-teacher-training/	5.85	200	1	1	course	0		Prima
 Q	ect-induction:c	/course/sen-teaching-assistant-diploma/	5.80	200	1	1	course	0		SEN Teaching Assistant Diploma | John Academy	
 Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills - IT | John Academy	
 Q	essential-digital-skills:b	/high-demand-skills-that-can-help-fast-track-your-career-in-the-digital-economy/	9.30	200	1	1	post	0	2024-04-22	9 High-Demand Skills That Can Help Fast-Track Your Career in the Digital Economy | John Ac	
-Q	essential-digital-skills:s3	/online-chainsaw-safety-course/	9.80	200	1	1	post	0	2026-02-10	Online Chainsaw Safety Course	og-differs
-Q	essential-digital-skills:s4	/high-demand-skills-that-can-help-fast-track-your-career-in-the-digital-economy/	9.30	200	1	1	post	0	2024-04-22	9 High-Demand Skills That Can Help Fast-Track Your Career in the Digital Economy | John Ac	
+Q	essential-digital-skills:s2	/online-chainsaw-safety-course/	9.80	200	1	1	post	0	2026-02-10	Online Chainsaw Safety Course	og-differs
+Q	essential-digital-skills:s3	/high-demand-skills-that-can-help-fast-track-your-career-in-the-digital-economy/	9.30	200	1	1	post	0	2024-04-22	9 High-Demand Skills That Can Help Fast-Track Your Career in the Digital Economy | John Ac	
 Q	post-quantum:c	/course/personal-development-quantum-leap-strategy/	7.75	200	1	1	course	0		Quantum Leap Strategy	og-differs
 Q	incident-response:c	/course/ransomware-essentials/	7.90	200	1	1	course	0		Ransomware Essentials	
 Q	ai-course:c	/course/introduction-to-artificial-intelligence/	9.80	200	1	1	course	0		Artificial Intelligence	og-differs
@@ -83,13 +80,6 @@ Q	ai-literacy:c	/course/introduction-to-artificial-intelligence/	5.80	200	1	1	co
 Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence | John Academy	
 Q	ai-literacy:c	/course/artificial-intelligence-job-ready-programme/	5.75	200	1	1	course	0		Artificial Intelligence – Job Ready Programme	
 Q	ai-literacy:b	/ai-and-uk-jobs-in-2026-the-skills-employers-want-most/	9.45	200	1	1	post	0	2026-07-30	AI and UK Jobs in 2026: The Skills Employers Want Most	
-Q	regulated-qualifications:c	/course/regulated-eating-strategies/	9.85	200	1	1	course	0		Regulated Eating Strategies | John Academy	
-Q	regulated-qualifications:c	/course/sociology-diploma-level-3/	6.80	200	1	1	course	0		Sociology Diploma Level 3	
-Q	regulated-qualifications:c	/course/pilates-diploma-level-3/	6.80	200	1	1	course	0		Pilates Diploma Level 3 | John Academy	
-Q	regulated-qualifications:b	/estate-agent-diploma-cpd-accredited/	12.75	200	1	1	post	0	2026-03-24	Estate Agent Diploma CPD Accredited	og-differs
-Q	regulated-qualifications:b	/best-cpd-accredited-online-courses-for-uk-care-workers-in-2025/	12.45	200	1	1	post	0	2025-08-26	Best CPD-Accredited Online Courses for UK Care Workers in 2025 | John Academy	
-Q	regulated-qualifications:s2	/estate-agent-diploma-cpd-accredited/	19.75	200	1	1	post	0	2026-03-24	Estate Agent Diploma CPD Accredited	og-differs
-Q	regulated-qualifications:s2	/best-cpd-accredited-online-courses-for-uk-care-workers-in-2025/	19.45	200	1	1	post	0	2025-08-26	Best CPD-Accredited Online Courses for UK Care Workers in 2025 | John Academy	
 Q	open-source-ai:c	/course/introduction-to-python-for-machine-learning/	10.70	200	1	1	course	0		Introduction to Python for Machine Learning	
 Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python | John Academy	
 Q	open-source-ai:c	/course/python-for-data-science-and-machine-learning-bootcamp-course/	10.55	200	1	1	course	0		Python for Data Science and Machine Learning Bootcamp Course	

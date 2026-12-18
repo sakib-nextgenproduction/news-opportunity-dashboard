@@ -37,10 +37,10 @@
   "gdpr-staff": {
    "trend_kw": "GDPR training for staff",
    "weeks": 52,
-   "avg12m": 2,
-   "last4w": 25,
+   "avg12m": 4,
+   "last4w": 50,
    "prior": 0,
-   "zero_weeks": 51,
+   "zero_weeks": 50,
    "trends_checked_on": "2026-12-18",
    "serp_kw": "UK GDPR explained",
    "aio": true,
@@ -67,9 +67,9 @@
    "trend_kw": "Microsoft Copilot training",
    "weeks": 52,
    "avg12m": 40,
-   "last4w": 9,
+   "last4w": 12,
    "prior": 42,
-   "zero_weeks": 22,
+   "zero_weeks": 21,
    "trends_checked_on": "2026-12-18",
    "serp_kw": "Microsoft Copilot guide",
    "aio": true,
@@ -189,7 +189,7 @@
    "trend_kw": "essential digital skills",
    "weeks": 52,
    "avg12m": 4,
-   "last4w": 14,
+   "last4w": 15,
    "prior": 3,
    "zero_weeks": 47,
    "trends_checked_on": "2026-12-18",
@@ -245,8 +245,8 @@
   "incident-response": {
    "trend_kw": "cyber incident response plan",
    "weeks": 52,
-   "avg12m": 0,
-   "last4w": 6,
+   "avg12m": 1,
+   "last4w": 8,
    "prior": 0,
    "zero_weeks": 50,
    "trends_checked_on": "2026-12-18",
@@ -274,7 +274,7 @@
    "trend_kw": "end point assessment",
    "weeks": 52,
    "avg12m": 35,
-   "last4w": 30,
+   "last4w": 29,
    "prior": 36,
    "zero_weeks": 8,
    "trends_checked_on": "2026-12-18",
@@ -332,7 +332,7 @@
    "trend_kw": "data centre technician",
    "weeks": 52,
    "avg12m": 3,
-   "last4w": 14,
+   "last4w": 15,
    "prior": 2,
    "zero_weeks": 48,
    "trends_checked_on": "2026-12-18",
@@ -436,6 +436,14 @@
    "zero_weeks": 0,
    "trends_checked_on": "2026-12-18"
   },
-  "open-source-ai": {}
+  "open-source-ai": {
+   "trend_kw": "open source AI models",
+   "weeks": 52,
+   "avg12m": 34,
+   "last4w": 16,
+   "prior": 36,
+   "zero_weeks": 11,
+   "trends_checked_on": "2026-12-18"
+  }
  }
 }

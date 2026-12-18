@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T12:22:11+00:00",
+ "collected_at": "2026-12-18T14:13:02+00:00",
  "runs": [
   {
    "geo": "GB",
@@ -30,707 +30,872 @@
  "items": [
   {
    "geo": "GB",
-   "query": "josie gibson",
+   "query": "tom shaw",
+   "traffic": "200+",
+   "published": "2026-12-18T14:00:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Former Lincoln City Head Coach Bags League One Role",
+     "url": "https://staceywest.net/2026/12/18/former-lincoln-city-head-coach-bags-league-one-role/",
+     "source": "The Stacey West"
+    },
+    {
+     "title": "Wycombe Wanderers appoint former Lincoln City boss as assistant coach",
+     "url": "https://www.bucksfreepress.co.uk/highwycombe/26829358.ex-lincoln-city-boss-tom-shaw-joins-wycombe-wanderers/",
+     "source": "Bucks Free Press"
+    },
+    {
+     "title": "Sacked Lincoln City Boss Finds New League One Role",
+     "url": "https://footballlowdown.com/sacked-lincoln-city-boss-finds-new-league-one-role/",
+     "source": "Football Lowdown"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "explosive",
+   "traffic": "200+",
+   "published": "2026-12-18T13:50:00Z",
+   "topic": "education",
+   "news": [
+    {
+     "title": "Grenade thrown at home of Arab family in northern Israel; Shin Bet, police suspect nationalist crime",
+     "url": "https://www.timesofisrael.com/liveblog_entry/grenade-thrown-at-home-of-arab-family-in-northern-israel-shin-bet-police-suspect-nationalist-crime/",
+     "source": "The Times of Israel"
+    },
+    {
+     "title": "Explosive Device Thrown in Hadera: Blast Recorded Near Arab Family Homes, Suspects Fled",
+     "url": "https://www.ynetnews.com/article/csi9ynzpt",
+     "source": "Ynetnews"
+    },
+    {
+     "title": "Suspected explosives found in garden near school",
+     "url": "https://www.bbc.co.uk/news/articles/cw4gnngpvn31o",
+     "source": "BBC"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "cornwall live",
+   "traffic": "100+",
+   "published": "2026-12-18T13:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Church leader to be sentenced for molesting women for years",
+     "url": "https://www.cornwalllive.com/news/cornwall-news/cornwall-church-leader-sentenced-molesting-11284918",
+     "source": "Cornwall Live"
+    },
+    {
+     "title": "Sentencing of former Methodist minister Rev Steven Wild due today",
+     "url": "https://www.thepost.uk.com/news/courts/sentencing-of-former-methodist-minister-due-today-982227",
+     "source": "Cornish & Devon Post"
+    },
+    {
+     "title": "Traffic chaos after two incidents on major Cornwall A-roads",
+     "url": "https://www.cornwalllive.com/news/cornwall-news/traffic-chaos-after-two-incidents-11285744",
+     "source": "Cornwall Live"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "louise millington",
    "traffic": "2000+",
-   "published": "2026-12-18T12:10:00Z",
+   "published": "2026-12-18T13:30:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "This Morning's Josie Gibson stuns in £32 River Island top perfect for Christmas",
-     "url": "https://www.mirror.co.uk/money/shopping-deals/mornings-josie-gibson-stuns-32-37978727",
-     "source": "The Mirror"
-    },
-    {
-     "title": "'I get jittery': Josie Gibson suffers from nerves when she interviews A-list stars on This Morning",
-     "url": "https://uk.news.yahoo.com/jittery-josie-gibson-suffers-nerves-153000909.html",
-     "source": "Yahoo News UK"
-    },
-    {
-     "title": "This Morning star Josie Gibson says Christmas with bestie Alison Hammond is 'always a riot'",
-     "url": "https://www.ok.co.uk/celebrity-news/josie-gibson-christmas-plans-son-37960095",
-     "source": "OK! Magazine"
-    }
-   ]
-  },
-  {
-   "geo": "GB",
-   "query": "suffolk constabulary",
-   "traffic": "200+",
-   "published": "2026-12-18T12:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Suffolk Police warning after woman loses £20k to fraudsters",
-     "url": "https://www.bbc.co.uk/news/articles/c3wy00vrpvr2o",
-     "source": "BBC"
-    },
-    {
-     "title": "£20k stolen from elderly woman in Mid Suffolk fraud | News - Greatest Hits Radio (Ipswich & Suffolk)",
-     "url": "https://www.hellorayo.co.uk/greatest-hits/suffolk/news/elderly-woman-fraud-mid-suffolk-police-warning",
-     "source": "Rayo"
-    },
-    {
-     "title": "Elderly Suffolk woman tricked into handing over £20,000 in sophisticated scam",
-     "url": "https://www.eadt.co.uk/news/26828854.elderly-suffolk-woman-loses-20-000-police-fraud-scam/",
-     "source": "East Anglian Daily Times"
-    }
-   ]
-  },
-  {
-   "geo": "GB",
-   "query": "chris brain",
-   "traffic": "200+",
-   "published": "2026-12-18T12:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Former priest who ran 'cult-like' church group jailed for 16 years for rape and indecent assault",
-     "url": "https://www.bbc.co.uk/news/live/ck879z1vng57t",
-     "source": "BBC"
-    },
-    {
-     "title": "Former priest who ran rave-inspired 'cult' sentenced for rape",
-     "url": "https://news.sky.com/story/former-priest-who-ran-rave-inspired-cult-sentenced-for-rape-13624958",
-     "source": "Sky News"
-    },
-    {
-     "title": "Ex-priest Chris Brain jailed for sex attacks on women in cult-like movement",
-     "url": "https://www.independent.co.uk/news/uk/crime/chris-brain-priest-sentencing-church-cult-b3105205.html",
-     "source": "The Independent"
-    }
-   ]
-  },
-  {
-   "geo": "GB",
-   "query": "rangers f.c.",
-   "traffic": "500+",
-   "published": "2026-12-18T12:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Dan Neil: Rangers captain out for two months after operation on broken collarbone",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o",
-     "source": "BBC"
-    },
-    {
-     "title": "Rangers fan views on Dan Neil injury absence",
-     "url": "https://www.bbc.com/sport/articles/cmn0llld941qo",
-     "source": "BBC"
-    },
-    {
-     "title": "Dan Neil Injury Could Alter Celtic’s January Derby",
-     "url": "https://vitalfootball.co.uk/celtic-january-derby-dan-neil-injury/",
-     "source": "Vital Football"
-    }
-   ]
-  },
-  {
-   "geo": "GB",
-   "query": "pete wicks",
-   "traffic": "200+",
-   "published": "2026-12-18T12:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Sam Thompson and Pete Wicks release their charity festive single 'Christmassy' 🎄",
-     "url": "https://www.hellorayo.co.uk/hits-radio/entertainment/music/sam-thompson-pete-wicks-christmassy",
-     "source": "Rayo"
-    },
-    {
-     "title": "Corby’s Florrie Bark releasing single with Sam Thompson and Pete Wicks",
-     "url": "https://www.northantstelegraph.co.uk/news/corbys-florence-bark-releasing-single-with-sam-thompson-and-pete-wicks-in-bid-to-be-christmas-number-one-9507522",
-     "source": "Northamptonshire Telegraph"
-    },
-    {
-     "title": "Inside Liv & Pete’s £21k a NIGHT stay in ‘London’s most expensive hotel suite’",
-     "url": "https://www.thesun.co.uk/tvandshowbiz/41421168/olivia-attwood-pete-wicks-luxury-london-suite-staycation-instagram/",
-     "source": "The Sun"
-    }
-   ]
-  },
-  {
-   "geo": "GB",
-   "query": "veeraswamy",
-   "traffic": "1000+",
-   "published": "2026-12-18T12:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "UK’s oldest Indian restaurant to be turned into offices",
-     "url": "https://www.telegraph.co.uk/news/2026/12/18/veeraswamy-oldest-indian-restaurant-offices-regents-street/",
+     "title": "Sir Ranulph Fiennes’s wife stripped of power of attorney",
+     "url": "https://www.telegraph.co.uk/news/2026/12/18/ranulph-fiennes-wife-stripped-of-power-of-attorney/",
      "source": "The Telegraph"
     },
     {
-     "title": "UK’s oldest Indian restaurant seeks new home after losing court battle",
-     "url": "https://www.thetimes.com/business/companies-markets/article/veeraswamy-indian-restaurant-forced-move-crown-estate-court-battle-0gw5027fd",
+     "title": "Ranulph Fiennes’s wife stripped of power of attorney by court",
+     "url": "https://www.thetimes.com/uk/law/article/ranulph-fiennes-wife-power-of-attorney-stripped-l6hjtrks9",
      "source": "The Times"
     },
     {
-     "title": "UK’s oldest Indian restaurant loses fight against eviction by King’s property business",
-     "url": "https://www.independent.co.uk/news/uk/home-news/veeraswamy-regent-street-indian-restaurant-b3105065.html",
+     "title": "Ranulph Fiennes’ friends to seek court order to see explorer before ‘it’s too late’",
+     "url": "https://www.independent.co.uk/news/uk/home-news/ranulph-fiennes-courts-wife-b3099187.html",
      "source": "The Independent"
     }
    ]
   },
   {
    "geo": "GB",
-   "query": "record cyber attacks targeting data",
-   "traffic": "1000+",
-   "published": "2026-12-18T11:30:00Z",
-   "topic": "ai_it",
-   "news": [
-    {
-     "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-     "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Britain set for record worst year for cyber attacks amid hacking onslaught",
-     "url": "https://www.itv.com/news/2026-12-18/britain-set-for-record-worst-year-for-cyber-attacks-amid-hacking-onslaught",
-     "source": "ITVX"
-    },
-    {
-     "title": "Cyber attacks 'escalating' as record number targeting personal data",
-     "url": "https://news.sky.com/story/cyber-attacks-escalating-as-record-number-targeting-personal-data-13624509",
-     "source": "Sky News"
-    }
-   ]
-  },
-  {
-   "geo": "GB",
-   "query": "kelechi iheanacho",
+   "query": "jessica biel",
    "traffic": "200+",
-   "published": "2026-12-18T11:30:00Z",
+   "published": "2026-12-18T13:30:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Iheanacho linked to major move after record breaking campaign as Man Utd eye ex-Rangers star",
-     "url": "https://www.scotsman.com/sport/football/scottish-premiership/former-celtic-man-linked-to-major-move-after-record-breaking-campaign-as-ps50m-rated-ex-rangers-star-chased-9514446",
-     "source": "The Scotsman"
+     "title": "Jessica Biel admits deep resentment over Justin Timberlake’s acting career: ‘This is f–ked up’",
+     "url": "https://pagesix.com/2026/12/17/celebrity-news/jessica-biel-admits-resentment-over-husband-justin-timberlakes-acting-career/",
+     "source": "Page Six"
     },
     {
-     "title": "Bursaspor chief in frank 'lies' response as ex-Celtic star tipped for huge transfer",
-     "url": "https://www.glasgowtimes.co.uk/sport/26825759.bursaspor-blasts-lies-ex-celtic-star-tipped-huge-transfer/",
-     "source": "Glasgow Times"
-    },
-    {
-     "title": "Kelechi Iheanacho tipped for Fenerbahce move after scoring 23 goals in 19 games",
-     "url": "https://www.livescore.com/en/news/football/turkish-super-lig/kelechi-iheanacho-tipped-for-fenerbahce-move-after-scoring-23-goals-in-19-games-celtic-shorts/",
-     "source": "LiveScore"
-    }
-   ]
-  },
-  {
-   "geo": "GB",
-   "query": "westonbirt school",
-   "traffic": "200+",
-   "published": "2026-12-18T11:30:00Z",
-   "topic": "education",
-   "news": [
-    {
-     "title": "Westonbirt School head steps down after 'rare' strike threat",
-     "url": "https://www.bbc.co.uk/news/articles/cq782p2ddg2xo",
-     "source": "BBC"
-    },
-    {
-     "title": "Headteacher at Westonbirt School steps down after 'culture of fear' claims",
-     "url": "https://www.gloucestershirelive.co.uk/news/regional-news/headteacher-westonbirt-school-steps-down-11283685",
-     "source": "Gloucestershire Live"
-    },
-    {
-     "title": "Headteacher steps down at private school near King's home which faced strike threats",
-     "url": "https://www.wiltsglosstandard.co.uk/news/26828767.dina-porovic-steps-westonbirt-school-headteacher/",
-     "source": "Wilts and Gloucestershire Standard"
-    }
-   ]
-  },
-  {
-   "geo": "GB",
-   "query": "wiaan mulder",
-   "traffic": "200+",
-   "published": "2026-12-18T11:30:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Wiaan Mulder: South Africa all-rounder to return to Essex in 2027",
-     "url": "https://www.bbc.co.uk/sport/cricket/articles/cmpdwg01yn68o",
-     "source": "BBC"
-    },
-    {
-     "title": "Wiaan Mulder Returns to Essex",
-     "url": "https://essexcricket.org.uk/2026/12/16/wiaan-mulder-returns-to-essex/",
-     "source": "Essex Cricket"
-    },
-    {
-     "title": "BBC Essex News: South Africa all-rounder Mulder to return to Essex",
-     "url": "https://www.gateway978.com/bbc-essex/south-africa-all-rounder-mulder-to-return-to-essex",
-     "source": "Gateway 97.8"
-    }
-   ]
-  },
-  {
-   "geo": "US",
-   "query": "luigi mangione",
-   "traffic": "500+",
-   "published": "2026-12-18T12:10:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO",
-     "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story",
-     "source": "ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-     "title": "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
-     "source": "NPR"
-    },
-    {
-     "title": "Luigi Mangione’s parents expected at sentencing, their first time in court",
-     "url": "https://www.wcax.com/2026/12/18/luigi-mangiones-parents-expected-sentencing-their-first-time-court/",
-     "source": "WCAX"
-    }
-   ]
-  },
-  {
-   "geo": "US",
-   "query": "mcgavock high school",
-   "traffic": "200+",
-   "published": "2026-12-18T12:10:00Z",
-   "topic": "education",
-   "news": [
-    {
-     "title": "Nashville high school teacher on paid leave as district investigates assignment",
-     "url": "https://www.wsmv.com/2026/12/18/nashville-high-school-teacher-paid-leave-district-investigates-assignment/",
-     "source": "WSMV"
-    },
-    {
-     "title": "MNPS teacher on leave over assignment containing sexual innuendo, religious jokes",
-     "url": "https://fox17.com/news/local/mnps-teacher-on-leave-over-assignment-containing-sexual-innuendo-religious-jokes",
-     "source": "WZTV"
-    },
-    {
-     "title": "Nashville, Tennessee high school teacher on paid leave as district investigates assignment",
-     "url": "https://cedarnews.net/newstasks/1299255/nashville-tennessee-high-school-teacher-paid-leave/",
-     "source": "cedarnews.net"
-    }
-   ]
-  },
-  {
-   "geo": "US",
-   "query": "buffalo weather",
-   "traffic": "100+",
-   "published": "2026-12-18T12:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Autumn's Forecast: Rain, Snow and a Record: Buffalo's Friday Forecast Could Make History",
-     "url": "https://www.wkbw.com/weather/autumns-forecast-rain-snow-and-a-record-buffalos-friday-forecast-could-make-history",
-     "source": "WKBW"
-    },
-    {
-     "title": "The First Measurable Snow Is Heading To Western New York State",
-     "url": "https://wyrk.com/western-new-york-measurable-snow-forecast/",
-     "source": "Country 106.5 WYRK"
-    },
-    {
-     "title": "Our nice weather in Western New York Has Come To An End",
-     "url": "https://www.newsbreak.com/the-new-96-1-520637/5068742396288-our-nice-weather-in-western-new-york-has-come-to-an-end",
-     "source": "NewsBreak: Local News & Alerts"
-    }
-   ]
-  },
-  {
-   "geo": "US",
-   "query": "blake hebert",
-   "traffic": "100+",
-   "published": "2026-12-18T11:50:00Z",
-   "topic": "education",
-   "news": [
-    {
-     "title": "Notre Dame Dealt Unfortunate QB News Before College Football Playoff",
-     "url": "https://sports.yahoo.com/college-football/articles/notre-dame-dealt-unfortunate-qb-205159054.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Blake Hebert's exit adds fuel to Notre Dame's looming quarterback portal dilemma",
-     "url": "https://slapthesign.com/notre-dame-football-blake-hebert-transfer-portal-quarterback-cj-carr",
-     "source": "Slap the Sign"
-    },
-    {
-     "title": "Notre Dame Football Offseason Tracker: Roster, Transfers and Coaching Changes",
-     "url": "https://www.si.com/college/notredame/football/notre-dame-football-offseason-roster-transfer-coaching-tracker",
-     "source": "Sports Illustrated"
-    }
-   ]
-  },
-  {
-   "geo": "US",
-   "query": "celine dion",
-   "traffic": "200+",
-   "published": "2026-12-18T11:50:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "The Sweetest Photos of Céline Dion and Her 3 Sons René-Charles, and Twins Nelson and Eddy",
-     "url": "https://www.yahoo.com/entertainment/celebrity/articles/sweetest-photos-c-line-dion-120200042.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Look Back at Céline Dion and René Angélil’s Love Story in Photos on What Would Have Been Their 32nd Anniversary",
-     "url": "https://people.com/look-back-at-celine-dion-and-rene-angelil-marriage-photos-12386030",
+     "title": "Justin Timberlake Felt ‘Abandoned’ After Jessica Biel Took Role That Kept Her from Tour",
+     "url": "https://people.com/justin-timberlake-felt-abandoned-after-jessica-biel-took-role-that-kept-her-from-tour-12383873",
      "source": "People.com"
     },
     {
-     "title": "Celine Dion shares rare photo with her 3 sons as she hints at ‘new chapter’ in her life",
-     "url": "https://pagesix.com/2026/12/17/parents/celine-dion-shares-rare-photo-with-her-3-sons-as-she-hints-at-new-chapter-in-her-life/",
-     "source": "Page Six"
+     "title": "Jessica Biel Reveals Her NSFW First Instinct When Dating Justin Timberlake",
+     "url": "https://www.tmz.com/2026/12/18/jessica-biel-immediately-wanted-to-sleep-with-justin-timberlake/",
+     "source": "TMZ"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "crime",
+   "traffic": "200+",
+   "published": "2026-12-18T13:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "'We're tackling mental health, not crime': Why police want to stop answering these 999 calls",
+     "url": "https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo",
+     "source": "BBC"
+    },
+    {
+     "title": "Should the police be responding to mental health calls?",
+     "url": "https://www.bbc.co.uk/news/videos/cmjeqqk02g4vo",
+     "source": "BBC"
+    },
+    {
+     "title": "Police may need to be stricter about response to mental health calls – Farrell",
+     "url": "https://www.suffolknews.co.uk/national/police-may-need-to-be-stricter-about-response-to-mental-health-calls-farrell-175718/",
+     "source": "Suffolk News"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "when is will best hosting itv's this morning",
+   "traffic": "200+",
+   "published": "2026-12-18T13:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Strictly's Will Best lands major TV hosting job after announcing radio exit",
+     "url": "https://www.digitalspy.com/tv/reality-tv/a74740893/strictly-will-best-tv-hosting-this-morning/",
+     "source": "Digital Spy"
+    },
+    {
+     "title": "'Nervous' Strictly star Will Best bags huge new TV hosting job in 'pinch-me moment' after quitting radio show",
+     "url": "https://www.thesun.co.uk/tv/41427631/strictly-star-bags-huge-tv-job/",
+     "source": "The Sun"
+    },
+    {
+     "title": "Will Best to host This Morning with Josie Gibson next week as he admits he's 'nervous'",
+     "url": "https://www.tvguide.co.uk/articles/will-best-this-morning-christmas-guest-host/",
+     "source": "TVGuide.co.uk"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "vera",
+   "traffic": "1000+",
+   "published": "2026-12-18T13:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Beloved ITV detective series starring Brenda Blethyn set for reboot – with a twist",
+     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/vera-itv-prequel-series-brenda-blethyn-b3104732.html",
+     "source": "The Independent"
+    },
+    {
+     "title": "Huge ITV drama Vera set to be rebooted just a year after being axed – but with a major twist",
+     "url": "https://www.thesun.co.uk/tv/41415023/vera-itv-drama-reboot-twist/",
+     "source": "The Sun"
+    },
+    {
+     "title": "Brenda Blethyn's beloved detective Vera tipped to return to screens in new prequel series played by new star",
+     "url": "https://www.radiotimes.com/tv/drama/vera-brenda-blethyn-prequel-itv-newsupdate/",
+     "source": "Radio Times"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "colchester united f.c.",
+   "traffic": "200+",
+   "published": "2026-12-18T13:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Teddy Sheringham makes his feelings clear on Cowleys and Colchester’s future",
+     "url": "https://www.gazette-news.co.uk/sport/colchesterunited/26828288.teddy-sheringham-danny-cowley-colchester-united/",
+     "source": "Colchester Gazette"
+    },
+    {
+     "title": "BACK THE BOYS AT EXETER",
+     "url": "https://www.cu-fc.com/news/2026/december/18/back-the-boys-at-exeter/",
+     "source": "Colchester United FC"
+    },
+    {
+     "title": "Colchester Opens Ticket Sales for Exeter Away Match",
+     "url": "https://cwibc.co.id/en/colchester-exeter-away-tickets",
+     "source": "cwibc.co.id"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "luke smith",
+   "traffic": "1000+",
+   "published": "2026-12-18T13:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Former Capital and Heart presenter Luke Smith dies",
+     "url": "https://radiotoday.co.uk/2026/12/former-capital-and-heart-presenter-luke-smith-dies/",
+     "source": "RadioToday – UK"
+    },
+    {
+     "title": "Capital and Heart radio presenter Luke Smith dies aged 43 after cancer battle as tributes pour in",
+     "url": "https://www.thesun.co.uk/tvandshowbiz/41432676/luke-smith-dies-cancer/",
+     "source": "The Sun"
+    },
+    {
+     "title": "Capital and Heart radio presenter Luke Smith dies aged 43",
+     "url": "https://metro.co.uk/2026/12/18/capital-heart-radio-presenter-luke-smith-dies-aged-43-29856092/",
+     "source": "Metro.co.uk"
     }
    ]
   },
   {
    "geo": "US",
-   "query": "jake dickert wife",
-   "traffic": "200+",
-   "published": "2026-12-18T11:40:00Z",
+   "query": "japan earthquake",
+   "traffic": "1000+",
+   "published": "2026-12-18T13:50:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Michigan's Jake Dickert hopes he's last coach to leave team during season",
-     "url": "https://www.espn.com/college-football/story/_/id/50813136/michigan-jake-dickert-hopes-last-coach-bolt-season",
+     "title": "Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire",
+     "url": "https://www.foxweather.com/weather-news/magnitude-7-2-earthquake-strikes-off-coast-northern-japan",
+     "source": "FOX Weather"
+    },
+    {
+     "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
+     "url": "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68",
+     "source": "AP News"
+    },
+    {
+     "title": "Powerful earthquake of magnitude 7.2 strikes Japan; tsunami warning issued",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/powerful-earthquake-of-magnitude-7-2-strikes-japan-tsunami-warning-issued/articleshow/136853549.cms",
+     "source": "The Times of India"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "cbc kids",
+   "traffic": "200+",
+   "published": "2026-12-18T13:50:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Your answers: Are you a firework fan or critic? | story | Kids News",
+     "url": "https://www.cbc.ca/kidsnews/post/your-answers-are-you-a-firework-fan-or-critic",
+     "source": "CBC"
+    },
+    {
+     "title": "WATCH — Where is winter? Here’s why it’s been so mild across Canada | videoclip | Kids News",
+     "url": "https://www.cbc.ca/kidsnews/post/watch-where-is-winter-heres-why-its-been-so-mild-across-canada",
+     "source": "CBC"
+    },
+    {
+     "title": "Nice weather, eh!",
+     "url": "https://thehighlander.ca/2026/12/16/nice-weather-eh/",
+     "source": "thehighlander.ca"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "world chess",
+   "traffic": "200+",
+   "published": "2026-12-18T13:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "World Chess signs exclusive chess betting memorandum with BETBY",
+     "url": "https://uk.finance.yahoo.com/news/world-chess-signs-exclusive-chess-073300665.html",
+     "source": "Yahoo Finance UK"
+    },
+    {
+     "title": "Betby signs MoU to bring more chess events to sportsbooks",
+     "url": "https://www.intergameonline.com/sports-betting/news/betby-signs-mou-to-bring-more-chess-events-to-sportsbooks",
+     "source": "InterGame Online"
+    },
+    {
+     "title": "World Chess Signs Exclusive Partnership Memorandum With BETBY",
+     "url": "https://demokratis.co.id/en/world-chess-betby-partnership",
+     "source": "Demokratis.co.id"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "netflix",
+   "traffic": "5000+",
+   "published": "2026-12-18T13:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
+     "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
      "source": "ESPN"
     },
     {
-     "title": "TMI - Michigan Presser - HC Jake Dickert talks his vision for Michigan Football",
-     "url": "https://www.cbssports.com/watch/general/video/tmi-michigan-presser-hc-jake-dickert-talks-his-vision-for-michigan-football",
-     "source": "CBS Sports"
-    },
-    {
-     "title": "Dickert takes first shot at Buckeyes in introductory presser",
-     "url": "https://www.cleveland.com/osu/2026/12/michigans-new-coach-just-gave-ohio-state-fans-another-reason-to-hate-him-thats-exactly-the-point-stephen-means.html",
-     "source": "Cleveland.com"
-    }
-   ]
-  },
-  {
-   "geo": "US",
-   "query": "lucas mirtl",
-   "traffic": "100+",
-   "published": "2026-12-18T11:40:00Z",
-   "topic": "other",
-   "news": []
-  },
-  {
-   "geo": "US",
-   "query": "horoscope today",
-   "traffic": "100+",
-   "published": "2026-12-18T11:30:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Today’s horoscope: Taurus - Staying active gives extra insight (Dec. 18, 2026)",
-     "url": "https://www.oregonlive.com/advice/2026/12/todays-horoscope-taurus-staying-active-gives-extra-insight-dec-18-2026.html",
-     "source": "OregonLive.com"
-    },
-    {
-     "title": "Holiday Mathis, what's my horoscope today? (12-18-26)",
-     "url": "https://www.al.com/advice/2026/12/holiday-mathis-horoscopes-for-dec-18-2026-its-your-time-to-be-in-high-demand-but-dont-forget-to-leave-space-for-more.html",
-     "source": "AL.com"
-    },
-    {
-     "title": "Horoscopes Today, December 18, 2026",
-     "url": "https://www.usatoday.com/story/life/horoscopes/2026/12/18/horoscopes-today/93291598007/",
-     "source": "USA Today"
-    }
-   ]
-  },
-  {
-   "geo": "US",
-   "query": "dhs",
-   "traffic": "100+",
-   "published": "2026-12-18T11:30:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Democrats Say Homeland Security Steered $1.4 Billion to Noem Supporter’s Firms",
-     "url": "https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html",
+     "title": "U.S. Congressional reps question FIFA over Netflix World Cup deal",
+     "url": "https://www.nytimes.com/athletic/7871644/2026/12/18/netflix-fifa-world-cup-congress-moments-caucus/",
      "source": "The New York Times"
     },
     {
-     "title": "They Promised to Get a Million Migrants to Self-Deport. It Was a $1.4 Billion Bust.",
-     "url": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70",
-     "source": "WSJ"
-    },
-    {
-     "title": "DHS Seeks Up to $326M to Run Four VIP Jets Bought for Deportation Flights",
-     "url": "https://avi-go.com/news/articles/01ddfa54e062707217f25bb55d52ffab",
-     "source": "Avi-Go"
+     "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+     "url": "https://www.bbc.com/sport/football/articles/cmy9771elvwjo",
+     "source": "BBC"
     }
    ]
   },
   {
    "geo": "US",
-   "query": "tulsa king season 5",
-   "traffic": "200+",
-   "published": "2026-12-18T11:30:00Z",
+   "query": "hbomax",
+   "traffic": "500+",
+   "published": "2026-12-18T13:30:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "'Tulsa King' Showrunner Teases Season 5's Move To New York Ahead Of Season 4 Finale",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/tulsa-king-showrunner-teases-season-231650099.html",
+     "title": "An R-Rated Batman Movie Is Climbing The HBO Max Streaming Charts",
+     "url": "https://www.bgr.com/2348078/batman-knightfall-part-1-r-rated-movie-streaming-hbo-max/",
+     "source": "BGR"
+    },
+    {
+     "title": "‘Batman: Knightfall Part 2: Knightquest’ Review: DC’s Most Brutal Batman Movie in Years Is Nearly Perfect",
+     "url": "https://collider.com/batman-knightfall-part-2-knightquest-review/",
+     "source": "Collider"
+    },
+    {
+     "title": "DC Studios' 76-Minute R-Rated Batman Sequel Is a Streaming Hit After Just 1 Day",
+     "url": "https://www.cbr.com/batman-knightfall-part-2-knightquest-superhero-success-pvod-december-2026/",
+     "source": "Comic Book Resources"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "stranger things",
+   "traffic": "200+",
+   "published": "2026-12-18T13:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Stranger Things Meets It: Welcome To Derry In Netflix’s 26-Part Sci-Fi Masterpiece",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/stranger-things-meets-welcome-derry-020017293.html",
      "source": "Yahoo"
     },
     {
-     "title": "‘Tulsa King’ Season 4 Finale Is a Can’t-Miss Showdown Before NYC Switch",
-     "url": "https://www.mensjournal.com/entertainment/tulsa-king-season-4-finale-preview-streaming-time-release-date",
-     "source": "Men's Journal"
+     "title": "HBO’s Best Stephen King Adaptation Highlights What Stranger Things Was Missing",
+     "url": "https://screenrant.com/it-welcome-to-derry-more-horror-than-stranger-things/",
+     "source": "ScreenRant"
     },
     {
-     "title": "Garrett Hedlund previews Tulsa King Season 4 finale",
-     "url": "https://wjla.com/good-morning-washington/garrett-hedlund-previews-tulsa-king-season-4-finale",
-     "source": "WJLA"
+     "title": "Stranger Things Season 6: Netflix Reveals What's Next for the Franchise After the Finale",
+     "url": "https://aktualita.co/en/entertainment/stranger-things-season-6-netflix-spinoff",
+     "source": "Aktualita.co"
     }
    ]
   },
   {
-   "geo": "IN",
-   "query": "ವೇತನ ಆಯೋಗ",
+   "geo": "US",
+   "query": "denny hamlin",
    "traffic": "200+",
-   "published": "2026-12-18T12:10:00Z",
+   "published": "2026-12-18T13:20:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "8ನೇ ವೇತನ ಆಯೋಗ: ಕೇಂದ್ರ ಸರ್ಕಾರಿ ನೌಕರರಿಗೆ ಭರ್ಜರಿ ವೇತನ ಹೆಚ್ಚಳ - JP ಮೋರ್ಗಾನ್ ಮಹತ್ವದ ಲೆಕ್ಕಾಚಾರ; 3 ಲಕ್ಷ ರೂ. ಹಿಂಬಾಕಿ?",
-     "url": "https://vijaykarnataka.com/business/personal-finance/8th-pay-commission-jp-morgan-and-morgan-stanley-predict-big-salary-hike-for-central-government-employees/articleshow/136822882.cms",
-     "source": "Vijay Karnataka"
+     "title": "Denny Hamlin 2026 season in review",
+     "url": "https://www.nascar.com/news-media/2026/12/15/denny-hamlin-2026-season-in-review/",
+     "source": "NASCAR.com"
     },
     {
-     "title": "8th Pay Commission: ಸರ್ಕಾರಿ ನೌಕರರಿಗೆ ಡಬಲ್ ಗುಡ್‌ನ್ಯೂಸ್? ಶೇ.63 DA ವಿಲೀನ, HRA ಶೇ.40ಕ್ಕೆ ಏರಿಕೆ ಪ್ರಸ್ತಾವನೆ!",
-     "url": "https://kannada.oneindia.com/news/india/8th-pay-commission-63-dearness-allowance-merger-proposal-hra-hike-and-salary-revision-delay-expl-477867.html",
-     "source": "Oneindia Kannada"
+     "title": "Autosport Top 50 of 2026: #8 Denny Hamlin",
+     "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-8-denny-hamlin/10883292/",
+     "source": "Autosport"
     },
     {
-     "title": "8ನೇ ವೇತನ ಆಯೋಗದ ಅಡಿಯಲ್ಲಿ ಎಷ್ಟು ಸಂಬಳ ಹೆಚ್ಚಳ? ಜೆಪಿ ಮೋರ್ಗಾನ್‌, ಸ್ಟಾನ್ಲಿ ವರದಿ ಬಹಿರಂಗ!",
-     "url": "https://kannada.news18.com/photogallery/business/8th-pay-commission-salary-hike-jp-morgan-stanley-reports-fitment-factor-expected-increase-india-hmg-2545435.html",
-     "source": "News18 Kannada"
+     "title": "Denny Hamlin, Chase Briscoe Rehash Indianapolis Controversy",
+     "url": "https://heavy.com/sports/nascar/denny-hamlin-chase-briscoe-rehash-indianapolis-controversy/",
+     "source": "Heavy.com"
     }
    ]
   },
   {
-   "geo": "IN",
-   "query": "পশ্চিমবঙ্গ সরকার",
+   "geo": "US",
+   "query": "cilia flores",
+   "traffic": "200+",
+   "published": "2026-12-18T13:10:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Así lucieron Maduro y Flores en su última audiencia ante la corte en Nueva York, a la cual accedió CNN",
+     "url": "https://cnnespanol.cnn.com/2026/12/17/eeuu/maduro-flores-defensa-corte-nueva-york-orix",
+     "source": "CNN en Español"
+    },
+    {
+     "title": "Juicio Nicolás Maduro y Cilia Flores: se presenta el rechazo a inmunidad ante jueza en Nueva York",
+     "url": "https://www.univision.com/noticias/juicio-nicolas-maduro-y-cilia-flores-se-presenta-el-rechazo-a-inmunidad-ante-jueza-en-nueva-york-video",
+     "source": "Univision"
+    },
+    {
+     "title": "Esta es la jueza latina que tuvo por primera vez a Maduro en su corte tras asumir su caso",
+     "url": "https://www.telemundo.com/noticias/edicion-noticias-telemundo/justicia/video/esta-es-la-jueza-latina-que-tuvo-por-primera-vez-a-maduro-en-su-corte-tras-asumir-su-caso-tmvo13255691",
+     "source": "Telemundo"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "jeremiah smith reacts teammate exit",
    "traffic": "500+",
-   "published": "2026-12-18T12:10:00Z",
+   "published": "2026-12-18T13:00:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Supreme Court on SIR : SIR প্রক্রিয়ায় বড় নির্দেশ সুপ্রিম কোর্টের, কী বলল শীর্ষ আদালত ?",
-     "url": "https://bengali.abplive.com/news/supreme-court-directs-to-increase-sir-tribunal-number-election-commission-news-1202478",
-     "source": "ABP Ananda"
+     "title": "Ohio State QB Luke Fahey Responds After Jermaine Mathews’ Career Announcement",
+     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-qb-luke-fahey-150500227.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "ভোটার তালিকা থেকে বাদ পড়া ক্যানসার আক্রান্ত মহিলার জন্য স্বাস্থ্যসাথীতে টাকার ব্যবস্থা হবে! হাই কোর্টকে জানাল রাজ্য",
-     "url": "https://www.anandabazar.com/west-bengal/kolkata/a-woman-suffering-from-a-serious-illness-will-receive-government-health-insurance-benefits-even-if-her-name-is-not-on-the-voter-list-on-wednesday-the-calcutta-high-court-directed-the-state-governmen/cid/1733425",
-     "source": "Anandabazar Patrika"
+     "title": "Ohio State Safety Jaylen McClain Declares for the 2027 NFL Draft",
+     "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166306/ohio-state-safety-jaylen-mcclain-is-reportedly-expected-to-enter-the-2027-nfl-draft",
+     "source": "Eleven Warriors"
     },
     {
-     "title": "ভোটার তালিকা থেকে বাদ সত্ত্বেও ক্যানসার আক্রান্ত মহিলার জন্য সরকারি স্বাস্থ্যবিমা! হাই কোর্টে জানাল রাজ্য",
-     "url": "https://www.sangbadpratidin.in/kolkata/govt-health-insurance-for-a-cancer-stricken-woman-left-off-the-voter-list-state-informs-calcutta-high-court/pid/1476291/",
-     "source": "Sangbad Pratidin"
+     "title": "What Jaylen McClain, Jermaine Mathews NFL decisions mean for Buckeyes",
+     "url": "https://www.on3.com/teams/ohio-state-buckeyes/news/what-jaylen-mcclain-jermaine-mathews-nfl-decisions-mean-for-buckeyes/",
+     "source": "On3"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "wisconsin measles amish outbreak",
+   "traffic": "500+",
+   "published": "2026-12-18T13:00:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Wisconsin eclipses Pennsylvania with most measles cases in US",
+     "url": "https://www.cidrap.umn.edu/measles/wisconsin-eclipses-pennsylvania-most-measles-cases-us",
+     "source": "CIDRAP"
+    },
+    {
+     "title": "Wisconsin leads the nation in measles cases. Are you immune?",
+     "url": "https://captimes.com/news/health/wisconsin-leads-the-nation-in-measles-cases-are-you-immune/article_51fb9966-5f1d-48bb-b068-b7f10a9550a3.html",
+     "source": "The Capital Times"
+    },
+    {
+     "title": "Gaining access to the heart of Wisconsin’s measles outbreak",
+     "url": "https://www.nbcnews.com/news/us-news/gaining-access-heart-wisconsins-measles-outbreak-rcna615216",
+     "source": "NBC News"
     }
    ]
   },
   {
    "geo": "IN",
-   "query": "മിച്ചല് മാര്ഷ്",
+   "query": "gulf giants vs dubai capitals players",
    "traffic": "200+",
-   "published": "2026-12-18T12:10:00Z",
+   "published": "2026-12-18T14:00:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "‘അത് അടിസ്ഥാനരഹിതം’, ജാൻസന് എൻഒസി നിഷേധിച്ചെന്ന റിപ്പോർ‍ട്ടുകൾ തള്ളി ദക്ഷിണാഫ്രിക്കൻ ക്രിക്കറ്റ് ബോർഡ്",
-     "url": "https://www.mathrubhumi.com/sports/cricket/cricket-south-africa-denies-noc-denial-marco-jansen-psl-ipl-gim267ah",
-     "source": "Mathrubhumi"
+     "title": "GG vs DCP, Qualifier 2, International League T20 2026 - Commentary",
+     "url": "https://www.cricbuzz.com/live-cricket-scores/175473/gg-vs-dcp-qualifier-2-international-league-t20-2026",
+     "source": "Cricbuzz"
     },
     {
-     "title": "വീണ്ടും ഞെട്ടിച്ച് പാക്കിസ്ഥാൻ സൂപ്പർ ലീഗ്, മത്സരങ്ങൾ തുടങ്ങും മുൻപേ ഓസ്ട്രേലിയൻ താരത്തിന് 77 കോടി നൽകിയെന്ന് അവകാശവാദം",
-     "url": "https://www.manoramaonline.com/sports/cricket/2026/12/18/australia-captain-mitchell-marsh-psl-salary-paid-hyderabad-kingsmen-owner-fawad-sarwar.html",
-     "source": "Manorama Online"
+     "title": "Gulf Giants v Dubai Capitals ILT20 Tips: Giants vulnerable to Sharjah chase bias",
+     "url": "https://betting.betfair.com/cricket/international-league-t20/gulf-giants-v-dubai-capitals-ilt20-tips-giants-vulnerable-to-sharjah-chase-bias-181226-194.html",
+     "source": "Betfair"
     },
     {
-     "title": "യാൻസന് ലോക്കിട്ട് ബിസിസിഐ, എല്ലാ ലീഗിലും ബാൻ? അടുത്ത പണി പിഎസ്എല്ലിനോ?",
-     "url": "https://www.asianetnews.com/sports-special/bcci-takes-strict-action-against-marco-jansen-is-psl-their-next-target-articleshow-9ut0w5r",
-     "source": "Asianet News Malayalam"
-    }
-   ]
-  },
-  {
-   "geo": "IN",
-   "query": "गोलमाल 5",
-   "traffic": "200+",
-   "published": "2026-12-18T12:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Golmaal 5 Trailer Review: कॉमेडी के नाम पर पकाई बीरबल की खिचड़ी, गंजे विलेन बनकर छाए अक्षय, फीकी पड़ी 'गोलमाल' मंडली",
-     "url": "https://www.aajtak.in/entertainment/bollywood-news/story/golmaal-5-trailer-review-akshay-kumar-surprises-horror-drama-ajay-devgn-villain-rohit-shetty-repeat-comedy-tmovh-dskc-2724755-2026-12-18",
-     "source": "AajTak"
-    },
-    {
-     "title": "गोलमाल 5 का ट्रेलर रिलीज, देखकर हंसी से हो जाएंगे लोट-पोट, अजय देवगन के साथ हुआ 'गोलमाल'",
-     "url": "https://www.indiatv.in/entertainment/bollywood/golmaal-5-trailer-released-it-will-leave-you-rolling-with-laughter-ajay-devgn-gets-caught-up-in-some-golmaal-2026-12-18-1260359",
-     "source": "India TV Hindi"
-    },
-    {
-     "title": "कौन हैं जोया अफरोज़ जो 'गोलमाल 5' में अजय देवगन के साथ मचाएंगी धमाल? | Tap to know more | Inshorts",
-     "url": "https://inshorts.com/hi/news/%E0%A4%97-%E0%A4%B2%E0%A4%AE-%E0%A4%B2-5-%E0%A4%9F-%E0%A4%B0-%E0%A4%B2%E0%A4%B0-%E0%A4%AE---%E0%A4%9C-%E0%A4%AF--%E0%A4%85%E0%A4%AB%E0%A4%B0-%E0%A4%9C-%E0%A4%85%E0%A4%9C%E0%A4%AF-%E0%A4%A6-%E0%A4%B5%E0%A4%97%E0%A4%A8-%E0%A4%B8-%E0%A4%97-%E0%A4%A8%E0%A4%9C%E0%A4%B0-%E0%A4%86%E0%A4%88--1797587077686",
-     "source": "Inshorts"
-    }
-   ]
-  },
-  {
-   "geo": "IN",
-   "query": "south africa national cricket team vs england cricket team match scorecard",
-   "traffic": "1000+",
-   "published": "2026-12-18T12:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "South Africa v England: first men’s cricket Test, day two – live",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Recent Match Report - South Africa vs England, England tour of South Africa, 1st Test | ESPN.com",
-     "url": "https://www.espn.com/cricket/series/19430/report/1525671/day/1/south-africa-vs-england-1st-test-19430",
-     "source": "ESPN"
-    },
-    {
-     "title": "South Africa vs England, 1st Test day 1: Duckett hits 94 before Proteas fight back",
-     "url": "https://www.cricketworld.com/south-africa-vs-england-1st-test-day-1-duckett-hits-94-before-proteas-fight-back/114856.htm",
+     "title": "Match Predictions: International League T20 2026 – Gulf Giants vs Dubai Capitals, 2nd Qualifier – December 18th",
+     "url": "https://www.cricketworld.com/match-predictions-international-league-t20-2026-gulf-giants-vs-dubai-capitals-2nd-qualifier-december-18th/114875.htm",
      "source": "Cricket World"
     }
    ]
   },
   {
    "geo": "IN",
-   "query": "சிம்மம்",
+   "query": "রোহিত শর্মা",
    "traffic": "200+",
-   "published": "2026-12-18T12:00:00Z",
+   "published": "2026-12-18T14:00:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "சிம்மம் - இன்றைய ராசி பலன் (18.12.2026)",
-     "url": "https://www.dinamani.com/astrology/daily-predictions/2026/Dec/17/daily-predictions-4351",
-     "source": "DinaMani"
+     "title": "রোহিত ১৭৯, ভারত ৩৯৭, দ্বিতীয় ম্যাচে শ্রীলঙ্কাকে হারিয়ে সিরিজ়ে আশা জিইয়ে রাখলেন শুভমনেরা, তবু উদ্বেগে রাখল বোলিং",
+     "url": "https://www.anandabazar.com/sports/cricket/india-beats-sri-lanka-by-96-runs-in-2nd-odi-at-bengaluru-dgtl/cid/1733525",
+     "source": "Anandabazar Patrika"
     },
     {
-     "title": "சிம்மம் - இன்றைய ராசி பலன் (17.12.2026)",
-     "url": "https://www.dinamani.com/astrology/daily-predictions/2026/Dec/16/daily-predictions-4341",
-     "source": "DinaMani"
+     "title": "IND vs SL: মহা বিশ্বরেকর্ডের সামনে রোহিত শর্মা, ফাইনাল ম্যাচে করতে হবে শুধু এই কাজ...",
+     "url": "https://bengali.news18.com/photogallery/sports/rohit-sharma-need-just-2-sixes-to-create-world-record-first-batter-in-the-world-to-hit-400-odi-sixes-ind-vs-sl-3rd-odi-sup-3002531.html",
+     "source": "News18 Bengali"
     },
     {
-     "title": "சிம்மம் - இன்றைய ராசி பலன் (16.12.2026)",
-     "url": "https://www.dinamani.com/astrology/daily-predictions/2026/Dec/15/daily-predictions-4329",
-     "source": "DinaMani"
+     "title": "রোহিত ঝড়ে লণ্ডভণ্ড শ্রীলঙ্কা! ৯৬ রানে জিতে সিরিজে সমতা ফেরাল ভারত",
+     "url": "https://bartamanpatrika.com/news/sri-lanka-left-reeling-by-rohits-onslaught-india-win-by-96-runs-to-level-the-series",
+     "source": "Bartaman Patrika"
     }
    ]
   },
   {
    "geo": "IN",
-   "query": "ವಿಜಯ್ ಮಲ್ಯ",
-   "traffic": "200+",
-   "published": "2026-12-18T11:50:00Z",
+   "query": "മുംബൈ ഇന്ത്യന്സ്",
+   "traffic": "500+",
+   "published": "2026-12-18T13:50:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "ದಿವಾಳಿಯಾದ ವಿಜಯ್ ಮಲ್ಯ ಪ್ರಕರಣಕ್ಕೆ ಟ್ವಿಸ್ಟ್, ₹14 ಸಾವಿರ ಕೋಟಿ ಆಸ್ತಿ ವಶವಾದರೂ ₹8,751 ಕೋಟಿ ಬಾಕಿಯಂತೆ!",
-     "url": "https://kannada.asianetnews.com/bengaluru-urban/supreme-court-stays-karnataka-hc-order-vijay-mallya-case-restrains-sbi-from-selling-pledged-united-breweries-shares-gdp/articleshow-699q6b6",
-     "source": "Asianet News Kannada"
+     "title": "യുഗാന്ത്യം…മുംബൈ ഇന്ത്യൻസ് ഇതിഹാസം വിരമിച്ചു",
+     "url": "https://chandrikadaily.com/kieron-pollard-has-retired-from-mumbai-indians-as-a-player.html",
+     "source": "Chandrika Daily"
     },
     {
-     "title": "ವಿಜಯ್ ಮಲ್ಯ ಸಾಲ ವಸೂಲಾತಿ ಪ್ರಕ್ರಿಯೆ ಕೈಬಿಡುವಂತೆ ಸೂಚಿಸಿದ್ದ ಕರ್ನಾಟಕ ಹೈಕೋರ್ಟ್‌ ತೀರ್ಪಿಗೆ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ತಡೆ",
-     "url": "https://www.etvbharat.com/kn/bharat/supreme-court-stays-karnataka-hc-ruling-suggesting-closure-of-vijay-mallya-loan-recovery-proceedings-kas26121708042",
-     "source": "ETV Bharat"
+     "title": "‘മുംബൈ എന്നും എന്റെ വീട്’: 16 വർഷത്തെ ബന്ധത്തിന് വിരാമമിട്ട് പൊള്ളാർഡ്; ഇനി പുതിയ ‘ഇന്നിങ്സ്’",
+     "url": "https://www.manoramanews.com/sports/ipl/2026/12/18/kieron-pollard-ends-16-year-mumbai-indians-playing-career-ipl-mi-head-coach.html",
+     "source": "Manorama News"
+    },
+    {
+     "title": "മുംബൈക്കുവേണ്ടിയല്ലെങ്കിൽ മുംബൈക്കെതിരേയുമില്ലെന്ന് പ്രഖ്യാപിച്ച താരം; മുംബൈ ഇന്ത്യൻസിന്റെ സ്വന്തം പൊള്ളാർഡ് | മുംബൈ ഇന്ത്യന്‍സിന്റെ സ്വന്തം പൊള്ളാര്‍ഡ്: കളിക്ക",
+     "url": "https://www.mathrubhumi.com/sports/features/kieron-pollard-mumbai-indians-player-to-head-coach-bnnwehbj",
+     "source": "Mathrubhumi"
     }
    ]
   },
   {
    "geo": "IN",
-   "query": "பேராசிரியர்",
-   "traffic": "200+",
-   "published": "2026-12-18T11:50:00Z",
+   "query": "మద్యం",
+   "traffic": "1000+",
+   "published": "2026-12-18T13:40:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "உதவிப் பேராசிரியா் தோ்வில் முறைகேடு: விசாரணை நடத்த கோரிக்கை",
-     "url": "https://www.dinamani.com/all-editions/edition-dharmapuri/krishnagiri/2026/Dec/17/irregularities-in-assistant-professor-recruitment-demand-for-an-inquiry",
-     "source": "DinaMani"
+     "title": "Watch: వందే భారత్ ప్రయాణికుడి వద్ద 96 మద్యం సీసాలు.. తర్వాత ఏం జరిగిందంటే?",
+     "url": "https://www.ntnews.com/trending/96-liquor-bottles-found-on-vande-bharat-passenger-in-bihar-16-taped-to-body-video-goes-viral-2587431",
+     "source": "Namasthe Telangana"
     },
     {
-     "title": "உதவி பேராசிரியர் தேர்வு முறைகேடு விசாரணை நடத்த அரசுக்கு கோரிக்கை",
-     "url": "https://www.dinamalar.com/news/tamil-nadu-news/govt-asked-to-investigate-malpractice-in-recruitment-of-assistant-professors/4406508",
-     "source": "Dinamalar"
+     "title": "షర్ట్‌ లోపల మద్యం బాటిళ్లు దాచి.. పట్టుబడిన యువకుడు (వీడియో)",
+     "url": "https://telugu.getlokalapp.com/telangana-news/young-man-caught-hiding-liquor-bottles-inside-his-shirt-video-17552168",
+     "source": "Lokal Telugu"
     },
     {
-     "title": "அமெரிக்கா, சீனா போல இந்தியாவிலும் விடைத்தாள்களை திருத்த ஏஐ பயன்படுத்த வேண்டும்: ஐகோர்ட் கிளை கருத்து",
-     "url": "https://www.dinakaran.com/news/usa-china-ai-for-grading-answer-scripts-high-court-branch/",
-     "source": "Dinakaran"
+     "title": "Jordar Varthalu: పుష్ప రేంజ్ ని మించిన స్మగ్లింగ్ ఇది!",
+     "url": "https://www.hmtvlive.com/telugu-news/videos/liquor-smuggling-in-milk-cans-busted-in-bihar-jordar-varthalu-report-225922",
+     "source": "HMTV"
     }
    ]
   },
   {
    "geo": "IN",
-   "query": "adelaide strikers vs melbourne stars standings",
-   "traffic": "10000+",
-   "published": "2026-12-18T11:40:00Z",
+   "query": "india cricket match",
+   "traffic": "500+",
+   "published": "2026-12-18T13:40:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Big Bash League 2026-27 LIVE: Melbourne Stars vs Adelaide Strikers - cricket score & commentary",
-     "url": "https://www.bbc.com/sport/cricket/live/cq8j408dw1gjt",
-     "source": "BBC"
-    },
-    {
-     "title": "MLS vs ADS, 5th Match, Big Bash League 2026-27 - Full Commentary",
-     "url": "https://m.cricbuzz.com/live-cricket-full-commentary/167457/ads-vs-mls-5th-match-big-bash-league-2026-27",
+     "title": "INDWU19 vs BANWU19, Semi Final 2 (A1 v B2), ACC Women's U19 Asia Cup 2026 - Commentary",
+     "url": "https://www.cricbuzz.com/live-cricket-scores/180854/indwu19-vs-banwu19-semi-final-2-a1-v-b2-acc-womens-u19-asia-cup-2026",
      "source": "Cricbuzz"
     },
     {
-     "title": "BBL Squad: Stars set for season opener",
-     "url": "https://www.melbournestars.com.au/news/4625153/bbl-squad-stars-set-for-season-opener",
-     "source": "Melbourne Stars"
+     "title": "IND vs BAN: India Under-19s Women vs Bangladesh Under-19s Women, Semi-Final, 18 Dec 2026 – Commentary | DP World Women’s U19 Asia Cup 2026/27 | Match Centre",
+     "url": "https://www.bcci.tv/matches/3a717715-ab45-4aeb-938a-3bcdb6668704/india-under-19s-women-vs-bangladesh-under-19s-women/commentary",
+     "source": "BCCI"
+    },
+    {
+     "title": "India women beat Bangladesh to enter U-19 Asia Cup final",
+     "url": "https://sportstar.thehindu.com/cricket/womens-cricket/u19-asia-cup-women-india-beat-bangladesh-semifinal-report-results/article71831146.ece",
+     "source": "Sportstar"
     }
    ]
   },
   {
    "geo": "IN",
-   "query": "marathi news",
+   "query": "అనిల్ రావిపూడి",
    "traffic": "200+",
-   "published": "2026-12-18T11:40:00Z",
+   "published": "2026-12-18T13:40:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Latest Marathi News Live Update : गिरणा धरणाच्या तिसऱ्या आवर्तनासाठी आमदार अमोल पाटील यांची लक्षवेधी",
-     "url": "https://www.esakal.com/maharashtra/latest-marathi-news-live-today-18-december-2026-winter-session-nagpur-rohit-pawar-protest-rahul-gandhi-allegations-against-sharad-pawar-ncp-shaktipeeth-expressway-fda-actions-delimitation-bill-raju-shetti-sugarcane-agitation-maharashtra-politics-cm-devendra-fadnavis-eknath-shinde-pm-modi-amit-shah-gold-rate-weather-mumbai-pune-traffic-breaking-news",
-     "source": "Esakal"
+     "title": "January 12 Vidudala: బోలెడంత వినోదమున్న కుటుంబ కథా చిత్రమిది",
+     "url": "https://www.eenadu.net/telugu-news/movies/this-is-a-family-drama-film-packed-with-plenty-of-entertainment/0299/126230050",
+     "source": "Eenadu"
     },
     {
-     "title": "मला शिकवू नका, माझ्या मतदारसंघात नाक खुपसू नका…; शिंदेसेनेच्या दोन आमदारांमध्ये जुंपली, कारण...",
-     "url": "https://www.tv9marathi.com/maharashtra/girna-dam-water-dispute-shinde-sena-mlas-amol-patil-and-kishor-patil-clash-over-irrigation-water-1828116.html",
-     "source": "TV9 Marathi"
+     "title": "'జనవరి 12 విడుదల' మూవీ స్టోరీ ఇదేనా..? ఈసారి కూడా గట్టిగానే వర్క్ అవుట్ అయ్యేలా ఉందే..!",
+     "url": "https://telugu.oneindia.com/entertainment/movie-january-12-vidudala-the-story-looks-like-it-might-turn-out-to-be-quite-a-hit-this-time-too-519767.html",
+     "source": "Oneindia Telugu"
     },
     {
-     "title": "Jalgaon Politics | किशोर पाटील-अमोल पाटील यांच्यात वादाचा भडका, ‘मतदारसंघात नाक खुपसू नका’",
-     "url": "https://news18marathi.com/videos/maharashtra/jalgaon-politics-1857854.html",
-     "source": "News18 Marathi"
+     "title": "Pattaas 2: కళ్యాణ్ రామ్‌తో మరోసారి అనిల్ రావిపూడి.. సీక్వెల్‌పై క్లారిటీ!",
+     "url": "https://telugu.newsbytesapp.com/news/entertainment/anil-ravipudi-to-team-up-with-kalyan-ram-once-again-clarity-on-the-sequel/story",
+     "source": "NewsBytes Telugu"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "government",
+   "traffic": "1000+",
+   "published": "2026-12-18T13:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Will Invoke Presidential Rule If Tamil Nadu Police Is Incompetent : Madras High Court Issues Warning",
+     "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-article-356-crticism-police-failure-follow-court-order-563071",
+     "source": "Live Law"
+    },
+    {
+     "title": "Madras HC warns of President’s Rule if TN government continues to defy court order",
+     "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/18/madras-hc-warns-of-presidents-rule-if-tn-government-continues-to-defy-court-order",
+     "source": "The New Indian Express"
+    },
+    {
+     "title": "High Court Warns Vijay Government Of President's Rule Over Non-Compliance Of Orders",
+     "url": "https://www.ndtv.com/india-news/madras-high-court-warns-tamil-nadu-of-presidents-rule-over-non-compliance-of-orders-12480035",
+     "source": "NDTV"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "വേതനം",
+   "traffic": "200+",
+   "published": "2026-12-18T13:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "ഒമാനിലെ ജീവനക്കാർക്ക് ആശ്വാസം; മിനിമം വേതനം വര്‍ധിപ്പിക്കാന്‍ നീക്കം, തീരുമാനം ഉടന്‍",
+     "url": "https://www.manoramaonline.com/global-malayali/gulf/2026/12/15/oman-private-sector-salary-increase.html",
+     "source": "Manorama Online"
+    },
+    {
+     "title": "ഒമാനിൽ പാർട്ട് ടൈം ജീവനക്കാർക്ക് പ്രതിമാസം 240 റിയാൽ ശമ്പളവും 80 മണിക്കൂർ ജോലി സമയവും",
+     "url": "https://www.mediaoneonline.com/gulf/oman/oman-sets-ro-240-minimum-wage-and-80-hour-thresholds-part-time-workers-346955",
+     "source": "Media One"
+    },
+    {
+     "title": "ഒമാനിൽ മിനിമം വേതനം വർധന തീരുമാനം ഉട​നുണ്ടായേക്കുമെന്ന് സൂചന | Madhyamam",
+     "url": "https://www.madhyamam.com/gulf-news/oman/oman-expected-to-announce-minimum-wage-hike-soon-says-gfow-chairman-1582143",
+     "source": "Madhyamam"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "ഗിരീഷ് എ.ഡി",
+   "traffic": "200+",
+   "published": "2026-12-18T13:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "‘പരീക്ഷ മമിത ബൈജു കൊണ്ടുപോയി’; പ്ലസ്ടു കംപ്യൂട്ടർ സയൻസ് ചോദ്യപേപ്പറിൽ നിറഞ്ഞ് മമിതയുടെ ഹിറ്റ് കഥാപാത്രങ്ങൾ",
+     "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/17/mamitha-baiju-characters-featured-in-plus-two-computer-science-exam.html",
+     "source": "Manorama Online"
+    },
+    {
+     "title": "Mamitha Baiju | കൂടുതൽ മാർക്ക് ആഷ്‌ലിക്ക്; പ്ലസ് ടു ചോദ്യപേപ്പറിൽ നിറഞ്ഞ് മമിത ബൈജു",
+     "url": "https://malayalam.news18.com/news/film/mamitha-baiju-characters-plus-two-computer-science-question-paper-viral-mm-798896.html",
+     "source": "News18 Malayalam"
+    },
+    {
+     "title": "പരീക്ഷാപേപ്പറിലും 'മമിത ബൈജു' തരംഗം; ആഷ്‌ലി, റീനു, സോന; വൈറലായി കമ്പ്യൂട്ടർ സയൻസ് ചോദ്യപേപ്പർ",
+     "url": "https://www.doolnews.com/the-question-paper-for-the-higher-secondary-computer-science-examination-held-recently-is-currently-a-topic-of-discussion-on-social-media-64-175.html",
+     "source": "DoolNews"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "magistrate",
+   "traffic": "200+",
+   "published": "2026-12-18T13:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Supreme Court Orders Training For Magistrate Who Denied Bail In Defiance Of SC Order; Orders Recovery Of...",
+     "url": "https://www.livelaw.in/supreme-court/supreme-court-orders-training-for-magistrate-who-denied-bail-in-defiance-of-sc-order-orders-recovery-of-1-lakh-compensation-from-salary-563142",
+     "source": "Live Law"
+    },
+    {
+     "title": "Supreme Court orders Bihar magistrate to pay ₹1 lakh, undergo training for jailing man in defiance of its bail order",
+     "url": "https://www.thehindu.com/news/national/supreme-court-orders-bihar-magistrate-to-pay-1-lakh-undergo-training-for-jailing-man-in-defiance-of-its-bail-order/article71830822.ece",
+     "source": "The Hindu"
+    },
+    {
+     "title": "Supreme Court Directs Rs 1 Lakh Compensation From Bihar Magistrate's Salary For Jailing Accused Despite...",
+     "url": "https://www.verdictum.in/supreme-court/rs-1-lakh-compensation-bihar-magistrates-salary-jailing-accused-despite-pre-arrest-bail-order-1628029",
+     "source": "Verdictum"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "f1 news",
+   "traffic": "100+",
+   "published": "2026-12-18T13:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "F1 news: Ex-F1 driver faces six years in jail amid Elvis car mystery",
+     "url": "https://speedcafe.com/f1-news-2026-adrian-sutil-court-case-fraud-what-happened-elvis-car-mercedes-supercars-latest-why/",
+     "source": "Speedcafe.com"
+    },
+    {
+     "title": "Former F1 driver facing lengthy prison sentence in major fraud case",
+     "url": "https://racingnews365.com/former-f1-driver-facing-lengthy-prison-sentence-in-major-fraud-case",
+     "source": "RacingNews365"
+    },
+    {
+     "title": "Adrian Sutil goes on trial over €48 million luxury car allegations",
+     "url": "https://www.grandprix.com/news/adrian-sutil-goes-on-trial-over-48-million-luxury-car-allegations.html",
+     "source": "Grandprix.com"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "florence pugh",
+   "traffic": "100+",
+   "published": "2026-12-18T13:00:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Heidi Klum and Daughter Lou Samuel, 17, Step Out in Contrasting Looks at Avengers: Doomsday Premiere",
+     "url": "https://people.com/heidi-klum-steps-out-with-daughter-lou-samuel-17-at-avengers-doomsday-premiere-12381331",
+     "source": "People.com"
+    },
+    {
+     "title": "Florence Pugh style: Her best fashion from the Dune: Part Three, Avengers: Doomsday and East of Eden red carpets",
+     "url": "https://www.nine.com.au/lifestyle/fashion-beauty/florence-pugh-style-red-carpet-fashion-dune-part-three-avengers-doomsday-east-of-eden-20261215-p61mon.html",
+     "source": "Nine.com.au"
+    },
+    {
+     "title": "Heidi Klum and Lou Samuel Do Mother-Daughter Monochrome Dressing With a Festive Twist",
+     "url": "https://www.vogue.com/article/heidi-klum-and-lou-samuel-mother-daughter-monochrome-festive-dressing-2026-12-16",
+     "source": "Vogue"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "chris evans",
+   "traffic": "100+",
+   "published": "2026-12-18T12:50:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Chris Evans Would Choose 'Avengers: Doomsday' Co-Star Pedro Pascal to Babysit His Daughter",
+     "url": "https://parade.com/news/chris-evans-would-choose-avengers-doomsday-co-star-pedro-pascal-to-babysit-his-daughter",
+     "source": "Parade Magazine"
+    },
+    {
+     "title": "Pedro Pascal Puts His Own Spin on Babysitting Chris Evans’ Daughter",
+     "url": "https://littlethings.com/entertainment/pedro-pascal-babysit-chris-evans-daughter",
+     "source": "LittleThings.com"
+    },
+    {
+     "title": "Chris Evans Reveals How Welcoming Baby Affected How He Approached His ‘Avengers’ Role",
+     "url": "https://people.com/chris-evans-reveals-how-welcoming-baby-affected-how-he-approached-his-avengers-role-12383032",
+     "source": "People.com"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "timothee chalamet",
+   "traffic": "100+",
+   "published": "2026-12-18T12:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "The famous filming locations that stood in for the sci-fi worlds of every Dune film",
+     "url": "https://www.cntraveller.com/article/where-was-dune-filmed",
+     "source": "CN Traveller"
+    },
+    {
+     "title": "‘Dune: Part Three’ is shaping up to be the blockbuster brand partner of the year",
+     "url": "https://www.marketingbrew.com/stories/dune-brand-partnerships-strategy-cerave-kfc-glamnetic",
+     "source": "Marketing Brew"
+    },
+    {
+     "title": "From Abu Dhabi to Jordan, the Shooting Locations Behind ‘Dune’ are Worth an Overnight",
+     "url": "https://www.prestigeonline.com/th/lifestyle/travel/dune-shooting-locations-liwa-wadi-rum-where-to-stay/",
+     "source": "Prestige Online Singapore"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "marco jansen",
+   "traffic": "100+",
+   "published": "2026-12-18T12:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Pietersen: Jansen IPL speculation has affected his Test performance",
+     "url": "https://www.cricinfo.com/story/eng-vs-sa-tests-pietersen-jansen-ipl-speculation-has-affected-his-test-performance-1567583",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "'Unfounded and factually incorrect': Cricket South Africa breaks silence on Marco Jansen's reported PSL N",
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/unfounded-and-factually-incorrect-cricket-south-africa-breaks-silence-on-marco-jansens-reported-psl-noc-snub/articleshow/136847800.cms",
+     "source": "The Times of India"
+    },
+    {
+     "title": "‘It’s a sign of times to come, says Temba Bavuma on Marco Jansen’s IPL retirement",
+     "url": "https://indianexpress.com/article/sports/cricket/its-a-sign-of-times-to-come-says-temba-bavuma-on-marco-jansens-ipl-retirement-11009586/",
+     "source": "The Indian Express"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "one championship",
+   "traffic": "100+",
+   "published": "2026-12-18T12:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "The Inner Circle 43 And ONE Friday Fights 183 – Results And Highlights For Every Match",
+     "url": "https://www.onefc.com/news/the-inner-circle-43-and-one-friday-fights-183-results-and-highlights-for-every-match/",
+     "source": "ONE Championship"
+    },
+    {
+     "title": "Nico Carrillo ready for first \"massive\" ONE World Title defense against Nabil Anane",
+     "url": "https://www.bjpenn.com/mma-news/one-championship/nico-carrillo-ready-for-first-massive-one-world-title-defense-against-nabil-anane/",
+     "source": "BJPenn.com"
+    },
+    {
+     "title": "17-Year-Old Fighter Sandro Bosi Looks To Close 2026 With A Statement At ONE Friday Fights 183",
+     "url": "https://www.beinsports.com/en-us/mixed-martial-arts/one-championship/articles/17-year-old-fighter-sandro-bosi-looks-to-close-2026-with-a-statement-at-one-friday-fights-183-2026-12-17",
+     "source": "beIN SPORTS"
     }
    ]
   },
   {
    "geo": "AU",
    "query": "sonny baker",
-   "traffic": "200+",
+   "traffic": "500+",
    "published": "2026-12-18T11:30:00Z",
    "topic": "other",
    "news": [
@@ -754,7 +919,7 @@
   {
    "geo": "AU",
    "query": "swimming australia olympic swimmers feud",
-   "traffic": "200+",
+   "traffic": "500+",
    "published": "2026-12-18T11:20:00Z",
    "topic": "other",
    "news": [
@@ -764,9 +929,9 @@
      "source": "SMH.com.au"
     },
     {
-     "title": "'Really unnecessary': Rift between champion Aussie swimmers explodes in ugly online spat",
-     "url": "https://www.foxsports.com.au/en-AU/news/swimming/rift-between-champion-australian-swimmers-explodes-in-ugly-online-spat/uoym1r7watnb1arwbhs9emsqk",
-     "source": "Fox Sports"
+     "title": "Aussie swim stars in ugly spat, feud exposed",
+     "url": "https://www.dailytelegraph.com.au/sport/olympics/swimming/rift-exposed-as-aussie-swimming-stars-in-ugly-social-media-spat/news-story/9b4092bc96ba712da8011609f0b54251",
+     "source": "The Daily Telegraph"
     },
     {
      "title": "‘The girls carry’: Aussie swim stars caught in fiery exchange with male teammates",
@@ -793,9 +958,9 @@
      "source": "경기일보"
     },
     {
-     "title": "주말 겨울비·한파 동시에...강원도 20㎝ 폭설",
-     "url": "https://www.chosun.com/national/transport-environment/2026/12/18/DR3M5JJHQRAHJE5V3UQK7DAMAY/",
-     "source": "조선일보"
+     "title": "주말에 패딩 다시 꺼내세요…체감 영하 10도 한파에 눈까지",
+     "url": "https://news.jtbc.co.kr/article/NB12333608",
+     "source": "JTBC"
     }
    ]
   },
@@ -807,14 +972,14 @@
    "topic": "other",
    "news": [
     {
-     "title": "Denis Villeneuve Returns to the Desert for ‘Dune: Part Three’",
+     "title": "Denis Villeneuve Narrates a Scene From ‘Dune: Part Three’",
      "url": "https://www.nytimes.com/2026/12/18/movies/denis-villeneuve-dune-part-three-clip.html",
      "source": "The New York Times"
     },
     {
-     "title": "Video: Denis Villeneuve Returns to the Desert for ‘Dune: Part Three’",
-     "url": "https://www.nytimes.com/video/movies/100000011297089/dune-part-three-scene.html",
-     "source": "The New York Times"
+     "title": "All the ways that 'Dune 3' is extremely different from 'Dune Messiah'",
+     "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/18/dune-part-three-messiah-book-movie/93268639007/",
+     "source": "USA Today"
     },
     {
      "title": "Dune: Part Three Is an Astonishing Spectacle That Forgets Something Crucial",
@@ -824,386 +989,242 @@
    ]
   },
   {
-   "geo": "AU",
-   "query": "bbl score",
-   "traffic": "200+",
-   "published": "2026-12-18T10:50:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down",
-     "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/hobart-hurricanes-vs-brisbane-heat-4th-match-1545501/match-report",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "Labuschagne stars with bat and ball as Brisbane Heat pick up first points",
-     "url": "https://www.cricbuzz.com/cricket-news/141332/labuschagne-stars-with-bat-and-ball-as-brisbane-heat-pick-up-first-points",
-     "source": "Cricbuzz"
-    },
-    {
-     "title": "Owen, Meredith injured on horror night for Hobart",
-     "url": "https://www.cricket.com.au/news/4625148/match-report-hobart-hurricanes-v-brisbane-heat-bbl-16-stats-highlights-latest-news",
-     "source": "cricket.com.au"
-    }
-   ]
-  },
-  {
-   "geo": "AU",
-   "query": "geelong cats",
-   "traffic": "100+",
-   "published": "2026-12-18T10:40:00Z",
-   "topic": "education",
-   "news": [
-    {
-     "title": "Ace in the Hole: The Recruit Making an Early Impression at Geelong",
-     "url": "https://www.geelongcats.com.au/news/2175131/ace-in-the-hole-the-recruit-making-an-early-impression-at-geelong",
-     "source": "geelongcats.com.au"
-    },
-    {
-     "title": "'Nice skills': Ridley hailed as Cats recruits impress",
-     "url": "https://www.innereastreview.com.au/story/9408995/nice-skills-ridley-hailed-as-cats-recruits-impress/",
-     "source": "Inner East Review"
-    },
-    {
-     "title": "Ridley’s rock-bottom, mental toll in cruel injury run – and why he chose Cats",
-     "url": "https://www.geelongadvertiser.com.au/sport/geelong-recruit-jordan-ridley-opens-up-on-his-injury-woes-mental-struggle-and-leaving-essendon/news-story/0ff9f76d98960a253feccb6e1a0dd6c4",
-     "source": "Geelong Advertiser"
-    }
-   ]
-  },
-  {
-   "geo": "AU",
-   "query": "icc cwc qualifiers playoff",
-   "traffic": "1000+",
-   "published": "2026-12-18T10:30:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Nepal v Italy | Match Highlights | Cricket World Cup Qualifier Play-off 2026",
-     "url": "https://www.icc-cricket.com/videos/nepal-v-italy-match-highlights-cricket-world-cup-qualifier-play-off-2026",
-     "source": "ICC"
-    },
-    {
-     "title": "ICC Cricket World Cup Qualifier Play-off 2026: Day 2 wrap",
-     "url": "https://www.icc-cricket.com/news/icc-cricket-world-cup-qualifier-play-off-2026-day-2-wrap",
-     "source": "ICC"
-    },
-    {
-     "title": "Ali Naseer takes three wickets as UAE crush Jersey by eight wickets in Nepal",
-     "url": "https://m.dongqiudi.com/en/news/347774",
-     "source": "懂球帝"
-    }
-   ]
-  },
-  {
-   "geo": "AU",
-   "query": "brad pitt",
-   "traffic": "500+",
-   "published": "2026-12-18T10:20:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Angelina & Brad’s daughter asks for privacy in public post",
-     "url": "https://www.perthnow.com.au/entertainment/shiloh-jolie-asks-for-privacy-as-she-seeks-a-life-away-from-parents-angelina-jolie-and-brad-pitts-spotlight-c-23313530",
-     "source": "PerthNow"
-    },
-    {
-     "title": "Angelina Jolie and Brad Pitt's daughter Shiloh appears to make first public statement",
-     "url": "https://thenationaldesk.com/news/entertainment/angelina-jolie-and-brad-pitts-daughter-shiloh-appears-to-make-first-public-statement",
-     "source": "The National News Desk"
-    },
-    {
-     "title": "Shiloh Jolie pleads for privacy and speaks out against the celebrity spotlight",
-     "url": "https://www.thechronicle.com.au/entertainment/celebrity-life/shiloh-jolie-pleads-for-privacy-and-speaks-out-against-the-celebrity-spotlight/video/c117261c998bddfa418dd61692e4b2d0",
-     "source": "Toowoomba Chronicle"
-    }
-   ]
-  },
-  {
-   "geo": "AU",
-   "query": "you",
-   "traffic": "500+",
-   "published": "2026-12-18T10:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Is it true that … if you drink beer before wine, you’ll be fine?",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/is-it-true-drink-beer-before-wine-youll-be-fine",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Epstein files bill becomes law after Congress overrides Trump veto",
-     "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
-     "source": "BBC"
-    },
-    {
-     "title": "The Memo: Trump’s Epstein veto exposes the limits of his grip on Republicans",
-     "url": "https://thehill.com/homenews/analysis/6289619-trump-rejects-epstein-disclosure-law/",
-     "source": "The Hill"
-    }
-   ]
-  },
-  {
-   "geo": "AU",
-   "query": "harry potter tv series",
-   "traffic": "200+",
-   "published": "2026-12-18T10:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "‘Harry Potter’ First Reactions Praise HBO’s ‘Excellent’ Series Reboot and Give Instant Raves to Dominic McLaughlin: Fans ‘Are Going to Be Very Happy’",
-     "url": "https://variety.com/2026/tv/news/harry-potter-first-reactions-hbo-series-1236975070/",
-     "source": "Variety"
-    },
-    {
-     "title": "Hogwarts and all: Inside the high-stakes reboot of Harry Potter",
-     "url": "https://www.smh.com.au/culture/tv-and-radio/hogwarts-and-all-inside-the-high-stakes-reboot-of-harry-potter-20261215-p61m48.html",
-     "source": "SMH.com.au"
-    },
-    {
-     "title": "Harry Potter Won’t Be Coming Down the Chimney Every Christmas",
-     "url": "https://www.vulture.com/article/harry-potter-hbo-christmas-filming-schedule.html",
-     "source": "Vulture"
-    }
-   ]
-  },
-  {
    "geo": "CA",
-   "query": "avion",
+   "query": "marlo thomas",
    "traffic": "200+",
-   "published": "2026-12-18T12:00:00Z",
+   "published": "2026-12-18T13:50:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Collision à l’aéroport LaGuardia | Les deux contrôleurs aériens ont été suspendus, et non licenciés",
-     "url": "https://www.lapresse.ca/international/etats-unis/2026-12-17/collision-a-l-aeroport-laguardia/les-deux-controleurs-aeriens-ont-ete-suspendus-et-non-licencies.php",
-     "source": "La Presse"
-    },
-    {
-     "title": "Collision à l’aéroport LaGuardia: deux contrôleurs aériens congédiés après une enquête pour fraude",
-     "url": "https://www.journaldemontreal.com/2026/12/15/collision-a-laeroport-laguardia-six-controleurs-aeriens-congedies-apres-une-enquete-pour-fraude",
-     "source": "Le Journal de Montréal"
-    },
-    {
-     "title": "Accident mortel à LaGuardia: deux contrôleurs renvoyés pour avoir quitté leur poste",
-     "url": "https://www.lequotidien.com/affaires/2026/12/16/accident-mortel-a-laguardia-deux-controleurs-renvoyes-pour-avoir-quitte-leur-poste-DA7QUNOVWNDOZK6G5W5S5VYUIE/",
-     "source": "Le Quotidien"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
-   "query": "loi",
-   "traffic": "100+",
-   "published": "2026-12-18T11:50:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Transparence dans l’affaire Epstein | Les représentants choisissent de contourner le veto de Trump",
-     "url": "https://www.lapresse.ca/international/etats-unis/2026-12-17/transparence-dans-l-affaire-epstein/les-representants-choisissent-de-contourner-le-veto-de-trump.php",
-     "source": "La Presse"
-    },
-    {
-     "title": "Dossier Epstein : le Congrès inflige un revers à Trump",
-     "url": "https://ici.radio-canada.ca/article/info/2308045/chambre-vote-veto-trump-epstein",
-     "source": "Radio-Canada"
-    },
-    {
-     "title": "Tulsi Gabbard rompt avec Donald Trump après son veto sur les dossiers Epstein",
-     "url": "https://www.ledevoir.com/monde/etats-unis/1033502/tulsi-gabbard-rompt-donald-trump-apres-veto-dossiers-epstein",
-     "source": "Le Devoir"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
-   "query": "justin timberlake",
-   "traffic": "200+",
-   "published": "2026-12-18T11:40:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
-     "url": "https://www.theguardian.com/music/2026/dec/18/justin-timberlake-i-was-abused-as-a-toddler-by-daycare-centre-pastor",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Justin Timberlake says he was abused as a child. Why his story matters",
-     "url": "https://www.ctvnews.ca/entertainment/article/justin-timberlake-says-he-was-abused-as-a-child-why-his-story-matters/",
-     "source": "CTV News"
-    },
-    {
-     "title": "Justin Timberlake Reveals He Was Sexually Abused at Church Daycare at Age 3: ‘I Remember This Feeling of Heartbreak’",
-     "url": "https://people.com/justin-timberlake-reveals-childhood-sexual-abuse-age-3-12364302",
+     "title": "Marlo Thomas Moved Out of Apartment She Shared with Phil Donahue (Exclusive)",
+     "url": "https://people.com/marlo-thomas-moved-out-apartment-phil-donahue-exclusive-12389871",
      "source": "People.com"
+    },
+    {
+     "title": "Marlo Thomas Reflects on Father Danny Thomas’ St. Jude Legacy (Exclusive)",
+     "url": "https://people.com/marlo-thomas-reflects-on-carrying-on-her-father-st-jude-legacy-exclusive-12388946",
+     "source": "People.com"
+    },
+    {
+     "title": "Marlo Thomas visits with Mark Anthony about St. Jude Children's Research Hospital",
+     "url": "https://www.voiceofalexandria.com/news/marlo-thomas-visits-with-mark-anthony-about-st-jude-childrens-research-hospital/article_59b59764-6595-4d8b-a164-1a8a118988d9.html",
+     "source": "Voice of Alexandria"
     }
    ]
   },
   {
    "geo": "CA",
-   "query": "nfl score",
-   "traffic": "100+",
-   "published": "2026-12-18T11:40:00Z",
+   "query": "netflix",
+   "traffic": "500+",
+   "published": "2026-12-18T13:40:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "NFL Week 15 picks: Upset and score predictions, matchup breakdowns for every game",
-     "url": "https://www.nfl.com/news/nfl-picks-week-15-2026-nfl-season",
-     "source": "NFL.com"
-    },
-    {
-     "title": "A look at Week 15's biggest games through the Next Gen lens",
-     "url": "https://www.espn.com/nfl/story/_/id/50811996/next-gen-bears-bills-chiefs-patriots-browns-giants",
+     "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
+     "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
      "source": "ESPN"
     },
     {
-     "title": "NFL Week 15 schedule: Bears vs. Bills headlines seven must-watch games",
-     "url": "https://www.dazn.com/en-CA/news/football/nfl-week-15-schedule-bears-bills-lions-vikings-live-dazn-game-pass/19eggwhwrukg41in8ruh17wlpf",
-     "source": "DAZN"
+     "title": "U.S. Congressional reps question FIFA over Netflix World Cup deal",
+     "url": "https://www.nytimes.com/athletic/7871644/2026/12/18/netflix-fifa-world-cup-congress-moments-caucus/",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+     "url": "https://www.bbc.com/sport/football/articles/cmy9771elvwjo",
+     "source": "BBC"
     }
    ]
   },
   {
    "geo": "CA",
-   "query": "playstation 5",
+   "query": "kerch railway bridge",
    "traffic": "100+",
-   "published": "2026-12-18T11:40:00Z",
+   "published": "2026-12-18T13:40:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Sony Says PS5 Is Doing So Well It Doesn't Need To 'Aggressively' Push A 'Generational Transition' Ahead Of PS6",
-     "url": "https://kotaku.com/sony-says-ps5-is-doing-so-well-it-doesnt-need-to-aggressively-push-a-generational-transition-ahead-of-ps6-2001010413",
-     "source": "Kotaku"
+     "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+     "source": "The Guardian"
     },
     {
-     "title": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
-     "url": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
-     "source": "Push Square"
+     "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/18/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike_6807254_4.html",
+     "source": "Le Monde.fr"
     },
     {
-     "title": "Sony CEO Indicates He's in No Rush to Release PlayStation 6",
-     "url": "https://www.pcmag.com/news/sony-ceo-indicates-hes-in-no-rush-to-release-playstation-6",
-     "source": "PCMag"
+     "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+     "url": "https://www.bbc.com/news/articles/cvglrr7804rro",
+     "source": "BBC"
     }
    ]
   },
   {
    "geo": "CA",
-   "query": "england vs south africa",
-   "traffic": "200+",
-   "published": "2026-12-18T11:20:00Z",
+   "query": "ftq",
+   "traffic": "100+",
+   "published": "2026-12-18T13:40:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "South Africa vs England LIVE: First Test, day two, Johannesburg - cricket score & updates",
-     "url": "https://www.bbc.com/sport/cricket/live/cj9gd3wznvet",
+     "title": "adviso accueille le Fonds de solidarité FTQ et les Fonds régionaux de solidarité FTQ dans son actionnariat pour accélérer sa croissance",
+     "url": "https://www.lesaffaires.com/sans-section/adviso-accueille-le-fonds-de-solidarite-ftq-et-les-fonds-regionaux-de-solidarite-ftq-dans-son-actionnariat-pour-accelerer-sa-croissance/",
+     "source": "Les Affaires"
+    },
+    {
+     "title": "Le Fonds de solidarité FTQ et les Fonds régionaux de solidarité FTQ entrent dans l'actionnariat d'adviso",
+     "url": "https://lienmultimedia.com/spip.php",
+     "source": "Lien Multimédia"
+    },
+    {
+     "title": "adviso accueille le Fonds de solidarité FTQ dans son actionnariat",
+     "url": "https://www.grenier.qc.ca/actualites/60067/adviso-accueille-le-fonds-de-solidarite-ftq-et-les-fonds-regionaux-de-solidarite-ftq-dans-son-actionnariat",
+     "source": "| Grenier aux nouvelles"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "haïti",
+   "traffic": "200+",
+   "published": "2026-12-18T13:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "A rare chance to rescue Haiti from rule by gangsters",
+     "url": "https://www.economist.com/leaders/2026/12/17/a-rare-chance-to-rescue-haiti-from-rule-by-gangsters",
+     "source": "The Economist"
+    },
+    {
+     "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
+     "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "International force claims progress in fight against Haiti’s gangs",
+     "url": "https://www.semafor.com/article/12/17/2026/international-force-claims-progress-against-haitis-gangs-as-death-toll-rises",
+     "source": "Semafor"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "cryptocurrency",
+   "traffic": "100+",
+   "published": "2026-12-18T13:30:00Z",
+   "topic": "ai_it",
+   "news": [
+    {
+     "title": "Crypto thefts soar past $9bn to new high, researchers say",
+     "url": "https://www.bbc.com/news/articles/cr15ee24ll50o",
      "source": "BBC"
     },
     {
-     "title": "South Africa vs England live: Score and latest from first Test day two",
-     "url": "https://www.telegraph.co.uk/cricket/2026/12/18/south-africa-vs-england-live-score-latest-first-test-day-2/",
-     "source": "The Telegraph"
+     "title": "Crypto Theft Hit a Record $9.6 Billion in 2026. Is Your Crypto Any Safer After a Record Year of Cryptocurrency Hacks?",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/AAPL/pressreleases/9320064/crypto-theft-hit-a-record-96-billion-in-2026-is-your-crypto-any-safer-after-a-record-year-of-cryptocurrency-hacks/",
+     "source": "The Globe and Mail"
     },
     {
-     "title": "England pacers grab four quick wickets to leave South Africa still trailing by 328 runs",
-     "url": "https://www.kare11.com/article/syndication/associatedpress/england-pacers-grab-four-quick-wickets-to-leave-south-africa-still-trailing-by-328-runs/616-f15a48da-92ee-4234-822a-e917b190a63c",
-     "source": "kare11.com"
+     "title": "Crypto Hacks Near USD 9 Billion in 2026",
+     "url": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+     "source": "TRM Labs"
     }
    ]
   },
   {
    "geo": "CA",
-   "query": "melissa mccarthy",
+   "query": "prix",
    "traffic": "100+",
-   "published": "2026-12-18T11:20:00Z",
+   "published": "2026-12-18T13:30:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Melissa McCarthy and Brian Falcone’s Daughters Make Rare Red Carpet Appearance to Support Mom’s New Honor",
-     "url": "https://people.com/melissa-mccarthy-brian-falcone-daughters-make-rare-red-carpet-appearance-12391682",
+     "title": "Immobilier à Dubaï : 24 % de logements vacants d'ici 2028",
+     "url": "https://www.coface.fr/actualites-economie-conseils/immobilier-a-dubai-pres-d-un-logement-sur-quatre-pourrait-etre-vacant-des-2028",
+     "source": "Coface"
+    },
+    {
+     "title": "Immobilier à Dubaï : les prix reculent de 6,8 % sur un an, la vague de nouveaux logements inquiète",
+     "url": "https://www.ideal-investisseur.fr/immobilier/immobilier-a-dubai-les-prix-reculent-de-68-sur-un-an-la-vague-de-nouveaux-logements-inquiete-34290.html",
+     "source": "Idéal Investisseur"
+    },
+    {
+     "title": "Dubaï : la baisse des loyers offre de nouvelles opportunités pour 2027",
+     "url": "https://lepetitjournal.com/dubai/logement/dubai-la-baisse-des-loyers-offre-de-nouvelles-opportunites-pour-2027-462453",
+     "source": "Lepetitjournal.com"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "xbox game pass",
+   "traffic": "100+",
+   "published": "2026-12-18T13:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Six Bethesda DLC Packs Arrive for XBOX Game Pass",
+     "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
+     "source": "XBOX Wire"
+    },
+    {
+     "title": "Xbox Game Pass adds DLC for six Bethesda games, sewers and all",
+     "url": "https://digg.com/gaming/0t123s8w",
+     "source": "Digg"
+    },
+    {
+     "title": "Six Bethesda DLCs Are Now Available On Xbox Game Pass",
+     "url": "https://www.purexbox.com/news/2026/12/six-bethesda-dlcs-are-now-available-on-xbox-game-pass",
+     "source": "Pure Xbox"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "christmas music",
+   "traffic": "100+",
+   "published": "2026-12-18T13:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Kansas City Chiefs Reveal Santa Claus's Biggest Holiday Secret in New Musical Holiday Campaign, \"Santa Confessions'",
+     "url": "https://www.chiefs.com/news/kansas-city-chiefs-reveal-santa-claus-s-biggest-holiday-secret-in-new-musical-holiday-campaign-santa-confessions",
+     "source": "Kansas City Chiefs"
+    },
+    {
+     "title": "The latest Christmas song comes from… the Kansas City Chiefs?!",
+     "url": "https://musically.com/2026/12/18/the-latest-christmas-song-comes-from-the-kansas-city-chiefs/",
+     "source": "Music Ally"
+    },
+    {
+     "title": "How the Kansas City Chiefs Are Doing Christmas Differently This Year (Exclusive)",
+     "url": "https://people.com/how-kansas-city-chiefs-are-doing-christmas-differently-this-year-exclusive-12388387",
      "source": "People.com"
-    },
-    {
-     "title": "‘Golden Eve’ Moves to Bigger Room as Al Pacino, Carol Burnett and Samuel L. Jackson Celebrate Sylvester Stallone and Melissa McCarthy (EXCLUSIVE)",
-     "url": "https://variety.com/2026/film/news/golden-eve-2027-sylvester-stallone-melissa-mccarthyive-1236978665/",
-     "source": "Variety"
-    },
-    {
-     "title": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More",
-     "url": "https://wwd.com/fashion-news/fashion-scoops/gallery/golden-globes-2027-golden-eve-red-carpet-style-photos-1239504101/",
-     "source": "WWD"
     }
    ]
   },
   {
    "geo": "CA",
-   "query": "urgences",
-   "traffic": "500+",
-   "published": "2026-12-18T11:10:00Z",
+   "query": "rumeur",
+   "traffic": "200+",
+   "published": "2026-12-18T13:20:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Plus d’un patient sur dix a quitté les urgences du Québec sans être vu en 2025",
-     "url": "https://www.ledevoir.com/actualites/sante/1033199/plus-patient-dix-quitte-urgences-quebec-etre-vu-2025",
-     "source": "Le Devoir"
+     "title": "Mitch Marner : les Golden Knights démentent une rumeur (complètement) folle à son sujet",
+     "url": "https://www.danslescoulisses.com/mitch-marner-les-golden-knights-dementent-une-rumeur-completement-folle-a-son-sujet/",
+     "source": "DansLesCoulisses.com"
     },
     {
-     "title": "Un patient sur dix quitte les urgences sans soins au Québec, selon l'IEDM",
-     "url": "https://www.lesoleil.com/affaires/2026/12/17/un-patient-sur-dix-quitte-les-urgences-sans-soins-au-quebec-selon-l-iedm-Y5N7L35OAFBZPNNPZ3TSLXCCEM/",
-     "source": "Le Soleil"
+     "title": "Graves allégations envers Mitch Marner: une sombre histoire d’escorte à bord d’un yacht",
+     "url": "https://hockey30.com/nouvelles/graves-allegations-envers-mitch-marner-une-sombre-histoire-descorte-a-bord-dun-yacht/",
+     "source": "Hockey30"
     },
     {
-     "title": "Urgences : plus de 381 000 Québécois sont repartis sans avoir été soignés",
-     "url": "https://www.journaldemontreal.com/2026/12/17/urgences--plus-de-381-000-quebecois-sont-repartis-sans-avoir-ete-soignes",
-     "source": "Le Journal de Montréal"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
-   "query": "laguardia airport",
-   "traffic": "500+",
-   "published": "2026-12-18T11:10:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Two air traffic controllers who left work before New York crash not fired, union says",
-     "url": "https://www.reuters.com/world/us/two-air-traffic-controllers-who-left-work-before-new-york-crash-not-fired-union-2026-12-17/",
-     "source": "Reuters"
-    },
-    {
-     "title": "LaGuardia controllers suspended, not fired, for leaving early before Air Canada crash",
-     "url": "https://www.ctvnews.ca/world/article/laguardia-controllers-suspended-not-fired-for-leaving-early-before-air-canada-crash/",
-     "source": "CTV News"
-    },
-    {
-     "title": "6 air traffic controllers fired over timecard fraud after LaGuardia collision",
-     "url": "https://www.usatoday.com/story/news/nation/2026/12/15/dot-fires-air-traffic-controllers-timecard-fraud-laguardia/93254808007/",
-     "source": "USA Today"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
-   "query": "movie times",
-   "traffic": "100+",
-   "published": "2026-12-18T11:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "'Avengers: Doomsday' Box Office Opening Could Break Record",
-     "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-break-record-1236973802/",
-     "source": "Variety"
-    },
-    {
-     "title": "Hollywood Eyes Biggest Weekend Ever With ‘Dunesday’ in Theaters",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-18/hollywood-eyes-biggest-weekend-ever-with-dunesday-in-theaters",
-     "source": "Bloomberg"
-    },
-    {
-     "title": "Is ‘Dunesday’ the next ‘Barbenheimer’? Inside the movie event of the year",
-     "url": "https://www.thestar.com/entertainment/movies/is-dunesday-the-next-barbenheimer-inside-the-movie-event-of-the-year/article_faddb336-9a7f-4bc8-a3c8-ecec7dfba46c.html",
-     "source": "Toronto Star"
+     "title": "Psychologie de la rumeur : l’expérience d’Allport et Postman",
+     "url": "https://www.andlil.com/psychologie-de-la-rumeur-allport-postman-286617.html",
+     "source": "Andlil"
     }
    ]
   }

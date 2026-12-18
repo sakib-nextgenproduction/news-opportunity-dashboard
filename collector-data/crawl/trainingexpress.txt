@@ -1,4 +1,4 @@
-BRAND	trainingexpress.org.uk	index:200	courses:3934	posts:615
+BRAND	trainingexpress.org.uk	index:200	courses:3934	posts:616
 H	course-sitemap.xml	200	201
 H	course-sitemap10.xml	200	197
 H	course-sitemap11.xml	200	200
@@ -22,7 +22,7 @@ H	course-sitemap9.xml	200	200
 H	post-sitemap.xml	200	200
 H	post-sitemap2.xml	200	200
 H	post-sitemap3.xml	200	198
-H	post-sitemap4.xml	200	18
+H	post-sitemap4.xml	200	19
 N	cyber-awareness:c	3
 N	gdpr-staff:c	66
 N	gdpr-staff:b	1
@@ -35,8 +35,8 @@ N	ect-induction:b	3
 N	essential-digital-skills:c	6
 N	essential-digital-skills:b	2
 N	essential-digital-skills:s1	1
-N	essential-digital-skills:s3	2
-N	essential-digital-skills:s4	1
+N	essential-digital-skills:s2	2
+N	essential-digital-skills:s3	1
 N	post-quantum:c	3
 N	post-quantum:b	1
 N	incident-response:c	3
@@ -56,9 +56,6 @@ N	ai-search-seo:c	2
 N	ai-video-tools:c	3
 N	ai-video-tools:s1	1
 N	ai-literacy:c	3
-N	regulated-qualifications:c	70
-N	regulated-qualifications:b	2
-N	regulated-qualifications:s2	2
 N	open-source-ai:c	21
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training Online Course | CPD Certified	
 Q	cyber-awareness:c	/course/organisational-security-management-threat-awareness/	7.75	200	1	1	course	0		Organisational Security Management & Threat Awareness Course	
@@ -86,9 +83,9 @@ Q	essential-digital-skills:c	/course/it-skills-for-business-complete-bundle/	5.7
 Q	essential-digital-skills:b	/basic-computer-skills/	9.85	200	1	1	post	0	2025-06-27	25 Essential Basic Computer Skills You Must Know in 2027	
 Q	essential-digital-skills:b	/digital-skills-you-need-to-learn-now/	9.65	200	1	1	post	0	2023-05-31	8 Digital Skills You Need to Learn Now! – Training Express	
 Q	essential-digital-skills:s1	/basic-computer-skills/	23.85	200	1	1	post	0	2025-06-27	25 Essential Basic Computer Skills You Must Know in 2027	
-Q	essential-digital-skills:s3	/online-safety-for-kids/	9.80	200	1	1	post	0	2021-02-19	Online Safety for Kids: A Complete Guide for Guardian – Training Express	
-Q	essential-digital-skills:s3	/health-safety-online-training-to-reduce-workplace-accidents/	9.60	200	1	1	post	0	2025-12-11	Health & Safety Online Training to Reduce Workplace Accidents – Training Express	
-Q	essential-digital-skills:s4	/digital-skills-you-need-to-learn-now/	9.65	200	1	1	post	0	2023-05-31	8 Digital Skills You Need to Learn Now! – Training Express	
+Q	essential-digital-skills:s2	/online-safety-for-kids/	9.80	200	1	1	post	0	2021-02-19	Online Safety for Kids: A Complete Guide for Guardian – Training Express	
+Q	essential-digital-skills:s2	/health-safety-online-training-to-reduce-workplace-accidents/	9.60	200	1	1	post	0	2025-12-11	Health & Safety Online Training to Reduce Workplace Accidents – Training Express	
+Q	essential-digital-skills:s3	/digital-skills-you-need-to-learn-now/	9.65	200	1	1	post	0	2023-05-31	8 Digital Skills You Need to Learn Now! – Training Express	
 Q	post-quantum:c	/course/cryptography/	9.95	200	1	1	course	0		Cryptography – Training Express	
 Q	post-quantum:c	/course/diploma-in-cryptology-cryptography/	9.80	200	1	1	course	0		Diploma in Cryptology & Cryptography – Training Express	
 Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption – Training Express	
@@ -126,13 +123,6 @@ Q	ai-video-tools:s1	/ai-tools-that-actually-save-you-money/	9.65	200	1	1	post	0	
 Q	ai-literacy:c	/course/chatgpt-artificial-intelligence-open-ai/	8.75	200	1	1	course	0		ChatGPT: Artificial Intelligence (Open AI) with Free CPD Certificate	
 Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence - An Ultimate Guide	
 Q	ai-literacy:c	/course/diploma-in-artificial-intelligence/	5.80	200	1	1	course	0		Diploma in Artificial Intelligence – Training Express	
-Q	regulated-qualifications:c	/course/youth-work-diploma-level-3/	6.75	200	1	1	course	0		Youth Work Diploma Level 3 – Training Express	
-Q	regulated-qualifications:c	/course/level-3-diploma-in-sales/	6.75	200	1	1	course	0		Level 3 Diploma in Sales – Training Express	
-Q	regulated-qualifications:c	/course/level-3-diploma-in-marketing/	6.75	200	1	1	course	0		Level 3 Diploma in Marketing | Online Course & Certification	
-Q	regulated-qualifications:b	/cpd-accredited-meaning/	12.85	200	1	1	post	0	2026-11-16	CPD Accredited Meaning: What Is CPD Accreditation?	og-differs
-Q	regulated-qualifications:b	/affordable-cpd-accredited-courses-for-employee-development-in-smes/	12.55	200	1	1	post	0	2025-12-10	Affordable CPD Courses for Employee Development in SMEs	
-Q	regulated-qualifications:s2	/cpd-accredited-meaning/	19.85	200	1	1	post	0	2026-11-16	CPD Accredited Meaning: What Is CPD Accreditation?	og-differs
-Q	regulated-qualifications:s2	/affordable-cpd-accredited-courses-for-employee-development-in-smes/	19.55	200	1	1	post	0	2025-12-10	Affordable CPD Courses for Employee Development in SMEs	
 Q	open-source-ai:c	/course/certification-in-machine-learning-and-deep-learning/	13.70	200	1	1	course	0		Certification in Machine Learning and Deep Learning – Training Express	
 Q	open-source-ai:c	/course/machine-learning-with-python-course/	10.75	200	1	1	course	0		Machine Learning with Python Course – Training Express	
 Q	open-source-ai:c	/course/python-for-machine-learning-the-complete-beginners-course/	10.60	200	1	1	course	0		Python for Machine Learning: The Complete Beginner's Course – Training Express	

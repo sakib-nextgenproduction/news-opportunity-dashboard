@@ -25,7 +25,6 @@ N	ai-cyber-defence:c	4
 N	ai-search-seo:c	15
 N	ai-video-tools:c	4
 N	ai-literacy:c	1
-N	regulated-qualifications:c	31
 N	open-source-ai:c	4
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate	
 Q	cyber-awareness:c	/course/level-4-diploma-in-cyber-security-awareness/	34.65	200	1	1	course	0		Level 4 Diploma in Cyber Security Awareness | Course Gate	
@@ -60,9 +59,6 @@ Q	ai-video-tools:c	/course/video-production-editing-tutorial/	5.80	200	1	1	cours
 Q	ai-video-tools:c	/course/video-editing-tips-tricks/	5.80	200	1	1	course	0		Video Editing Tips & Tricks | Course Gate	
 Q	ai-video-tools:c	/course/diploma-in-content-creation-strategies/	5.75	200	1	1	course	0		Diploma in Content Creation Strategies | Course Gate	
 Q	ai-literacy:c	/course/foundations-of-artificial-intelligence-ai/	5.75	200	1	1	course	0		Foundations of Artificial Intelligence (AI) | Course Gate	
-Q	regulated-qualifications:c	/course/nutrition-diploma-level-3/	6.80	200	1	1	course	0		Nutrition Diploma Level 3 | Course Gate	
-Q	regulated-qualifications:c	/course/horticulture-diploma-level-3/	6.80	200	1	1	course	0		Horticulture Diploma Level 3 | Course Gate	
-Q	regulated-qualifications:c	/course/nursery-nurse-diploma-level-3/	6.75	200	1	1	course	0		Nursery Nurse Course Level 3 | Course Gate	og-differs
 Q	open-source-ai:c	/course/python-for-machine-learning-data-science/	10.70	200	1	1	course	0		Python for Machine Learning & Data Science | Course Gate	
 Q	open-source-ai:c	/course/deep-learning-neural-networks-python-keras/	8.70	200	1	1	course	0		Deep Learning & Neural Networks Python - Keras | Course Gate	
 Q	open-source-ai:c	/course/machine-learning-project-auto-image-captioning-for-social-media/	7.55	200	1	1	course	0		Machine Learning Project - Auto Image Captioning for Social Media | Course Gate	

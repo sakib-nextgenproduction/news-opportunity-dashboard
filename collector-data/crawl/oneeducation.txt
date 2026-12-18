@@ -1,4 +1,4 @@
-BRAND	www.oneeducation.org.uk	index:200	courses:6088	posts:962
+BRAND	www.oneeducation.org.uk	index:200	courses:6092	posts:962
 H	course-sitemap.xml	200	199
 H	course-sitemap10.xml	200	200
 H	course-sitemap11.xml	200	200
@@ -23,7 +23,7 @@ H	course-sitemap28.xml	200	199
 H	course-sitemap29.xml	200	200
 H	course-sitemap3.xml	200	193
 H	course-sitemap30.xml	200	194
-H	course-sitemap31.xml	200	137
+H	course-sitemap31.xml	200	133
 H	course-sitemap4.xml	200	200
 H	course-sitemap5.xml	200	200
 H	course-sitemap6.xml	200	200
@@ -45,7 +45,7 @@ N	ect-induction:b	1
 N	essential-digital-skills:c	8
 N	essential-digital-skills:b	2
 N	essential-digital-skills:s1	1
-N	essential-digital-skills:s4	1
+N	essential-digital-skills:s3	1
 N	post-quantum:c	3
 N	incident-response:c	6
 N	ai-course:c	28
@@ -64,8 +64,6 @@ N	ai-video-tools:s1	2
 N	ai-video-tools:s2	2
 N	ai-literacy:c	2
 N	ai-literacy:s4	1
-N	regulated-qualifications:c	27
-N	regulated-qualifications:s3	1
 N	open-source-ai:c	32
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4) – One Education	
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-course/	34.75	200	1	1	course	0		Cyber Security Awareness Training – One Education	
@@ -90,7 +88,7 @@ Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0
 Q	essential-digital-skills:b	/digital-skills/	9.90	200	1	1	post	0	2026-02-17	Digital Skills: The Ultimate Guide to Grow Your Career – One Education	
 Q	essential-digital-skills:b	/basic-computer-skills/	9.85	200	1	1	post	0	2026-02-02	21 Basic Computer Skills Everyone Should Learn (For Work & Daily Use) – One Education	og-differs
 Q	essential-digital-skills:s1	/basic-computer-skills/	23.85	200	1	1	post	0	2026-02-02	21 Basic Computer Skills Everyone Should Learn (For Work & Daily Use) – One Education	og-differs
-Q	essential-digital-skills:s4	/digital-skills/	9.90	200	1	1	post	0	2026-02-17	Digital Skills: The Ultimate Guide to Grow Your Career – One Education	
+Q	essential-digital-skills:s3	/digital-skills/	9.90	200	1	1	post	0	2026-02-17	Digital Skills: The Ultimate Guide to Grow Your Career – One Education	
 Q	post-quantum:c	/course/cryptography/	9.95	200	1	1	course	0		Cryptography – One Education	
 Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Certification Cryptography Architecture – One Education	
 Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption – One Education	
@@ -130,10 +128,6 @@ Q	ai-video-tools:s2	/ai-generated-artistry-pushing-boundaries-with-image-upscali
 Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence – One Education	
 Q	ai-literacy:c	/course/robotics-engineering-artificial-intelligence-diploma/	5.75	200	1	1	course	0		Robotics Engineering & Artificial Intelligence Diploma Course – One Education	
 Q	ai-literacy:s4	/career-in-ai-vs-career-in-data-science/	9.70	200	1	1	post	0	2023-04-04	Career in AI vs Data Science - Which is Better?	
-Q	regulated-qualifications:c	/course/level-3-teaching-qualification-rqf-ofqual-regulated/	29.65	200	0	0	?	0		One Education | 5000+ Accredited Online Courses	og-differs
-Q	regulated-qualifications:c	/course/level-5-leadership-and-management-diploma-rqf-ofqual-regulated/	24.55	200	1	1	course	0		Level 5 Leadership and Management Diploma (RQF) - Ofqual Regulated – One Education	
-Q	regulated-qualifications:c	/course/level-3-wellbeing-diploma/	6.80	200	1	1	course	0		Level 3 Wellbeing Diploma – One Education	
-Q	regulated-qualifications:s3	/gcses-vs-functional-skills-which-level-2-qualification-actually-fits-your-life/	9.40	200	1	1	post	0	2026-03-24	GCSEs vs. Functional Skills: Which Level 2 Qualification Actually Fits Your Life? – One Ed	
 Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning/	16.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning – One Education	
 Q	open-source-ai:c	/course/machine-learning-with-python/	10.80	200	1	1	course	0		Machine Learning with Python – One Education	
 Q	open-source-ai:c	/course/machine-learning-with-python-qls/	10.75	200	1	1	course	0		Machine Learning With Python Regression Models Course | QLS Endorsed Certificate – One Edu	

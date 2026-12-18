@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T12:22:11+00:00",
+ "collected_at": "2026-12-18T14:13:02+00:00",
  "source_runs": [
   {
    "source": "bbc-tech",
@@ -54,7 +54,7 @@
   {
    "source": "google-ai-blog",
    "status": "ok",
-   "items_in_window": 20
+   "items_in_window": 19
   },
   {
    "source": "techcrunch",
@@ -79,7 +79,7 @@
   {
    "source": "openai-news",
    "status": "ok",
-   "items_in_window": 31
+   "items_in_window": 30
   },
   {
    "source": "microsoft-blog",
@@ -108,6 +108,22 @@
   }
  ],
  "items": [
+  {
+   "src": "bbc-tech",
+   "title": "007 will return - James Bond game sequel revealed to be in the works",
+   "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
+   "published": "2026-12-18T14:00:56Z",
+   "desc": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+   "id": "172f78a57e"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
+   "published": "2026-12-18T12:26:05Z",
+   "desc": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+   "id": "e2ef6912a0"
+  },
   {
    "src": "bbc-tech",
    "title": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -198,22 +214,6 @@
   },
   {
    "src": "bbc-tech",
-   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
-   "published": "2026-12-17T00:18:13Z",
-   "desc": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-   "id": "468d0ec93e"
-  },
-  {
-   "src": "bbc-tech",
-   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
-   "published": "2026-12-16T21:15:58Z",
-   "desc": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-   "id": "cefe6658d2"
-  },
-  {
-   "src": "bbc-tech",
    "title": "Tech Life",
    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0",
    "published": "2026-12-15T21:00:00Z",
@@ -246,19 +246,27 @@
   },
   {
    "src": "guardian-tech",
-   "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-   "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-   "published": "2026-12-18T09:00:02Z",
-   "desc": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology desi",
-   "id": "e390ab9a34"
-  },
-  {
-   "src": "guardian-tech",
    "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
    "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
    "published": "2026-12-18T08:22:11Z",
    "desc": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hi",
    "id": "0d8a13b42e"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "Doctors fear AI could hurt patients, but they’re still training it",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+   "published": "2026-12-18T12:51:48Z",
+   "desc": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away f",
+   "id": "6fcaad83a4"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+   "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+   "published": "2026-12-18T09:00:02Z",
+   "desc": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology desi",
+   "id": "e390ab9a34"
   },
   {
    "src": "guardian-tech",
@@ -294,11 +302,11 @@
   },
   {
    "src": "guardian-tech",
-   "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
-   "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
-   "published": "2026-12-16T18:58:28Z",
-   "desc": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards Authorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips",
-   "id": "3292557a0d"
+   "title": "Anthropic paid UK staff £1.2m on average last year",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+   "published": "2026-12-18T13:45:00Z",
+   "desc": "AI developer known for chatbot Claude spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in th",
+   "id": "c6dacd8825"
   },
   {
    "src": "guardian-tech",
@@ -323,14 +331,6 @@
    "published": "2026-12-16T18:39:55Z",
    "desc": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artifici",
    "id": "89e5c34f5b"
-  },
-  {
-   "src": "guardian-tech",
-   "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
-   "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-   "published": "2026-12-16T15:25:57Z",
-   "desc": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and ",
-   "id": "dba64e12b8"
   },
   {
    "src": "guardian-tech",
@@ -406,6 +406,14 @@
   },
   {
    "src": "guardian-tech",
+   "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
+   "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+   "published": "2026-12-18T14:00:10Z",
+   "desc": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a followup Hakan Abrak looks delighted, and he has every reason to: his game stu",
+   "id": "fdc91593f3"
+  },
+  {
+   "src": "guardian-tech",
    "title": "Grand Theft Auto for the girls: why women are flocking to GTA VI",
    "url": "https://www.theguardian.com/games/2026/dec/18/grand-theft-auto-for-the-girls-why-women-are-flocking-to-gta-vi",
    "published": "2026-12-18T10:00:03Z",
@@ -437,12 +445,28 @@
    "id": "2d89c181f9"
   },
   {
-   "src": "guardian-tech",
-   "title": "GTA VI sweeps the board at Game Awards 2026 with eight wins",
-   "url": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
-   "published": "2026-12-11T11:14:40Z",
-   "desc": "Rockstar’s smash hit won in eight categories including the overall game of the year, with further British success for Star Wars: Galactic Racer, which took best sports/racing game BioShock, The Simpso",
-   "id": "c5599a149e"
+   "src": "register",
+   "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
+   "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+   "published": "2026-12-18T13:29:00Z",
+   "desc": "Not much Christmas cheer for staff at chipmaker's datacenter business",
+   "id": "b3e5881185"
+  },
+  {
+   "src": "register",
+   "title": "'Techflation' will swallow much of next year's IT budget increases",
+   "url": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
+   "published": "2026-12-18T12:29:00Z",
+   "desc": "IDC reckons higher prices will absorb 40% of extra spending among firms planning significant rises",
+   "id": "634de95b31"
+  },
+  {
+   "src": "register",
+   "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
+   "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+   "published": "2026-12-18T11:45:00Z",
+   "desc": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
+   "id": "3ddfa12122"
   },
   {
    "src": "register",
@@ -821,28 +845,20 @@
    "id": "e73b1b488f"
   },
   {
-   "src": "register",
-   "title": "Security through obscurity is over: All software must now be open source",
-   "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
-   "published": "2026-12-16T08:32:00Z",
-   "desc": "Until we adopt radical transparency, the security beatings will continue",
-   "id": "8863e1e6f3"
+   "src": "computer-weekly",
+   "title": "Hire AI agents like you hire staff members",
+   "url": "https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members",
+   "published": "2026-12-18T08:30:00Z",
+   "desc": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
+   "id": "4711318746"
   },
   {
-   "src": "register",
-   "title": "Some RIPE Atlas location reports have been off the map for years",
-   "url": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
-   "published": "2026-12-16T06:13:40Z",
-   "desc": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip times",
-   "id": "b1aec8f624"
-  },
-  {
-   "src": "register",
-   "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
-   "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
-   "published": "2026-12-16T03:50:45Z",
-   "desc": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
-   "id": "529869b172"
+   "src": "computer-weekly",
+   "title": "AstraZeneca pushes forward with MS Copilot automation",
+   "url": "https://www.computerweekly.com/news/366656072/AstraZeneca-pushes-forward-with-MS-Copilot-automation",
+   "published": "2026-12-18T08:04:00Z",
+   "desc": "AstraZeneca is using AI to support drug discovery and clinical trials, and is now developing agents across the business",
+   "id": "213eb0ee86"
   },
   {
    "src": "computer-weekly",
@@ -987,22 +1003,6 @@
    "published": "2026-12-15T16:24:00Z",
    "desc": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
    "id": "0eaad33c07"
-  },
-  {
-   "src": "computer-weekly",
-   "title": "Trusting agentic AI needs evidence, not vendor claims",
-   "url": "https://www.computerweekly.com/opinion/Trusting-agentic-AI-needs-evidence-not-vendor-claims",
-   "published": "2026-12-15T15:59:00Z",
-   "desc": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
-   "id": "6abb45cc65"
-  },
-  {
-   "src": "computer-weekly",
-   "title": "Sainsbury’s latest UK business caught in Christmas cyber chaos",
-   "url": "https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos",
-   "published": "2026-12-15T12:00:00Z",
-   "desc": "Hackers struck Sainsbury’s catering and party services operation, with customer contact data compromised",
-   "id": "f1fd01d30a"
   },
   {
    "src": "ncsc",
@@ -1605,14 +1605,6 @@
    "id": "37e2b0d2c2"
   },
   {
-   "src": "google-ai-blog",
-   "title": "3 Gemini holiday trends — and prompts to try",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "published": "2026-12-03T14:00:00Z",
-   "desc": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-   "id": "7269235ed2"
-  },
-  {
    "src": "techcrunch",
    "title": "Thinking Machines launches its real-time AI model in limited preview",
    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
@@ -1774,11 +1766,35 @@
   },
   {
    "src": "the-verge",
+   "title": "Silksong’s first expansion feels like a grand pirate adventure",
+   "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+   "published": "2026-12-18T14:00:00Z",
+   "desc": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using",
+   "id": "33d54d62b1"
+  },
+  {
+   "src": "the-verge",
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "published": "2026-12-18T13:00:03Z",
+   "desc": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real ",
+   "id": "2d01740fb7"
+  },
+  {
+   "src": "the-verge",
    "title": "In 2026, we asked what TVs were really doing with our data",
    "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
    "published": "2026-12-18T12:00:00Z",
    "desc": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the ind",
    "id": "110e45f446"
+  },
+  {
+   "src": "the-verge",
+   "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+   "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+   "published": "2026-12-18T12:00:00Z",
+   "desc": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its fu",
+   "id": "6691b520a2"
   },
   {
    "src": "the-verge",
@@ -1827,30 +1843,6 @@
    "published": "2026-12-17T22:00:03Z",
    "desc": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tes",
    "id": "61634b92e5"
-  },
-  {
-   "src": "the-verge",
-   "title": "Congress found a guy they’re madder at than Jensen Huang",
-   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-   "published": "2026-12-17T21:56:23Z",
-   "desc": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the s",
-   "id": "cdc41b42f5"
-  },
-  {
-   "src": "the-verge",
-   "title": "I’ve tested many Switch 2 controllers, and these are the best",
-   "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-   "published": "2026-12-17T21:00:00Z",
-   "desc": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the co",
-   "id": "fcc1744d1a"
-  },
-  {
-   "src": "the-verge",
-   "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-   "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-   "published": "2026-12-17T20:15:00Z",
-   "desc": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excel",
-   "id": "19dfaf9d1d"
   },
   {
    "src": "ars-technica",
@@ -2014,6 +2006,14 @@
   },
   {
    "src": "mit-tech-review",
+   "title": "The Download: Changing Hollywood’s longevity narrative",
+   "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+   "published": "2026-12-18T13:10:00Z",
+   "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants t",
+   "id": "927f00e688"
+  },
+  {
+   "src": "mit-tech-review",
    "title": "Why people aren’t always onboard with longevity research",
    "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
    "published": "2026-12-18T10:00:00Z",
@@ -2083,14 +2083,6 @@
    "published": "2026-12-16T13:30:00Z",
    "desc": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders ar",
    "id": "e5d3209b73"
-  },
-  {
-   "src": "mit-tech-review",
-   "title": "Making data security an advantage in the AI era",
-   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "published": "2026-12-16T13:00:00Z",
-   "desc": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI",
-   "id": "466db88afb"
   },
   {
    "src": "openai-news",
@@ -2333,14 +2325,6 @@
    "id": "6c7d117aaa"
   },
   {
-   "src": "openai-news",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "published": "2026-12-03T14:00:00Z",
-   "desc": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "id": "cf4c73d793"
-  },
-  {
    "src": "microsoft-blog",
    "title": "AI safety can’t wait—We need bold action now to protect the public",
    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
@@ -2467,6 +2451,22 @@
    "published": "2026-12-07T00:00:00Z",
    "desc": "Sponsored by Intel. How modular OPS technology turns front-of-room displays into standardized, upgradable classroom hubs — simplifying IT management and extending hardware ...",
    "id": "e7d0bfdd6f"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "LMS Positioning Strategy: How To Differentiate Your Platform In A Crowded Market",
+   "url": "https://elearningindustry.com/lms-positioning-strategy-how-to-differentiate-your-platform-in-a-crowded-market",
+   "published": "2026-12-18T14:00:52Z",
+   "desc": "Does your website look identical to your competitors? If potential buyers can't understand what makes you unique, your chances of converting them are slim. That's why you need to enforce a clear posit",
+   "id": "40dd476c26"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Extended Enterprise Learning: How To Grow Revenue With Customer, Partner, And Member Training",
+   "url": "https://elearningindustry.com/extended-enterprise-learning-how-to-grow-revenue-with-customer-partner-and-member-training",
+   "published": "2026-12-18T14:00:16Z",
+   "desc": "How To Grow Revenue With Extended Enterprise Learning Extended enterprise learning grows revenue in three ways: it keeps your customers longer, equips your partners to sell and support more, and creat",
+   "id": "2369176f79"
   },
   {
    "src": "elearning-industry",
@@ -2651,22 +2651,6 @@
    "published": "2026-12-10T14:00:55Z",
    "desc": "Explore what agentic AI means for L&D today, and why trusted workflows, AI literacy, governance, and measurable impact matter most. This post was first published on eLearning Industry .",
    "id": "f667e279ca"
-  },
-  {
-   "src": "elearning-industry",
-   "title": "AI Brand Mentions: How Τo Monitor What ChatGPT, Gemini, Αnd Perplexity Say About Your Company",
-   "url": "https://elearningindustry.com/ai-brand-mentions-how-%cf%84o-monitor-what-chatgpt-gemini-%ce%b1nd-perplexity-say-about-your-company",
-   "published": "2026-12-10T14:00:34Z",
-   "desc": "You are doing everything all SEO and GEO guides say you should do to earn AI mentions and citations. But are any of these measures actually working? Do you know how to monitor these mentions? Stay wit",
-   "id": "e746db3d7d"
-  },
-  {
-   "src": "elearning-industry",
-   "title": "iSpring Suite And iSpring LMS Win Gold At 2026 Brandon Hall Group Awards",
-   "url": "https://elearningindustry.com/press-releases/ispring-suite-and-ispring-lms-win-gold-at-2026-brandon-hall-group-awards",
-   "published": "2026-12-10T08:00:36Z",
-   "desc": "The awards recognize iSpring's latest developments in course authoring and learning management for small and medium-sized businesses. This post was first published on eLearning Industry .",
-   "id": "81bdb6dfdc"
   },
   {
    "src": "class-central",

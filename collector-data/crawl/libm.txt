@@ -15,7 +15,6 @@ N	ai-cyber-defence:c	2
 N	ai-search-seo:c	4
 N	ai-video-tools:c	3
 N	ai-literacy:c	3
-N	regulated-qualifications:c	99
 N	open-source-ai:c	6
 Q	gdpr-staff:c	/course/kyc-aml-gdpr-training/	21.80	200	1	1	course	0		KYC, AML and GDPR Training Course Online | LIBM	og-differs
 Q	agentic-ai:c	/course/chatgpt-ai-agents-and-smart-ai-tools-for-marketing-business-productivity/	14.50	200	1	1	course	0		AI Agents and Tools for Marketing, Business & Productivity ~ London Institute of Business 	
@@ -49,9 +48,6 @@ Q	ai-video-tools:c	/course/complete-smartphone-video-editing-ios-and-android/	5.
 Q	ai-literacy:c	/course/artificial-intelligence-in-digital-marketing/	5.75	200	1	1	course	0		Ai - Artificial Intelligence In Digital Marketing ~ London Institute of Business and Manag	
 Q	ai-literacy:c	/course/diploma-in-artificial-intelligence-and-robotics/	5.70	200	1	1	course	0		Diploma in Artificial Intelligence and Robotics ~ London Institute of Business and Managem	
 Q	ai-literacy:c	/course/artificial-intelligence-ai-foundations-for-everyone/	5.70	200	1	1	course	0		Artificial intelligence (AI) Foundations for Everyone ~ London Institute of Business and M	
-Q	regulated-qualifications:c	/course/wordpress-diploma-level-3/	6.80	200	1	1	course	0		WordPress Diploma Level 3 ~ London Institute of Business and Management	
-Q	regulated-qualifications:c	/course/receptionist-diploma-level-3/	6.80	200	1	1	course	0		Receptionist Diploma Level 3 ~ London Institute of Business and Management	
-Q	regulated-qualifications:c	/course/psychotherapy-diploma-level-3/	6.80	200	1	1	course	0		Psychotherapy Diploma Level 3 ~ London Institute of Business and Management	
 Q	open-source-ai:c	/course/machine-learning-and-deep-learning-certification/	13.75	200	1	1	course	0		Machine Learning and Deep Learning Certification ~ London Institute of Business and Manage	
 Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python ~ London Institute of Business and Management	
 Q	open-source-ai:c	/course/machine-learning-for-beginners/	7.80	200	1	1	course	0		Machine Learning for Beginners ~ London Institute of Business and Management	

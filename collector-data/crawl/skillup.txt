@@ -1,9 +1,9 @@
-BRAND	www.skill-up.org	index:200	courses:3746	posts:201
+BRAND	www.skill-up.org	index:200	courses:3746	posts:202
 H	course-sitemap.xml	200	998
 H	course-sitemap2.xml	200	997
 H	course-sitemap3.xml	200	994
 H	course-sitemap4.xml	200	757
-H	post-sitemap.xml	200	202
+H	post-sitemap.xml	200	203
 N	cyber-awareness:c	1
 N	gdpr-staff:c	15
 N	copilot-work:c	1
@@ -28,7 +28,6 @@ N	ai-search-seo:c	14
 N	ai-video-tools:c	11
 N	ai-literacy:c	1
 N	ai-literacy:b	1
-N	regulated-qualifications:c	38
 N	open-source-ai:c	28
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Best Online Course 2024 ~ Skill Up	
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training ~ Skill Up	
@@ -76,9 +75,6 @@ Q	ai-video-tools:c	/course/content-creation-strategies/	5.85	200	1	1	course	0		C
 Q	ai-video-tools:c	/course/content-creation-content-marketing/	5.85	200	1	1	course	0		Content Creation & Content Marketing Online Course ~ Skill Up	
 Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence ~ Skill Up	
 Q	ai-literacy:b	/essential-ai-skills-for-beginners-a-guide-to-launching-your-tech-career/	9.40	200	1	1	post	0	2025-01-28	Essential AI Skills for Beginners A Guide to Launching Your Tech Career	
-Q	regulated-qualifications:c	/course/regulated-eating-strategies/	9.85	200	1	1	course	0		Regulated Eating Strategies ~ Skill Up	
-Q	regulated-qualifications:c	/course/sociology-diploma-level-3/	6.80	200	1	1	course	0		Sociology Diploma Level 3 ~ Skill Up	
-Q	regulated-qualifications:c	/course/nutrition-diploma-level-3/	6.80	200	1	1	course	0		Nutrition Diploma - Level 3 | Best Selling Course 2024 ~ Skill Up	
 Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning/	16.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning ~ Skill Up	
 Q	open-source-ai:c	/course/machine-learning-course-using-python/	10.75	200	1	1	course	0		Machine Learning Course Using Python ~ Skill Up	
 Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python | QLS Level 7 ~ Skill Up	

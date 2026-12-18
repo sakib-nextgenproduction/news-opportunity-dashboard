@@ -1,4 +1,4 @@
-BRAND	nextgenlearning.org.uk	index:200	courses:1957	posts:387
+BRAND	nextgenlearning.org.uk	index:200	courses:1957	posts:382
 H	course-sitemap.xml	200	200
 H	course-sitemap10.xml	200	163
 H	course-sitemap2.xml	200	197
@@ -24,7 +24,6 @@ N	essential-digital-skills:c	1
 N	essential-digital-skills:b	3
 N	essential-digital-skills:s1	2
 N	essential-digital-skills:s2	1
-N	essential-digital-skills:s3	1
 N	post-quantum:c	3
 N	incident-response:c	1
 N	ai-course:c	11
@@ -43,10 +42,6 @@ N	ai-video-tools:s1	4
 N	ai-literacy:c	3
 N	ai-literacy:b	1
 N	ai-literacy:s3	1
-N	regulated-qualifications:c	10
-N	regulated-qualifications:b	6
-N	regulated-qualifications:s2	1
-N	regulated-qualifications:s3	7
 N	open-source-ai:c	12
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Course: Cyber Security Awareness Training	
 Q	cyber-awareness:c	/course/cyber-essentials-awareness-training/	9.80	200	1	1	course	0		Cyber Security Training – Cyber Essentials Awareness Course UK	og-differs
@@ -69,8 +64,7 @@ Q	essential-digital-skills:b	/essential-digital-tools-international-students-uk/
 Q	essential-digital-skills:b	/computer-literacy-skills-for-resume/	9.75	200	1	1	post	0	2026-02-19	25 Computer Literacy Skills for Resume	
 Q	essential-digital-skills:s1	/computer-literacy-skills-for-resume/	11.75	200	1	1	post	0	2026-02-19	25 Computer Literacy Skills for Resume	
 Q	essential-digital-skills:s1	/essential-computer-skills-for-cv-top-15-with-examples/	11.55	200	1	1	post	0	2024-05-22	Computer Skills For CV: Top 15 Mandatory Skills for Job Interviews	og-differs
-Q	essential-digital-skills:s2	/essential-digital-tools-international-students-uk/	11.70	200	1	1	post	0	2026-09-17	Essential Digital Tools for International Students in the UK	
-Q	essential-digital-skills:s3	/online-safety-for-children/	9.80	200	1	1	post	0	2026-11-05	Online Safety for Children: A Guide for Parents and Staff	og-differs
+Q	essential-digital-skills:s2	/online-safety-for-children/	9.80	200	1	1	post	0	2026-11-05	Online Safety for Children: A Guide for Parents and Staff	og-differs
 Q	post-quantum:c	/course/cryptography/	9.95	200	1	1	course	0		Cryptography – Next Generation Learning	
 Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Cryptography Course: Certification & Security Training	og-differs
 Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption – Next Generation Learning	
@@ -105,14 +99,6 @@ Q	ai-literacy:c	/course/artificial-intelligence-basics/	5.85	200	1	1	course	0		A
 Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Artificial Intelligence Course Online	og-differs
 Q	ai-literacy:b	/ai-skills/	9.90	200	1	1	post	0	2026-12-08	AI Skills for Work: 7 Practical Skills to Build in 2027	og-differs
 Q	ai-literacy:s3	/prompt-engineering-course/	17.85	200	1	1	post	0	2026-12-08	Prompt Engineering Course: How to Choose the Right One	og-differs
-Q	regulated-qualifications:c	/course/interpreter-diploma-level-3/	6.80	200	1	1	course	0		Interpreter Diploma Level 3 | Online Course & Certification	
-Q	regulated-qualifications:c	/course/veterinary-assistant-diploma-level-3/	6.75	200	1	1	course	0		Veterinary Assistant course - Veterinary Assistant Diploma Level 3	
-Q	regulated-qualifications:c	/course/level-3-diploma-in-business-administration/	6.70	200	1	1	course	0		Level 3 Diploma in Business Administration Online Course	
-Q	regulated-qualifications:b	/why-employers-value-ofqual-regulated-qualifications/	21.70	200	1	1	post	0	2026-08-11	Why Employers Value Ofqual-Regulated Qualifications	
-Q	regulated-qualifications:b	/what-makes-a-qualification-ofqual-regulated/	21.70	200	1	1	post	0	2026-08-11	What Makes a Qualification Ofqual-Regulated?	
-Q	regulated-qualifications:s2	/mental-health-first-aid-course-cpd-accredited-online-course/	19.60	200	1	1	post	0	2025-08-06	Mental Health First Aid Course - CPD Accredited Online Course	
-Q	regulated-qualifications:s3	/what-is-rqf/	11.85	200	1	1	post	0	2026-07-18	What Is RQF? Explained for Teaching Assistant Qualifications	
-Q	regulated-qualifications:s3	/rqf-level-3-vs-level-4/	11.75	200	1	1	post	0	2026-07-17	RQF Level 3 vs Level 4: Which Qualification Should You Choose?	og-differs
 Q	open-source-ai:c	/course/machine-learning-with-python-course/	10.75	200	1	1	course	0		Machine Learning with Python Course	
 Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python – Online Course	
 Q	open-source-ai:c	/course/spatial-data-visualization-and-machine-learning-in-python/	10.60	200	1	1	course	0		Spatial Data Visualization and Machine Learning in Python – Next Generation Learning	
