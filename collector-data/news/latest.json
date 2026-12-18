@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T06:21:13+00:00",
+ "collected_at": "2026-12-18T09:33:37+00:00",
  "source_runs": [
   {
    "source": "bbc-tech",
@@ -82,7 +82,7 @@
    "src": "bbc-tech",
    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
    "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-   "published": "2026-12-18T03:17:44Z",
+   "published": "2026-12-18T07:06:04Z",
    "desc": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
    "id": "8444b6121c"
   },
@@ -96,7 +96,7 @@
   },
   {
    "src": "bbc-tech",
-   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
    "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
    "published": "2026-12-18T00:32:48Z",
    "desc": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
@@ -216,6 +216,46 @@
   },
   {
    "src": "guardian-tech",
+   "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+   "published": "2026-12-18T08:22:11Z",
+   "desc": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hi",
+   "id": "0d8a13b42e"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "HSBC prevents AI agents from accessing customer accounts",
+   "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+   "published": "2026-12-17T13:33:05Z",
+   "desc": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning",
+   "id": "fcb1ec913b"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "Smartphone ban and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
+   "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
+   "published": "2026-12-17T18:44:07Z",
+   "desc": "Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in plan A potential ban on smartphones for primary schoolchildren and free bus travel for 16- ",
+   "id": "d52fbafa16"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "published": "2026-12-17T19:15:50Z",
+   "desc": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce ",
+   "id": "dc4d4192a8"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+   "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+   "published": "2026-12-17T13:16:11Z",
+   "desc": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive desig",
+   "id": "6a383742a3"
+  },
+  {
+   "src": "guardian-tech",
    "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
    "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
    "published": "2026-12-16T18:58:28Z",
@@ -232,19 +272,11 @@
   },
   {
    "src": "guardian-tech",
-   "title": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-   "published": "2026-12-17T12:00:38Z",
-   "desc": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting u",
-   "id": "f38de2bfc4"
-  },
-  {
-   "src": "guardian-tech",
-   "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
-   "published": "2026-12-17T06:00:05Z",
-   "desc": "The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your pain As it often does, the opening sketch of Saturday Ni",
-   "id": "559fc16076"
+   "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+   "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+   "published": "2026-12-17T12:02:40Z",
+   "desc": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is ",
+   "id": "f9bde77221"
   },
   {
    "src": "guardian-tech",
@@ -256,38 +288,6 @@
   },
   {
    "src": "guardian-tech",
-   "title": "Tech is booming. Its laid-off workers are scrambling",
-   "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
-   "published": "2026-12-16T17:00:49Z",
-   "desc": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce,",
-   "id": "46bea58caf"
-  },
-  {
-   "src": "guardian-tech",
-   "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
-   "published": "2026-12-16T06:02:47Z",
-   "desc": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank account",
-   "id": "a95665c6ce"
-  },
-  {
-   "src": "guardian-tech",
-   "title": "HSBC prevents AI agents from accessing customer accounts",
-   "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-   "published": "2026-12-17T13:33:05Z",
-   "desc": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning",
-   "id": "fcb1ec913b"
-  },
-  {
-   "src": "guardian-tech",
-   "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
-   "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
-   "published": "2026-12-17T12:02:40Z",
-   "desc": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is ",
-   "id": "f9bde77221"
-  },
-  {
-   "src": "guardian-tech",
    "title": "Meta planned to scan and destroy books to train AI systems, documents show",
    "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
    "published": "2026-12-16T18:39:55Z",
@@ -296,11 +296,11 @@
   },
   {
    "src": "guardian-tech",
-   "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-   "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-   "published": "2026-12-16T05:06:20Z",
-   "desc": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Tru",
-   "id": "7124128f85"
+   "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+   "published": "2026-12-16T15:25:57Z",
+   "desc": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and ",
+   "id": "dba64e12b8"
   },
   {
    "src": "guardian-tech",
@@ -320,19 +320,19 @@
   },
   {
    "src": "guardian-tech",
+   "title": "Tech is booming. Its laid-off workers are scrambling",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
+   "published": "2026-12-16T17:00:49Z",
+   "desc": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce,",
+   "id": "46bea58caf"
+  },
+  {
+   "src": "guardian-tech",
    "title": "The 16 best gifts for minimalists who don’t need more clutter – from a slim backpack to better bath towels",
    "url": "https://www.theguardian.com/thefilter-us/2026/dec/02/best-holiday-gifts-ideas-minimalists",
    "published": "2026-12-16T15:19:12Z",
    "desc": "From a sleek laptop backpack to the only knife set you need, these gifts will replace inferior alternatives – and last for years The best holiday gifts – tested by the Guardian Stuck on what to gift? ",
    "id": "ead0df7eaa"
-  },
-  {
-   "src": "guardian-tech",
-   "title": "The best vacuum cleaners in the UK for hard floors, carpet and pet hair – tested",
-   "url": "https://www.theguardian.com/thefilter/2026/feb/13/best-vacuum-cleaners-uk-tested",
-   "published": "2026-12-16T15:00:20Z",
-   "desc": "From handheld to corded, self-emptying to stick models, these are our resident cleaner’s favourite vacuums for a spotless home • The best cordless vacuum cleaners, tested • How to make your vacuum cle",
-   "id": "e51557f8cd"
   },
   {
    "src": "guardian-tech",
@@ -413,6 +413,38 @@
    "published": "2026-12-11T11:01:55Z",
    "desc": "The return to Rapture and a big Witcher IV reveal asides, a host of millennial-pleasing revivals, the return of Ace Attorney and some intriguing new projects abounded in LA News: GTA VI sweeps the boa",
    "id": "d3c3908bf4"
+  },
+  {
+   "src": "register",
+   "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+   "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+   "published": "2026-12-18T09:30:00Z",
+   "desc": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
+   "id": "0edb062205"
+  },
+  {
+   "src": "register",
+   "title": "'Twas the night before Christmas and the angry client couldn't identify an Ethernet cable",
+   "url": "https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864",
+   "published": "2026-12-18T08:30:00Z",
+   "desc": "Support chap missed team drinks and made sure the client got a dose of humbug",
+   "id": "4d43a7d3d6"
+  },
+  {
+   "src": "register",
+   "title": "Three critical VMware vulns allow attackers to execute code on the host",
+   "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+   "published": "2026-12-18T06:11:16Z",
+   "desc": "One’s a VM escape made possibly by a virtual SVGA device",
+   "id": "00d2cc132d"
+  },
+  {
+   "src": "register",
+   "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
+   "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+   "published": "2026-12-18T05:24:13Z",
+   "desc": "No wonder revenue grew 366 percent and margins were vast",
+   "id": "551f0cbf1b"
   },
   {
    "src": "register",
@@ -781,38 +813,6 @@
    "published": "2026-12-15T22:21:04Z",
    "desc": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
    "id": "803a3ef1aa"
-  },
-  {
-   "src": "register",
-   "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
-   "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
-   "published": "2026-12-15T21:58:23Z",
-   "desc": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it",
-   "id": "a9145b123d"
-  },
-  {
-   "src": "register",
-   "title": "I spy with my little AI",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
-   "published": "2026-12-15T21:08:31Z",
-   "desc": "Bots are faster and cheaper than private investigators",
-   "id": "42b72d9d60"
-  },
-  {
-   "src": "register",
-   "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
-   "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
-   "published": "2026-12-15T19:44:59Z",
-   "desc": "Crims put victim discovery on autopilot",
-   "id": "0b9df5d6f5"
-  },
-  {
-   "src": "register",
-   "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
-   "published": "2026-12-15T18:38:00Z",
-   "desc": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
-   "id": "581ba0cf82"
   },
   {
    "src": "computer-weekly",
@@ -1720,7 +1720,7 @@
   },
   {
    "src": "techcrunch",
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
    "published": "2026-12-17T17:00:00Z",
    "desc": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",

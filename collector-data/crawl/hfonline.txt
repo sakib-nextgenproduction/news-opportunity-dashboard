@@ -40,6 +40,11 @@ N	ai-cyber-defence:c	23
 N	ai-search-seo:c	9
 N	ai-video-tools:c	8
 N	ai-literacy:c	3
+N	regulated-qualifications:c	77
+N	regulated-qualifications:b	3
+N	regulated-qualifications:s2	1
+N	regulated-qualifications:s3	1
+N	open-source-ai:c	23
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-course/	34.75	200	1	1	course	0		Cyber Security Awareness Training
 Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-uk-training/	41.65	200	1	1	course	0		General Data Protection Regulation (GDPR) UK Training
@@ -81,3 +86,13 @@ Q	ai-video-tools:c	/course/content-creation-and-content-marketing-certificate/	5
 Q	ai-literacy:c	/course/artificial-intelligence/	5.90	200	1	1	course	0		Artificial Intelligence
 Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
 Q	ai-literacy:c	/course/artificial-intelligence-job-ready-programme-with-career-guidance/	5.60	200	1	1	course	0		Artificial Intelligence Job Ready Programme with Complete Career Guide 2026
+Q	regulated-qualifications:c	/course/level-3-assessor-training-qualification-cava-or-a1-assessor-training/	7.60	200	1	1	course	0		Level 3 Assessor Training Qualification - CAVA or A1 Assessor Training
+Q	regulated-qualifications:c	/course/level-3-diploma-caregiving/	6.80	200	1	1	course	0		Level 3 Diploma Caregiving
+Q	regulated-qualifications:c	/course/teaching-assistant-level-3-diploma/	6.75	200	1	1	course	0		Teaching Assistant Level 3 Diploma
+Q	regulated-qualifications:b	/cpd-course-vs-regulated-qualification-what-is-the-difference/	16.55	200	1	1	post	0	2026-08-15	CPD Course vs Regulated Qualification: What Is the Difference?
+Q	regulated-qualifications:b	/cpd-course-vs-regulated-qualification-what-is-the-difference-2/	16.50	200	1	1	post	0	2026-08-17	CPD Course vs Regulated Qualification: What Is the Difference?
+Q	regulated-qualifications:s2	/best-cpd-accredited-health-and-social-care-diplomas-in-2025/	19.50	200	1	1	post	0	2025-07-23	Best CPD-Accredited Health and Social Care Diplomas in 2025
+Q	regulated-qualifications:s3	/what-does-a-level-5-health-and-social-care-qualification-cover/	9.45	200	1	1	post	0	2025-07-01	What Does a Level 5 Health and Social Care Qualification Cover?
+Q	open-source-ai:c	/course/machine-learning-with-python-course/	10.75	200	1	1	course	0		Machine Learning with Python Course
+Q	open-source-ai:c	/course/machine-learning-with-python-course-2/	10.70	200	1	1	course	0		Machine Learning with Python Course
+Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python

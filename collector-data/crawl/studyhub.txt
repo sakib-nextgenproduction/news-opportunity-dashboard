@@ -1,8 +1,8 @@
-BRAND	studyhub.org.uk	index:200	courses:2927	posts:257
+BRAND	studyhub.org.uk	index:200	courses:2927	posts:258
 H	course-sitemap.xml	200	997
 H	course-sitemap2.xml	200	997
 H	course-sitemap3.xml	200	934
-H	post-sitemap.xml	200	258
+H	post-sitemap.xml	200	259
 N	gdpr-staff:c	8
 N	agentic-ai:c	2
 N	ect-induction:c	9
@@ -22,6 +22,9 @@ N	ai-cyber-defence:c	5
 N	ai-search-seo:c	13
 N	ai-video-tools:c	3
 N	ai-literacy:c	2
+N	regulated-qualifications:c	37
+N	regulated-qualifications:s3	1
+N	open-source-ai:c	18
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training
 Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-training-course/	30.65	200	1	1	course	0		General Data Protection Regulation (GDPR) training course
 Q	gdpr-staff:c	/course/data-protection-level-3-and-data-security-gdpr-training-certification/	30.55	200	1	1	course	0		Data Protection Level 3 and Data Security (GDPR) Training Certification
@@ -64,3 +67,10 @@ Q	ai-video-tools:c	/course/smartphone-video-editing/	5.85	200	1	1	course	0		Smar
 Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing- DaVinci Resolve
 Q	ai-literacy:c	/course/artificial-intelligence-basics/	5.85	200	1	1	course	0		Artificial Intelligence Basics
 Q	ai-literacy:c	/course/foundations-of-artificial-intelligence-building-intelligent-systems/	5.65	200	1	1	course	0		Foundations of Artificial Intelligence: Building Intelligent Systems
+Q	regulated-qualifications:c	/course/interpreter-diploma-level-3/	6.80	200	1	1	course	0		Interpreter Diploma Level 3
+Q	regulated-qualifications:c	/course/electrician-diploma-level-3/	6.80	200	1	1	course	0		Electrician Diploma (Level 3)
+Q	regulated-qualifications:c	/course/medical-transcription-diploma-level-3/	6.75	200	1	1	course	0		Medical Transcription Diploma - Level 3
+Q	regulated-qualifications:s3	/interpreter-courses-uk-guide-level-3-qualifications/	9.65	200	1	1	post	0	2026-11-03	Interpreter Courses UK Guide to Level 3 Qualifications
+Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning/	16.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning
+Q	open-source-ai:c	/course/machine-learning-course-with-python/	10.75	200	1	1	course	0		Machine Learning Course with Python
+Q	open-source-ai:c	/course/complete-python-machine-learning-data-science-fundamentals/	10.65	200	1	1	course	0		Complete Python Machine Learning & Data Science Fundamentals

@@ -15,6 +15,8 @@ N	data-centre-technician:c	5
 N	ai-cyber-defence:c	3
 N	ai-search-seo:c	1
 N	ai-literacy:c	1
+N	regulated-qualifications:c	2
+N	open-source-ai:c	9
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-intermediate/	34.75	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy
 Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
@@ -37,3 +39,8 @@ Q	ai-cyber-defence:c	/course/cyber-security-law-online-course/	5.75	200	1	1	cour
 Q	ai-cyber-defence:c	/course/cyber-security-awareness-training-intermediate/	5.75	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy
 Q	ai-search-seo:c	/course/content-writing-copy-writing-for-seo-and-sales-2/	9.60	200	1	1	course	0		Content Writing & Copy Writing Course | SEO and Sales
 Q	ai-literacy:c	/course/foundations-of-artificial-intelligence-course-online/	5.70	200	1	1	course	0		Foundations of Artificial Intelligence Course Online
+Q	regulated-qualifications:c	/course/level-3-diploma-in-adobe-indesign/	6.70	200	1	1	course	0		Level 3 Diploma in Adobe InDesign | Cambridge Open Academy
+Q	regulated-qualifications:c	/course/diploma-in-social-work-studies-level-3/	6.65	200	1	1	course	0		Diploma in Social Work with Certificate – Cambridge Open Academy
+Q	open-source-ai:c	/course/python-for-data-science-machine-learning-course/	10.65	200	1	1	course	0		Python for Data Science & Machine Learning Course
+Q	open-source-ai:c	/course/python-for-machine-learning-the-complete-beginners-course/	10.60	200	1	1	course	0		Python for Machine Learning: The Complete Beginner's Course – Cambridge Open Academy
+Q	open-source-ai:c	/course/deep-learning-neural-networks-python-keras/	8.70	200	1	1	course	0		Deep Learning & Neural Networks Python - Keras

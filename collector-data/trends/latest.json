@@ -1,20 +1,20 @@
 {
- "checked_on": "2026-12-17",
+ "checked_on": "2026-12-18",
  "keywords_sig": "2d8f9aa40af789400c0ae948fdbc1b37524d4f60",
  "keywords": {
   "cyber-awareness": {
    "trend_kw": "cyber security awareness",
    "weeks": 53,
-   "avg12m": 22,
-   "last4w": 20,
-   "prior": 22,
-   "zero_weeks": 36
+   "avg12m": 23,
+   "last4w": 13,
+   "prior": 24,
+   "zero_weeks": 30
   },
   "gdpr-staff": {
    "trend_kw": "GDPR training for staff",
    "weeks": 53,
    "avg12m": 3,
-   "last4w": 44,
+   "last4w": 41,
    "prior": 0,
    "zero_weeks": 51
   },
@@ -22,16 +22,16 @@
    "trend_kw": "Microsoft Copilot training",
    "weeks": 53,
    "avg12m": 39,
-   "last4w": 35,
-   "prior": 39,
-   "zero_weeks": 21
+   "last4w": 10,
+   "prior": 41,
+   "zero_weeks": 22
   },
   "agentic-ai": {
    "trend_kw": "what is agentic AI",
    "weeks": 53,
-   "avg12m": 57,
-   "last4w": 40,
-   "prior": 58,
+   "avg12m": 63,
+   "last4w": 45,
+   "prior": 64,
    "zero_weeks": 0
   },
   "ai-teachers": {
@@ -53,9 +53,9 @@
   "essential-digital-skills": {
    "trend_kw": "essential digital skills",
    "weeks": 53,
-   "avg12m": 4,
-   "last4w": 13,
-   "prior": 3,
+   "avg12m": 5,
+   "last4w": 16,
+   "prior": 4,
    "zero_weeks": 48
   },
   "post-quantum": {
@@ -69,18 +69,18 @@
   "incident-response": {
    "trend_kw": "cyber incident response plan",
    "weeks": 53,
-   "avg12m": 4,
-   "last4w": 48,
+   "avg12m": 3,
+   "last4w": 43,
    "prior": 0,
    "zero_weeks": 51
   },
   "end-point-assessment": {
    "trend_kw": "end point assessment",
    "weeks": 53,
-   "avg12m": 45,
-   "last4w": 26,
-   "prior": 47,
-   "zero_weeks": 10
+   "avg12m": 54,
+   "last4w": 43,
+   "prior": 54,
+   "zero_weeks": 8
   },
   "ai-course": {
    "trend_kw": "artificial intelligence course",

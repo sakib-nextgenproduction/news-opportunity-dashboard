@@ -1,4 +1,4 @@
-BRAND	www.janets.org.uk	index:200	courses:3581	posts:226
+BRAND	www.janets.org.uk	index:200	courses:3581	posts:227
 H	bundle_course-sitemap.xml	200	156
 H	course-sitemap.xml	200	201
 H	course-sitemap10.xml	200	200
@@ -19,7 +19,7 @@ H	course-sitemap7.xml	200	200
 H	course-sitemap8.xml	200	200
 H	course-sitemap9.xml	200	200
 H	post-sitemap.xml	200	201
-H	post-sitemap2.xml	200	26
+H	post-sitemap2.xml	200	27
 N	cyber-awareness:c	1
 N	gdpr-staff:c	15
 N	copilot-work:c	2
@@ -42,6 +42,8 @@ N	ai-video-tools:s1	1
 N	ai-literacy:c	3
 N	ai-literacy:b	1
 N	ai-literacy:s4	1
+N	regulated-qualifications:c	35
+N	open-source-ai:c	25
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	?	0		Cyber Security Awareness Training
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	0	?	0		GDPR UK Training
 Q	gdpr-staff:c	/course/gdpr-data-protection-training-course/	30.75	200	1	1	?	0		GDPR Data Protection Training Course
@@ -90,3 +92,9 @@ Q	ai-literacy:c	/course/robotics-engineering-artificial-intelligence-diploma/	5.
 Q	ai-literacy:c	/course/artificial-intelligence-in-digital-marketing/	5.75	200	1	0	?	0		Artificial Intelligence In Digital Marketing
 Q	ai-literacy:b	/mastering-new-skills-with-ai-how-writing-tools-aid-online-education/	9.45	200	1	1	?	0	2025-01-13	Mastering New Skills with AI: How Writing Tools Aid Online Education
 Q	ai-literacy:s4	/difference-between-ai-and-data-science/	9.70	200	1	1	?	0	2021-12-22	Difference Between AI and Data Science: No More Confusions
+Q	regulated-qualifications:c	/course/nutrition-diploma-level-3/	6.80	200	1	0	?	0		Nutrition Diploma Level 3
+Q	regulated-qualifications:c	/course/level-3-diploma-administration/	6.80	200	1	1	?	0		Level 3 Diploma - Administration
+Q	regulated-qualifications:c	/course/gardening-diploma-level-3/	6.80	200	1	1	?	0		Gardening Diploma Level 3
+Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning-ai/	16.60	200	1	1	?	0		Python & TensorFlow: Deep Dive into Machine Learning & AI
+Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	?	0		Data Science & Machine Learning with Python
+Q	open-source-ai:c	/course/spatial-data-visualization-and-machine-learning-in-python/	10.60	200	1	1	?	0		Spatial Data Visualization and Machine Learning in Python

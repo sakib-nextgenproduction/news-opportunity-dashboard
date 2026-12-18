@@ -1,4 +1,4 @@
-BRAND	www.alphaacademy.org	index:200	courses:2517	posts:444
+BRAND	www.alphaacademy.org	index:200	courses:2520	posts:444
 H	course-sitemap.xml	200	997
 H	course-sitemap2.xml	200	998
 H	course-sitemap3.xml	200	528
@@ -24,6 +24,8 @@ N	ai-video-tools:c	6
 N	ai-video-tools:b	1
 N	ai-video-tools:s1	1
 N	ai-literacy:b	1
+N	regulated-qualifications:c	175
+N	open-source-ai:c	16
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-diploma/	34.75	200	1	1	course	0		Cyber Security Awareness Training Diploma
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-3/	34.75	200	1	1	course	0		Cyber Security Awareness Training
@@ -70,3 +72,9 @@ Q	ai-video-tools:c	/course/complete-content-creation-and-content-marketing-certi
 Q	ai-video-tools:b	/how-to-use-pollo-ais-ai-hug-generator-to-create-hugging-videos/	11.45	200	1	1	post	0	2024-11-13	How to Use Pollo ai's AI Hug Generator to Create Hugging Videos
 Q	ai-video-tools:s1	/best-ai-resources-for-teachers-top-tools-to-transform-uk-classrooms/	9.45	200	1	1	post	0	2025-09-09	Best AI Resources for Teachers in 2025: Top Tools to Transform UK Classrooms
 Q	ai-literacy:b	/turn-ai-skills-into-income-23-freelance-work-ideas/	17.55	200	1	1	post	0	2026-07-09	Turn AI Skills Into Income: 23 Freelance Work Ideas
+Q	regulated-qualifications:c	/course/yoga-training-diploma-level-3/	6.75	200	1	1	course	0		Yoga Training Diploma Level 3
+Q	regulated-qualifications:c	/course/stock-market-diploma-level-3/	6.75	200	1	1	course	0		Stock Market Investing Training Advanced
+Q	regulated-qualifications:c	/course/restoring-furniture-level-3-diploma/	6.75	200	1	1	course	0		Restoring Furniture: Level 3 Diploma
+Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning/	16.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning
+Q	open-source-ai:c	/course/python-for-machine-learning-the-complete-beginners-course/	10.60	200	1	1	course	0		Python for Machine Learning: The Complete Beginner's Course
+Q	open-source-ai:c	/course/python-for-data-science-machine-learning-zero-to-hero/	10.55	200	1	1	course	0		Python for Data Science & Machine Learning: Zero to Hero

@@ -64,6 +64,9 @@ N	ai-video-tools:s1	2
 N	ai-video-tools:s2	2
 N	ai-literacy:c	2
 N	ai-literacy:s4	1
+N	regulated-qualifications:c	27
+N	regulated-qualifications:s3	1
+N	open-source-ai:c	32
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4)
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-course/	34.75	200	1	1	course	0		Cyber Security Awareness Training
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training (Intermediate)
@@ -127,3 +130,10 @@ Q	ai-video-tools:s2	/ai-generated-artistry-pushing-boundaries-with-image-upscali
 Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
 Q	ai-literacy:c	/course/robotics-engineering-artificial-intelligence-diploma/	5.75	200	1	1	course	0		Robotics Engineering & Artificial Intelligence Diploma
 Q	ai-literacy:s4	/career-in-ai-vs-career-in-data-science/	9.70	200	1	1	post	0	2023-04-04	Career in AI vs Data Science - Which is Better?
+Q	regulated-qualifications:c	/course/level-3-teaching-qualification-rqf-ofqual-regulated/	29.65	200	0	0	?	0		Home - One Education
+Q	regulated-qualifications:c	/course/level-5-leadership-and-management-diploma-rqf-ofqual-regulated/	24.55	200	1	1	course	0		Level 5 Leadership and Management Diploma (RQF) - Ofqual Regulated
+Q	regulated-qualifications:c	/course/level-3-wellbeing-diploma/	6.80	200	1	1	course	0		Level 3 Wellbeing Diploma
+Q	regulated-qualifications:s3	/gcses-vs-functional-skills-which-level-2-qualification-actually-fits-your-life/	9.40	200	1	1	post	0	2026-03-24	GCSEs vs. Functional Skills: Which Level 2 Qualification Actually Fits Your Life?
+Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning/	16.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning
+Q	open-source-ai:c	/course/machine-learning-with-python/	10.80	200	1	1	course	0		Machine Learning with Python
+Q	open-source-ai:c	/course/machine-learning-with-python-qls/	10.75	200	1	1	course	0		Machine Learning With Python Regression Models Course

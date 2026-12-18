@@ -56,6 +56,10 @@ N	ai-search-seo:c	2
 N	ai-video-tools:c	3
 N	ai-video-tools:s1	1
 N	ai-literacy:c	3
+N	regulated-qualifications:c	70
+N	regulated-qualifications:b	2
+N	regulated-qualifications:s2	2
+N	open-source-ai:c	21
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training
 Q	cyber-awareness:c	/course/organisational-security-management-threat-awareness/	7.75	200	1	1	course	0		Organisational Security Management & Threat Awareness
 Q	cyber-awareness:c	/course/non-clinical-data-security-awareness/	7.75	200	1	1	course	0		Non-Clinical Data Security Awareness
@@ -122,3 +126,13 @@ Q	ai-video-tools:s1	/ai-tools-that-actually-save-you-money/	9.65	200	1	1	post	0	
 Q	ai-literacy:c	/course/chatgpt-artificial-intelligence-open-ai/	8.75	200	1	1	course	0		ChatGPT: Artificial Intelligence (Open AI) with Free CPD Certificate
 Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence - An Ultimate Guide
 Q	ai-literacy:c	/course/diploma-in-artificial-intelligence/	5.80	200	1	1	course	0		Diploma in Artificial Intelligence
+Q	regulated-qualifications:c	/course/youth-work-diploma-level-3/	6.75	200	1	1	course	0		Youth Work Diploma Level 3
+Q	regulated-qualifications:c	/course/level-3-diploma-in-sales/	6.75	200	1	1	course	0		Level 3 Diploma in Sales
+Q	regulated-qualifications:c	/course/level-3-diploma-in-marketing/	6.75	200	1	1	course	0		Level 3 Diploma in Marketing
+Q	regulated-qualifications:b	/cpd-accredited-meaning/	12.85	200	1	1	post	0	2026-11-16	What Does CPD Accredited Mean? CPD Accreditation Explained
+Q	regulated-qualifications:b	/affordable-cpd-accredited-courses-for-employee-development-in-smes/	12.55	200	1	1	post	0	2025-12-10	Affordable CPD Courses for Employee Development in SMEs
+Q	regulated-qualifications:s2	/cpd-accredited-meaning/	19.85	200	1	1	post	0	2026-11-16	What Does CPD Accredited Mean? CPD Accreditation Explained
+Q	regulated-qualifications:s2	/affordable-cpd-accredited-courses-for-employee-development-in-smes/	19.55	200	1	1	post	0	2025-12-10	Affordable CPD Courses for Employee Development in SMEs
+Q	open-source-ai:c	/course/certification-in-machine-learning-and-deep-learning/	13.70	200	1	1	course	0		Certification in Machine Learning and Deep Learning – Training Express
+Q	open-source-ai:c	/course/machine-learning-with-python-course/	10.75	200	1	1	course	0		Machine Learning with Python Course
+Q	open-source-ai:c	/course/python-for-machine-learning-the-complete-beginners-course/	10.60	200	1	1	course	0		Python for Machine Learning: The Complete Beginner's Course

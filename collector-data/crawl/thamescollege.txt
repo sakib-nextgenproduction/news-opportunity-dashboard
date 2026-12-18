@@ -30,6 +30,8 @@ N	ai-video-tools:c	17
 N	ai-video-tools:s1	1
 N	ai-literacy:b	1
 N	ai-literacy:s4	3
+N	regulated-qualifications:c	19
+N	open-source-ai:c	18
 Q	cyber-awareness:c	/course/cyber-security-awareness-video-training-course/	34.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course
 Q	gdpr-staff:c	/course/gdpr-training/	21.90	200	1	1	course	0		GDPR Training
 Q	gdpr-staff:c	/course/gdpr-gdpr-training/	21.90	200	1	1	course	0		GDPR (GDPR Training)
@@ -79,3 +81,9 @@ Q	ai-video-tools:s1	/how-to-use-ai-tools-to-improve-learning-outcomes/	9.60	200	
 Q	ai-literacy:b	/what-experts-say-about-balancing-ai-and-human-skills/	9.55	200	1	1	post	0	2026-03-30	What Experts Say About Balancing AI and Human Skills
 Q	ai-literacy:s4	/what-data-scientists-are-saying-about-ai-bias/	9.60	200	1	1	post	0	2026-03-04	What Data Scientists Are Saying About AI Bias
 Q	ai-literacy:s4	/how-technology-ai-big-data-machine-learning-and-blockchain-are-shaping-the-future-of-finance/	9.25	200	1	1	post	0	2026-02-27	15 Essential Skills Every Successful CEO Must Master
+Q	regulated-qualifications:c	/course/veterinary-assistant-diploma-level-3/	6.75	200	1	1	course	0		Veterinary Assistant Diploma Level 3
+Q	regulated-qualifications:c	/course/master-herbalist-diploma-level-3/	6.75	200	1	1	course	0		Master Herbalist Diploma Level 3
+Q	regulated-qualifications:c	/course/level-3-diploma-in-telemarketing/	6.75	200	1	1	course	0		Level 3 Diploma in Telemarketing
+Q	open-source-ai:c	/course/python-machine-learning/	10.85	200	1	1	course	0		Python & Machine Learning
+Q	open-source-ai:c	/course/machine-learning-with-python/	10.80	200	1	1	course	0		Machine Learning with Python
+Q	open-source-ai:c	/course/machine-learning-with-python-2/	10.75	200	1	1	course	0		Machine Learning with Python

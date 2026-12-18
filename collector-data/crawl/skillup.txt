@@ -28,49 +28,57 @@ N	ai-search-seo:c	14
 N	ai-video-tools:c	11
 N	ai-literacy:c	1
 N	ai-literacy:b	1
-Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	2	?	0		Skill Up is under maintenance
-Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	2	?	0		Skill Up is under maintenance
-Q	gdpr-staff:c	/course/gdpr-training-data-protection-compliance-risk-manager/	30.65	200	1	2	?	0		Skill Up is under maintenance
-Q	gdpr-staff:c	/course/gdpr-training/	21.90	200	1	2	?	0		Skill Up is under maintenance
-Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	2	?	0		Skill Up is under maintenance
-Q	agentic-ai:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	2	?	0		Skill Up is under maintenance
-Q	agentic-ai:c	/course/tech-skills-mastery-bundle-machine-learning-web-design-chatgpt-keyword-research/	6.45	200	1	2	?	0		Skill Up is under maintenance
-Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	2	?	0		Skill Up is under maintenance
-Q	agentic-ai:s4	/essential-ai-skills-for-beginners-a-guide-to-launching-your-tech-career/	11.40	200	1	2	?	0		Skill Up is under maintenance
-Q	ect-induction:c	/course/teacher-training-teaching-assistant-course/	11.75	200	1	2	?	0		Skill Up is under maintenance
-Q	ect-induction:c	/course/teaching-assistant-job/	5.85	200	1	2	?	0		Skill Up is under maintenance
-Q	ect-induction:c	/course/sen-teaching-assistant/	5.85	200	1	2	?	0		Skill Up is under maintenance
-Q	ect-induction:b	/how-to-achieve-qts-certification/	11.75	200	1	2	?	0		Skill Up is under maintenance
-Q	ect-induction:s1	/how-to-achieve-qts-certification/	11.75	200	1	2	?	0		Skill Up is under maintenance
-Q	essential-digital-skills:c	/course/digital-marketing-manager-job-ready-skills-with-career-guide/	8.55	200	1	2	?	0		Skill Up is under maintenance
-Q	essential-digital-skills:c	/course/functional-skills-it-level-2/	5.75	200	1	2	?	0		Skill Up is under maintenance
-Q	essential-digital-skills:c	/course/functional-skills-it-cpd-certified/	5.75	200	1	2	?	0		Skill Up is under maintenance
-Q	essential-digital-skills:b	/20-essential-computer-literacy-skills-for-your-cv/	9.60	200	1	2	?	0		Skill Up is under maintenance
-Q	essential-digital-skills:s1	/20-essential-computer-literacy-skills-for-your-cv/	11.60	200	1	2	?	0		Skill Up is under maintenance
-Q	post-quantum:c	/course/java-cryptography-architecture-messagedigest-mac-pbkdf2/	9.70	200	1	2	?	0		Skill Up is under maintenance
-Q	incident-response:c	/course/cyber-security-training-incident-handling-response/	15.70	200	1	2	?	0		Skill Up is under maintenance
-Q	incident-response:c	/course/cyber-security-ethical-hacking-comptia/	6.75	200	1	2	?	0		Skill Up is under maintenance
-Q	incident-response:c	/course/cyber-security-ethical-hacking-online-training-cpd-accredited/	6.60	200	1	2	?	0		Skill Up is under maintenance
-Q	end-point-assessment:c	/course/retail-apprenticeship-program-for-sales-associates-cpd-certified/	7.60	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-course:c	/course/python-tensorflow-deep-dive-into-machine-learning/	11.65	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-course:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-course:b	/essential-ai-skills-for-beginners-a-guide-to-launching-your-tech-career/	23.40	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-course:s1	/essential-ai-skills-for-beginners-a-guide-to-launching-your-tech-career/	9.40	200	1	2	?	0		Skill Up is under maintenance
-Q	data-centre-technician:c	/course/data-center-essentials-introduction/	11.80	200	1	2	?	0		Skill Up is under maintenance
-Q	data-centre-technician:c	/course/data-center-essentials-power-electrical/	11.75	200	1	2	?	0		Skill Up is under maintenance
-Q	data-centre-technician:c	/course/data-center-essentials-mechanical-cooling/	11.75	200	1	2	?	0		Skill Up is under maintenance
-Q	eyfs-framework:c	/course/level-5-diploma-in-early-years-education-and-care-eyfs-educator/	20.45	200	1	2	?	0		Skill Up is under maintenance
-Q	eyfs-framework:c	/course/teaching-assistant-early-years-childcare-with-sen-support/	13.60	200	1	2	?	0		Skill Up is under maintenance
-Q	eyfs-framework:c	/course/eyfs-teaching-diploma/	11.85	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-cyber-defence:c	/course/cyber-security-ethical-hacking-comptia/	15.75	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-cyber-defence:c	/course/cyber-security-ethical-hacking-online-training-cpd-accredited/	10.60	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-search-seo:c	/course/search-engine-optimisation-seo/	21.80	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-search-seo:c	/course/search-engine-optimisation-seo-training/	21.75	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-video-tools:c	/course/video-editing-job/	5.85	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-video-tools:c	/course/content-creation-strategies/	5.85	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-video-tools:c	/course/content-creation-content-marketing/	5.85	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	2	?	0		Skill Up is under maintenance
-Q	ai-literacy:b	/essential-ai-skills-for-beginners-a-guide-to-launching-your-tech-career/	9.40	200	1	2	?	0		Skill Up is under maintenance
+N	regulated-qualifications:c	38
+N	open-source-ai:c	28
+Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Best Online Course 2024 ~ Skill Up
+Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training ~ Skill Up
+Q	gdpr-staff:c	/course/gdpr-training-data-protection-compliance-risk-manager/	30.65	200	1	1	course	0		GDPR Training, Data Protection & Compliance Risk Manager ~ Skill Up
+Q	gdpr-staff:c	/course/gdpr-training/	21.90	200	1	1	course	0		GDPR Training ~ Skill Up
+Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT ~ Skill Up
+Q	agentic-ai:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT ~ Skill Up
+Q	agentic-ai:c	/course/tech-skills-mastery-bundle-machine-learning-web-design-chatgpt-keyword-research/	6.45	200	1	1	course	0		Tech Skills Mastery Bundle: Machine Learning, Web Design, ChatGPT & Keyword Research ~ Ski
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence ~ Skill Up
+Q	agentic-ai:s4	/essential-ai-skills-for-beginners-a-guide-to-launching-your-tech-career/	11.40	200	1	1	post	0	2025-01-28	Essential AI Skills for Beginners A Guide to Launching Your Tech Career ~ Skill Up
+Q	ect-induction:c	/course/teacher-training-teaching-assistant-course/	11.75	200	1	1	course	0		Teacher Training & Teaching Assistant Course ~ Skill Up
+Q	ect-induction:c	/course/teaching-assistant-job/	5.85	200	1	1	course	0		Teaching Assistant Job Ready Programme with Career Guide ~ Skill Up
+Q	ect-induction:c	/course/sen-teaching-assistant/	5.85	200	1	1	course	0		SEN Teaching Assistant Training | QLS Level 7 ~ Skill Up
+Q	ect-induction:b	/how-to-achieve-qts-certification/	11.75	200	1	1	post	0	2024-09-23	How to Achieve QTS (Qualified Teacher Status) Certification ~ Skill Up
+Q	ect-induction:s1	/how-to-achieve-qts-certification/	11.75	200	1	1	post	0	2024-09-23	How to Achieve QTS (Qualified Teacher Status) Certification ~ Skill Up
+Q	essential-digital-skills:c	/course/digital-marketing-manager-job-ready-skills-with-career-guide/	8.55	200	1	1	course	0		Digital Marketing Manager Job Ready Skills with Career Guide ~ Skill Up
+Q	essential-digital-skills:c	/course/functional-skills-it-level-2/	5.75	200	1	1	course	0		Functional Skills IT Level 2 Online Course & CPD Certification ~ Skill Up
+Q	essential-digital-skills:c	/course/functional-skills-it-cpd-certified/	5.75	200	1	1	course	0		Functional Skills IT - CPD Certified ~ Skill Up
+Q	essential-digital-skills:b	/20-essential-computer-literacy-skills-for-your-cv/	9.60	200	1	1	post	0	2025-03-25	20 Essential Computer Literacy Skills for Your CV ~ Skill Up
+Q	essential-digital-skills:s1	/20-essential-computer-literacy-skills-for-your-cv/	11.60	200	1	1	post	0	2025-03-25	20 Essential Computer Literacy Skills for Your CV ~ Skill Up
+Q	post-quantum:c	/course/java-cryptography-architecture-messagedigest-mac-pbkdf2/	9.70	200	1	1	course	0		Java Cryptography Architecture: MessageDigest, MAC & PBKDF2 ~ Skill Up
+Q	incident-response:c	/course/cyber-security-training-incident-handling-response/	15.70	200	1	1	course	0		Cyber Security Training: Incident Handling & Response ~ Skill Up
+Q	incident-response:c	/course/cyber-security-ethical-hacking-comptia/	6.75	200	1	1	course	0		Cyber Security, Ethical Hacking & CompTIA ~ Skill Up
+Q	incident-response:c	/course/cyber-security-ethical-hacking-online-training-cpd-accredited/	6.60	200	1	1	course	0		Cyber Security & Ethical Hacking Online Training - CPD Accredited ~ Skill Up
+Q	end-point-assessment:c	/course/retail-apprenticeship-program-for-sales-associates-cpd-certified/	7.60	200	1	1	course	0		Retail Apprenticeship Program for Sales Associates - CPD Certified ~ Skill Up
+Q	ai-course:c	/course/python-tensorflow-deep-dive-into-machine-learning/	11.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning ~ Skill Up
+Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence ~ Skill Up
+Q	ai-course:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT ~ Skill Up
+Q	ai-course:b	/essential-ai-skills-for-beginners-a-guide-to-launching-your-tech-career/	23.40	200	1	1	post	0	2025-01-28	Essential AI Skills for Beginners A Guide to Launching Your Tech Career ~ Skill Up
+Q	ai-course:s1	/essential-ai-skills-for-beginners-a-guide-to-launching-your-tech-career/	9.40	200	1	1	post	0	2025-01-28	Essential AI Skills for Beginners A Guide to Launching Your Tech Career ~ Skill Up
+Q	data-centre-technician:c	/course/data-center-essentials-introduction/	11.80	200	1	1	course	0		Data Center Essentials: Introduction ~ Skill Up
+Q	data-centre-technician:c	/course/data-center-essentials-power-electrical/	11.75	200	1	1	course	0		Data Center Essentials: Power & Electrical ~ Skill Up
+Q	data-centre-technician:c	/course/data-center-essentials-mechanical-cooling/	11.75	200	1	1	course	0		Data Center Essentials: Mechanical & Cooling ~ Skill Up
+Q	eyfs-framework:c	/course/level-5-diploma-in-early-years-education-and-care-eyfs-educator/	20.45	200	1	1	course	0		Level 5 Diploma in Early Years Education and Care (EYFS Educator) ~ Skill Up
+Q	eyfs-framework:c	/course/teaching-assistant-early-years-childcare-with-sen-support/	13.60	200	1	1	course	0		Teaching Assistant & Early Years Childcare with SEN Support ~ Skill Up
+Q	eyfs-framework:c	/course/eyfs-teaching-diploma/	11.85	200	1	1	course	0		EYFS Teaching Diploma ~ Skill Up
+Q	ai-cyber-defence:c	/course/cyber-security-ethical-hacking-comptia/	15.75	200	1	1	course	0		Cyber Security, Ethical Hacking & CompTIA ~ Skill Up
+Q	ai-cyber-defence:c	/course/cyber-security-ethical-hacking-online-training-cpd-accredited/	10.60	200	1	1	course	0		Cyber Security & Ethical Hacking Online Training - CPD Accredited ~ Skill Up
+Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training | Best Online Course 2024 ~ Skill Up
+Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		SEO - Search Engine Optimisation ~ Skill Up
+Q	ai-search-seo:c	/course/search-engine-optimisation-seo/	21.80	200	1	1	course	0		Search Engine Optimisation (SEO) Training ~ Skill Up
+Q	ai-search-seo:c	/course/search-engine-optimisation-seo-training/	21.75	200	1	1	course	0		Search Engine Optimisation (SEO) Training ~ Skill Up
+Q	ai-video-tools:c	/course/video-editing-job/	5.85	200	1	1	course	0		Video Editing Job Ready Programme with Money Back Guarantee ~ Skill Up
+Q	ai-video-tools:c	/course/content-creation-strategies/	5.85	200	1	1	course	0		Content Creation Strategies ~ Skill Up
+Q	ai-video-tools:c	/course/content-creation-content-marketing/	5.85	200	1	1	course	0		Content Creation & Content Marketing Online Course ~ Skill Up
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence ~ Skill Up
+Q	ai-literacy:b	/essential-ai-skills-for-beginners-a-guide-to-launching-your-tech-career/	9.40	200	1	1	post	0	2025-01-28	Essential AI Skills for Beginners A Guide to Launching Your Tech Career ~ Skill Up
+Q	regulated-qualifications:c	/course/regulated-eating-strategies/	9.85	200	1	1	course	0		Regulated Eating Strategies ~ Skill Up
+Q	regulated-qualifications:c	/course/sociology-diploma-level-3/	6.80	200	1	1	course	0		Sociology Diploma Level 3 ~ Skill Up
+Q	regulated-qualifications:c	/course/nutrition-diploma-level-3/	6.80	200	1	1	course	0		Nutrition Diploma - Level 3 | Best Selling Course 2024 ~ Skill Up
+Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning/	16.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning ~ Skill Up
+Q	open-source-ai:c	/course/machine-learning-course-using-python/	10.75	200	1	1	course	0		Machine Learning Course Using Python ~ Skill Up
+Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python | QLS Level 7 ~ Skill Up
