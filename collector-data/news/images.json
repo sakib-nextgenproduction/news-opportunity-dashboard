@@ -2,10 +2,8 @@
  "https://www.gov.uk/guidance/qualification-reform-hub": {
   "page": "https://www.gov.uk/guidance/qualification-reform-hub",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/bb00ae50429b.webp",
   "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-  "w": 640,
-  "h": 336
+  "error": "publisher default image, not article-specific"
  },
  "https://www.bbc.co.uk/news/articles/cq8e00j065nro": {
   "page": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
@@ -39,10 +37,8 @@
  "https://www.gov.uk/government/news/reclaiming-childhood-young-people-at-heart-of-governments-plan-for-britain": {
   "page": "https://www.gov.uk/government/news/reclaiming-childhood-young-people-at-heart-of-governments-plan-for-britain",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/79e2ebe17d03.webp",
   "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-  "w": 640,
-  "h": 336
+  "error": "publisher default image, not article-specific"
  },
  "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534": {
   "page": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
@@ -70,10 +66,8 @@
  "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": {
   "page": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/314173d4f39d.webp",
   "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-  "w": 640,
-  "h": 333
+  "error": "image shows a person's face; not reused"
  },
  "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/": {
   "page": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
@@ -120,34 +114,26 @@
  "https://www.gov.uk/government/statistics/announcements/national-achievement-rate-tables": {
   "page": "https://www.gov.uk/government/statistics/announcements/national-achievement-rate-tables",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/bc96347f31d9.webp",
   "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-  "w": 640,
-  "h": 336
+  "error": "publisher default image, not article-specific"
  },
  "https://www.gov.uk/government/publications/house-of-lords-numeracy-for-life-committee-government-response": {
   "page": "https://www.gov.uk/government/publications/house-of-lords-numeracy-for-life-committee-government-response",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/5ed1d7986635.webp",
   "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-  "w": 640,
-  "h": 336
+  "error": "publisher default image, not article-specific"
  },
  "https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child": {
   "page": "https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/9e81e10b550a.webp",
   "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-  "w": 640,
-  "h": 336
+  "error": "publisher default image, not article-specific"
  },
  "https://www.gov.uk/guidance/prepare-for-the-fe-data-collection-dry-run-2026-to-2027": {
   "page": "https://www.gov.uk/guidance/prepare-for-the-fe-data-collection-dry-run-2026-to-2027",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/95d9e66c8b1f.webp",
   "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-  "w": 640,
-  "h": 336
+  "error": "publisher default image, not article-specific"
  },
  "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272": {
   "page": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
@@ -157,10 +143,8 @@
  "https://www.bbc.co.uk/news/articles/cqe8770kw60go": {
   "page": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/2ee5b77e0994.webp",
   "source_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
-  "w": 640,
-  "h": 360
+  "error": "image shows a person's face; not reused"
  },
  "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand": {
   "page": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
@@ -173,10 +157,8 @@
  "https://www.gov.uk/government/publications/ofquals-action-plan-for-the-prevention-of-qualification-fraud": {
   "page": "https://www.gov.uk/government/publications/ofquals-action-plan-for-the-prevention-of-qualification-fraud",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/7bd167adc1cd.webp",
   "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-  "w": 640,
-  "h": 336
+  "error": "publisher default image, not article-specific"
  },
  "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts": {
   "page": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
@@ -189,10 +171,8 @@
  "https://www.gov.uk/government/publications/subject-knowledge-enhancement-ske-course-directory": {
   "page": "https://www.gov.uk/government/publications/subject-knowledge-enhancement-ske-course-directory",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/5abb53dc7183.webp",
   "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-  "w": 640,
-  "h": 336
+  "error": "publisher default image, not article-specific"
  },
  "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278": {
   "page": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
@@ -207,18 +187,14 @@
  "https://www.computerweekly.com/opinion/Designing-AI-governance-fit-for-scale": {
   "page": "https://www.computerweekly.com/opinion/Designing-AI-governance-fit-for-scale",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/938a3b0e29f3.webp",
   "source_image": "https://www.computerweekly.com/rms/German/Hero-Robot-human-AI-jobs-Aliaksandr-Marko-adobe.png",
-  "w": 640,
-  "h": 213
+  "error": "image shows people's faces; not reused (manual review)"
  },
  "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/": {
   "page": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/82b4cc9627bf.webp",
   "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg",
-  "w": 640,
-  "h": 360
+  "error": "image shows a person's face; not reused"
  },
  "https://www.computerweekly.com/news/366655927/Burnhams-plan-for-Britain-Focus-on-sovereign-chips-and-AI": {
   "page": "https://www.computerweekly.com/news/366655927/Burnhams-plan-for-Britain-Focus-on-sovereign-chips-and-AI",
@@ -236,18 +212,14 @@
  "https://www.gov.uk/government/publications/transfer-of-advanced-learner-loans-to-lifelong-learning-entitlement-approved-qualifications": {
   "page": "https://www.gov.uk/government/publications/transfer-of-advanced-learner-loans-to-lifelong-learning-entitlement-approved-qualifications",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/d40ca9118d55.webp",
   "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-  "w": 640,
-  "h": 336
+  "error": "publisher default image, not article-specific"
  },
  "https://www.gov.uk/government/consultations/key-stage-4-performance-measures-and-targeted-rise-extension": {
   "page": "https://www.gov.uk/government/consultations/key-stage-4-performance-measures-and-targeted-rise-extension",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/d83c1232131b.webp",
   "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-  "w": 640,
-  "h": 336
+  "error": "publisher default image, not article-specific"
  },
  "https://www.computerweekly.com/news/366655911/Amazon-could-be-forced-to-disclose-info-on-use-of-anti-union-AI": {
   "page": "https://www.computerweekly.com/news/366655911/Amazon-could-be-forced-to-disclose-info-on-use-of-anti-union-AI",
@@ -268,10 +240,8 @@
  "https://www.gov.uk/guidance/school-resource-management-training-and-support": {
   "page": "https://www.gov.uk/guidance/school-resource-management-training-and-support",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/1599e4f8795f.webp",
   "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-  "w": 640,
-  "h": 336
+  "error": "publisher default image, not article-specific"
  },
  "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": {
   "page": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -284,10 +254,8 @@
  "https://www.gov.uk/government/publications/occupations-in-demand-2026": {
   "page": "https://www.gov.uk/government/publications/occupations-in-demand-2026",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/9bfcbde51355.webp",
   "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-  "w": 640,
-  "h": 336
+  "error": "publisher default image, not article-specific"
  },
  "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266": {
   "page": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
@@ -310,18 +278,14 @@
  "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/": {
   "page": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/1fd9096066a5.webp",
   "source_image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
-  "w": 640,
-  "h": 427
+  "error": "image shows a person's face; not reused"
  },
  "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o": {
   "page": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/e223a2c59c34.webp",
   "source_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-  "w": 640,
-  "h": 360
+  "error": "image shows a person's face; not reused"
  },
  "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": {
   "page": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
@@ -355,10 +319,8 @@
  "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/": {
   "page": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/25955f319181.webp",
   "source_image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
-  "w": 640,
-  "h": 407
+  "error": "image shows a person's face; not reused"
  },
  "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/": {
   "page": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
@@ -371,26 +333,20 @@
  "https://elearningindustry.com/lms-reports-the-key-reporting-features-analytics-enterprise-organizations-need": {
   "page": "https://elearningindustry.com/lms-reports-the-key-reporting-features-analytics-enterprise-organizations-need",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/918dc5c0bed9.webp",
   "source_image": "https://cdn.elearningindustry.com/wp-content/uploads/2026/12/d49ad70992a44dfad79779cccffec8a6.jpeg",
-  "w": 640,
-  "h": 359
+  "error": "image shows a person's face; not reused"
  },
  "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/": {
   "page": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/20d7738e2d90.webp",
   "source_image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
-  "w": 640,
-  "h": 427
+  "error": "image shows a person's face; not reused"
  },
  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": {
   "page": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/68b223ca4c39.webp",
   "source_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__EmbeddingGemma-Biome.width-1300.png",
-  "w": 640,
-  "h": 360
+  "error": "image shows a person's face; not reused"
  },
  "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/": {
   "page": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
@@ -419,10 +375,8 @@
  "https://elearningindustry.com/how-businesses-can-implement-an-effective-customer-education-strategy": {
   "page": "https://elearningindustry.com/how-businesses-can-implement-an-effective-customer-education-strategy",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/391d2438bce0.webp",
   "source_image": "https://cdn.elearningindustry.com/wp-content/uploads/2026/12/shutterstock_2613914597-1024x598.jpg",
-  "w": 640,
-  "h": 374
+  "error": "image shows a person's face; not reused"
  },
  "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290": {
   "page": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
@@ -432,18 +386,14 @@
  "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam": {
   "page": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/dd59bb9586aa.webp",
   "source_image": "https://i.guim.co.uk/img/media/434aa4aecd14c13dcc5542b4e7e0cede2117273c/0_0_1130_904/master/1130.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2868965fcc3ea6138c5821aa873113ff",
-  "w": 640,
-  "h": 336
+  "error": "image shows a person's face; not reused"
  },
  "https://elearningindustry.com/lms-for-customer-training-use-cases-features-and-how-to-choose-the-right-platform": {
   "page": "https://elearningindustry.com/lms-for-customer-training-use-cases-features-and-how-to-choose-the-right-platform",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/c8ff02b361d0.webp",
   "source_image": "https://cdn.elearningindustry.com/wp-content/uploads/2026/12/LMS-For-Customer-Training-Use-Cases-Features-And-How-To-Choose-The-Right-Platform.jpg",
-  "w": 640,
-  "h": 360
+  "error": "image shows people's faces; not reused (manual review)"
  },
  "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission": {
   "page": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
@@ -464,10 +414,8 @@
  "https://www.gov.uk/government/publications/recruitment-resources-for-initial-teacher-training-providers": {
   "page": "https://www.gov.uk/government/publications/recruitment-resources-for-initial-teacher-training-providers",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/b51eb74b7835.webp",
   "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-  "w": 640,
-  "h": 336
+  "error": "publisher default image, not article-specific"
  },
  "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049": {
   "page": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
@@ -485,10 +433,8 @@
  "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs": {
   "page": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/e36e1dc61921.webp",
   "source_image": "https://i.guim.co.uk/img/media/f271984770f0267a43bddb14081b0c2984924a64/50_15_2854_2283/master/2854.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=38b1e5bba1c2ce3e7eac4dd226127a36",
-  "w": 640,
-  "h": 336
+  "error": "image shows a person's face; not reused"
  },
  "https://www.computerweekly.com/news/366655999/Commvault-AI-driven-enterprises-must-rethink-cyber-recovery-as-continuous-process": {
   "page": "https://www.computerweekly.com/news/366655999/Commvault-AI-driven-enterprises-must-rethink-cyber-recovery-as-continuous-process",
@@ -514,10 +460,8 @@
  "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o": {
   "page": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/b7862217bd52.webp",
   "source_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
-  "w": 640,
-  "h": 360
+  "error": "image shows a person's face; not reused"
  },
  "https://www.bbc.co.uk/news/articles/c3pw4glkp202o": {
   "page": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
@@ -530,10 +474,8 @@
  "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else": {
   "page": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/0ca2da74204f.webp",
   "source_image": "https://images.ctfassets.net/eflsecw4kznd/1BXS15mqvwHzSS4ORcRA2W/12c405ab3f8fc802cb53a3d864a6e09f/shutterstock_2577465591.jpg?w=1200",
-  "w": 640,
-  "h": 427
+  "error": "image shows a person's face; not reused"
  },
  "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165": {
   "page": "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
@@ -543,10 +485,8 @@
  "https://www.bbc.co.uk/news/articles/cr782p8756ggo": {
   "page": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/cefe6658d205.webp",
   "source_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
-  "w": 640,
-  "h": 360
+  "error": "image shows people's faces; not reused (manual review)"
  },
  "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146": {
   "page": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
@@ -556,18 +496,14 @@
  "https://elearningindustry.com/thought-leader-qa-discussing-why-ai-makes-strategic-ld-non-negotiable-with-david-james": {
   "page": "https://elearningindustry.com/thought-leader-qa-discussing-why-ai-makes-strategic-ld-non-negotiable-with-david-james",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/8416e789c510.webp",
   "source_image": "https://cdn.elearningindustry.com/wp-content/uploads/2026/12/eLearning-Trailblazer_David-James.png",
-  "w": 640,
-  "h": 359
+  "error": "image shows a person's face; not reused"
  },
  "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools": {
   "page": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/0f0c0fb8ebca.webp",
   "source_image": "https://i.guim.co.uk/img/media/a2822da8cc25563517dfe9429eba3429a8fd42f8/554_0_4990_3993/master/4990.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0c8e603a6b16e215dea5b58ccd72c507",
-  "w": 640,
-  "h": 336
+  "error": "image shows a person's face; not reused"
  },
  "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california": {
   "page": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
@@ -588,10 +524,8 @@
  "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show": {
   "page": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/89e5c34f5b2b.webp",
   "source_image": "https://i.guim.co.uk/img/media/f08bc69f7c287bc38d47c342528b604b2f0d869b/178_0_1875_1500/master/1875.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=73b74d57cc5546ba4e3e9e83de517d4e",
-  "w": 640,
-  "h": 336
+  "error": "image shows a person's face; not reused"
  },
  "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115": {
   "page": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
@@ -606,10 +540,8 @@
  "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": {
   "page": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/0b0d32334bf4.webp",
   "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
-  "w": 640,
-  "h": 360
+  "error": "image shows a person's face; not reused"
  },
  "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers": {
   "page": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
@@ -635,10 +567,8 @@
  "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety": {
   "page": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/dba64e12b8b4.webp",
   "source_image": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4bcad3d2f770b5e37ae4005aa1720c47",
-  "w": 640,
-  "h": 336
+  "error": "image shows a person's face; not reused"
  },
  "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/": {
   "page": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
@@ -664,10 +594,8 @@
  "https://www.gov.uk/government/publications/epa-qualification-level-conditions-and-requirements": {
   "page": "https://www.gov.uk/government/publications/epa-qualification-level-conditions-and-requirements",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/ef44ce5afb45.webp",
   "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-  "w": 640,
-  "h": 336
+  "error": "publisher default image, not article-specific"
  },
  "https://www.computerweekly.com/news/366655907/Liverpool-fans-caught-up-in-third-party-breach": {
   "page": "https://www.computerweekly.com/news/366655907/Liverpool-fans-caught-up-in-third-party-breach",
@@ -701,10 +629,8 @@
  "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/": {
   "page": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/466db88afb32.webp",
   "source_image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
-  "w": 640,
-  "h": 320
+  "error": "image shows a person's face; not reused"
  },
  "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/": {
   "page": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",

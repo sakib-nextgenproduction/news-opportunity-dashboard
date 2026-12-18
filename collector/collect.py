@@ -14,6 +14,7 @@ from pathlib import Path
 from urllib.parse import urlparse, urljoin, quote
 from urllib import robotparser
 import requests
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from defusedxml import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -176,6 +177,8 @@ def collect_news_images(limit=60, keep_days=10):
             if not img:
                 raise RuntimeError('no og:image or twitter:image on the article')
             img = urljoin(r.url, unescape(img))
+            if re.search(r'(govuk-opengraph-image|/default[-_]?(og|share|social)|placeholder|logo)', img, re.I):
+                raise RuntimeError('publisher default image, not article-specific')
             ir = get(img, timeout=20, tries=1)
             if ir.status_code != 200 or not ir.headers.get('content-type', '').startswith('image/'):
                 raise RuntimeError(f'image HTTP {ir.status_code}')
@@ -184,6 +187,12 @@ def collect_news_images(limit=60, keep_days=10):
                 raise RuntimeError('image too small to use')
             w = 640; h = round(im.height * w / im.width)
             im = im.resize((w, h), Image.LANCZOS)
+            try:
+                from faces import has_face
+                if has_face(im):
+                    raise RuntimeError("image shows a person's face; not reused")
+            except ImportError:
+                raise RuntimeError('face check unavailable; image not used')
             name = hashlib.sha1(i['url'].encode()).hexdigest()[:12] + '.webp'
             im.save(MEDIA / name, 'WEBP', quality=62, method=4)
             rec.update({'file': 'media/news/' + name, 'source_image': img, 'w': w, 'h': h})
