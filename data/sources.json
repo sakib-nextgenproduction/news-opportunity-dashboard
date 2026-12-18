@@ -190,7 +190,8 @@
    "region": "uk",
    "feed": "https://www.carehomeprofessional.com/feed/",
    "sector_hint": "Adult social care",
-   "enabled": true
+   "enabled": false,
+   "disabled_note": "Returns HTTP 403 to the automated collector (bot protection); not bypassed."
   },
   {
    "id": "schools-week",
@@ -198,7 +199,8 @@
    "region": "uk",
    "feed": "https://schoolsweek.co.uk/feed/",
    "sector_hint": "Teaching, SEN and schools",
-   "enabled": true
+   "enabled": false,
+   "disabled_note": "Returns HTTP 403 to the automated collector (bot protection); not bypassed."
   },
   {
    "id": "personnel-today",
@@ -206,7 +208,8 @@
    "region": "uk",
    "feed": "https://www.personneltoday.com/feed/",
    "sector_hint": "HR, workplace skills and careers",
-   "enabled": true
+   "enabled": false,
+   "disabled_note": "Returns HTTP 403 to the automated collector (bot protection); not bypassed."
   },
   {
    "id": "hr-dive",
@@ -214,6 +217,30 @@
    "region": "global",
    "feed": "https://www.hrdive.com/feeds/news/",
    "sector_hint": "HR and workforce (global)",
+   "enabled": true
+  },
+  {
+   "id": "gov-cqc",
+   "publisher": "Care Quality Commission (GOV.UK)",
+   "region": "uk",
+   "feed": "https://www.gov.uk/government/organisations/care-quality-commission.atom",
+   "sector_hint": "Health and social care regulation (official)",
+   "enabled": true
+  },
+  {
+   "id": "gov-nhse",
+   "publisher": "NHS England (GOV.UK)",
+   "region": "uk",
+   "feed": "https://www.gov.uk/government/organisations/nhs-england.atom",
+   "sector_hint": "Healthcare workforce (official)",
+   "enabled": true
+  },
+  {
+   "id": "gov-dbt",
+   "publisher": "Department for Business and Trade (GOV.UK)",
+   "region": "uk",
+   "feed": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+   "sector_hint": "Business and employment (official)",
    "enabled": true
   }
  ]

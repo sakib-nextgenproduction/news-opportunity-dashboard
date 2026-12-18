@@ -1,0 +1,777 @@
+{
+ "written_on": "2026-12-18",
+ "note": "Written by the daily run in our own words. status: confirmed = reported fact or official publication; prediction = forecast; opinion = commentary.",
+ "stories": {
+  "32b613c360": {
+   "industry": "health",
+   "status": "confirmed",
+   "opportunity": "Expect more employers, schools and care providers to look for ADHD, autism and mental health awareness training as the review's findings are discussed.",
+   "course_terms": [
+    [
+     "adhd",
+     10
+    ],
+    [
+     "autism",
+     10
+    ],
+    [
+     "neurodiversity",
+     8
+    ],
+    [
+     "mental-health-awareness",
+     8
+    ]
+   ],
+   "blog": {
+    "title": "ADHD and autism support: what the independent review means for workplaces and schools",
+    "kw": "adhd and autism support",
+    "secondary": [
+     "adhd awareness training",
+     "autism awareness",
+     "neurodiversity at work"
+    ],
+    "intent": "Informational",
+    "why_traffic": "People search for what a new government report means for them, and ADHD and autism are long-running high-interest topics."
+   },
+   "ideas": [
+    "adhd-autism-support"
+   ]
+  },
+  "506c038daa": {
+   "industry": "health",
+   "status": "confirmed",
+   "opportunity": "Care managers will be planning 2027 training against these priorities: a chance for care-certificate-style and safeguarding content.",
+   "course_terms": [
+    [
+     "care-certificate",
+     10
+    ],
+    [
+     "adult-social-care",
+     10
+    ],
+    [
+     "health-and-social-care",
+     8
+    ],
+    [
+     "safeguarding-adults",
+     8
+    ]
+   ],
+   "blog": {
+    "title": "Adult social care priorities for 2027 to 2028: what care providers should plan for",
+    "kw": "adult social care priorities",
+    "secondary": [
+     "adult social care training",
+     "care certificate",
+     "safeguarding adults"
+    ],
+    "intent": "Informational",
+    "why_traffic": "Care managers search for plain-English summaries of new DHSC guidance."
+   },
+   "ideas": []
+  },
+  "98a890d2ed": {
+   "industry": "health",
+   "status": "confirmed",
+   "opportunity": "Useful evidence for blogs on quality of care; no new course need on its own.",
+   "course_terms": [
+    [
+     "adult-social-care",
+     10
+    ],
+    [
+     "health-and-social-care",
+     8
+    ]
+   ],
+   "blog": null,
+   "ideas": []
+  },
+  "6fcaad83a4": {
+   "industry": "health",
+   "status": "confirmed",
+   "opportunity": "Health professionals are being drawn into AI work, which points to AI literacy courses aimed at clinicians and health staff.",
+   "course_terms": [
+    [
+     "ai-in-healthcare",
+     12
+    ],
+    [
+     "healthcare-ai",
+     10
+    ],
+    [
+     "artificial-intelligence",
+     5
+    ]
+   ],
+   "blog": {
+    "title": "AI in healthcare: what doctors and nurses need to know",
+    "kw": "ai in healthcare",
+    "secondary": [
+     "ai for doctors",
+     "ai in nhs",
+     "healthcare ai training"
+    ],
+    "intent": "Informational",
+    "why_traffic": "AI in healthcare is a growing search topic among clinicians and students."
+   },
+   "ideas": [
+    "ai-for-health-professionals"
+   ]
+  },
+  "213eb0ee86": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "A UK-relevant example of Copilot and agents in a big employer: supports Copilot at work course promotion.",
+   "course_terms": [
+    [
+     "copilot",
+     12
+    ],
+    [
+     "microsoft-copilot",
+     12
+    ]
+   ],
+   "blog": {
+    "title": "How companies like AstraZeneca use Microsoft Copilot at work",
+    "kw": "microsoft copilot at work",
+    "secondary": [
+     "copilot training",
+     "copilot for business",
+     "ai agents at work"
+    ],
+    "intent": "Informational",
+    "why_traffic": "Workers asked to use Copilot search for real examples and how-tos."
+   },
+   "ideas": []
+  },
+  "66e13ccebd": {
+   "industry": "teaching",
+   "status": "confirmed",
+   "opportunity": "Settings told to improve practice may look for EYFS refreshers for their staff.",
+   "course_terms": [
+    [
+     "eyfs",
+     12
+    ],
+    [
+     "early-years",
+     10
+    ],
+    [
+     "early-years-foundation-stage",
+     10
+    ]
+   ],
+   "blog": null,
+   "ideas": []
+  },
+  "349cb54798": {
+   "industry": "teaching",
+   "status": "confirmed",
+   "opportunity": "Interest in teaching in further education; our teaching-skills courses could fit people exploring this route, but check what each course claims before promoting it.",
+   "course_terms": [
+    [
+     "teaching-skills",
+     8
+    ],
+    [
+     "teacher-training",
+     8
+    ],
+    [
+     "further-education",
+     6
+    ]
+   ],
+   "blog": null,
+   "ideas": []
+  },
+  "e96e502362": {
+   "industry": "teaching",
+   "status": "confirmed",
+   "opportunity": "Context for teacher-facing blogs on lesson planning; no direct course need.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "2c19ee1a83": {
+   "industry": "careers",
+   "status": "confirmed",
+   "opportunity": "Young people out of work or study are an audience for employability, CV and interview skills courses.",
+   "course_terms": [
+    [
+     "employability",
+     12
+    ],
+    [
+     "employability-skill",
+     12
+    ],
+    [
+     "cv-writing",
+     8
+    ],
+    [
+     "interview-skill",
+     8
+    ]
+   ],
+   "blog": {
+    "title": "Not in work or education at 16 to 24? Skills that help you take the next step",
+    "kw": "employability skills for young people",
+    "secondary": [
+     "neet support",
+     "cv writing tips",
+     "interview skills"
+    ],
+    "intent": "Informational",
+    "why_traffic": "Young people and their parents search for practical next steps."
+   },
+   "ideas": [
+    "employability-young-people"
+   ]
+  },
+  "cd5fd25908": {
+   "industry": "careers",
+   "status": "confirmed",
+   "opportunity": "Read the report for named skill gaps by sector: each one is a candidate course or blog topic once validated with search data.",
+   "course_terms": [],
+   "blog": {
+    "title": "The skills employers in England say they cannot find",
+    "kw": "skills shortages uk",
+    "secondary": [
+     "in demand skills uk",
+     "skills gap",
+     "jobs in demand"
+    ],
+    "intent": "Informational",
+    "why_traffic": "Career changers regularly search for in-demand skills and shortages."
+   },
+   "ideas": []
+  },
+  "52bd70c370": {
+   "industry": "education",
+   "status": "confirmed",
+   "opportunity": "Background for career-change content; no direct course link.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "04c5efca72": {
+   "industry": "business",
+   "status": "confirmed",
+   "opportunity": "Managers leading AI adoption need guidance on recognition and change: a leadership and change-management angle.",
+   "course_terms": [
+    [
+     "change-management",
+     10
+    ],
+    [
+     "leadership",
+     6
+    ],
+    [
+     "management",
+     5
+    ]
+   ],
+   "blog": {
+    "title": "Who gets the credit when AI helps? Managing teams through AI change",
+    "kw": "managing teams with ai",
+    "secondary": [
+     "ai change management",
+     "leadership and ai",
+     "ai at work"
+    ],
+    "intent": "Informational",
+    "why_traffic": "Managers search for practical advice on leading AI adoption."
+   },
+   "ideas": []
+  },
+  "807f1edcf6": {
+   "industry": "business",
+   "status": "confirmed",
+   "opportunity": "Recruiters and hiring managers are an audience for recruitment skills content.",
+   "course_terms": [
+    [
+     "recruitment",
+     12
+    ],
+    [
+     "recruitment-consultant",
+     10
+    ],
+    [
+     "hr",
+     5
+    ]
+   ],
+   "blog": {
+    "title": "Why hiring is slower than ever and how to speed it up",
+    "kw": "how to reduce time to hire",
+    "secondary": [
+     "time to hire",
+     "recruitment process",
+     "hiring tips"
+    ],
+    "intent": "Informational",
+    "why_traffic": "Hiring managers search for ways to fix slow recruitment."
+   },
+   "ideas": []
+  },
+  "6f050d677f": {
+   "industry": "business",
+   "status": "confirmed",
+   "opportunity": "Front-line staff say they lack customer service preparation: a direct fit for customer service courses.",
+   "course_terms": [
+    [
+     "customer-service",
+     12
+    ],
+    [
+     "customer-care",
+     8
+    ]
+   ],
+   "blog": {
+    "title": "Customer service skills front-line staff need in 2027",
+    "kw": "customer service skills",
+    "secondary": [
+     "customer service training",
+     "front line staff training",
+     "customer care"
+    ],
+    "intent": "Informational",
+    "why_traffic": "Customer service skills is an evergreen search topic for job seekers and employers."
+   },
+   "ideas": []
+  },
+  "4711318746": {
+   "industry": "ai",
+   "status": "opinion",
+   "opportunity": "Opinion: supports content on governing AI agents; not proof of course demand.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": [
+    "ai-agent-oversight"
+   ]
+  },
+  "6a681ce36d": {
+   "industry": "ai",
+   "status": "opinion",
+   "opportunity": "Opinion: supports content on governing AI agents; not proof of course demand.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": [
+    "ai-agent-oversight"
+   ]
+  },
+  "634de95b31": {
+   "industry": "it",
+   "status": "prediction",
+   "opportunity": "Forecast: tighter IT budgets favour upskilling existing staff, a useful angle for IT course promotion.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "73562f1d93": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Strong real-world example for cyber awareness training on social engineering and fake job interviews.",
+   "course_terms": [
+    [
+     "cyber-security-awareness",
+     12
+    ],
+    [
+     "cyber-awareness",
+     10
+    ],
+    [
+     "social-engineering",
+     8
+    ]
+   ],
+   "blog": {
+    "title": "Fake job interviews: how attackers use recruitment to break in",
+    "kw": "fake job interview scam",
+    "secondary": [
+     "social engineering",
+     "recruitment scams",
+     "cyber security awareness"
+    ],
+    "intent": "Informational",
+    "why_traffic": "Job seekers and employers search for recruitment scam warnings."
+   },
+   "ideas": []
+  },
+  "3ddfa12122": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "More UK public-sector disruption: supports incident response content.",
+   "course_terms": [
+    [
+     "incident-response",
+     12
+    ],
+    [
+     "cyber-security-incident",
+     10
+    ]
+   ],
+   "blog": null,
+   "ideas": []
+  },
+  "e158046cd0": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Named skills gap in PostgreSQL among firms leaving Oracle: a possible database course, needs search validation.",
+   "course_terms": [
+    [
+     "postgresql",
+     12
+    ],
+    [
+     "sql",
+     6
+    ],
+    [
+     "database",
+     6
+    ]
+   ],
+   "blog": {
+    "title": "Moving from Oracle to PostgreSQL: the skills you need",
+    "kw": "postgresql for oracle dba",
+    "secondary": [
+     "postgresql course",
+     "learn postgresql",
+     "oracle to postgresql migration"
+    ],
+    "intent": "Informational",
+    "why_traffic": "Database staff research migration skills before projects start."
+   },
+   "ideas": [
+    "postgresql-skills"
+   ]
+  },
+  "e2ef6912a0": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Keeps online safety compliance in the news; a weak link to our courses.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "81b4bc3eb6": {
+   "industry": "education",
+   "status": "opinion",
+   "opportunity": "Opinion: L&D teams using AI to write courses need fact-checking and AI literacy skills.",
+   "course_terms": [
+    [
+     "instructional-design",
+     10
+    ],
+    [
+     "elearning",
+     6
+    ],
+    [
+     "ai",
+     4
+    ]
+   ],
+   "blog": null,
+   "ideas": [
+    "ai-for-ld-teams"
+   ]
+  },
+  "c6dacd8825": {
+   "industry": "careers",
+   "status": "confirmed",
+   "opportunity": "AI salaries draw career changers; promote AI courses carefully without implying these salaries.",
+   "course_terms": [
+    [
+     "artificial-intelligence",
+     10
+    ],
+    [
+     "machine-learning",
+     8
+    ]
+   ],
+   "blog": null,
+   "ideas": []
+  },
+  "0a2759ed72": {
+   "industry": "ai",
+   "status": "opinion",
+   "opportunity": "Worldwide signal that AI deployment skills are short; supports AI course content.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "2d01740fb7": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "Background for AI literacy content; no direct course need.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "679925a0c2": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "Background on AI chip supply; no direct course or content opportunity for our brands.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "68c4363ec0": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "Schools and parents are asking how AI tools should be used with children: an angle for AI-for-teachers and online safety content.",
+   "course_terms": [],
+   "blog": {
+    "title": "AI tools in schools: what the Google settlement means for teachers",
+    "kw": "ai in schools",
+    "secondary": [
+     "ai for teachers",
+     "ai in the classroom",
+     "children and ai safety"
+    ],
+    "intent": "Informational",
+    "why_traffic": "Teachers and parents search for guidance after big AI-and-children stories."
+   },
+   "ideas": []
+  },
+  "c15cad6f2d": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "Legal pressure on AI firms keeps AI governance in the news: supports AI governance content.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "0edb062205": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Another supplier breach of personal data: a timely GDPR and breach-response example.",
+   "course_terms": [
+    [
+     "gdpr",
+     12
+    ],
+    [
+     "data-protection",
+     10
+    ]
+   ],
+   "blog": null,
+   "ideas": []
+  },
+  "0d8a13b42e": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "The scale of UK attacks supports cyber awareness training for every organisation.",
+   "course_terms": [
+    [
+     "cyber-security-awareness",
+     12
+    ],
+    [
+     "cyber-awareness",
+     10
+    ]
+   ],
+   "blog": {
+    "title": "Britain faces 100 cyber attacks a week: what every employee should know",
+    "kw": "cyber security awareness",
+    "secondary": [
+     "cyber security for employees",
+     "phishing awareness",
+     "cyber security training"
+    ],
+    "intent": "Informational",
+    "why_traffic": "Rising national attack figures send employers and staff searching for basics."
+   },
+   "ideas": []
+  },
+  "c913e4bdc4": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "AI-assisted hacking raises demand for security skills, including AI in cyber security.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "d475ccd61a": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "AI now built for cyber defence: supports AI in cyber security course content.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "f1c099861d": {
+   "industry": "teaching",
+   "status": "confirmed",
+   "opportunity": "Updated ECT induction guidance: early career teachers and mentors will search for what changed.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "e1ed04428a": {
+   "industry": "teaching",
+   "status": "confirmed",
+   "opportunity": "Republished EYFS framework: practitioners will check what it says.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "46bea58caf": {
+   "industry": "careers",
+   "status": "confirmed",
+   "opportunity": "Laid-off tech workers retraining for AI roles are an audience for AI courses.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "9bfcbde513": {
+   "industry": "careers",
+   "status": "confirmed",
+   "opportunity": "The official list of occupations in demand is a source for new course ideas; validate each with search data.",
+   "course_terms": [],
+   "blog": {
+    "title": "Occupations in demand in 2026: where the jobs are",
+    "kw": "jobs in demand uk",
+    "secondary": [
+     "occupations in demand",
+     "skills shortage jobs",
+     "career change"
+    ],
+    "intent": "Informational",
+    "why_traffic": "Career changers search for in-demand jobs every year."
+   },
+   "ideas": []
+  },
+  "7b440cea8c": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Real ICO enforcement over weak passwords and missing MFA: strong GDPR and cyber training example.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "fcb1ec913b": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "Banks setting rules for AI agents: supports agentic AI and AI governance content.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": [
+    "ai-agent-oversight"
+   ]
+  },
+  "76c0668f7f": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "New open models support content on choosing AI models.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "c2431685fe": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "Bot traffic data matters to marketers and SEO content.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "45e278bff3": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Search changes for signed-out users matter to SEO learners.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "1fd9096066": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "New real-time AI model; background only.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "7557cda062": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "AI misuse lawsuit; background for AI safety content, handle sensitively.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "dd59bb9586": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "AI-made content flooding games: background for video and creative content.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "79e2ebe17d": {
+   "industry": "teaching",
+   "status": "confirmed",
+   "opportunity": "Government plan for young people: background for teaching and youth-work content.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "52d3cfc1fd": {
+   "industry": "education",
+   "status": "confirmed",
+   "opportunity": "PISA results for England: context for teacher-facing content.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  },
+  "1599e4f879": {
+   "industry": "teaching",
+   "status": "confirmed",
+   "opportunity": "DfE guidance on training school business professionals: an audience for school administration and finance courses.",
+   "course_terms": [
+    [
+     "school-business",
+     10
+    ],
+    [
+     "school-administration",
+     10
+    ],
+    [
+     "school-business-manager",
+     10
+    ]
+   ],
+   "blog": null,
+   "ideas": []
+  },
+  "d3695db6fa": {
+   "industry": "education",
+   "status": "confirmed",
+   "opportunity": "L&D maturity report: context for L&D-facing content.",
+   "course_terms": [],
+   "blog": null,
+   "ideas": []
+  }
+ }
+}

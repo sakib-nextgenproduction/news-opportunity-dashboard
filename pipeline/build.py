@@ -119,9 +119,20 @@ def substantiated(slug_path, title, phrases):
 
 OPPS = json.load(open(DATA / 'opportunities.json'))
 OPP_BY = {o['id']: o for o in OPPS}
+# Story enrichment (industry, confirmed/prediction/opinion, opportunity, course terms, blog idea) and
+# potential new course ideas, both written by the daily run in our own words.
+ENR = {}
+for _p in sorted(glob.glob(str(DATA / 'news_enrich_*.json'))):
+    ENR.update(json.load(open(_p)).get('stories', {}))
+IDEAS = json.load(open(DATA / 'course_ideas.json')).get('ideas', []) if (DATA / 'course_ideas.json').exists() else []
+IDEA_BY = {i['id']: i for i in IDEAS}
 
 def phrases_for(qid):
     oid, part = qid.split(':')
+    if oid.startswith('news-'):
+        return (ENR.get(oid[5:]) or {}).get('course_terms', [])
+    if oid.startswith('idea-'):
+        return (IDEA_BY.get(oid[5:]) or {}).get('course_terms', [])
     o = OPP_BY.get(oid)
     if not o:
         return []
@@ -206,7 +217,7 @@ def discontinued(*texts):
 def candidates():
     """Flatten crawl results into candidate records with verification verdicts."""
     rows = []
-    live_ids = {o['id'] for o in OPPS}
+    live_ids = {o['id'] for o in OPPS} | {'news-' + k for k in ENR} | {'idea-' + k for k in IDEA_BY}
     for host, c in CRAWL.items():
         b = HOST2BRAND.get(host)
         if not b:
@@ -798,6 +809,54 @@ def main():
                        'title_mismatch': sum(1 for x in CANDS if x['brand'] == b['brand'] and x['reject_reason'] == 'Title does not match the URL slug')})
     COLL_SRC = insights.collector_sources()
     img_stats = insights.attach_images(NEWS, SITE)
+    def checked_courses(prefix):
+        out = {}
+        for c in sorted((c for c in CANDS if c['qid'].startswith(prefix) and c['verified'] and c['kind'] == 'course'), key=lambda c: -c['score']):
+            k = c['qid'][len(prefix):].split(':')[0]
+            lst = out.setdefault(k, [])
+            if len(lst) < 3 and all(x['brand'] != c['brand'] for x in lst):
+                lst.append({'brand': c['brand'], 'url': c['url'], 'title': c['title']})
+        return out
+    def depth(prefix):
+        out = {}
+        for b in BRANDS:
+            for q, n in (CRAWL.get(host_of(b)) or {}).get('depth', {}).items():
+                if q.startswith(prefix) and n:
+                    out.setdefault(q[len(prefix):].split(':')[0], {})[b['brand']] = n
+        return out
+    SC, SD = checked_courses('news-'), depth('news-')
+    IND = {'ai': 'ai', 'it': 'it', 'elearning': 'education'}
+    for n in NEWS:
+        e = ENR.get(n['id']) or {}
+        n['industry'] = n.get('industry') or e.get('industry') or IND.get(n.get('cat'), 'other')
+        for k in ('status', 'opportunity', 'blog', 'ideas'):
+            if e.get(k):
+                n[k] = e[k]
+        if e:
+            n['useful'] = bool(e.get('course_terms') or e.get('blog') or e.get('ideas'))  # False = background only
+        if n['id'] in SC:
+            n['courses'] = SC[n['id']]
+        if n['id'] in SD:
+            n['brand_depth'] = dict(sorted(SD[n['id']].items(), key=lambda x: -x[1]))
+    IC, ID_ = checked_courses('idea-'), depth('idea-')
+    TS_IDEAS = insights.trend_series([{'id': 'idea-' + i['id']} for i in IDEAS])
+    COURSE_IDEAS = []
+    for i in IDEAS:
+        if discontinued(i.get('title', ''), i.get('topic', '')):
+            continue
+        sids = [s for s in i.get('story_ids', []) if any(n['id'] == s for n in NEWS)]
+        COURSE_IDEAS.append(dict(i, story_ids=sids, existing=IC.get(i['id'], []), catalogue_depth=ID_.get(i['id'], {}),
+                                 trend=TS_IDEAS.get('idea-' + i['id'])))
+    BLOG_IDEAS = []
+    for n in NEWS:
+        b = n.get('blog')
+        if not b:
+            continue
+        lo = next((o for o in OUT_OPPS if n['id'] in o['story_ids'] or (n.get('event') and n['event'] in (o.get('events') or []))), None)
+        c = (lo or {}).get('course') or (n.get('courses') or [None])[0]
+        BLOG_IDEAS.append(dict(b, story_id=n['id'], published=n['published'], industry=n['industry'], opp=(lo or {}).get('id'),
+                               course=c if isinstance(c, dict) and not discontinued(c.get('url'), c.get('title')) else None,
+                               course_source='verified with the keyword suggestion' if lo and lo.get('course') else ('page checked by the collector' if c else None)))
     FEATURED = insights.featured_news(NEWS, OUT_OPPS, NOW)
     COMP = insights.competitor_opportunities(OUT_OPPS, BRANDS, DEMAND)
     insights.attach_competitor_images(COMP, SITE)
@@ -826,6 +885,8 @@ def main():
              'Title does not match the URL slug': 'Page served a title that does not match its URL'}
     rej_pages = {}
     for c in CANDS:
+        if c['qid'].startswith(('news-', 'idea-')):
+            continue  # story and idea checks are not catalogue faults
         if c['verified']:
             continue
         reason = c['reject_reason'] or 'Failed page check'
@@ -847,6 +908,7 @@ def main():
               'featured': FEATURED, 'competitors': COMP, 'trend_series': TSER,
               'headline': insights.daily_headline(FEATURED, NEWS, insights._load(DATA / 'briefing.json', {}), NOW.astimezone(__import__('zoneinfo').ZoneInfo('Europe/London')).date().isoformat()),
               'collector': insights._load(ROOT / 'collector-data' / 'status.json', {}),
+              'course_ideas': COURSE_IDEAS, 'blog_ideas': BLOG_IDEAS,
               'marketing': marketing.build(DATA, NEWS, OUT_OPPS, rising, trending, TSER, NOW),
               'stats': {'courses': sum(b['course_urls'] for b in brands), 'posts': sum(b['blog_urls'] for b in brands),
                         'brands_crawled': sum(1 for b in brands if b['last_crawl']), 'candidates_checked': len(CANDS),

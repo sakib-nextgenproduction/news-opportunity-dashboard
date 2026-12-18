@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "lead_event": "nvidia-chip-theft",
- "headline": "California police arrest suspects over a $200m Nvidia chip theft and recover the chips",
+ "lead_event": "uk-retail-breaches",
+ "headline": "A wave of supplier breaches exposes UK customers' data, from Blue Badge holders to Liverpool fans",
  "note": "Written by the daily run about the lead featured story. Used only while it is dated today and lead_event matches the story leading the featured section; otherwise the build writes the headline from the lead story's summary."
 }

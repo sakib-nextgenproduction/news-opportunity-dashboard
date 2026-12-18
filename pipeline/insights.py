@@ -56,7 +56,7 @@ def attach_images(news, site_dir):
 
 # ---------------------------------------------------------------- featured news
 def featured_news(news, opps, now):
-    """Pick a lead and supporting stories across AI, IT and e-learning.
+    """Pick a lead and supporting stories: AI, IT, worldwide, and industry news that is useful to us.
 
     Window: 24 hours, widened to 72 hours (then 7 days) when there are too few stories.
     Momentum: independent publishers covering the same development (curated event groups).
@@ -70,7 +70,7 @@ def featured_news(news, opps, now):
     pool = []
     for hours in (24, 72, 168):
         pool = [n for n in news if (now - (_ts(n['published']) or now)).total_seconds() <= hours * 3600
-                and (n['cat'] in ('ai', 'it') or n.get('region') == 'global')]  # AI, IT and worldwide news
+                and (n['cat'] in ('ai', 'it') or n.get('region') == 'global' or n.get('useful'))]  # AI, IT, worldwide, and industry news with a course or content use
         events = {n.get('event') or n['id'] for n in pool}
         if len(events) >= 8:
             chosen_window = hours
@@ -88,7 +88,9 @@ def featured_news(news, opps, now):
                  + (2 if any(g['region'] == 'global' for g in group) else 0)
                  + (3 if age_h <= 24 else 2 if age_h <= 48 else 1 if age_h <= 72 else 0)
                  + (2 if ev in linked else 0)
-                 + {'high': 1, 'medium': 0.5}.get(rep.get('uk'), 0))
+                 + {'high': 1, 'medium': 0.5}.get(rep.get('uk'), 0)
+                 + (3 if any(g.get('useful') for g in group) else 0)
+                 - (4 if ev not in linked and not any(g.get('useful') for g in group) and any(g.get('useful') is False for g in group) else 0))  # background only
         why = []
         if len(pubs) > 1:
             why.append(f'{len(pubs)} publishers covered it')
@@ -96,6 +98,8 @@ def featured_news(news, opps, now):
             why.append('worldwide development')
         if ev in linked:
             why.append('feeds a keyword suggestion')
+        if any(g.get('useful') for g in group):
+            why.append('points to a course or content opportunity')
         cards.append({'id': rep['id'], 'event': ev, 'latest_report': max(m['published'] for m in members), 'score': round(score, 1), 'coverage': len(pubs),
                       'publishers': pubs[:6], 'related': [g['id'] for g in group if g['id'] != rep['id']][:6],
                       'why': ', '.join(why) or 'recent and relevant', 'cat': rep['cat']})

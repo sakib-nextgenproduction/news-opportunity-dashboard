@@ -79,6 +79,10 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
     <div class="ts-hd"><h2 class="sec">Act first</h2><span class="msg">Three highest-priority opportunities today</span><a href="#queue" class="more">Full queue →</a></div>
     <div id="act3" class="act3-grid"></div>
   </div>
+  <div class="adsum" id="ideas-today-wrap">
+    <div class="ts-hd"><h2 class="sec">What the news means for us</h2><span class="msg">Possible courses and blog topics from the latest industry news</span><a href="#news" class="more">All ideas →</a></div>
+    <div id="ideas-today"></div>
+  </div>
   <div class="adsum" id="ads-today-wrap">
     <div class="ts-hd"><h2 class="sec">Paid marketing today</h2><span class="msg">Ad ideas, coming occasions and live trends</span><a href="#ads" class="more">All ad ideas →</a></div>
     <div id="ads-today"></div>
@@ -154,15 +158,18 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
   <h1 id="t-news" class="ph">News explorer</h1>
   <p class="sub">Every story keeps its publisher, publication date and original link. Duplicate reporting of one event is grouped in the story detail.</p>
   <div class="hl" id="hl-news" aria-label="News highlights"></div>
+  <h2 class="sec" style="margin-top:8px">What the news means for us</h2>
+  <p class="sub">Possible new courses and blog topics drawn from this week's industry news. They are leads to validate with keyword data and Google Trends, not measured demand.</p>
+  <div id="n-ideas"></div>
   <div class="nchips" role="group" aria-label="News view">
-    <div class="seg" id="seg-cat"><button type="button" data-set="n-cat:">All sectors</button><button type="button" data-set="n-cat:ai">AI</button><button type="button" data-set="n-cat:it">IT &amp; Cyber</button><button type="button" data-set="n-cat:elearning">eLearning</button></div>
+    <div class="seg" id="seg-cat"><button type="button" data-set="n-cat:">All industries</button><button type="button" data-set="n-cat:ai">AI</button><button type="button" data-set="n-cat:it">IT &amp; Cyber</button><button type="button" data-set="n-cat:education">Education</button><button type="button" data-set="n-cat:health">Health &amp; care</button><button type="button" data-set="n-cat:business">Business &amp; HR</button><button type="button" data-set="n-cat:teaching">Teaching &amp; childcare</button><button type="button" data-set="n-cat:careers">Careers</button></div>
     <div class="seg" id="seg-uk"><button type="button" data-set="n-uk:">Worldwide</button><button type="button" data-set="n-uk:medium">UK-relevant</button></div>
     <div class="seg" id="seg-sort"><button type="button" data-set="n-sort:latest">Latest</button><button type="button" data-set="n-sort:covered">Most covered</button></div>
     <input type="hidden" id="n-sort" value="latest">
   </div>
   <div class="ctrl">
     <label class="q">Search<input id="n-q" type="search" placeholder="Headline, summary or publisher" autocomplete="off"></label>
-    <label>Sector<select id="n-cat"><option value="">All sectors</option><option value="ai">AI</option><option value="it">IT and cyber</option><option value="elearning">E-learning and skills</option></select></label>
+    <label>Industry<select id="n-cat"><option value="">All industries</option><option value="ai">AI</option><option value="it">IT and cyber</option><option value="education">Education and training</option><option value="health">Healthcare and social care</option><option value="business">Business and HR</option><option value="teaching">Teaching and childcare</option><option value="careers">Careers and employment</option><option value="other">Other industries</option></select></label><label>Status<select id="n-st"><option value="">Any</option><option value="confirmed">Confirmed developments</option><option value="prediction">Predictions</option><option value="opinion">Opinion and commentary</option></select></label>
     <label>Published<select id="n-date"><option value="">Any time</option><option value="1">Last 24 hours</option><option value="3">Last 3 days</option><option value="7">Last 7 days</option><option value="14">Last 14 days</option></select></label>
     <label>Publisher<select id="n-pub"><option value="">All publishers</option></select></label>
     <label>Region<select id="n-reg"><option value="">UK and worldwide</option><option value="uk">UK sources</option><option value="global">Worldwide sources</option></select></label>
@@ -266,6 +273,14 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 .upl{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:8px}
 .upl li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:8px;font-size:14px;line-height:1.35}
 .upl li b{font-variant-numeric:tabular-nums}
+.ideas-g{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-bottom:18px}@media(min-width:900px){.ideas-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ideas-g .panel{margin:0}.idea{padding:8px 0;border-top:1px solid var(--line)}.idea:first-of-type{border-top:0}
+.idea a{color:var(--ink);text-decoration:none;font-size:15px}.idea a:hover{color:var(--redink)}.idea small{display:block;color:var(--mut);font-size:12.5px;margin-top:2px}
+.bidea{display:flex;flex-direction:column;gap:3px;background:var(--soft);border:1px solid var(--line);border-radius:var(--r-sm);padding:10px 12px;font-size:14px}.bidea span{color:var(--mut);font-size:13px}
+.pill.st-confirmed{border-color:light-dark(#166534,#6ee7a0);color:light-dark(#166534,#6ee7a0)}.pill.st-prediction{border-color:var(--warnink);color:var(--warnink)}.pill.st-opinion{border-style:dashed;color:var(--mut)}
+.nmeta .pill{font-size:11.5px;padding:1px 7px}
+.duse h4{margin:14px 0 4px}
+
 #t-today .hl-link{color:inherit;text-decoration:none}#t-today .hl-link:hover{color:var(--redink)}
 button.tile{text-align:left;font:inherit;cursor:pointer;width:100%;color:inherit}button.tile:hover{border-color:var(--ink)}.upl li small{display:block;color:var(--mut);font-size:12.5px}
 </style>
@@ -885,6 +900,29 @@ const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt
 const U=u=>/^https:\/\//.test(u||'')?E(u):'#';
 const A={new_article:'New article',update_article:'Update article',improve_course:'Improve course page',validate_course:'Validate course concept'};
 const CAT={ai:'AI',it:'IT and cyber',elearning:'E-learning and skills'};
+const IND={ai:'AI',it:'IT and cyber',education:'Education and training',health:'Healthcare and social care',business:'Business and HR',teaching:'Teaching and childcare',careers:'Careers and employment',other:'Other industries'};
+const indOf=n=>n.industry||({ai:'ai',it:'it',elearning:'education'})[n.cat]||'other';
+const NST={confirmed:'Confirmed',prediction:'Prediction',opinion:'Opinion'};
+const stPill=n=>n.status?`<span class="pill st-${E(n.status)}" title="${E({confirmed:'A reported fact or official publication',prediction:'A forecast, not yet happened',opinion:'Commentary or opinion'}[n.status])}">${E(NST[n.status])}</span>`:'';
+function newsUse(n,full){const ideas=(n.ideas||[]).map(i=>(D.course_ideas||[]).find(x=>x.id===i)).filter(Boolean);const bi=(D.blog_ideas||[]).find(b=>b.story_id===n.id);
+  const dep=Object.entries(n.brand_depth||{});
+  return `${n.opportunity?`<h4>What we can take from it</h4><p>${E(n.opportunity)}</p>`:''}
+  ${n.courses?.length?`<h4>Related courses we already sell</h4><ul class="nops">${n.courses.map(c=>`<li><a href="${U(c.url)}" target="_blank" rel="noopener"><b>${E(c.title)}</b></a><span>${E(c.brand)} · course page checked by the collector</span></li>`).join('')}</ul>`:''}
+  ${dep.length?`<p class="msg">Brands with matching course pages: ${dep.slice(0,6).map(([b,v])=>`${E(b)} (${E(v)})`).join(' · ')}</p>`:''}
+  ${ideas.length?`<h4>Possible new course</h4><ul class="nops">${ideas.map(i=>`<li><a href="#" data-idea="${E(i.id)}"><b>${E(i.title)}</b></a><span>Potential idea · needs keyword, Trends and market validation</span></li>`).join('')}</ul>`:''}
+  ${bi?`<h4>Blog and SEO idea</h4><div class="bidea"><b>${E(bi.title)}</b><span>Primary keyword: ${E(bi.kw)} · ${E(bi.intent)} intent</span><span>Secondary: ${E((bi.secondary||[]).join(', '))}</span><span>${E(bi.why_traffic)} Search volume not verified.</span>${bi.course?`<span>Course to promote: <a href="${U(bi.course.url)}" target="_blank" rel="noopener">${E(bi.course.title)}</a> (${E(bi.course.brand)}, ${E(bi.course_source||'')})</span>`:'<span>No checked course to promote yet.</span>'}</div>`:''}`}
+function ideaDetail(id){const i=(D.course_ideas||[]).find(x=>x.id===id);if(!i)return '<p>Not found.</p>';const t=i.trend;
+  return `<p class="msg" style="margin-top:18px">Potential new course · added ${E(i.added)}</p><h2 id="d-title">${E(i.title)}</h2>
+  <p class="wbnote">Potential opportunity, not proof of demand: validate with keyword data, Google Trends and market research before deciding.</p>
+  <dl class="kv"><dt>Topic</dt><dd>${E(i.topic)}</dd><dt>Audience</dt><dd>${E(i.audience)}</dd><dt>Learning demand</dt><dd>${t?`Google Trends UK for “${E(t.keyword)}”, checked ${E(t.checked_on)} (relative interest, not volume).`:E(i.demand)}</dd></dl>
+  ${t?spark(t.weekly,t.weekly_dates,{label:t.keyword+' interest, past year'}):''}
+  <h3>Why now</h3><p>${E(i.reason)}</p>
+  <h3>Supporting news</h3><ul>${i.story_ids.map(s=>D.byId[s]).filter(Boolean).map(n=>`<li><a href="#" data-s="${E(n.id)}">${E(n.title)}</a> <span class="msg">${E(n.publisher)}, ${E(fmtD(n.published))}${n.status?' · '+E(NST[n.status]):''}</span></li>`).join('')}</ul>
+  <h3>Do we already sell something similar?</h3>${i.existing?.length?`<ul class="nops">${i.existing.map(c=>`<li><a href="${U(c.url)}" target="_blank" rel="noopener"><b>${E(c.title)}</b></a><span>${E(c.brand)} · page checked by the collector</span></li>`).join('')}</ul><p class="msg">Check whether these already cover the idea before building a new course; they can be promoted now.</p>`:`<p class="msg">${Object.keys(i.catalogue_depth||{}).length?'Catalogue URLs mention the topic, but no page passed the check yet.':'Not checked yet, or no matching course page found in the brand catalogues.'}</p>`}`}
+function renderIdeas(){const I=D.course_ideas||[],B=(D.blog_ideas||[]).slice().sort((a,b)=>b.published.localeCompare(a.published));
+  $('n-ideas').innerHTML=`<div class="ideas-g"><div class="panel"><span class="lbl">Possible new courses from the news (${I.length})</span>${I.map(i=>`<div class="idea"><a href="#" data-idea="${E(i.id)}"><b>${E(i.title)}</b></a><small>${E(i.audience)} · ${i.existing?.length?`similar course at ${E([...new Set(i.existing.map(c=>c.brand))].join(', '))}`:'no checked similar course yet'} · needs validation</small></div>`).join('')||'<p class="msg">No course ideas yet.</p>'}</div>
+  <div class="panel"><span class="lbl">Blog and SEO ideas from the news (${B.length})</span>${B.slice(0,8).map(b=>`<div class="idea"><a href="#" data-s="${E(b.story_id)}"><b>${E(b.title)}</b></a><small>${E(b.kw)} · ${E(IND[b.industry]||'')}${b.course?' · promotes '+E(b.course.brand):''} · volume not verified</small></div>`).join('')||'<p class="msg">No blog ideas yet.</p>'}</div></div>`}
+
 const ST={new:'Not triaged',saved:'Saved',shortlisted:'Shortlisted',in_progress:'In progress',dismissed:'Dismissed'};
 let D=null,status={},db=null,dl=null,canAdmin=false,stack=[];
 const fmtD=iso=>{const d=new Date(iso);return d.toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'Europe/London'})};
@@ -962,9 +1000,9 @@ function renderToday(){
 }
 
 function renderNews(){
-  const reg=$('n-reg').value,q=$('n-q').value.trim().toLowerCase(),cat=$('n-cat').value,days=+$('n-date').value,pub=$('n-pub').value,uk=$('n-uk').value,sort=$('n-sort').value||'latest';
+  const reg=$('n-reg').value,q=$('n-q').value.trim().toLowerCase(),cat=$('n-cat').value,nst=$('n-st').value,days=+$('n-date').value,pub=$('n-pub').value,uk=$('n-uk').value,sort=$('n-sort').value||'latest';
   const now=Date.now();
-  const L=D.news.filter(n=>(!q||(n.title+' '+n.summary+' '+n.publisher+' '+n.why).toLowerCase().includes(q))&&(!cat||n.cat===cat)&&(!days||now-new Date(n.published)<days*864e5)&&(!pub||n.publisher===pub)&&(!uk||(uk==='high'?n.uk==='high':n.uk!=='low'))&&(!reg||n.region===reg));
+  const L=D.news.filter(n=>(!q||(n.title+' '+n.summary+' '+n.publisher+' '+n.why).toLowerCase().includes(q))&&(!cat||indOf(n)===cat)&&(!nst||n.status===nst)&&(!days||now-new Date(n.published)<days*864e5)&&(!pub||n.publisher===pub)&&(!uk||(uk==='high'?n.uk==='high':n.uk!=='low'))&&(!reg||n.region===reg));
   // one entry per development; coverage counts every publisher that reported it
   const G=new Map();for(const n of L){const k=n.event||n.id;if(!G.has(k))G.set(k,[]);G.get(k).push(n)}
   let groups=[...G.values()].map(ms=>{ms.sort((a,b)=>b.published.localeCompare(a.published));const all=groupOf(ms[0]);const pubs=new Set(all.map(x=>x.publisher));return {rep:ms[0],newest:ms[0].published,all,pubs:pubs.size}});
@@ -976,12 +1014,12 @@ function renderNews(){
 function newsGroup(g){const n=g.rep,os=oppsFor(n),p=IMG(n.img);
   return `<details class="ng"><summary>
     <div class="ngm">${p?`<img src="${E(p)}" alt="" loading="lazy" decoding="async">`:`<div class="hfb c-${E(n.cat)}"><b>${E(n.publisher)}</b><span>${E(CAT[n.cat])}</span></div>`}
-    <div><div class="nmeta"><span class="tag ${E(n.cat)}">${E(CAT[n.cat])}</span><span>${E(n.publisher)}</span><time datetime="${E(n.published)}">${E(fmtDT2(n.published))}</time>${g.pubs>1?`<span class="cov">${g.pubs} publishers</span>`:''}${os.length?`<span class="cov op">${os.length} UK opportunit${os.length>1?'ies':'y'}</span>`:''}</div>
+    <div><div class="nmeta"><span class="tag ${E(n.cat)}">${E(IND[indOf(n)])}</span>${stPill(n)}<span>${E(n.publisher)}</span><time datetime="${E(n.published)}">${E(fmtDT2(n.published))}</time>${g.pubs>1?`<span class="cov">${g.pubs} publishers</span>`:''}${os.length?`<span class="cov op">${os.length} UK opportunit${os.length>1?'ies':'y'}</span>`:''}</div>
     <h3>${E(n.title)}</h3><p class="why">${E(n.summary||'')}</p></div></div></summary>
     <div class="ngb">
       <div class="ngc"><h4>What happened</h4><p>${E(n.summary||'—')}</p><h4>Why it matters</h4><p>${E(n.why||'—')}</p>
       <p><a class="btn ghost" href="${U(n.url)}" target="_blank" rel="noopener">Read at ${E(n.publisher)} ↗</a></p></div>
-      <div class="ngc"><h4>UK blog or course opportunities</h4>${os.length?`<ul class="nops">${os.map(o=>`<li><a href="#" data-open="${E(o.id)}"><b>${E(o.keyword)}</b></a><span>${E(o.publish_brand)} · ${E(A[o.action])} · ${o.semrush_verified?'Semrush verified':'Pending Semrush verification'}</span></li>`).join('')}</ul>`:'<p class="msg">No matching UK blog or course opportunity for this story yet.</p>'}
+      <div class="ngc">${newsUse(n)}<h4>Keyword suggestions on the dashboard</h4>${os.length?`<ul class="nops">${os.map(o=>`<li><a href="#" data-open="${E(o.id)}"><b>${E(o.keyword)}</b></a><span>${E(o.publish_brand)} · ${E(A[o.action])} · ${o.semrush_verified?'Semrush verified':'Pending Semrush verification'}</span></li>`).join('')}</ul>`:(n.opportunity?'<p class="msg">None yet.</p>':'<p class="msg">No matching UK blog or course opportunity for this story yet.</p>')}
       ${g.all.length>1?`<details class="cl"><summary>Coverage from ${g.pubs} publishers (${g.all.length} reports)</summary><ul>${g.all.sort((a,b)=>b.published.localeCompare(a.published)).map(x=>`<li><a href="${U(x.url)}" target="_blank" rel="noopener">${E(x.title)}</a><span>${E(x.publisher)} · ${E(fmtDT2(x.published))}</span></li>`).join('')}</ul></details>`:''}</div>
     </div></details>`}
 
@@ -1045,12 +1083,12 @@ function storyDetail(id){
   const n=D.byId[id];if(!n)return;
   const sib=(D.events[n.event]||[]).filter(x=>x!==id).map(x=>D.byId[x]).filter(Boolean);
   const ops=D.oppsByStory[id]||[];
-  return `<p class="msg"><span class="tag ${E(n.cat)}">${E(CAT[n.cat])}</span> · UK relevance: ${E(n.uk)}</p>
+  return `<p class="msg"><span class="tag ${E(n.cat)}">${E(IND[indOf(n)])}</span> ${stPill(n)} · UK relevance: ${E(n.uk)}</p>
   ${n.img?`<img class="d-img" src="${E(n.img)}" alt="" loading="lazy">`:''}
   <h2 id="d-title">${E(n.title)}</h2>
   <dl class="kv"><dt>Publisher</dt><dd>${E(n.publisher)}</dd><dt>Published</dt><dd>${E(fmtDT(n.published))}</dd><dt>Discovered</dt><dd>${E(fmtDT(n.discovered))}</dd><dt>Original</dt><dd><a href="${U(n.url)}" target="_blank" rel="noopener">Read at ${E(n.publisher)}</a></dd></dl>
   <h3>Summary</h3><p>${E(n.summary)}</p>
-  <h3>Why it matters to a UK training provider</h3><p>${E(n.why)}</p>
+  <h3>Why it matters to our business</h3><p>${E(n.why)}</p><div class="duse">${newsUse(n,1)}</div>
   ${sib.length?`<h3>Same event, other reporting</h3><ul>${sib.map(x=>`<li><a href="#" data-s="${E(x.id)}">${E(x.title)}</a> <span class="msg">${E(x.publisher)}, ${E(fmtD(x.published))}</span></li>`).join('')}</ul>`:''}
   <h3>Opportunities from this story</h3>${ops.length?ops.map(o=>oppCard(o)).join(''):'<p class="msg">No keyword opportunity yet: either low training relevance or not enough UK search intent.</p>'}`;
 }
@@ -1158,13 +1196,13 @@ function groupOf(n){return (D.events[n.event]||[n.id]).map(i=>D.byId[i]).filter(
 function oppLink(n){const o=oppsFor(n)[0];return o?`<a href="#" data-open="${E(o.id)}" class="olink">UK opportunity: ${E(o.keyword)} →</a>`:''}
 function leadCard(n,f){const g=groupOf(n);const pubs=new Set(g.map(x=>x.publisher)).size;const p=IMG(n.img);const lr=f&&f.latest_report&&f.latest_report>n.published?f.latest_report:null;
   return `<article class="lead">${p?`<a class="limg" href="${U(n.url)}" target="_blank" rel="noopener"><img src="${E(p)}" alt="" fetchpriority="high" decoding="async"></a>`:`<div class="limg fb c-${E(n.cat)}"><span>${E(CAT[n.cat])}</span><b>${E(n.publisher)}</b></div>`}
-    <div class="lbody"><div class="nmeta"><span class="tag ${E(n.cat)}">${E(CAT[n.cat])}</span><span>${E(n.publisher)}</span><time datetime="${E(n.published)}">${E(fmtDT2(n.published))}</time>${lr?`<span>latest report ${E(fmtDT2(lr))}</span>`:''}</div>
+    <div class="lbody"><div class="nmeta"><span class="tag ${E(n.cat)}">${E(IND[indOf(n)])}</span>${stPill(n)}<span>${E(n.publisher)}</span><time datetime="${E(n.published)}">${E(fmtDT2(n.published))}</time>${lr?`<span>latest report ${E(fmtDT2(lr))}</span>`:''}</div>
     <h3><a href="${U(n.url)}" target="_blank" rel="noopener">${E(n.title)}</a></h3>
     <p>${E(n.summary||'')}</p>
     <div class="nlinks"><a href="${U(n.url)}" target="_blank" rel="noopener">Read at ${E(n.publisher)} ↗</a><a href="#" data-s="${E(n.id)}">${pubs>1?pubs+' publishers covered this':'Details'}</a>${oppLink(n)}</div></div></article>`}
 function headRow(n){const p=IMG(n.img);
   return `<article class="hrow">${p?`<img src="${E(p)}" alt="" loading="lazy" decoding="async">`:`<div class="hfb c-${E(n.cat)}"><b>${E(n.publisher)}</b><span>${E(CAT[n.cat])}</span></div>`}
-    <div><div class="nmeta"><span class="tag ${E(n.cat)}">${E(CAT[n.cat])}</span><span>${E(n.publisher)}</span><time datetime="${E(n.published)}">${E(fmtDT2(n.published))}</time></div>
+    <div><div class="nmeta"><span class="tag ${E(n.cat)}">${E(IND[indOf(n)])}</span>${stPill(n)}<span>${E(n.publisher)}</span><time datetime="${E(n.published)}">${E(fmtDT2(n.published))}</time></div>
     <h4><a href="${U(n.url)}" target="_blank" rel="noopener">${E(n.title)}</a></h4>${oppLink(n)}</div></article>`}
 function renderFeatured(){
   const F=D.featured||{items:[],window_hours:168};const lead=F.items.length?D.byId[F.items[0].id]:null;const hours=F.window_hours||168;
@@ -1184,7 +1222,7 @@ function renderFeatured(){
   $('insights').innerHTML=`<div class="ins-grid">
     ${ev?`<a class="ins" href="#" data-s="${E(ev.id)}"><span class="lbl">Most-covered development</span><b>${E(D.byId[ev.id]?.title||'')}</b><small>${E(ev.why.charAt(0).toUpperCase()+ev.why.slice(1))}</small></a>`:''}
     <a class="ins" href="#competitors"><span class="lbl">Competitor research</span><b>${gaps} verified competitor gap${gaps===1?'':'s'} on Google UK</b><small>${C.rows.length} keywords tracked · ${(C.existing_brand_rankings||[]).length} already rank for our brands</small></a>
-    <div class="ins"><span class="lbl">Stories in the last 24 hours by sector</span>${bars(['ai','it','elearning'].map(c=>({l:CAT[c],v:last.filter(n=>n.cat===c).length,f:'n-cat:'+c,go:'news'})))}</div>
+    <div class="ins"><span class="lbl">Stories in the last 24 hours by industry</span>${bars(Object.keys(IND).map(c=>({l:IND[c],v:last.filter(n=>indOf(n)===c).length,f:'n-cat:'+c,go:'news'})).filter(r=>r.v))}</div>
   </div>`;
 }
 
@@ -1240,7 +1278,7 @@ function renderHighlights(){
    const evs=Object.entries(D.events).map(([k,ids])=>{const ns=ids.map(i=>D.byId[i]).filter(n=>n&&now-new Date(n.published)<7*864e5);return {ns,p:new Set(ns.map(n=>n.publisher)).size}}).filter(x=>x.p>1).sort((a,b)=>b.p-a.p).slice(0,5);
    $('hl-news').innerHTML=`<div class="hl-grid news">
      <div class="hl-main"><div class="hl-h"><span class="lbl">Featured headlines</span></div><div class="nrow">${F.map(n=>newsCard(n)).join('')||'<p class="msg">No featured stories.</p>'}</div></div>
-     <div class="hl-side"><div class="panel"><span class="lbl">Stories this week by sector (click to filter)</span>${bars(['ai','it','elearning'].map(c=>({l:CAT[c],v:wk.filter(n=>n.cat===c).length,f:'n-cat:'+c})))}
+     <div class="hl-side"><div class="panel"><span class="lbl">Stories this week by industry (click to filter)</span>${bars(Object.keys(IND).map(c=>({l:IND[c],v:wk.filter(n=>indOf(n)===c).length,f:'n-cat:'+c})).filter(r=>r.v))}
        <span class="lbl" style="margin-top:14px">By source region</span>${bars([{l:'UK sources',v:wk.filter(n=>n.region==='uk').length,f:'n-reg:uk'},{l:'Worldwide sources',v:wk.filter(n=>n.region==='global').length,f:'n-reg:global'}])}</div>
        <div class="panel"><span class="lbl">Major developments this week</span>${evs.length?`<ol class="devs">${evs.map(x=>`<li><a href="#" data-s="${E(x.ns[0].id)}">${E(x.ns[0].title)}</a><small>${x.p} publishers</small></li>`).join('')}</ol>`:'<p class="msg">No development was covered by more than one publisher this week.</p>'}</div></div>
    </div>`}
@@ -1411,6 +1449,10 @@ async function exportAds(){const rows=[['date','priority','source','idea','brand
   if(!dl){b.textContent='Downloads unavailable here';setTimeout(()=>b.textContent='Download ad copy (CSV)',2500);return}
   try{await dl.save({filename:'ad-ideas-'+lonToday()+'.csv',data:csv});b.textContent='CSV saved'}catch(e){b.textContent=e.code==='declined'?'Export cancelled':'Export failed, try again'}
   setTimeout(()=>b.textContent='Download ad copy (CSV)',2500)}
+function renderTodayIdeas(){const I=(D.course_ideas||[]).slice(0,4),B=(D.blog_ideas||[]).slice().sort((a,b)=>b.published.localeCompare(a.published)).slice(0,4);
+  if(!I.length&&!B.length){$('ideas-today-wrap').hidden=true;return}
+  $('ideas-today').innerHTML=`<div class="ideas-g"><div class="panel"><span class="lbl">Possible new courses</span>${I.map(i=>`<div class="idea"><a href="#" data-idea="${E(i.id)}"><b>${E(i.title)}</b></a><small>${E(i.topic)} · needs validation</small></div>`).join('')}</div><div class="panel"><span class="lbl">Blog and SEO ideas</span>${B.map(b=>`<div class="idea"><a href="#" data-s="${E(b.story_id)}"><b>${E(b.title)}</b></a><small>${E(b.kw)} · ${E(IND[b.industry]||'')}</small></div>`).join('')}</div></div>`}
+
 function renderAdsToday(){const M=MK(),t=lonToday();if(!M.items.length){$('ads-today-wrap').hidden=true;return}
   const top=M.items.filter(x=>!x.no_ad&&adDate(x)===t).sort((a,b)=>PRI[b.priority]-PRI[a.priority]||b.score-a.score).slice(0,3);
   const up=M.items.filter(x=>x.kind==='Occasion'&&x.date>t&&x.date<=addDays(t,45)).sort((a,b)=>a.date.localeCompare(b.date)).filter((x,i,a)=>a.findIndex(y=>y.occasion===x.occasion)===i).slice(0,5);
@@ -1419,6 +1461,7 @@ function renderAdsToday(){const M=MK(),t=lonToday();if(!M.items.length){$('ads-t
    <div class="panel"><span class="lbl">Coming up</span><ul class="upl">${up.map(it=>`<li><b>${E(dayFmt(it.date,{weekday:undefined}))}</b><div><a href="#" data-ad="${E(it.id)}">${E(MK().occasions.find(o=>o.id===it.occasion)?.name||it.title)}</a><small>${it.no_ad?'No ad: dates only':E(it.priority)+' priority · '+E(it.brand)}</small></div></li>`).join('')||'<li class="msg">Nothing in the next 45 days.</li>'}</ul></div>
    <div class="panel"><span class="lbl">Trending now</span><ul class="upl">${tr.map(x=>`<li><b>${E(x.geo==='GB'?'UK':x.geo)}</b><div>${E(x.label)}${x.news?.[0]&&x.news[0].title!==x.label?`<small>${E(x.news[0].title)}</small>`:''}<small>${E(x.evidence)}</small></div></li>`).join('')||'<li class="msg">No verified trends today.</li>'}</ul></div></div>`}
 document.addEventListener('click',async e=>{
+  const ie=e.target.closest('[data-idea]');if(ie){e.preventDefault();openDrawer(ideaDetail(ie.dataset.idea),$('drawer').contains(ie));return}
   const a=e.target.closest('[data-ad]');if(a){e.preventDefault();openDrawer(adDetail(a.dataset.ad),$('drawer').contains(a));edCounts();return}
   const m=e.target.closest('[data-mon]');if(m){const cur=adMonth||lonToday().slice(0,7);const d=new Date(cur+'-15T12:00:00Z');d.setUTCMonth(d.getUTCMonth()+ +m.dataset.mon);adMonth=d.toISOString().slice(0,7);renderAds();return}
   if(e.target.id==='a-tbtn'){const tb=$('a-tmore');if(tb){tb.hidden=!tb.hidden;e.target.textContent=tb.hidden?e.target.textContent.replace('Show fewer','Show all'):'Show fewer trends'}return}
@@ -1434,7 +1477,7 @@ document.addEventListener('input',e=>{if(e.target.closest('#ad-ed'))edCounts()})
 /* ---------- routing & events ---------- */
 const views=['today','news','trends','queue','ads','competitors','brands','sources'];
 function route(){const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'today';views.forEach(x=>{$('v-'+x).classList.toggle('on',x===v)});document.querySelectorAll('nav a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===v)||a.dataset.v===v&&a.setAttribute('aria-current','page'));window.scrollTo(0,0)}
-function render(){if(!D)return;renderToday();renderNews();renderTrends();renderQueue();renderComp();renderBrands();renderSources();renderHighlights();renderAds();renderAdsHl();renderAdsToday()}
+function render(){if(!D)return;renderToday();renderNews();renderIdeas();renderTodayIdeas();renderTrends();renderQueue();renderComp();renderBrands();renderSources();renderHighlights();renderAds();renderAdsHl();renderAdsToday()}
 document.addEventListener('click',e=>{
   const t=e.target.closest('[data-kdl],[data-dl],[data-open],[data-s]');if(!t)return;
   if(t.dataset.kdl){e.preventDefault();download(t.dataset.kdl,t,'kw')}
@@ -1446,7 +1489,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer();if((e.
 document.addEventListener('change',e=>{if(e.target.matches('[data-st]'))setStatus(e.target.dataset.st,e.target.value)});
 $('d-close').onclick=closeDrawer;$('scrim').onclick=closeDrawer;
 $('d-back').onclick=()=>{const h=stack.pop();if(h!=null){$('d-body').innerHTML=h;$('d-back').hidden=!stack.length}};
-['n-q','n-cat','n-date','n-pub','n-uk','n-reg','n-sort'].forEach(i=>$(i).addEventListener('input',()=>{renderNews();ls.set('nf',['n-q','n-cat','n-date','n-pub','n-uk'].map(x=>$(x).value))}));
+['n-q','n-cat','n-st','n-date','n-pub','n-uk','n-reg','n-sort'].forEach(i=>$(i).addEventListener('input',()=>{renderNews();ls.set('nf',['n-q','n-cat','n-date','n-pub','n-uk'].map(x=>$(x).value))}));
 ['a-win','a-brand','a-pri','a-stage','a-kind','a-q','a-tc'].forEach(i=>$(i).addEventListener('input',()=>{renderAds();ls.set('af',['a-win','a-brand','a-pri','a-stage','a-kind'].map(x=>$(x).value))}));
 ['q-brand','q-act','q-conf','q-stat','q-orig','q-sem'].forEach(i=>$(i).addEventListener('input',()=>{renderQueue();renderHighlights();ls.set('qf',['q-brand','q-act','q-conf','q-stat'].map(x=>$(x).value))}));
 $('q-csv').onclick=exportCSV;
@@ -1512,7 +1555,7 @@ $('imp-file').addEventListener('change',async e=>{
   $('fresh').innerHTML=`Updated ${E(fmtDT(D.generated_at))}${age>26?' · <b class="bad">Stale: the last daily refresh did not publish</b>':''} · next refresh 09:00 UK`;
   status=ls.get('opp-status')||{};adEdits=ls.get('ad-copy')||{};
   {const M=D.marketing||{items:[],stages:[]};$('a-brand').innerHTML+=[...new Set(M.items.map(x=>x.brand).filter(Boolean))].sort().map(b=>`<option>${E(b)}</option>`).join('');$('a-stage').innerHTML+=(M.stages||[]).map(s=>`<option>${E(s)}</option>`).join('');const af=ls.get('af');if(af)['a-win','a-brand','a-pri','a-stage','a-kind'].forEach((x,i)=>$(x).value=af[i]||(x==='a-win'?'today':''))}
-  const nf=ls.get('nf');if(nf)['n-q','n-cat','n-date','n-pub','n-uk','n-reg'].forEach((x,i)=>$(x).value=nf[i]||'');
+  const nf=ls.get('nf');if(nf)['n-q','n-cat','n-date','n-pub','n-uk','n-reg'].forEach((x,i)=>$(x).value=(x==='n-cat'&&nf[i]==='elearning')?'education':(nf[i]||''));
   $('br-perm').innerHTML='<p class="msg" style="margin:0">Loading permissions…</p>';
   const qf=ls.get('qf');if(qf)['q-brand','q-act','q-conf','q-stat'].forEach((x,i)=>$(x).value=qf[i]||'');
   render();
