@@ -656,7 +656,9 @@ a.num span::after{content:" →";color:var(--accent)}
 .lead h3 a{color:var(--ink);text-decoration:none}.lead h3 a:hover{color:var(--accent)}
 .lead p{margin:0;font-size:15px;color:var(--ink2)}
 .ts-lh{font-size:13px;font-weight:600;color:var(--mut);margin:0 0 8px}
-.ts-side #ts-latest{display:grid;gap:10px}
+.ts-side #ts-latest{display:grid;gap:8px}
+.ts-side .hrow{padding:8px}
+.ts-side .hrow h4{font-size:14px}
 .hrow{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:10px;box-shadow:var(--shadow);align-items:start}
 .hrow img,.hfb{width:112px;aspect-ratio:16/10;object-fit:cover;border-radius:7px;display:block;background:var(--soft)}
 .hfb{display:flex;flex-direction:column;justify-content:flex-end;padding:6px 8px;gap:1px;background:linear-gradient(135deg,light-dark(#eef1f5,#1d2026),light-dark(#e3e7ee,#24282f))}
@@ -1060,11 +1062,12 @@ function headRow(n){const p=IMG(n.img);
     <h4><a href="${U(n.url)}" target="_blank" rel="noopener">${E(n.title)}</a></h4>${oppLink(n)}</div></article>`}
 function renderFeatured(){
   const F=D.featured||{items:[],window_hours:168};const lead=F.items.length?D.byId[F.items[0].id]:null;const hours=F.window_hours||168;
-  const now=Date.now();const inWin=D.news.filter(n=>now-new Date(n.published)<=hours*36e5);
+  const now=Date.now();const inWin=D.news.filter(n=>now-new Date(n.published)<=hours*36e5&&(n.cat==='ai'||n.cat==='it'||n.region==='global'));
   const seen=new Set(lead?[lead.event||lead.id]:[]);const latest=[];
   for(const n of [...inWin].sort((a,b)=>b.published.localeCompare(a.published))){const ev=n.event||n.id;if(seen.has(ev))continue;seen.add(ev);
-    const g=groupOf(n).filter(x=>now-new Date(x.published)<=hours*36e5);const rep=g.find(x=>x.img)||n;latest.push(n.img?n:(rep.img&&rep.published>=n.published?rep:n));if(latest.length===3)break}
-  $('ts-win').textContent=`AI, IT & Cyber and eLearning · developments reported in the past ${hours===24?'24 hours':hours===72?'72 hours (fewer than six in 24 hours)':'7 days (few stories in 72 hours)'} · lead chosen by impact, recency and how many publishers covered it · each card shows its own publication time`;
+    const g=groupOf(n).filter(x=>now-new Date(x.published)<=hours*36e5);const rep=g.find(x=>x.img)||n;latest.push(n.img?n:(rep.img&&rep.published>=n.published?rep:n));if(latest.length===12)break}
+  {const g=latest.filter(x=>x.region==='global'),u=latest.filter(x=>x.region!=='global');const pick=[...g.slice(0,2),...u.slice(0,3)];for(const x of latest)if(pick.length<5&&!pick.includes(x))pick.push(x);latest.length=0;latest.push(...pick.sort((a,b)=>b.published.localeCompare(a.published)))}
+  $('ts-win').textContent=`AI, IT and worldwide technology news · developments reported in the past ${hours===24?'24 hours':hours===72?'72 hours (fewer than eight in 24 hours)':'7 days (few stories in 72 hours)'} · lead chosen by impact, recency and how many publishers covered it · each card shows its own publication time`;
   $('ts-lead').innerHTML=lead?leadCard(lead,F.items[0]):'<p class="msg">No stories in the selection window.</p>';
   $('ts-latest').innerHTML=latest.map(headRow).join('')||'<p class="msg">No other stories in this window.</p>';
   // Act first: three highest-priority opportunities

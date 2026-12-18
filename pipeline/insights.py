@@ -69,9 +69,10 @@ def featured_news(news, opps, now):
     chosen_window = None
     pool = []
     for hours in (24, 72, 168):
-        pool = [n for n in news if (now - (_ts(n['published']) or now)).total_seconds() <= hours * 3600]
+        pool = [n for n in news if (now - (_ts(n['published']) or now)).total_seconds() <= hours * 3600
+                and (n['cat'] in ('ai', 'it') or n.get('region') == 'global')]  # AI, IT and worldwide news
         events = {n.get('event') or n['id'] for n in pool}
-        if len(events) >= 6 and len({n['cat'] for n in pool}) >= 2:
+        if len(events) >= 8:
             chosen_window = hours
             break
     chosen_window = chosen_window or 168
@@ -108,12 +109,12 @@ def featured_news(news, opps, now):
         lead['lead_reason'] = 'highest impact score' if lead is cards[0] else 'one of the three highest impact scores, with a publisher image'
         picked.append(lead); cats.add(lead['cat'])
     for c in cards:  # one per remaining sector first
-        if len(picked) >= 4:
+        if len(picked) >= 6:
             break
         if c not in picked and c['cat'] not in cats:
             picked.append(c); cats.add(c['cat'])
     for c in cards:
-        if len(picked) >= 4:
+        if len(picked) >= 6:
             break
         if c not in picked:
             picked.append(c)
