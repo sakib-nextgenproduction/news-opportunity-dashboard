@@ -6,13 +6,29 @@
       "angle": "Breach week: personal data is in the headlines, so staff GDPR training is a live conversation for UK employers.",
       "objective": "Leads from employers and office managers (traffic to the course page)",
       "primary": "Another week, another UK data breach in the news. If your team handles customer or staff details, now is a good moment to refresh how everyone looks after personal data. GDPR UK Training Online from Training Express.",
-      "headlines": ["Data breaches are in the news. Is your team ready?", "Refresh your team's GDPR know-how", "Personal data, handled properly"],
-      "descriptions": ["GDPR UK Training Online from Training Express.", "For UK employers, office managers and data protection leads."],
+      "headlines": [
+        "Data breaches are in the news. Is your team ready?",
+        "Refresh your team's GDPR know-how",
+        "Personal data, handled properly"
+      ],
+      "descriptions": [
+        "GDPR UK Training Online from Training Express.",
+        "For UK employers, office managers and data protection leads."
+      ],
       "meta_primary": "Customer data breaches keep making UK headlines. If your staff handle personal details every day, it's worth making sure they know the basics of UK GDPR. Take a look at GDPR UK Training Online from Training Express.",
       "meta_headline": "GDPR UK Training Online",
       "meta_description": "From Training Express",
-      "google_headlines": ["GDPR UK Training Online", "GDPR Training for Staff", "UK GDPR for Your Team", "Training Express GDPR Course", "Handle Personal Data Well"],
-      "google_descriptions": ["UK data breaches are in the news. Help your team handle personal data with care.", "GDPR UK Training Online from Training Express, for employers and their staff."],
+      "google_headlines": [
+        "GDPR UK Training Online",
+        "GDPR Training for Staff",
+        "UK GDPR for Your Team",
+        "Training Express GDPR Course",
+        "Handle Personal Data Well"
+      ],
+      "google_descriptions": [
+        "UK data breaches are in the news. Help your team handle personal data with care.",
+        "GDPR UK Training Online from Training Express, for employers and their staff."
+      ],
       "cta": "Learn more",
       "creative": "Calm, practical tone: an office desk with a locked filing cabinet and a laptop showing a padlock icon. Headline overlay: 'Personal data, handled properly.' No fear imagery and no real company logos.",
       "visual": "Static 1:1 and 4:5. Brand colours, one icon, short overlay. Optional 6-second video: a stack of paper forms turning into a locked folder."
@@ -21,13 +37,29 @@
       "angle": "UK attacks are at a record pace this year: everyday habits at work are the first line of defence.",
       "objective": "Traffic and leads from SME owners and HR or compliance leads",
       "primary": "Cyber attacks on UK organisations are making headlines almost daily. Most start with an everyday moment: an email, a link, a password. Cyber Security Awareness Training from Coursegate covers the habits that help your team spot the warning signs.",
-      "headlines": ["Cyber attacks are in the news every day", "Help your team spot the warning signs", "Everyday cyber habits for UK staff"],
-      "descriptions": ["Cyber Security Awareness Training from Coursegate.", "For SME owners, managers and staff."],
+      "headlines": [
+        "Cyber attacks are in the news every day",
+        "Help your team spot the warning signs",
+        "Everyday cyber habits for UK staff"
+      ],
+      "descriptions": [
+        "Cyber Security Awareness Training from Coursegate.",
+        "For SME owners, managers and staff."
+      ],
       "meta_primary": "UK cyber attacks are rarely out of the news right now. Staff awareness is where protection starts. Explore Cyber Security Awareness Training from Coursegate.",
       "meta_headline": "Cyber Security Awareness Training",
       "meta_description": "From Coursegate",
-      "google_headlines": ["Cyber Awareness Training", "Cyber Security for Staff", "Spot Phishing at Work", "Coursegate Cyber Course", "Cyber Habits for Your Team"],
-      "google_descriptions": ["UK cyber attacks are in the news. Help your team recognise the warning signs.", "Cyber Security Awareness Training from Coursegate, for staff and small employers."],
+      "google_headlines": [
+        "Cyber Awareness Training",
+        "Cyber Security for Staff",
+        "Spot Phishing at Work",
+        "Coursegate Cyber Course",
+        "Cyber Habits for Your Team"
+      ],
+      "google_descriptions": [
+        "UK cyber attacks are in the news. Help your team recognise the warning signs.",
+        "Cyber Security Awareness Training from Coursegate, for staff and small employers."
+      ],
       "cta": "Learn more",
       "creative": "Split image: an inbox with one suspicious email highlighted, next to the words 'Pause before you click.' Keep it practical, not alarming.",
       "visual": "Static 1:1 and 9:16 story. Optional 8-second animation: cursor hovering over a link, a warning tick appears."
@@ -36,43 +68,60 @@
       "angle": "The DfE republished the EYFS statutory framework this week: practitioners will be checking what it says.",
       "objective": "Traffic from early years practitioners and nursery managers",
       "primary": "The Department for Education republished the EYFS statutory framework on 16 December. If you work in early years, it's a good time to get familiar with the framework. Early Years Foundation Stage (EYFS) Course from Training Express.",
-      "headlines": ["The EYFS framework has been republished", "Get to know the EYFS framework", "For early years practitioners"],
-      "descriptions": ["Early Years Foundation Stage (EYFS) Course from Training Express.", "For nursery staff, childminders and managers."],
+      "headlines": [
+        "The EYFS framework has been republished",
+        "Get to know the EYFS framework",
+        "For early years practitioners"
+      ],
+      "descriptions": [
+        "Early Years Foundation Stage (EYFS) Course from Training Express.",
+        "For nursery staff, childminders and managers."
+      ],
       "meta_primary": "The EYFS statutory framework was republished by the DfE on 16 December 2026. Working in a nursery or as a childminder? Explore the Early Years Foundation Stage (EYFS) Course from Training Express.",
       "meta_headline": "Early Years Foundation Stage Course",
       "meta_description": "From Training Express",
-      "google_headlines": ["EYFS Course Online", "Early Years Foundation Stage", "EYFS Framework Course", "For Nursery Practitioners", "Training Express EYFS"],
-      "google_descriptions": ["The EYFS statutory framework was republished on 16 December 2026.", "Early Years Foundation Stage (EYFS) Course from Training Express."],
+      "google_headlines": [
+        "EYFS Course Online",
+        "Early Years Foundation Stage",
+        "EYFS Framework Course",
+        "For Nursery Practitioners",
+        "Training Express EYFS"
+      ],
+      "google_descriptions": [
+        "The EYFS statutory framework was republished on 16 December 2026.",
+        "Early Years Foundation Stage (EYFS) Course from Training Express."
+      ],
       "cta": "Learn more",
       "creative": "Warm illustration of building blocks spelling EYFS on a nursery table, with the overlay 'Republished December 2026.' No photos of children.",
       "visual": "Static 1:1 and 4:5, illustrated. No identifiable children in any image."
-    },
-    "ad-t-regulated-qualifications": {
-      "angle": "Ofqual is cracking down on qualification fraud: learners want courses they can trust.",
-      "objective": "Traffic from adults choosing a recognised course and school support staff",
-      "primary": "Ofqual has published a stronger plan to tackle qualification fraud. If you are thinking about becoming a higher level teaching assistant, look for a course you can check. HLTA Training (Ofqual Regulated) from Apex Learning.",
-      "headlines": ["Ofqual is tackling qualification fraud", "Choose a course you can check", "HLTA Training (Ofqual Regulated)"],
-      "descriptions": ["HLTA Training (Ofqual Regulated) from Apex Learning.", "For teaching assistants planning their next step."],
-      "meta_primary": "Ofqual has just stepped up action against qualification fraud. Planning your next step as a teaching assistant? Explore HLTA Training (Ofqual Regulated) from Apex Learning.",
-      "meta_headline": "HLTA Training (Ofqual Regulated)",
-      "meta_description": "From Apex Learning",
-      "google_headlines": ["HLTA Training Online", "HLTA (Ofqual Regulated)", "Higher Level TA Training", "Apex Learning HLTA", "Next Step for TAs"],
-      "google_descriptions": ["HLTA Training (Ofqual Regulated) from Apex Learning, for teaching assistants.", "Ofqual is tackling qualification fraud. Check what you study before you enrol."],
-      "cta": "Learn more",
-      "creative": "Clean classroom-support illustration: a teaching assistant's lanyard and a lesson plan. Overlay: 'Your next step as a TA.' Avoid implying government endorsement of Apex.",
-      "visual": "Static 1:1. Do not use the Ofqual logo."
     },
     "ad-t-incident-response": {
       "angle": "Critical flaws are being exploited right now: teams need a plan for when something goes wrong.",
       "objective": "Traffic from SME owners, IT managers and junior security staff",
       "primary": "Critical firewall and database flaws are being exploited this week, and UK guidance now asks people to prepare for cyber disruption. When an incident hits, a clear response plan matters. Cyber Security Incident Handling and Incident Response from Thames College.",
-      "headlines": ["Flaws are being exploited this week", "Know what to do when an incident hits", "Incident response for IT teams"],
-      "descriptions": ["Cyber Security Incident Handling and Incident Response from Thames College.", "For IT managers and junior security staff."],
+      "headlines": [
+        "Flaws are being exploited this week",
+        "Know what to do when an incident hits",
+        "Incident response for IT teams"
+      ],
+      "descriptions": [
+        "Cyber Security Incident Handling and Incident Response from Thames College.",
+        "For IT managers and junior security staff."
+      ],
       "meta_primary": "This week's critical Cisco and Oracle flaws are already under attack. Would your team know the first steps? Explore Cyber Security Incident Handling and Incident Response from Thames College.",
       "meta_headline": "Incident Handling and Response",
       "meta_description": "From Thames College",
-      "google_headlines": ["Incident Response Course", "Cyber Incident Handling", "Plan for Cyber Incidents", "Thames College Cyber", "Incident Response for IT"],
-      "google_descriptions": ["Critical flaws are being exploited this week. Know the first steps in a cyber incident.", "Cyber Security Incident Handling and Incident Response from Thames College."],
+      "google_headlines": [
+        "Incident Response Course",
+        "Cyber Incident Handling",
+        "Plan for Cyber Incidents",
+        "Thames College Cyber",
+        "Incident Response for IT"
+      ],
+      "google_descriptions": [
+        "Critical flaws are being exploited this week. Know the first steps in a cyber incident.",
+        "Cyber Security Incident Handling and Incident Response from Thames College."
+      ],
       "cta": "Learn more",
       "creative": "A simple four-step incident timeline (detect, contain, recover, review) on a dark background. No hacker clichés.",
       "visual": "Static 1:1 and a 10-second carousel, one step per card."
@@ -81,13 +130,29 @@
       "angle": "AI is now built for cyber defence and attack alike: people moving into security need the fundamentals.",
       "objective": "Traffic from IT staff and career changers into cyber security",
       "primary": "Google has launched an AI model built for cyber defence, and attackers are using AI too. If you are moving into security, the fundamentals still come first. Cyber Security, Ethical Hacking & CompTIA from Skill Up.",
-      "headlines": ["AI is changing cyber security", "Start with the fundamentals", "Cyber Security, Ethical Hacking & CompTIA"],
-      "descriptions": ["Cyber Security, Ethical Hacking & CompTIA from Skill Up.", "For IT staff and career changers into security."],
+      "headlines": [
+        "AI is changing cyber security",
+        "Start with the fundamentals",
+        "Cyber Security, Ethical Hacking & CompTIA"
+      ],
+      "descriptions": [
+        "Cyber Security, Ethical Hacking & CompTIA from Skill Up.",
+        "For IT staff and career changers into security."
+      ],
       "meta_primary": "AI is now part of both cyber attack and defence. Thinking about a move into security? Explore Cyber Security, Ethical Hacking & CompTIA from Skill Up.",
       "meta_headline": "Cyber Security & Ethical Hacking",
       "meta_description": "From Skill Up",
-      "google_headlines": ["Ethical Hacking Course", "Cyber Security Course", "CompTIA Topics Online", "Skill Up Cyber Security", "Move Into Cyber Security"],
-      "google_descriptions": ["AI is changing cyber attack and defence. Build your security fundamentals.", "Cyber Security, Ethical Hacking & CompTIA from Skill Up, for IT and career changers."],
+      "google_headlines": [
+        "Ethical Hacking Course",
+        "Cyber Security Course",
+        "CompTIA Topics Online",
+        "Skill Up Cyber Security",
+        "Move Into Cyber Security"
+      ],
+      "google_descriptions": [
+        "AI is changing cyber attack and defence. Build your security fundamentals.",
+        "Cyber Security, Ethical Hacking & CompTIA from Skill Up, for IT and career changers."
+      ],
       "cta": "Learn more",
       "creative": "Abstract shield made of circuit lines, with the overlay 'AI is changing cyber security.' No vendor logos.",
       "visual": "Static 1:1 and 9:16. Do not imply CompTIA endorsement; the name appears only as the course title."
@@ -96,13 +161,29 @@
       "angle": "Banks are blocking AI agents from customer accounts: agentic AI has arrived at work, with real rules around it.",
       "objective": "Traffic from managers, IT staff and career changers",
       "primary": "HSBC has stopped AI agents from accessing customer accounts, a sign that agentic AI is now a real workplace question. Want to understand how AI agents are built and used? Agentic AI Course Online from Alpha Academy.",
-      "headlines": ["AI agents are now a workplace question", "Understand how AI agents work", "Agentic AI Course Online"],
-      "descriptions": ["Agentic AI Course Online: Build and Ship AI Agents, from Alpha Academy.", "For managers, IT staff and career changers."],
+      "headlines": [
+        "AI agents are now a workplace question",
+        "Understand how AI agents work",
+        "Agentic AI Course Online"
+      ],
+      "descriptions": [
+        "Agentic AI Course Online: Build and Ship AI Agents, from Alpha Academy.",
+        "For managers, IT staff and career changers."
+      ],
       "meta_primary": "AI agents are moving into banking and business, and so are the rules around them. Explore the Agentic AI Course Online from Alpha Academy.",
       "meta_headline": "Agentic AI Course Online",
       "meta_description": "From Alpha Academy",
-      "google_headlines": ["Agentic AI Course Online", "Learn How AI Agents Work", "Build and Ship AI Agents", "Alpha Academy AI Agents", "AI Agents for Work"],
-      "google_descriptions": ["Banks are setting rules for AI agents. Understand how agents are built and used.", "Agentic AI Course Online: Build and Ship AI Agents, from Alpha Academy."],
+      "google_headlines": [
+        "Agentic AI Course Online",
+        "Learn How AI Agents Work",
+        "Build and Ship AI Agents",
+        "Alpha Academy AI Agents",
+        "AI Agents for Work"
+      ],
+      "google_descriptions": [
+        "Banks are setting rules for AI agents. Understand how agents are built and used.",
+        "Agentic AI Course Online: Build and Ship AI Agents, from Alpha Academy."
+      ],
       "cta": "Learn more",
       "creative": "Diagram-style visual: a task list being completed by a small robot icon, with a 'permission' gate in the flow. Overlay: 'AI agents, with rules.'",
       "visual": "Static 1:1. Do not use any bank's name or logo in the creative."
@@ -111,13 +192,29 @@
       "angle": "Google is changing how Search results appear: marketers need to keep up with SEO.",
       "objective": "Traffic from marketers and small business owners",
       "primary": "Google has started limiting Search results for people who aren't signed in, and AI answers keep spreading across results. If search brings you customers, it's worth keeping your SEO current. SEO: Master Search Engine Optimisation from NextGen Learning.",
-      "headlines": ["Google Search keeps changing", "Keep your SEO current", "SEO: Master Search Engine Optimisation"],
-      "descriptions": ["SEO: Master Search Engine Optimisation from NextGen Learning.", "For marketers and small business owners."],
+      "headlines": [
+        "Google Search keeps changing",
+        "Keep your SEO current",
+        "SEO: Master Search Engine Optimisation"
+      ],
+      "descriptions": [
+        "SEO: Master Search Engine Optimisation from NextGen Learning.",
+        "For marketers and small business owners."
+      ],
       "meta_primary": "Search results are changing fast, from AI answers to new limits for signed-out users. Explore SEO: Master Search Engine Optimisation from NextGen Learning.",
       "meta_headline": "Master Search Engine Optimisation",
       "meta_description": "From NextGen Learning",
-      "google_headlines": ["SEO Course Online", "Master SEO", "SEO for Small Businesses", "NextGen Learning SEO", "Keep Up With Google Search"],
-      "google_descriptions": ["Google Search keeps changing. Keep your SEO skills current.", "SEO: Master Search Engine Optimisation from NextGen Learning."],
+      "google_headlines": [
+        "SEO Course Online",
+        "Master SEO",
+        "SEO for Small Businesses",
+        "NextGen Learning SEO",
+        "Keep Up With Google Search"
+      ],
+      "google_descriptions": [
+        "Google Search keeps changing. Keep your SEO skills current.",
+        "SEO: Master Search Engine Optimisation from NextGen Learning."
+      ],
       "cta": "Learn more",
       "creative": "A search bar with results reshuffling, overlay 'Search keeps changing.' No Google logo.",
       "visual": "Static 1:1 and 6-second motion of results reordering."
@@ -126,13 +223,29 @@
       "angle": "AI-made video is flooding feeds: editing skills still decide what people watch.",
       "objective": "Traffic from content creators and marketing staff",
       "primary": "AI-generated content is flooding games and social feeds. Good editing is what makes a video worth watching. Video Editing from Thames College.",
-      "headlines": ["AI content is everywhere", "Editing still makes the difference", "Video Editing, Thames College"],
-      "descriptions": ["Video Editing from Thames College.", "For creators, marketers and small businesses."],
+      "headlines": [
+        "AI content is everywhere",
+        "Editing still makes the difference",
+        "Video Editing, Thames College"
+      ],
+      "descriptions": [
+        "Video Editing from Thames College.",
+        "For creators, marketers and small businesses."
+      ],
       "meta_primary": "AI video is everywhere now. The edit is still what keeps people watching. Explore Video Editing from Thames College.",
       "meta_headline": "Video Editing",
       "meta_description": "From Thames College",
-      "google_headlines": ["Video Editing Course", "Learn Video Editing", "Thames College Video", "Video Editing for Creators", "Edit Videos People Watch"],
-      "google_descriptions": ["AI content is everywhere. Editing is what makes a video worth watching.", "Video Editing from Thames College, for creators and marketers."],
+      "google_headlines": [
+        "Video Editing Course",
+        "Learn Video Editing",
+        "Thames College Video",
+        "Video Editing for Creators",
+        "Edit Videos People Watch"
+      ],
+      "google_descriptions": [
+        "AI content is everywhere. Editing is what makes a video worth watching.",
+        "Video Editing from Thames College, for creators and marketers."
+      ],
       "cta": "Learn more",
       "creative": "Timeline-editor UI mock with clips being trimmed; overlay 'The edit makes it.'",
       "visual": "9:16 video, 8 to 10 seconds, showing a rough clip becoming a tight edit. Do not claim the course covers AI tools."
@@ -141,13 +254,29 @@
       "angle": "30 December is the last day to file online if you want HMRC to collect tax through your tax code.",
       "objective": "Traffic from self-employed people and side earners before the deadline",
       "primary": "Want tax you owe collected through your PAYE tax code? HMRC says your online return must be in by 11:59pm on 30 December 2026. Getting to grips with your return? Self Assessment Tax Return UK Course from John Academy.",
-      "headlines": ["30 December: a Self Assessment deadline", "Understand your tax return", "Self Assessment Tax Return UK Course"],
-      "descriptions": ["Self Assessment Tax Return UK Course from John Academy.", "For the self-employed, freelancers and side earners."],
+      "headlines": [
+        "30 December: a Self Assessment deadline",
+        "Understand your tax return",
+        "Self Assessment Tax Return UK Course"
+      ],
+      "descriptions": [
+        "Self Assessment Tax Return UK Course from John Academy.",
+        "For the self-employed, freelancers and side earners."
+      ],
       "meta_primary": "HMRC's deadline to file online and pay through your tax code is 11:59pm on 30 December 2026. Want to understand your Self Assessment return? Explore the Self Assessment Tax Return UK Course from John Academy.",
       "meta_headline": "Self Assessment Tax Return Course",
       "meta_description": "From John Academy",
-      "google_headlines": ["Self Assessment Course", "Understand Your Tax Return", "Tax Return Course UK", "John Academy Tax Course", "File by 30 December"],
-      "google_descriptions": ["HMRC's tax-code deadline is 11:59pm on 30 December 2026 for online returns.", "Self Assessment Tax Return UK Course from John Academy."],
+      "google_headlines": [
+        "Self Assessment Course",
+        "Understand Your Tax Return",
+        "Tax Return Course UK",
+        "John Academy Tax Course",
+        "File by 30 December"
+      ],
+      "google_descriptions": [
+        "HMRC's tax-code deadline is 11:59pm on 30 December 2026 for online returns.",
+        "Self Assessment Tax Return UK Course from John Academy."
+      ],
       "cta": "Learn more",
       "creative": "Calendar page showing 30 December with a pen and calculator. Overlay: 'Paying through your tax code? File by 30 Dec.' Not tax advice: the course explains the return; it does not file it for them.",
       "visual": "Static 1:1 and 9:16. Do not use HMRC's logo. Stop the campaign after 30 December."
@@ -156,13 +285,29 @@
       "angle": "New year, newly republished framework: January is when early years interest peaks.",
       "objective": "Traffic from early years practitioners at the start of the year",
       "primary": "Starting the year in early years? The EYFS statutory framework was republished in December 2026, and January is a good time to get up to speed. Early Years Foundation Stage (EYFS) Course from Training Express.",
-      "headlines": ["Start 2027 with the EYFS framework", "New year in early years", "Early Years Foundation Stage (EYFS) Course"],
-      "descriptions": ["Early Years Foundation Stage (EYFS) Course from Training Express.", "For nursery staff, childminders and managers."],
+      "headlines": [
+        "Start 2027 with the EYFS framework",
+        "New year in early years",
+        "Early Years Foundation Stage (EYFS) Course"
+      ],
+      "descriptions": [
+        "Early Years Foundation Stage (EYFS) Course from Training Express.",
+        "For nursery staff, childminders and managers."
+      ],
       "meta_primary": "New year, new term. The EYFS statutory framework was republished in December 2026. Explore the Early Years Foundation Stage (EYFS) Course from Training Express.",
       "meta_headline": "EYFS Course for 2027",
       "meta_description": "From Training Express",
-      "google_headlines": ["EYFS Course Online", "Early Years Foundation Stage", "EYFS Framework 2027", "New Year in Early Years", "Training Express EYFS"],
-      "google_descriptions": ["Start the new year up to speed with the republished EYFS framework.", "Early Years Foundation Stage (EYFS) Course from Training Express."],
+      "google_headlines": [
+        "EYFS Course Online",
+        "Early Years Foundation Stage",
+        "EYFS Framework 2027",
+        "New Year in Early Years",
+        "Training Express EYFS"
+      ],
+      "google_descriptions": [
+        "Start the new year up to speed with the republished EYFS framework.",
+        "Early Years Foundation Stage (EYFS) Course from Training Express."
+      ],
       "cta": "Learn more",
       "creative": "Illustrated nursery shelf with a 2027 calendar and building blocks. No photos of children.",
       "visual": "Static 1:1 and 4:5, illustrated. Run from 1 January."
@@ -171,43 +316,60 @@
       "angle": "Bett week: teachers are talking about AI in the classroom, so build practical prompt skills.",
       "objective": "Traffic from teachers and school leaders during Bett",
       "primary": "Bett UK returns to ExCeL London from 20 to 22 January, and AI in education will be a big part of the conversation. Want to get more out of AI tools yourself? Prompt Engineering Course with ChatGPT, Grok & DeepSeek from NextGen Learning.",
-      "headlines": ["Bett week: AI in the classroom", "Get more from AI tools", "Prompt Engineering Course"],
-      "descriptions": ["Prompt Engineering Course with ChatGPT, Grok & DeepSeek, from NextGen Learning.", "For teachers and school staff curious about AI."],
+      "headlines": [
+        "Bett week: AI in the classroom",
+        "Get more from AI tools",
+        "Prompt Engineering Course"
+      ],
+      "descriptions": [
+        "Prompt Engineering Course with ChatGPT, Grok & DeepSeek, from NextGen Learning.",
+        "For teachers and school staff curious about AI."
+      ],
       "meta_primary": "AI in education is a big theme as Bett UK 2027 comes to ExCeL London (20 to 22 January). Explore the Prompt Engineering Course with ChatGPT, Grok & DeepSeek from NextGen Learning.",
       "meta_headline": "Prompt Engineering Course",
       "meta_description": "From NextGen Learning",
-      "google_headlines": ["Prompt Engineering Course", "AI Prompts for Teachers", "Get More From ChatGPT", "NextGen Learning AI", "AI Skills for Educators"],
-      "google_descriptions": ["Bett UK 2027 runs 20 to 22 January. Build practical AI prompting skills.", "Prompt Engineering Course with ChatGPT, Grok & DeepSeek from NextGen Learning."],
+      "google_headlines": [
+        "Prompt Engineering Course",
+        "AI Prompts for Teachers",
+        "Get More From ChatGPT",
+        "NextGen Learning AI",
+        "AI Skills for Educators"
+      ],
+      "google_descriptions": [
+        "Bett UK 2027 runs 20 to 22 January. Build practical AI prompting skills.",
+        "Prompt Engineering Course with ChatGPT, Grok & DeepSeek from NextGen Learning."
+      ],
       "cta": "Learn more",
       "creative": "Teacher's desk with a laptop showing a chat prompt and a lesson plan beside it. Overlay: 'Better prompts, better results.' Do not use the Bett logo or imply a partnership.",
       "visual": "Static 1:1 and 9:16. Run 13 to 22 January."
-    },
-    "ad-o-education-day-2027": {
-      "angle": "International Day of Education: a moment to plan your own next step in education.",
-      "objective": "Traffic from teaching assistants and adults returning to learning",
-      "primary": "24 January is the International Day of Education. If you support learning in a school and want to take the next step, explore HLTA Training (Ofqual Regulated) from Apex Learning.",
-      "headlines": ["International Day of Education", "Your next step in education", "HLTA Training (Ofqual Regulated)"],
-      "descriptions": ["HLTA Training (Ofqual Regulated) from Apex Learning.", "For teaching assistants."],
-      "meta_primary": "On International Day of Education, think about your own next step. Explore HLTA Training (Ofqual Regulated) from Apex Learning.",
-      "meta_headline": "HLTA Training (Ofqual Regulated)",
-      "meta_description": "From Apex Learning",
-      "google_headlines": ["HLTA Training Online", "HLTA (Ofqual Regulated)", "Higher Level TA Training", "Apex Learning HLTA", "Your Next Step in Schools"],
-      "google_descriptions": ["24 January is International Day of Education. Plan your next step as a TA.", "HLTA Training (Ofqual Regulated) from Apex Learning."],
-      "cta": "Learn more",
-      "creative": "Simple typographic card: '24 January: International Day of Education' over a soft school-corridor illustration.",
-      "visual": "Static 1:1. Do not use UN logos."
     },
     "ad-o-data-protection-day-2027": {
       "angle": "Data Protection Day is the natural moment for a team GDPR refresher.",
       "objective": "Leads from employers and data protection leads",
       "primary": "28 January is Data Protection Day. After a run of UK data breaches in the news, it's a good day to check your team knows how to look after personal data. GDPR UK Training Online from Training Express.",
-      "headlines": ["28 January: Data Protection Day", "A GDPR refresher for your team", "GDPR UK Training Online"],
-      "descriptions": ["GDPR UK Training Online from Training Express.", "For employers, office managers and data protection leads."],
+      "headlines": [
+        "28 January: Data Protection Day",
+        "A GDPR refresher for your team",
+        "GDPR UK Training Online"
+      ],
+      "descriptions": [
+        "GDPR UK Training Online from Training Express.",
+        "For employers, office managers and data protection leads."
+      ],
       "meta_primary": "It's Data Protection Day on 28 January. Make it the day your team refreshes the basics of UK GDPR. Explore GDPR UK Training Online from Training Express.",
       "meta_headline": "Data Protection Day: GDPR Training",
       "meta_description": "From Training Express",
-      "google_headlines": ["GDPR UK Training Online", "Data Protection Day", "GDPR Training for Staff", "Training Express GDPR", "Team GDPR Refresher"],
-      "google_descriptions": ["28 January is Data Protection Day. Refresh your team's UK GDPR basics.", "GDPR UK Training Online from Training Express, for employers and staff."],
+      "google_headlines": [
+        "GDPR UK Training Online",
+        "Data Protection Day",
+        "GDPR Training for Staff",
+        "Training Express GDPR",
+        "Team GDPR Refresher"
+      ],
+      "google_descriptions": [
+        "28 January is Data Protection Day. Refresh your team's UK GDPR basics.",
+        "GDPR UK Training Online from Training Express, for employers and staff."
+      ],
       "cta": "Learn more",
       "creative": "Calendar tile '28 Jan' with a padlock icon. Overlay: 'Data Protection Day.'",
       "visual": "Static 1:1 and 4:5. Run 21 to 28 January."
@@ -216,13 +378,29 @@
       "angle": "31 January Self Assessment deadline: help people understand their return before the rush.",
       "objective": "Traffic from self-employed people, freelancers and landlords",
       "primary": "HMRC's deadline for 2025 to 2026 online returns and payment is 11:59pm on 31 January 2027, and late returns get a penalty. Want to understand your return? Self Assessment Tax Return UK Course from John Academy.",
-      "headlines": ["31 January: Self Assessment deadline", "Understand your tax return", "Self Assessment Tax Return UK Course"],
-      "descriptions": ["Self Assessment Tax Return UK Course from John Academy.", "For the self-employed, freelancers and landlords."],
+      "headlines": [
+        "31 January: Self Assessment deadline",
+        "Understand your tax return",
+        "Self Assessment Tax Return UK Course"
+      ],
+      "descriptions": [
+        "Self Assessment Tax Return UK Course from John Academy.",
+        "For the self-employed, freelancers and landlords."
+      ],
       "meta_primary": "The Self Assessment deadline is 11:59pm on 31 January 2027. Explore the Self Assessment Tax Return UK Course from John Academy.",
       "meta_headline": "Self Assessment Tax Return Course",
       "meta_description": "From John Academy",
-      "google_headlines": ["Self Assessment Course", "Deadline: 31 January", "Tax Return Course UK", "John Academy Tax Course", "Understand Your Tax Return"],
-      "google_descriptions": ["HMRC's online deadline is 11:59pm on 31 January 2027.", "Self Assessment Tax Return UK Course from John Academy."],
+      "google_headlines": [
+        "Self Assessment Course",
+        "Deadline: 31 January",
+        "Tax Return Course UK",
+        "John Academy Tax Course",
+        "Understand Your Tax Return"
+      ],
+      "google_descriptions": [
+        "HMRC's online deadline is 11:59pm on 31 January 2027.",
+        "Self Assessment Tax Return UK Course from John Academy."
+      ],
       "cta": "Learn more",
       "creative": "Calendar tile '31 Jan' with a tax form outline. Not tax advice; the course explains the return.",
       "visual": "Static 1:1 and 9:16. Run 2 to 31 January; stop after the deadline."
@@ -231,13 +409,29 @@
       "angle": "Children's Mental Health Week: adults around children want to understand mental health better.",
       "objective": "Traffic from teachers, teaching assistants and parents",
       "primary": "Children's Mental Health Week runs from 1 to 7 February 2027. If you work with or care for children and want to understand mental health better, explore the Mental Health Awareness Diploma from IOMH.",
-      "headlines": ["Children's Mental Health Week, 1 to 7 Feb", "Understand mental health better", "Mental Health Awareness Diploma"],
-      "descriptions": ["Mental Health Awareness Diploma from IOMH.", "For teachers, teaching assistants and parents."],
+      "headlines": [
+        "Children's Mental Health Week, 1 to 7 Feb",
+        "Understand mental health better",
+        "Mental Health Awareness Diploma"
+      ],
+      "descriptions": [
+        "Mental Health Awareness Diploma from IOMH.",
+        "For teachers, teaching assistants and parents."
+      ],
       "meta_primary": "Children's Mental Health Week runs 1 to 7 February. Want to understand mental health better? Explore the Mental Health Awareness Diploma from IOMH.",
       "meta_headline": "Mental Health Awareness Diploma",
       "meta_description": "From IOMH",
-      "google_headlines": ["Mental Health Awareness", "Mental Health Diploma", "IOMH Mental Health Course", "Understand Mental Health", "For Teachers and Parents"],
-      "google_descriptions": ["Children's Mental Health Week runs 1 to 7 February 2027.", "Mental Health Awareness Diploma from IOMH, for adults who support children."],
+      "google_headlines": [
+        "Mental Health Awareness",
+        "Mental Health Diploma",
+        "IOMH Mental Health Course",
+        "Understand Mental Health",
+        "For Teachers and Parents"
+      ],
+      "google_descriptions": [
+        "Children's Mental Health Week runs 1 to 7 February 2027.",
+        "Mental Health Awareness Diploma from IOMH, for adults who support children."
+      ],
       "cta": "Learn more",
       "creative": "Soft, hopeful illustration of two speech bubbles and a sunrise. No photos of children, no distress imagery, no statistics.",
       "visual": "Static 1:1, illustrated. Do not use Place2Be branding or imply a partnership."
@@ -246,13 +440,29 @@
       "angle": "Safer Internet Day: a positive moment to build everyday online safety habits at work.",
       "objective": "Traffic from staff and small employers",
       "primary": "9 February is Safer Internet Day. With cyber attacks on UK organisations in the news, it's a good day to brush up on everyday online safety at work. Cyber Security Awareness Training from Coursegate.",
-      "headlines": ["9 February: Safer Internet Day", "Everyday online safety at work", "Cyber Security Awareness Training"],
-      "descriptions": ["Cyber Security Awareness Training from Coursegate.", "For staff and small employers."],
+      "headlines": [
+        "9 February: Safer Internet Day",
+        "Everyday online safety at work",
+        "Cyber Security Awareness Training"
+      ],
+      "descriptions": [
+        "Cyber Security Awareness Training from Coursegate.",
+        "For staff and small employers."
+      ],
       "meta_primary": "It's Safer Internet Day on 9 February. Build safer online habits at work with Cyber Security Awareness Training from Coursegate.",
       "meta_headline": "Safer Internet Day: Cyber Awareness",
       "meta_description": "From Coursegate",
-      "google_headlines": ["Cyber Awareness Training", "Safer Internet Day", "Online Safety at Work", "Coursegate Cyber Course", "Cyber Habits for Staff"],
-      "google_descriptions": ["9 February is Safer Internet Day. Build everyday online safety habits at work.", "Cyber Security Awareness Training from Coursegate."],
+      "google_headlines": [
+        "Cyber Awareness Training",
+        "Safer Internet Day",
+        "Online Safety at Work",
+        "Coursegate Cyber Course",
+        "Cyber Habits for Staff"
+      ],
+      "google_descriptions": [
+        "9 February is Safer Internet Day. Build everyday online safety habits at work.",
+        "Cyber Security Awareness Training from Coursegate."
+      ],
       "cta": "Learn more",
       "creative": "Bright, positive visual: a laptop with a green shield tick and the line 'Safer online, together.' Do not use the official Safer Internet Day logo.",
       "visual": "Static 1:1 and 9:16. Run 2 to 9 February."
@@ -261,13 +471,29 @@
       "angle": "International Day of Women and Girls in Science: encourage women exploring AI and machine learning.",
       "objective": "Traffic from women considering AI and data roles",
       "primary": "11 February is the International Day of Women and Girls in Science. Curious about AI? Explore Certification in Machine Learning and Deep Learning from Training Express.",
-      "headlines": ["Women and Girls in Science Day", "Curious about machine learning?", "Machine Learning and Deep Learning"],
-      "descriptions": ["Certification in Machine Learning and Deep Learning, from Training Express.", "For anyone exploring AI and data."],
+      "headlines": [
+        "Women and Girls in Science Day",
+        "Curious about machine learning?",
+        "Machine Learning and Deep Learning"
+      ],
+      "descriptions": [
+        "Certification in Machine Learning and Deep Learning, from Training Express.",
+        "For anyone exploring AI and data."
+      ],
       "meta_primary": "On the International Day of Women and Girls in Science, take a first look at machine learning. Explore Certification in Machine Learning and Deep Learning from Training Express.",
       "meta_headline": "Machine Learning and Deep Learning",
       "meta_description": "From Training Express",
-      "google_headlines": ["Machine Learning Course", "Deep Learning Course", "Explore AI and Data", "Training Express AI", "Women in Science Day"],
-      "google_descriptions": ["11 February is International Day of Women and Girls in Science.", "Certification in Machine Learning and Deep Learning from Training Express."],
+      "google_headlines": [
+        "Machine Learning Course",
+        "Deep Learning Course",
+        "Explore AI and Data",
+        "Training Express AI",
+        "Women in Science Day"
+      ],
+      "google_descriptions": [
+        "11 February is International Day of Women and Girls in Science.",
+        "Certification in Machine Learning and Deep Learning from Training Express."
+      ],
       "cta": "Learn more",
       "creative": "Illustrated neural-network pattern with the date 11 February. Avoid stock photos of real people.",
       "visual": "Static 1:1. Do not use UN logos."
@@ -276,13 +502,29 @@
       "angle": "Time to Talk Day: make mental health easier to talk about at work.",
       "objective": "Traffic from employers and staff (hold until the date is confirmed)",
       "primary": "Time to Talk Day is about making mental health easier to talk about. If you want to understand mental health better, at work or at home, explore the Mental Health Awareness Diploma from IOMH.",
-      "headlines": ["It's Time to Talk", "Understand mental health better", "Mental Health Awareness Diploma"],
-      "descriptions": ["Mental Health Awareness Diploma from IOMH.", "For employers and staff."],
+      "headlines": [
+        "It's Time to Talk",
+        "Understand mental health better",
+        "Mental Health Awareness Diploma"
+      ],
+      "descriptions": [
+        "Mental Health Awareness Diploma from IOMH.",
+        "For employers and staff."
+      ],
       "meta_primary": "Time to Talk Day encourages open conversations about mental health. Explore the Mental Health Awareness Diploma from IOMH.",
       "meta_headline": "Mental Health Awareness Diploma",
       "meta_description": "From IOMH",
-      "google_headlines": ["Mental Health Awareness", "Mental Health Diploma", "IOMH Mental Health Course", "Time to Talk", "Mental Health at Work"],
-      "google_descriptions": ["Time to Talk Day: make mental health easier to talk about.", "Mental Health Awareness Diploma from IOMH."],
+      "google_headlines": [
+        "Mental Health Awareness",
+        "Mental Health Diploma",
+        "IOMH Mental Health Course",
+        "Time to Talk",
+        "Mental Health at Work"
+      ],
+      "google_descriptions": [
+        "Time to Talk Day: make mental health easier to talk about.",
+        "Mental Health Awareness Diploma from IOMH."
+      ],
       "cta": "Learn more",
       "creative": "Two mugs on a table with the line 'Small conversations matter.' No distress imagery. Do not use Mind branding.",
       "visual": "Static 1:1. Confirm the date with Mind before scheduling."

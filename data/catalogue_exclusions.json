@@ -1,0 +1,7 @@
+{
+ "updated": "2026-12-18",
+ "note": "Products the group no longer sells. Any course or blog page whose URL or page title matches a pattern is removed from the brand catalogues before matching, and never used for recommendations, blog promotion, paid ads or reporting. Only these named products are excluded: other regulated, vocational and CPD courses stay.",
+ "discontinued": [
+  {"id": "ofqual", "label": "Ofqual-regulated courses", "pattern": "\\bofqual\\b", "since": "2026-12-18"}
+ ]
+}

@@ -27,7 +27,6 @@ TOPICS = {
     'ai-course': {'terms': r'artificial intelligence|chatgpt|machine learning|\bai\b', 'need_intent': True},
     'copilot-work': {'terms': r'copilot', 'need_intent': False},
     'essential-digital-skills': {'terms': r'digital skills|computer literacy|computer skills', 'need_intent': False},
-    'regulated-qualifications': {'terms': r'qualification|ofqual', 'need_intent': False},
     'ai-search-seo': {'terms': r'\bseo\b|search engine optimi', 'need_intent': True},
     'ai-video-tools': {'terms': r'ai video|video editing', 'need_intent': True},
 }
@@ -80,12 +79,25 @@ def match_topics(text):
     return hits
 
 
+ALWAYS_BANNED = re.compile(r'\bofqual\b', re.I)  # Ofqual-regulated courses are no longer sold
+
+
+def texts_of(ad):
+    return [ad.get('primary', ''), ad.get('meta_primary', ''), ad.get('meta_headline', ''), ad.get('meta_description', ''),
+            ad.get('angle', ''), ad.get('creative', ''), ad.get('visual', '')] + ad.get('headlines', []) + ad.get('descriptions', []) + \
+        ad.get('google_headlines', []) + ad.get('google_descriptions', [])
+
+
 def check_copy(ad, course_title):
     """Length limits and claim checks for one ad. Returns a list of problems (empty = passes)."""
     probs = []
     if not ad:
         return ['No copy written yet']
     allowed = (course_title or '').lower()
+    for t in texts_of(ad):
+        if ALWAYS_BANNED.search(t):
+            probs.append(f'Mentions a discontinued product (Ofqual): {t[:60]}')
+            break
     texts = [ad.get('primary', ''), ad.get('meta_primary', ''), ad.get('meta_headline', '')] + \
         ad.get('headlines', []) + ad.get('descriptions', []) + ad.get('google_headlines', []) + ad.get('google_descriptions', [])
     for pat in BANNED:
@@ -130,9 +142,15 @@ def build(data_dir, news, opps, rising, trending, tseries, now):
     O = {o['id']: o for o in opps}
     by_id = {n['id']: n for n in news}
 
+    exl = [re.compile(x['pattern'], re.I) for x in _load(Path(data_dir) / 'catalogue_exclusions.json', {}).get('discontinued', [])]
+
+    def gone(c):
+        t = ' '.join([c.get('url', ''), c.get('title', '')]).replace('-', ' ')
+        return any(rx.search(t) for rx in exl)
+
     def course_of(o):
         c = o.get('course') if o else None
-        return c if isinstance(c, dict) and c.get('url') else None
+        return c if isinstance(c, dict) and c.get('url') and not gone(c) else None
 
     # ---------------- trends ----------------
     trends = []
@@ -279,7 +297,7 @@ def build(data_dir, news, opps, rising, trending, tseries, now):
         days_to = max((start - today_d).days, 0)
         uk = oc['category'] in ('UK holiday', 'Career and employment') or 'GOV.UK' in oc['source']['title'] or 'UK' in oc['name']
         targets = []
-        if oc.get('course'):
+        if oc.get('course') and not gone(oc['course']):
             targets.append((oc['id'], None, oc['course'], oc.get('audience', '')))
         elif oc.get('opp') and course_of(O.get(oc['opp'])):
             o = O[oc['opp']]

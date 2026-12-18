@@ -882,7 +882,6 @@
   "id": "essential-digital-skills",
   "keyword": "essential digital skills",
   "related": [
-   "essential digital skills qualification",
    "basic computer skills",
    "digital skills for work"
   ],
@@ -954,8 +953,7 @@
     "kw": "essential digital skills",
     "faqs": [
      "What are the five essential digital skills?",
-     "Is there a free essential digital skills course?",
-     "What level is an essential digital skills qualification?"
+     "Is there a free essential digital skills course?"
     ]
    },
    "supporting": [
@@ -970,21 +968,6 @@
       ],
       [
        "basic-computer",
-       12
-      ]
-     ]
-    },
-    {
-     "title": "Essential Digital Skills qualifications explained",
-     "kw": "digital skills qualification",
-     "q": "Who can take an Essential Digital Skills qualification?",
-     "terms": [
-      [
-       "essential-digital",
-       12
-      ],
-      [
-       "digital-skills-qualification",
        12
       ]
      ]
@@ -2458,135 +2441,6 @@
       [
        "ai-privacy",
        12
-      ]
-     ]
-    }
-   ]
-  }
- },
- {
-  "id": "regulated-qualifications",
-  "origin": "uk",
-  "keyword": "Ofqual regulated qualifications",
-  "related": [
-   "regulated qualifications",
-   "how to check a qualification is genuine",
-   "accredited vs regulated courses",
-   "qualification fraud"
-  ],
-  "intent": "Informational",
-  "audience": "UK adult learners comparing online courses, and employers or HR teams checking candidates' certificates",
-  "events": [
-   "ofqual-qualification-fraud",
-   "lle-qualifications"
-  ],
-  "what_changed": "Ofqual published a strengthened action plan to find and tackle qualification fraud, alongside new malpractice statistics, and DfE listed the qualifications moving to Lifelong Learning Entitlement funding.",
-  "uk_why": "Learners and employers in the UK will increasingly ask whether a certificate is regulated, accredited or neither, and how to check it.",
-  "why_work": "A clear explainer builds trust in the portfolio's regulated and CPD-accredited courses and links naturally to qualification course pages.",
-  "preferred_action": "new",
-  "brand_pref": [
-   "Janets",
-   "One Education",
-   "Apex Learning"
-  ],
-  "effort": "S",
-  "impact": "medium",
-  "topical_confidence": "high",
-  "metric": "Organic clicks; click-through to regulated qualification courses",
-  "course_terms": [
-   [
-    "regulated",
-    10
-   ],
-   [
-    "ofqual",
-    12
-   ],
-   [
-    "level-3",
-    4
-   ],
-   [
-    "qualification",
-    4
-   ],
-   [
-    "diploma",
-    3
-   ]
-  ],
-  "blog_terms": [
-   [
-    "regulated-qualification",
-    12
-   ],
-   [
-    "ofqual",
-    10
-   ],
-   [
-    "accredited",
-    8
-   ],
-   [
-    "cpd",
-    5
-   ]
-  ],
-  "cluster": {
-   "angle": "How to tell a genuine, regulated UK qualification from the rest",
-   "pillar": {
-    "title": "Ofqual regulated qualifications explained",
-    "kw": "Ofqual regulated qualifications",
-    "faqs": [
-     "What does Ofqual regulated mean?",
-     "Is a CPD course a regulated qualification?",
-     "How do I check a qualification on the Ofqual register?"
-    ]
-   },
-   "supporting": [
-    {
-     "title": "How to check a qualification is genuine",
-     "kw": "check qualification",
-     "q": "How can employers verify a certificate?",
-     "terms": [
-      [
-       "verify-qualification",
-       12
-      ],
-      [
-       "fake-certificate",
-       8
-      ]
-     ]
-    },
-    {
-     "title": "Accredited vs regulated courses: what is the difference?",
-     "kw": "accredited courses",
-     "q": "Is an accredited course the same as a regulated qualification?",
-     "terms": [
-      [
-       "accredited",
-       12
-      ],
-      [
-       "cpd-accredited",
-       8
-      ]
-     ]
-    },
-    {
-     "title": "RQF levels explained for adult learners",
-     "kw": "RQF levels",
-     "q": "What level is a Level 3 qualification equivalent to?",
-     "terms": [
-      [
-       "rqf",
-       12
-      ],
-      [
-       "qualification-level",
-       10
       ]
      ]
     }

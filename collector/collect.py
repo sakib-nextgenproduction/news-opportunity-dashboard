@@ -423,6 +423,16 @@ def crawl_brand(b, qs):
     if b.get('items'):
         H.append(('owner-supplied-list', 200, len(b['items'])))
     C, B = list(dict.fromkeys(C)), list(dict.fromkeys(B))
+    # products the group no longer sells (data/catalogue_exclusions.json) never enter the catalogue
+    try:
+        _ex = [re.compile(x['pattern'], re.I) for x in json.load(open(ROOT / 'data' / 'catalogue_exclusions.json')).get('discontinued', [])]
+    except Exception:
+        _ex = []
+    nC, nB = len(C), len(B)
+    C = [u for u in C if not any(rx.search(urlparse(u).path.replace('-', ' ')) for rx in _ex)]
+    B = [u for u in B if not any(rx.search(urlparse(u).path.replace('-', ' ')) for rx in _ex)]
+    if nC - len(C) or nB - len(B):
+        print(f'  {host}: left out {nC - len(C)} course and {nB - len(B)} blog URLs for discontinued products')
     CT = [(u, slug_toks(u)) for u in C]; BT = [(u, slug_toks(u)) for u in B]
     R, NCOUNT = [], []
     for qid, kind, ps in qs:

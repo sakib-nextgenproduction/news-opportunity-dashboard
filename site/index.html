@@ -1361,6 +1361,7 @@ function adChecks(c,it){if(it.no_ad)return [];if(!c)return ['No copy written yet
   const BAN=[/\bfree\b/i,/discount/i,/% ?off/i,/\bsale\b/i,/£/,/\$/,/guarantee/i,/accredit/i,/certified/i,/certificate/i,/\bcpd\b/i,/ofqual/i,/regulated/i,/(gain|earn|get|recognised|accredited|nationally) (an? )?qualif/i,/\bhired\b/i,/land (a|your) job/i,/cheap/i,/limited time/i,/lifetime/i,/\btutor/i,/money.?back/i,/best\b/i,/#1/,/number one/i,/endorsed/i,/approved by/i];
   const txt=[c.primary,c.meta_primary,c.meta_headline,...(c.headlines||[]),...(c.descriptions||[]),...(c.google_headlines||[]),...(c.google_descriptions||[])].filter(Boolean);
   for(const re of BAN){const hit=txt.find(x=>re.test(x));if(hit&&!re.test(ttl))out.push(`Unverified claim "${hit.match(re)[0]}" in: ${hit.slice(0,60)}`)}
+  {const hit=txt.find(x=>/\bofqual\b/i.test(x));if(hit)out.push(`Mentions a discontinued product (Ofqual): ${hit.slice(0,60)}`)}
   for(const h of c.google_headlines||[])if(h.length>30)out.push(`Google headline over 30 characters (${h.length}): ${h}`);
   for(const d of c.google_descriptions||[])if(d.length>90)out.push(`Google description over 90 characters (${d.length})`);
   if((c.meta_headline||'').length>40)out.push('Meta headline over 40 characters');

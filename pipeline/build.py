@@ -130,7 +130,8 @@ def phrases_for(qid):
     if part == 'b':
         return o['blog_terms']
     i = int(part[1:]) - 1
-    return o['cluster']['supporting'][i]['terms']
+    sup = o['cluster']['supporting']
+    return sup[i]['terms'] if 0 <= i < len(sup) else []
 
 # Manual relevance exclusions recorded during review (page verified but wrong audience/topic).
 REVIEW_REJECT = {
@@ -192,14 +193,27 @@ def _review(qid, path):
         return 'Project management course, not AI governance'
     return None
 
+DISCONTINUED = [re.compile(x['pattern'], re.I) for x in json.load(open(DATA / 'catalogue_exclusions.json')).get('discontinued', [])] \
+    if (DATA / 'catalogue_exclusions.json').exists() else []
+
+
+def discontinued(*texts):
+    """True for pages about products the group no longer sells (data/catalogue_exclusions.json)."""
+    t = ' '.join(x or '' for x in texts).replace('-', ' ')
+    return any(rx.search(t) for rx in DISCONTINUED)
+
+
 def candidates():
     """Flatten crawl results into candidate records with verification verdicts."""
     rows = []
+    live_ids = {o['id'] for o in OPPS}
     for host, c in CRAWL.items():
         b = HOST2BRAND.get(host)
         if not b:
             continue
         for q in c['q']:
+            if q['qid'].split(':')[0] not in live_ids or discontinued(q['path'], q['title']):
+                continue  # retired suggestion, or a discontinued product: never listed or matched
             ok = q['status'] == 200 and q['final_ok'] and not q['noindex']
             reason = ''
             if q['status'] != 200:
