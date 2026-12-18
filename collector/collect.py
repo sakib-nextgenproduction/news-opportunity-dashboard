@@ -445,7 +445,8 @@ def crawl_brand(b, qs):
                 sc.append((s, u))
         sc.sort(reverse=True)
         NCOUNT.append((qid, len(sc)))
-        for s, u in sc[:3 if kind == 'c' else 2]:
+        top = 1 if qid.startswith(('news-', 'idea-')) else (3 if kind == 'c' else 2)  # story and course-idea checks: best page per brand only
+        for s, u in sc[:top]:
             R.append((qid, u, s))
     uniq = list(dict.fromkeys(u for _, u, _ in R))
     V = {}

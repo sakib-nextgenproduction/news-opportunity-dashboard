@@ -167,6 +167,54 @@
    "sector_hint": "Online learning platforms (global)",
    "enabled": true,
    "region": "global"
+  },
+  {
+   "id": "gov-dhsc",
+   "publisher": "Department of Health and Social Care (GOV.UK)",
+   "region": "uk",
+   "feed": "https://www.gov.uk/government/organisations/department-of-health-and-social-care.atom",
+   "sector_hint": "Health and social care (official)",
+   "enabled": true
+  },
+  {
+   "id": "gov-dwp",
+   "publisher": "Department for Work and Pensions (GOV.UK)",
+   "region": "uk",
+   "feed": "https://www.gov.uk/government/organisations/department-for-work-pensions.atom",
+   "sector_hint": "Employment and careers (official)",
+   "enabled": true
+  },
+  {
+   "id": "care-home-professional",
+   "publisher": "Care Home Professional",
+   "region": "uk",
+   "feed": "https://www.carehomeprofessional.com/feed/",
+   "sector_hint": "Adult social care",
+   "enabled": true
+  },
+  {
+   "id": "schools-week",
+   "publisher": "Schools Week",
+   "region": "uk",
+   "feed": "https://schoolsweek.co.uk/feed/",
+   "sector_hint": "Teaching, SEN and schools",
+   "enabled": true
+  },
+  {
+   "id": "personnel-today",
+   "publisher": "Personnel Today",
+   "region": "uk",
+   "feed": "https://www.personneltoday.com/feed/",
+   "sector_hint": "HR, workplace skills and careers",
+   "enabled": true
+  },
+  {
+   "id": "hr-dive",
+   "publisher": "HR Dive",
+   "region": "global",
+   "feed": "https://www.hrdive.com/feeds/news/",
+   "sector_hint": "HR and workforce (global)",
+   "enabled": true
   }
  ]
 }
