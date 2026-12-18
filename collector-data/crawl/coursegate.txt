@@ -27,42 +27,42 @@ N	ai-video-tools:c	4
 N	ai-literacy:c	1
 N	regulated-qualifications:c	31
 N	open-source-ai:c	4
-Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate
-Q	cyber-awareness:c	/course/level-4-diploma-in-cyber-security-awareness/	34.65	200	1	1	course	0		Level 4 Diploma in Cyber Security Awareness | Course Gate
-Q	cyber-awareness:b	/cyber-security-awareness/	33.85	200	1	1	post	0	2021-06-03	The Importance of Cyber Security Awareness | Course Gate
-Q	gdpr-staff:c	/course/gdpr-certificate/	9.90	200	1	1	course	0		GDPR Certificate | Course Gate
-Q	gdpr-staff:c	/course/gdpr-administrator/	9.90	200	1	1	course	0		GDPR Administrator | Course Gate
-Q	gdpr-staff:c	/course/diploma-in-gdpr-certificate/	9.80	200	1	1	course	0		Diploma in GDPR Certificate | Course Gate
-Q	agentic-ai:c	/course/foundations-of-artificial-intelligence-ai/	5.75	200	1	1	course	0		Foundations of Artificial Intelligence (AI) | Course Gate
-Q	ect-induction:c	/course/teacher-training-teaching-assistant-course/	11.75	200	1	1	course	0		Teacher Training & Teaching Assistant Course | Course Gate
-Q	ect-induction:c	/course/teaching-assistant/	5.90	200	1	1	course	0		Teaching Assistant | Course Gate
-Q	ect-induction:c	/course/teaching-assistant-diploma/	5.85	200	1	1	course	0		Teaching Assistant Diploma Level 5 | Course Gate
-Q	essential-digital-skills:c	/course/basic-computer-literacy-training/	15.80	200	1	1	course	0		Computer Literacy Course for Beginners
-Q	essential-digital-skills:c	/course/basic-computer-literacy-online-course/	15.75	200	1	1	course	0		Computer Literacy Course for Beginners
-Q	essential-digital-skills:c	/course/functional-skills-it-level-2/	5.75	200	1	1	course	0		Functional Skills IT Level 2 | Course Gate
-Q	essential-digital-skills:b	/admin-assistant-computer-skills/	9.80	200	1	1	post	0	2026-12-02	Admin Assistant Computer Skills UK Employers Want
-Q	essential-digital-skills:s1	/admin-assistant-computer-skills/	11.80	200	1	1	post	0	2026-12-02	Admin Assistant Computer Skills UK Employers Want
-Q	ai-course:c	/course/foundations-of-artificial-intelligence-ai/	12.75	200	1	1	course	0		Foundations of Artificial Intelligence (AI) | Course Gate
-Q	ai-course:c	/course/python-for-machine-learning-data-science/	6.70	200	1	1	course	0		Python for Machine Learning & Data Science | Course Gate
-Q	ai-course:c	/course/machine-learning-project-auto-image-captioning-for-social-media/	6.55	200	1	1	course	0		Machine Learning Project - Auto Image Captioning for Social Media | Course Gate
-Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling | Course Gate
-Q	data-centre-technician:c	/course/comptia-security-course-certification/	5.80	200	1	1	course	0		CompTIA Security+ Course Certification | Course Gate
-Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs-teaching-diploma-new/	20.60	200	1	1	course	0		Early Years Foundation Stage (EYFS) Teaching Diploma | Course Gate
-Q	eyfs-framework:c	/course/eyfs-teaching-diploma/	11.85	200	1	1	course	0		EYFS Teaching Diploma | Course Gate
-Q	eyfs-framework:c	/course/certificate-in-eyfs-teaching/	11.80	200	1	1	course	0		EYFS Course | Certificate Included
-Q	ai-cyber-defence:c	/course/diploma-in-cyber-security/	5.80	200	1	1	course	0		Diploma in Cyber Security | Course Gate
-Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate
-Q	ai-cyber-defence:c	/course/advanced-cyber-security-course/	5.80	200	1	1	course	0		Advanced Cyber Security Course | Course Gate
-Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		SEO - Search Engine Optimisation | Course Gate
-Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation/	21.75	200	1	1	course	0		SEO - Master Search Engine Optimisation | Course Gate
-Q	ai-search-seo:c	/course/search-engine-optimisation-seo-training/	21.75	200	1	1	course	0		Search Engine Optimisation (SEO) Training | Course Gate
-Q	ai-video-tools:c	/course/video-production-editing-tutorial/	5.80	200	1	1	course	0		Video Production & Editing Tutorial | Course Gate
-Q	ai-video-tools:c	/course/video-editing-tips-tricks/	5.80	200	1	1	course	0		Video Editing Tips & Tricks | Course Gate
-Q	ai-video-tools:c	/course/diploma-in-content-creation-strategies/	5.75	200	1	1	course	0		Diploma in Content Creation Strategies | Course Gate
-Q	ai-literacy:c	/course/foundations-of-artificial-intelligence-ai/	5.75	200	1	1	course	0		Foundations of Artificial Intelligence (AI) | Course Gate
-Q	regulated-qualifications:c	/course/nutrition-diploma-level-3/	6.80	200	1	1	course	0		Nutrition Diploma Level 3 | Course Gate
-Q	regulated-qualifications:c	/course/horticulture-diploma-level-3/	6.80	200	1	1	course	0		Horticulture Diploma Level 3 | Course Gate
-Q	regulated-qualifications:c	/course/nursery-nurse-diploma-level-3/	6.75	200	1	1	course	0		Nursery Nurse Diploma Level 3
-Q	open-source-ai:c	/course/python-for-machine-learning-data-science/	10.70	200	1	1	course	0		Python for Machine Learning & Data Science | Course Gate
-Q	open-source-ai:c	/course/deep-learning-neural-networks-python-keras/	8.70	200	1	1	course	0		Deep Learning & Neural Networks Python - Keras | Course Gate
-Q	open-source-ai:c	/course/machine-learning-project-auto-image-captioning-for-social-media/	7.55	200	1	1	course	0		Machine Learning Project - Auto Image Captioning for Social Media | Course Gate
+Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate	
+Q	cyber-awareness:c	/course/level-4-diploma-in-cyber-security-awareness/	34.65	200	1	1	course	0		Level 4 Diploma in Cyber Security Awareness | Course Gate	
+Q	cyber-awareness:b	/cyber-security-awareness/	33.85	200	1	1	post	0	2021-06-03	The Importance of Cyber Security Awareness | Course Gate	
+Q	gdpr-staff:c	/course/gdpr-certificate/	9.90	200	1	1	course	0		GDPR Certificate | Course Gate	
+Q	gdpr-staff:c	/course/gdpr-administrator/	9.90	200	1	1	course	0		GDPR Administrator | Course Gate	
+Q	gdpr-staff:c	/course/diploma-in-gdpr-certificate/	9.80	200	1	1	course	0		Diploma in GDPR Certificate | Course Gate	
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence-ai/	5.75	200	1	1	course	0		Foundations of Artificial Intelligence (AI) | Course Gate	
+Q	ect-induction:c	/course/teacher-training-teaching-assistant-course/	11.75	200	1	1	course	0		Teacher Training & Teaching Assistant Course | Course Gate	
+Q	ect-induction:c	/course/teaching-assistant/	5.90	200	1	1	course	0		Teaching Assistant | Course Gate	
+Q	ect-induction:c	/course/teaching-assistant-diploma/	5.85	200	1	1	course	0		Teaching Assistant Diploma Level 5 | Course Gate	
+Q	essential-digital-skills:c	/course/basic-computer-literacy-training/	15.80	200	1	1	course	0		Computer Literacy Course for Beginners	
+Q	essential-digital-skills:c	/course/basic-computer-literacy-online-course/	15.75	200	1	1	course	0		Computer Literacy Course for Beginners	
+Q	essential-digital-skills:c	/course/functional-skills-it-level-2/	5.75	200	1	1	course	0		Functional Skills IT Level 2 | Course Gate	
+Q	essential-digital-skills:b	/admin-assistant-computer-skills/	9.80	200	1	1	post	0	2026-12-02	Admin Assistant Computer Skills: 10 You Need for UK Office Jobs	og-differs
+Q	essential-digital-skills:s1	/admin-assistant-computer-skills/	11.80	200	1	1	post	0	2026-12-02	Admin Assistant Computer Skills: 10 You Need for UK Office Jobs	og-differs
+Q	ai-course:c	/course/foundations-of-artificial-intelligence-ai/	12.75	200	1	1	course	0		Foundations of Artificial Intelligence (AI) | Course Gate	
+Q	ai-course:c	/course/python-for-machine-learning-data-science/	6.70	200	1	1	course	0		Python for Machine Learning & Data Science | Course Gate	
+Q	ai-course:c	/course/machine-learning-project-auto-image-captioning-for-social-media/	6.55	200	1	1	course	0		Machine Learning Project - Auto Image Captioning for Social Media | Course Gate	
+Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling | Course Gate	
+Q	data-centre-technician:c	/course/comptia-security-course-certification/	5.80	200	1	1	course	0		CompTIA Security+ Course Certification | Course Gate	
+Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs-teaching-diploma-new/	20.60	200	1	1	course	0		Early Years Foundation Stage (EYFS) Teaching Diploma | Course Gate	
+Q	eyfs-framework:c	/course/eyfs-teaching-diploma/	11.85	200	1	1	course	0		EYFS Teaching Diploma | Course Gate	
+Q	eyfs-framework:c	/course/certificate-in-eyfs-teaching/	11.80	200	1	1	course	0		EYFS Course | Certificate Included	
+Q	ai-cyber-defence:c	/course/diploma-in-cyber-security/	5.80	200	1	1	course	0		Diploma in Cyber Security | Course Gate	
+Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate	
+Q	ai-cyber-defence:c	/course/advanced-cyber-security-course/	5.80	200	1	1	course	0		Advanced Cyber Security Course | Course Gate	
+Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		SEO - Search Engine Optimisation | Course Gate	
+Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation/	21.75	200	1	1	course	0		SEO - Master Search Engine Optimisation | Course Gate	
+Q	ai-search-seo:c	/course/search-engine-optimisation-seo-training/	21.75	200	1	1	course	0		Search Engine Optimisation (SEO) Training | Course Gate	
+Q	ai-video-tools:c	/course/video-production-editing-tutorial/	5.80	200	1	1	course	0		Video Production & Editing Tutorial | Course Gate	
+Q	ai-video-tools:c	/course/video-editing-tips-tricks/	5.80	200	1	1	course	0		Video Editing Tips & Tricks | Course Gate	
+Q	ai-video-tools:c	/course/diploma-in-content-creation-strategies/	5.75	200	1	1	course	0		Diploma in Content Creation Strategies | Course Gate	
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence-ai/	5.75	200	1	1	course	0		Foundations of Artificial Intelligence (AI) | Course Gate	
+Q	regulated-qualifications:c	/course/nutrition-diploma-level-3/	6.80	200	1	1	course	0		Nutrition Diploma Level 3 | Course Gate	
+Q	regulated-qualifications:c	/course/horticulture-diploma-level-3/	6.80	200	1	1	course	0		Horticulture Diploma Level 3 | Course Gate	
+Q	regulated-qualifications:c	/course/nursery-nurse-diploma-level-3/	6.75	200	1	1	course	0		Nursery Nurse Course Level 3 | Course Gate	og-differs
+Q	open-source-ai:c	/course/python-for-machine-learning-data-science/	10.70	200	1	1	course	0		Python for Machine Learning & Data Science | Course Gate	
+Q	open-source-ai:c	/course/deep-learning-neural-networks-python-keras/	8.70	200	1	1	course	0		Deep Learning & Neural Networks Python - Keras | Course Gate	
+Q	open-source-ai:c	/course/machine-learning-project-auto-image-captioning-for-social-media/	7.55	200	1	1	course	0		Machine Learning Project - Auto Image Captioning for Social Media | Course Gate	

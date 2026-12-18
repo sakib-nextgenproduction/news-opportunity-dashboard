@@ -1,8 +1,8 @@
-BRAND	iomh.co.uk	index:200	courses:2366	posts:181
+BRAND	iomh.co.uk	index:200	courses:2366	posts:182
 H	course-sitemap.xml	200	995
 H	course-sitemap2.xml	200	999
 H	course-sitemap3.xml	200	373
-H	post-sitemap.xml	200	182
+H	post-sitemap.xml	200	183
 N	cyber-awareness:c	1
 N	gdpr-staff:c	7
 N	copilot-work:c	2
@@ -21,47 +21,47 @@ N	ai-video-tools:c	5
 N	ai-literacy:c	2
 N	regulated-qualifications:c	54
 N	open-source-ai:c	8
-Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Online Course
-Q	gdpr-staff:c	/course/data-protection-gdpr-training/	30.80	200	1	1	course	0		Data Protection (GDPR Training)
-Q	gdpr-staff:c	/course/gdpr-compliance-data-protection-cyber-security-law/	18.65	200	1	1	course	0		GDPR Compliance, Data Protection & Cyber Security Law
-Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-cyber-security-management/	18.60	200	1	1	course	0		General Data Protection Regulation (GDPR) & Cyber Security Management
-Q	copilot-work:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	5.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
-Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
-Q	agentic-ai:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
-Q	agentic-ai:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
-Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
-Q	ect-induction:c	/course/teaching-assistant-level-3-early-years-teaching-child-care-with-complete-career-guide/	17.40	200	1	1	course	0		Teaching Assistant Level 3 + Early Years, Teaching, Child Care With Complete Career Guide
-Q	ect-induction:c	/course/teaching-assistant-level-3-early-years-and-child-care-with-complete-career-guide/	17.35	200	1	1	course	0		Teaching Assistant Level 3, Early Years and Child Care With Complete Career Guide
-Q	ect-induction:c	/course/level-3-diploma-for-early-years-care-and-education-with-complete-career-guide/	11.35	200	1	1	course	0		Level 3 Diploma for Early Years Care and Education With Complete Career Guide
-Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Level 2 Functional Skills IT | Online Course
-Q	essential-digital-skills:c	/course/functional-skills-maths-level-2-english-level-2-it-with-complete-career-guide/	5.45	200	1	1	course	0		Functional Skills Maths Level 2, English Level 2, & IT With Complete Career Guide
-Q	essential-digital-skills:c	/course/functional-skills-maths-english-it-level-2-with-complete-career-guide/	5.45	200	1	1	course	0		Functional Skills: Maths , English & IT Level 2 With Complete Career Guide
-Q	incident-response:c	/course/ransomware-uncovered/	7.90	200	1	1	course	0		RANSOMWARE UNCOVERED
-Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence
-Q	ai-course:c	/course/robotics-engineering-artificial-intelligence-diploma/	9.75	200	1	1	course	0		Robotics Engineering & Artificial Intelligence Diploma - CPD Accredited
-Q	ai-course:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
-Q	ai-course:b	/ai-proof-jobs-health-social-care/	9.70	200	1	1	post	0	2026-12-01	AI-Proof Jobs: Why Health and Social Care Is Safe from Automation
-Q	ai-course:s1	/ai-proof-jobs-health-social-care/	11.70	200	1	1	post	0	2026-12-01	AI-Proof Jobs: Why Health and Social Care Is Safe from Automation
-Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical
-Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling
-Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction
-Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs-montessori-child-safeguarding-and-childcare-diploma/	25.45	200	1	1	course	0		Early Years Foundation Stage - EYFS, Montessori, Child Safeguarding and Childcare Diploma
-Q	eyfs-framework:c	/course/level-3-early-years-foundation-stage-eyfs/	20.65	200	1	1	course	0		Level 3 EYFS Course Online | Early Years Foundation Stage
-Q	eyfs-framework:c	/course/nursery-nurse-eyfs-teaching-assistant/	16.75	200	1	1	course	0		Nursery Nurse, EYFS & Teaching Assistant
-Q	ai-cyber-defence:c	/course/cyber-security-law/	5.85	200	1	1	course	0		Cyber Security Law
-Q	ai-cyber-defence:c	/course/cyber-security-incident-handling/	5.80	200	1	1	course	0		Cyber Security Incident Handling Course - CPD Certified
-Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training | Online Course
-Q	ai-search-seo:c	/course/search-engine-optimisation-with-seo-expert/	21.70	200	1	1	course	0		Search Engine Optimisation with SEO Expert
-Q	ai-search-seo:c	/course/diploma-in-digital-marketing-social-media-ads-ppc-seo-with-complete-career-guide/	14.35	200	1	1	course	0		Diploma in Digital Marketing (Social Media, Ads, PPC, & SEO) With Complete Career Guide
-Q	ai-search-seo:c	/course/seo/	9.95	200	1	1	course	0		SEO (Search Engine Optimisation)
-Q	ai-video-tools:c	/course/content-creation-strategies/	5.85	200	1	1	course	0		Content Creation Strategies
-Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing - DaVinci Resolve
-Q	ai-video-tools:c	/course/video-editing-animation-animator/	5.80	200	1	1	course	0		Video Editing & Animation (Animator)
-Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
-Q	ai-literacy:c	/course/robotics-engineering-artificial-intelligence-diploma/	5.75	200	1	1	course	0		Robotics Engineering & Artificial Intelligence Diploma - CPD Accredited
-Q	regulated-qualifications:c	/course/level-3-life-coaching-diploma/	6.75	200	1	1	course	0		Level 3 Life Coaching Diploma
-Q	regulated-qualifications:c	/course/level-3-copyediting-proofreading-diploma/	6.75	200	1	1	course	0		Level 3 Copyediting & Proofreading Diploma
-Q	regulated-qualifications:c	/course/social-worker-level-3-advanced-diploma/	6.70	200	1	1	course	0		Social Worker Level 3 Advanced Diploma
-Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python
-Q	open-source-ai:c	/course/python-for-data-science-machine-learning-zero-to-hero/	10.55	200	1	1	course	0		Python for Data Science & Machine Learning: Zero to Hero
-Q	open-source-ai:c	/course/data-analyst-data-analytics-with-tableau-python-sql-excel-power-bi-machine-learning/	10.40	200	1	1	course	0		Data Analyst: Data Analytics with Tableau, Python, SQL, Excel, Power BI & Machine Learning
+Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Online Course	
+Q	gdpr-staff:c	/course/data-protection-gdpr-training/	30.80	200	1	1	course	0		Data Protection (GDPR Training) – IOMH	
+Q	gdpr-staff:c	/course/gdpr-compliance-data-protection-cyber-security-law/	18.65	200	1	1	course	0		GDPR Compliance, Data Protection & Cyber Security Law – Institute of Mental Health	
+Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-cyber-security-management/	18.60	200	1	1	course	0		General Data Protection Regulation (GDPR) & Cyber Security Management – Institute of Menta	
+Q	copilot-work:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	5.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI – Institute of Mental Health	
+Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT – Institute of Mental Health	
+Q	agentic-ai:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI – Institute of Mental Health	
+Q	agentic-ai:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT – Institute of Mental Health	
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence – Institute of Mental Health	
+Q	ect-induction:c	/course/teaching-assistant-level-3-early-years-teaching-child-care-with-complete-career-guide/	17.40	200	1	1	course	0		Teaching Assistant Level 3 + Early Years, Teaching, Child Care With Complete Career Guide 	
+Q	ect-induction:c	/course/teaching-assistant-level-3-early-years-and-child-care-with-complete-career-guide/	17.35	200	1	1	course	0		Teaching Assistant Level 3, Early Years and Child Care With Complete Career Guide – Instit	
+Q	ect-induction:c	/course/level-3-diploma-for-early-years-care-and-education-with-complete-career-guide/	11.35	200	1	1	course	0		Level 3 Diploma for Early Years Care and Education With Complete Career Guide – Institute 	
+Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Level 2 Functional Skills IT | Online Course	
+Q	essential-digital-skills:c	/course/functional-skills-maths-level-2-english-level-2-it-with-complete-career-guide/	5.45	200	1	1	course	0		Functional Skills Maths Level 2, English Level 2, & IT With Complete Career Guide – Instit	
+Q	essential-digital-skills:c	/course/functional-skills-maths-english-it-level-2-with-complete-career-guide/	5.45	200	1	1	course	0		Functional Skills: Maths , English & IT Level 2 With Complete Career Guide – Institute of 	
+Q	incident-response:c	/course/ransomware-uncovered/	7.90	200	1	1	course	0		RANSOMWARE UNCOVERED – Institute of Mental Health	
+Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence – Institute of Mental Health	
+Q	ai-course:c	/course/robotics-engineering-artificial-intelligence-diploma/	9.75	200	1	1	course	0		Robotics Engineering & Artificial Intelligence Diploma - CPD Accredited	
+Q	ai-course:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI – Institute of Mental Health	
+Q	ai-course:b	/ai-proof-jobs-health-social-care/	9.70	200	1	1	post	0	2026-12-01	AI-Proof Jobs: Why Health & Social Care Is Safe from AI	og-differs
+Q	ai-course:s1	/ai-proof-jobs-health-social-care/	11.70	200	1	1	post	0	2026-12-01	AI-Proof Jobs: Why Health & Social Care Is Safe from AI	og-differs
+Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical – IOMH	
+Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling – IOMH	
+Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction – IOMH	
+Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs-montessori-child-safeguarding-and-childcare-diploma/	25.45	200	1	1	course	0		Early Years Foundation Stage - EYFS, Montessori, Child Safeguarding and Childcare Diploma 	
+Q	eyfs-framework:c	/course/level-3-early-years-foundation-stage-eyfs/	20.65	200	1	1	course	0		Level 3 EYFS Course Online | Early Years Foundation Stage	
+Q	eyfs-framework:c	/course/nursery-nurse-eyfs-teaching-assistant/	16.75	200	1	1	course	0		Nursery Nurse, EYFS & Teaching Assistant – Institute of Mental Health	
+Q	ai-cyber-defence:c	/course/cyber-security-law/	5.85	200	1	1	course	0		Cyber Security Law – IOMH	
+Q	ai-cyber-defence:c	/course/cyber-security-incident-handling/	5.80	200	1	1	course	0		Cyber Security Incident Handling Course - CPD Certified	
+Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training | Online Course	
+Q	ai-search-seo:c	/course/search-engine-optimisation-with-seo-expert/	21.70	200	1	1	course	0		Search Engine Optimisation with SEO Expert	
+Q	ai-search-seo:c	/course/diploma-in-digital-marketing-social-media-ads-ppc-seo-with-complete-career-guide/	14.35	200	1	1	course	0		Diploma in Digital Marketing (Social Media, Ads, PPC, & SEO) With Complete Career Guide – 	
+Q	ai-search-seo:c	/course/seo/	9.95	200	1	1	course	0		SEO (Search Engine Optimisation)	
+Q	ai-video-tools:c	/course/content-creation-strategies/	5.85	200	1	1	course	0		Content Creation Strategies – Institute of Mental Health	
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing - DaVinci Resolve Online Training	
+Q	ai-video-tools:c	/course/video-editing-animation-animator/	5.80	200	1	1	course	0		Video Editing & Animation (Animator) – Institute of Mental Health	
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence – Institute of Mental Health	
+Q	ai-literacy:c	/course/robotics-engineering-artificial-intelligence-diploma/	5.75	200	1	1	course	0		Robotics Engineering & Artificial Intelligence Diploma - CPD Accredited	
+Q	regulated-qualifications:c	/course/level-3-life-coaching-diploma/	6.75	200	1	1	course	0		Level 3 Life Coaching Diploma – Institute of Mental Health	
+Q	regulated-qualifications:c	/course/level-3-copyediting-proofreading-diploma/	6.75	200	1	1	course	0		Level 3 Copyediting & Proofreading Diploma	
+Q	regulated-qualifications:c	/course/social-worker-level-3-advanced-diploma/	6.70	200	1	1	course	0		Social Worker Level 3 Advanced Diploma – Institute of Mental Health	
+Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science and Machine Learning with Python – IOMH	og-differs
+Q	open-source-ai:c	/course/python-for-data-science-machine-learning-zero-to-hero/	10.55	200	1	1	course	0		Python for Data Science & Machine Learning: Zero to Hero – Institute of Mental Health	
+Q	open-source-ai:c	/course/data-analyst-data-analytics-with-tableau-python-sql-excel-power-bi-machine-learning/	10.40	200	1	1	course	0		Data Analyst: Data Analytics with Tableau, Python, SQL, Excel, Power BI & Machine Learning	

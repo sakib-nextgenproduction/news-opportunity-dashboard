@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T09:33:37+00:00",
+ "collected_at": "2026-12-18T09:45:08+00:00",
  "source_runs": [
   {
    "source": "bbc-tech",
@@ -75,6 +75,36 @@
    "source": "mit-tech-review",
    "status": "ok",
    "items_in_window": 10
+  },
+  {
+   "source": "openai-news",
+   "status": "ok",
+   "items_in_window": 32
+  },
+  {
+   "source": "microsoft-blog",
+   "status": "ok",
+   "items_in_window": 1
+  },
+  {
+   "source": "aws-news",
+   "status": "ok",
+   "items_in_window": 1
+  },
+  {
+   "source": "edsurge",
+   "status": "ok",
+   "items_in_window": 13
+  },
+  {
+   "source": "elearning-industry",
+   "status": "ok",
+   "items_in_window": 25
+  },
+  {
+   "source": "class-central",
+   "status": "ok",
+   "items_in_window": 2
   }
  ],
  "items": [
@@ -232,7 +262,7 @@
   },
   {
    "src": "guardian-tech",
-   "title": "Smartphone ban and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
+   "title": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
    "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
    "published": "2026-12-17T18:44:07Z",
    "desc": "Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in plan A potential ban on smartphones for primary schoolchildren and free bus travel for 16- ",
@@ -1264,6 +1294,14 @@
   },
   {
    "src": "gov-ofqual",
+   "title": "Qualification reform hub",
+   "url": "https://www.gov.uk/guidance/qualification-reform-hub",
+   "published": "2026-12-18T09:30:03Z",
+   "desc": "Ofqual is working with government and the education sector to deliver significant changes to qualifications in England. You can find the latest updates here.",
+   "id": "bb00ae5042"
+  },
+  {
+   "src": "gov-ofqual",
    "title": "Policy paper: Ofqual’s action plan for the prevention of qualification fraud",
    "url": "https://www.gov.uk/government/publications/ofquals-action-plan-for-the-prevention-of-qualification-fraud",
    "published": "2026-12-17T13:34:54Z",
@@ -1301,14 +1339,6 @@
    "published": "2026-12-15T15:55:20Z",
    "desc": "Reports on staff numbers and costs for Ofqual – updated monthly.",
    "id": "c175cb5acd"
-  },
-  {
-   "src": "gov-ofqual",
-   "title": "Qualification reform hub",
-   "url": "https://www.gov.uk/guidance/qualification-reform-hub",
-   "published": "2026-12-15T14:40:06Z",
-   "desc": "Ofqual is working with government and the education sector to deliver significant changes to qualifications in England. You can find the latest updates here.",
-   "id": "bb00ae5042"
   },
   {
    "src": "gov-ofqual",
@@ -2061,6 +2091,598 @@
    "published": "2026-12-15T13:10:00Z",
    "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pu",
    "id": "44eb879d21"
+  },
+  {
+   "src": "openai-news",
+   "title": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report",
+   "published": "2026-12-17T17:00:00Z",
+   "desc": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "id": "7379159793"
+  },
+  {
+   "src": "openai-news",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "published": "2026-12-17T00:00:00Z",
+   "desc": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "id": "3bf7f4bcff"
+  },
+  {
+   "src": "openai-news",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "published": "2026-12-16T00:00:00Z",
+   "desc": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "id": "bab42aca15"
+  },
+  {
+   "src": "openai-news",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "published": "2026-12-16T00:00:00Z",
+   "desc": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "id": "4c652b4198"
+  },
+  {
+   "src": "openai-news",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "published": "2026-12-15T18:00:00Z",
+   "desc": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "id": "3234257a61"
+  },
+  {
+   "src": "openai-news",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "published": "2026-12-15T18:00:00Z",
+   "desc": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "id": "4474ad40f1"
+  },
+  {
+   "src": "openai-news",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "published": "2026-12-15T06:00:00Z",
+   "desc": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "id": "6276ecf027"
+  },
+  {
+   "src": "openai-news",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "published": "2026-12-15T08:00:00Z",
+   "desc": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "id": "b998739adf"
+  },
+  {
+   "src": "openai-news",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "published": "2026-12-14T20:00:00Z",
+   "desc": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "id": "596894ac2d"
+  },
+  {
+   "src": "openai-news",
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "published": "2026-12-14T18:00:00Z",
+   "desc": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "id": "250fe17bbc"
+  },
+  {
+   "src": "openai-news",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "published": "2026-12-14T12:00:00Z",
+   "desc": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "id": "763f7b94f1"
+  },
+  {
+   "src": "openai-news",
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "published": "2026-12-14T18:00:00Z",
+   "desc": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "id": "6b47347d51"
+  },
+  {
+   "src": "openai-news",
+   "title": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "published": "2026-12-14T00:00:00Z",
+   "desc": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "id": "b14c2b6f42"
+  },
+  {
+   "src": "openai-news",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published": "2026-12-14T00:00:00Z",
+   "desc": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "id": "9c6dcac455"
+  },
+  {
+   "src": "openai-news",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "published": "2026-12-14T00:00:00Z",
+   "desc": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "id": "e7d1442e16"
+  },
+  {
+   "src": "openai-news",
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11T19:00:00Z",
+   "desc": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "id": "a0beaac744"
+  },
+  {
+   "src": "openai-news",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "published": "2026-12-11T00:00:00Z",
+   "desc": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "id": "e9e709dd79"
+  },
+  {
+   "src": "openai-news",
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "published": "2026-12-10T15:00:00Z",
+   "desc": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "id": "6038bf24f1"
+  },
+  {
+   "src": "openai-news",
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "published": "2026-12-10T14:00:00Z",
+   "desc": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "id": "26704865ba"
+  },
+  {
+   "src": "openai-news",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "published": "2026-12-10T12:00:00Z",
+   "desc": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "id": "869e6acd58"
+  },
+  {
+   "src": "openai-news",
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "published": "2026-12-10T08:00:00Z",
+   "desc": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "id": "f21ee4ef23"
+  },
+  {
+   "src": "openai-news",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "published": "2026-12-09T18:00:00Z",
+   "desc": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "id": "550e879ddd"
+  },
+  {
+   "src": "openai-news",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "published": "2026-12-09T16:00:00Z",
+   "desc": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "id": "cb517d005a"
+  },
+  {
+   "src": "openai-news",
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "published": "2026-12-09T09:00:00Z",
+   "desc": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "id": "e76431827b"
+  },
+  {
+   "src": "openai-news",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "published": "2026-12-08T18:00:00Z",
+   "desc": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "id": "32a73805d6"
+  },
+  {
+   "src": "openai-news",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "published": "2026-12-08T08:00:00Z",
+   "desc": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "id": "cc87b25e86"
+  },
+  {
+   "src": "openai-news",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "published": "2026-12-08T05:00:00Z",
+   "desc": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "id": "9d8294588b"
+  },
+  {
+   "src": "openai-news",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "published": "2026-12-05T09:00:00Z",
+   "desc": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "id": "819f28e69b"
+  },
+  {
+   "src": "openai-news",
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "published": "2026-12-04T16:00:00Z",
+   "desc": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "id": "9d20888656"
+  },
+  {
+   "src": "openai-news",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "published": "2026-12-04T00:00:00Z",
+   "desc": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "id": "6c7d117aaa"
+  },
+  {
+   "src": "openai-news",
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "published": "2026-12-03T12:00:00Z",
+   "desc": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "id": "ec02305e0a"
+  },
+  {
+   "src": "openai-news",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "published": "2026-12-03T14:00:00Z",
+   "desc": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "id": "cf4c73d793"
+  },
+  {
+   "src": "microsoft-blog",
+   "title": "AI safety can’t wait—We need bold action now to protect the public",
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "published": "2026-12-08T12:00:02Z",
+   "desc": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities ",
+   "id": "926ef7e1e5"
+  },
+  {
+   "src": "aws-news",
+   "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+   "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+   "published": "2026-12-14T16:30:02Z",
+   "desc": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.",
+   "id": "054d6d4f70"
+  },
+  {
+   "src": "edsurge",
+   "title": "After Reading and Writing: Why the Essay Was Always a Proxy for Something Else",
+   "url": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
+   "published": "2026-12-17T00:00:00Z",
+   "desc": "Assignments that stretch student thinking must change at the pace of technology.",
+   "id": "0ca2da7420"
+  },
+  {
+   "src": "edsurge",
+   "title": "New Research Reveals What It Really Takes to Reach Students and Families",
+   "url": "https://www.edsurge.com/news/new-research-reveals-what-it-really-takes-to-reach-students-and-families",
+   "published": "2026-12-16T00:00:00Z",
+   "desc": "Two conversations about the latest education research and the difference between sending something and making a real connection.",
+   "id": "797ac0d540"
+  },
+  {
+   "src": "edsurge",
+   "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
+   "url": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
+   "published": "2026-12-16T00:00:00Z",
+   "desc": "The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC over its handling of AI features on ...",
+   "id": "0c6767dd72"
+  },
+  {
+   "src": "edsurge",
+   "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
+   "url": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
+   "published": "2026-12-16T00:00:00Z",
+   "desc": "Preparing students for an AI-driven future requires prioritizing connection and community over metrics and proficiency.",
+   "id": "25d68ac64d"
+  },
+  {
+   "src": "edsurge",
+   "title": "Phone Bans Bring New Edtech Challenge for Administrators: What’s the Best Way to Enforce the Rules?",
+   "url": "https://www.edsurge.com/news/phone-bans-bring-new-edtech-challenge-for-administrators-whats-the-best-way-to-enforce-the-rules",
+   "published": "2026-12-15T00:00:00Z",
+   "desc": "Geofencing apps, signal-blocking bags and smart lockers promise ease, but most schools rely on cheaper, tech-free solutions.",
+   "id": "a9d3d8a9dc"
+  },
+  {
+   "src": "edsurge",
+   "title": "Parents Who Distrust AI in Classrooms Have a Point. Here’s the Bar Edtech Should Clear.",
+   "url": "https://www.edsurge.com/news/parents-who-distrust-ai-in-classrooms-have-a-point-heres-the-bar-edtech-should-clear",
+   "published": "2026-12-14T00:00:00Z",
+   "desc": "Vendors should have to prove their AI products improve learning, protect student data and leave teachers in charge.",
+   "id": "2767120c0c"
+  },
+  {
+   "src": "edsurge",
+   "title": "Pressure Mounts on Google to Allow Schools to Opt Out of AI Features",
+   "url": "https://www.edsurge.com/news/pressure-mounts-on-google-to-allow-schools-to-opt-out-of-ai-features",
+   "published": "2026-12-14T00:00:00Z",
+   "desc": "Over 50 educational organizations send a letter urging action, and a senator calls for a congressional inquiry.",
+   "id": "027f36bb11"
+  },
+  {
+   "src": "edsurge",
+   "title": "AI Can Explain the Framework. What Can Your PD Provider Add?",
+   "url": "https://www.edsurge.com/news/ai-can-explain-the-framework-what-can-your-pd-provider-add",
+   "published": "2026-12-11T00:00:00Z",
+   "desc": "Artificial intelligence should raise the bar for professional development, not replace it.",
+   "id": "b4962675d8"
+  },
+  {
+   "src": "edsurge",
+   "title": "Sponsored: Teaching AI With Empathy — and an Eye on the Future",
+   "url": "https://www.edsurge.com/news/teaching-ai-with-empathy-and-an-eye-on-the-future",
+   "published": "2026-12-10T00:00:00Z",
+   "desc": "Sponsored by General Motors. Two educators explain how they help students replace fear of AI with collaboration, critical thinking and workplace readiness.",
+   "id": "88eeac4717"
+  },
+  {
+   "src": "edsurge",
+   "title": "What Happens When Teachers Stop Trying to Look the Part?",
+   "url": "https://www.edsurge.com/news/what-happens-when-teachers-stop-trying-to-look-the-part",
+   "published": "2026-12-09T00:00:00Z",
+   "desc": "Two teachers, a decade apart in their careers, on dropping the polished version of themselves in the classroom — and what their students gain when they do.",
+   "id": "a26af65108"
+  },
+  {
+   "src": "edsurge",
+   "title": "How AI Can Help Students Improve Their Own Thinking",
+   "url": "https://www.edsurge.com/news/how-ai-can-help-students-to-improve-their-own-thinking",
+   "published": "2026-12-09T00:00:00Z",
+   "desc": "As AI use grows, it will be increasingly important that students stop believing AI knows best and learn to question the answers in front of them.",
+   "id": "7edac1e036"
+  },
+  {
+   "src": "edsurge",
+   "title": "AI Toys Are Entering Early Childhood. Where Is the Evidence That They Help Children Learn?",
+   "url": "https://www.edsurge.com/news/ai-toys-are-entering-early-childhood-where-is-the-evidence-that-they-help-children-learn",
+   "published": "2026-12-08T00:00:00Z",
+   "desc": "Research raises questions about what young children learn when their stuffed animals start talking back.",
+   "id": "a00dfcd835"
+  },
+  {
+   "src": "edsurge",
+   "title": "Sponsored: Beyond the Panel: Why Your Interactive Display’s Processing Power Matters More Than You Think",
+   "url": "https://www.edsurge.com/news/beyond-the-panel-why-your-interactive-displays-processing-power-matters-more-than-you-think",
+   "published": "2026-12-07T00:00:00Z",
+   "desc": "Sponsored by Intel. How modular OPS technology turns front-of-room displays into standardized, upgradable classroom hubs — simplifying IT management and extending hardware ...",
+   "id": "e7d0bfdd6f"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "The State Of L&D Maturity Report [eBook Launch]",
+   "url": "https://elearningindustry.com/the-state-of-ld-maturity-report-ebook-launch",
+   "published": "2026-12-17T20:00:00Z",
+   "desc": "How can you improve L&D maturity and demonstrate learning’s contribution to business results? This research report by 360Learning examines where learning teams get stuck and offers practical recommend",
+   "id": "d3695db6fa"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "LMS Reports: The Key Reporting Features & Analytics Enterprise Organizations Need",
+   "url": "https://elearningindustry.com/lms-reports-the-key-reporting-features-analytics-enterprise-organizations-need",
+   "published": "2026-12-17T18:00:09Z",
+   "desc": "Learn the key reporting features and capabilities enterprises should look for in an LMS platform, and how to tell exactly what you need most. This post was first published on eLearning Industry .",
+   "id": "918dc5c0be"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "How Businesses Can Implement an Effective Customer Education Strategy",
+   "url": "https://elearningindustry.com/how-businesses-can-implement-an-effective-customer-education-strategy",
+   "published": "2026-12-17T16:00:45Z",
+   "desc": "A successful customer education program requires more than simply creating a collection of instructional videos. This post was first published on eLearning Industry .",
+   "id": "391d2438bc"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "LMS For Customer Training: Use Cases, Features, And How To Choose The Right Platform",
+   "url": "https://elearningindustry.com/lms-for-customer-training-use-cases-features-and-how-to-choose-the-right-platform",
+   "published": "2026-12-17T14:00:13Z",
+   "desc": "Explore customer training LMS use cases, essential features, and platform selection tips to streamline onboarding, improve product adoption, reduce customer churn, and drive revenue. This post was fir",
+   "id": "c8ff02b361"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Thought Leader Q&A: Discussing Why AI Makes Strategic L&D Non-Negotiable With David James",
+   "url": "https://elearningindustry.com/thought-leader-qa-discussing-why-ai-makes-strategic-ld-non-negotiable-with-david-james",
+   "published": "2026-12-16T20:00:00Z",
+   "desc": "This Thought Leader Q&A with 360Learning CLO David James explains how L&D teams can move beyond AI-driven content creation to master performance consulting and organizational influence in 2027. This p",
+   "id": "8416e789c5"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Category Marketing: How Learning Tech Brands Can Become The Name Buyers Associate With A Market",
+   "url": "https://elearningindustry.com/category-marketing-how-learning-tech-brands-can-become-the-name-buyers-associate-with-a-market",
+   "published": "2026-12-16T14:00:43Z",
+   "desc": "The competition in the learning tech field is brutal, as more and more tools are becoming available every single year. Category marketing can help you make a difference and be known as the best in you",
+   "id": "5cd485049c"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Keep AI-Assisted Course Updates Reviewable",
+   "url": "https://elearningindustry.com/keep-ai-assisted-course-updates-reviewable",
+   "published": "2026-12-16T12:00:56Z",
+   "desc": "A practical workflow for small training teams to review AI-assisted changes, test assessments and keep a clear course history. This post was first published on eLearning Industry .",
+   "id": "9ff0989cd7"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Partner Training: What It Is And How To Build A Program",
+   "url": "https://elearningindustry.com/partner-training",
+   "published": "2026-12-15T20:00:25Z",
+   "desc": "Partner training explained: what to teach, how external audiences differ from employees, six build steps, and the features that keep partners engaged. This post was first published on eLearning Indust",
+   "id": "defb6eaee5"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Beyond the Completion Rate: How to Quantify the Business Impact of Customer and Partner Training",
+   "url": "https://elearningindustry.com/beyond-the-completion-rate-how-to-quantify-the-business-impact-of-customer-and-partner-training",
+   "published": "2026-12-15T12:00:35Z",
+   "desc": "Customer and partner training rarely lacks data; it lacks a way to connect that data to outcomes the business already tracks. This post was first published on eLearning Industry .",
+   "id": "a83ca62319"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Performance Consulting For L&D: Diagnose Problems Before Building Training",
+   "url": "https://elearningindustry.com/performance-consulting-in-learning-and-development",
+   "published": "2026-12-14T20:00:17Z",
+   "desc": "Learn how performance consulting in Learning and Development helps L&D diagnose performance gaps, uncover root causes, and determine when training is the right solution. This post was first published ",
+   "id": "3a0306b0fe"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "How ArcelorMittal's 125,000 Employees Power Performance Through Collective Intelligence",
+   "url": "https://elearningindustry.com/how-arcelormittals-employees-power-performance-through-collective-intelligence",
+   "published": "2026-12-14T18:00:53Z",
+   "desc": "Discover how ArcelorMittal deploys an enterprise LMS to 150,000 learners, drive collaborative learning at scale, and deliver measurable business impact. This post was first published on eLearning Indu",
+   "id": "846f214135"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "AI In Learning: Where It Truly Adds Value (And Where It Doesn't)",
+   "url": "https://elearningindustry.com/ai-in-learning-where-it-truly-adds-value-and-where-it-doesnt",
+   "published": "2026-12-14T16:00:45Z",
+   "desc": "AI has a lot to offer for eLearning, but it works best when used with a clear purpose. When organizations combine AI's strengths with strong instructional design, they can build learning experiences t",
+   "id": "59882704e3"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Did The Training Work? How To Measure Effectiveness At The Skill Level",
+   "url": "https://elearningindustry.com/did-the-training-work-how-to-measure-effectiveness-at-the-skill-level",
+   "published": "2026-12-14T14:00:19Z",
+   "desc": "A completion rate tells you people finished a course. It does not tell you they can do the job any better. Here is how to measure training effectiveness where it counts: at the level of the skill. Thi",
+   "id": "1f97d517c2"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Brand Entity SEO: How to Help Search Engines and AI Understand Your Business",
+   "url": "https://elearningindustry.com/brand-entity-seo",
+   "published": "2026-12-14T12:00:58Z",
+   "desc": "Unlock the potential of brand entity SEO to represent your business accurately across search engines and directories. This post was first published on eLearning Industry .",
+   "id": "264e1f4a4a"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Three Online Course Design Assumptions That Fail Career Changers",
+   "url": "https://elearningindustry.com/three-online-course-design-assumptions-that-fail-career-changers",
+   "published": "2026-12-13T10:00:56Z",
+   "desc": "Most online course design assumes a learner who already has the job. Career changers break that assumption three ways — and the drop-off looks like a content problem when it isn't. This post was first",
+   "id": "3ae648ae78"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "How To Measure Whether AI Roleplay Training Builds Real Skills",
+   "url": "https://elearningindustry.com/how-to-measure-whether-ai-roleplay-training-builds-real-skills",
+   "published": "2026-12-12T10:00:26Z",
+   "desc": "Completion rates show attendance, not skill. Learn a four-layer model to measure AI roleplay training: behavior scores, readiness thresholds, on-the-job transfer, and business impact, plus a starter s",
+   "id": "301d9a7853"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Do U.S. Employees Feel Protected At Work? [eBook Launch]",
+   "url": "https://elearningindustry.com/do-u-s-employees-feel-protected-at-work-ebook-launch",
+   "published": "2026-12-11T20:00:00Z",
+   "desc": "Do employees feel genuinely protected at work, and what role does compliance training play in preventing workplace misconduct? This research report by TalentLMS uncovers hidden gaps in workplace safet",
+   "id": "da10336bb7"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "The Power Of Customer Training: Evaluating Return On Investment (ROI)",
+   "url": "https://elearningindustry.com/the-power-of-customer-training-evaluating-return-on-investment-roi",
+   "published": "2026-12-11T14:00:02Z",
+   "desc": "Discover how to measure customer training ROI, connect learning initiatives to business outcomes, and improve product adoption, customer retention, and revenue growth. This post was first published on",
+   "id": "a6d79b308a"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Building Mobile Learning Apps Without a Dev Team: A Practical Guide for L&D",
+   "url": "https://elearningindustry.com/building-mobile-learning-apps-without-a-dev-team-a-practical-guide-for-ld",
+   "published": "2026-12-11T12:00:14Z",
+   "desc": "Discover how L&D teams can build mobile learning apps for frontline workers without developers using no-code platforms, automation, and cross-platform tools. This post was first published on eLearning",
+   "id": "a4a84442a0"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Proving It Worked: A Learning Results Framework [eBook Launch]",
+   "url": "https://elearningindustry.com/proving-it-worked-a-learning-results-framework-ebook-launch",
+   "published": "2026-12-10T20:00:00Z",
+   "desc": "How can you measure training impact beyond completion rates and demonstrate that learning has made a meaningful difference? This eBook by Kashida introduces a six-step framework with practical tools t",
+   "id": "be9d56f372"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Designing VR Safety Scenarios That Train Decisions, Not Just Steps",
+   "url": "https://elearningindustry.com/designing-vr-safety-scenarios-that-train-decisions-not-just-steps",
+   "published": "2026-12-10T16:00:05Z",
+   "desc": "Most VR safety modules teach people to follow steps, but incidents happen when someone has to make a call the procedure did not anticipate. Five research-backed design choices turn a VR walkthrough in",
+   "id": "9be23a12dd"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Agentic AI In L&D: How To Move From Pilots To Trusted Workflows",
+   "url": "https://elearningindustry.com/agentic-ai-in-ld-how-to-move-from-pilots-to-trusted-workflows",
+   "published": "2026-12-10T14:00:55Z",
+   "desc": "Explore what agentic AI means for L&D today, and why trusted workflows, AI literacy, governance, and measurable impact matter most. This post was first published on eLearning Industry .",
+   "id": "f667e279ca"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "AI Brand Mentions: How Τo Monitor What ChatGPT, Gemini, Αnd Perplexity Say About Your Company",
+   "url": "https://elearningindustry.com/ai-brand-mentions-how-%cf%84o-monitor-what-chatgpt-gemini-%ce%b1nd-perplexity-say-about-your-company",
+   "published": "2026-12-10T14:00:34Z",
+   "desc": "You are doing everything all SEO and GEO guides say you should do to earn AI mentions and citations. But are any of these measures actually working? Do you know how to monitor these mentions? Stay wit",
+   "id": "e746db3d7d"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "iSpring Suite And iSpring LMS Win Gold At 2026 Brandon Hall Group Awards",
+   "url": "https://elearningindustry.com/press-releases/ispring-suite-and-ispring-lms-win-gold-at-2026-brandon-hall-group-awards",
+   "published": "2026-12-10T08:00:36Z",
+   "desc": "The awards recognize iSpring's latest developments in course authoring and learning management for small and medium-sized businesses. This post was first published on eLearning Industry .",
+   "id": "81bdb6dfdc"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Thought Leader Q&A: Reviewing 2026 Predictions And Setting L&D Priorities For 2027 With Raneem Mourad",
+   "url": "https://elearningindustry.com/thought-leader-qa-reviewing-2026-predictions-and-setting-ld-priorities-for-2027-with-raneem-mourad",
+   "published": "2026-12-09T20:00:00Z",
+   "desc": "This Thought Leader Q&A with Raneem Mourad from Kashida discusses last year's predictions for 2026 and explores what learning leaders should expect for 2027. This post was first published on eLearning",
+   "id": "bba0a5448c"
+  },
+  {
+   "src": "class-central",
+   "title": "Inside the Coding Tests Google, Meta and Netflix Use: What Happens After You Hit Submit",
+   "url": "https://www.classcentral.com/report/codesignal-coding-tests/",
+   "published": "2026-12-17T08:45:42Z",
+   "desc": "Entry-level hiring is down, and AI tools now write much of the code. CodeSignal’s Brian Genisio told me what employers now want from new coders instead. The post Inside the Coding Tests Google, Meta a",
+   "id": "1e02aca777"
+  },
+  {
+   "src": "class-central",
+   "title": "The 250 Most Popular Online Courses (2027 Edition)",
+   "url": "https://www.classcentral.com/report/most-popular-courses-2027/",
+   "published": "2026-12-15T17:46:54Z",
+   "desc": "Google's AI course is this year's most popular new course, with about 2 million enrollments, more than five times last year's #1. Also on the list: the psychology of psychopaths. The post The 250 Most",
+   "id": "9b2cc3feab"
   }
  ]
 }

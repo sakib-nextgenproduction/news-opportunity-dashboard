@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T09:33:37+00:00",
+ "collected_at": "2026-12-18T09:45:08+00:00",
  "runs": [
   {
    "geo": "GB",
@@ -28,6 +28,54 @@
   }
  ],
  "items": [
+  {
+   "geo": "GB",
+   "query": "lhuan-dre pretorius",
+   "traffic": "5000+",
+   "published": "2026-12-18T09:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "South Africa vs England LIVE: First Test, day two, Johannesburg - cricket score & updates",
+     "url": "https://www.bbc.co.uk/sport/cricket/live/cj9gd3wznvet",
+     "source": "BBC"
+    },
+    {
+     "title": "South Africa v England: first men’s cricket Test, day two – live",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Snorting Nortje lets his 'snor' do the talking, as six-for singes England",
+     "url": "https://www.cricinfo.com/story/eng-vs-sa-tests-snorting-nortje-lets-his-snor-do-the-talking-as-six-for-singes-england-1567495",
+     "source": "Cricinfo"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "this country",
+   "traffic": "200+",
+   "published": "2026-12-18T09:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "This Country's Paul Cooper makes stage debut as Scrooge",
+     "url": "https://www.bbc.co.uk/news/articles/c61k9y897kd2o",
+     "source": "BBC"
+    },
+    {
+     "title": "This Country star's 'very different' new job in Gloucestershire is hilarious and heartfelt",
+     "url": "https://www.gloucestershirelive.co.uk/whats-on/country-stars-very-different-new-11278587",
+     "source": "Gloucestershire Live"
+    },
+    {
+     "title": "This Country star's stage debut a 'baptism of fire'",
+     "url": "https://www.aol.com/articles/country-stars-stage-debut-baptism-063614000.html",
+     "source": "AOL.com"
+    }
+   ]
+  },
   {
    "geo": "GB",
    "query": "christian kofane",
@@ -78,49 +126,25 @@
   },
   {
    "geo": "GB",
-   "query": "this country",
+   "query": "cbbc",
    "traffic": "100+",
    "published": "2026-12-18T09:20:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "This Country's Paul Cooper makes stage debut as Scrooge",
-     "url": "https://www.bbc.co.uk/news/articles/c61k9y897kd2o",
+     "title": "Sports Direct to change children's football boots labels after Rob Beckett speaks out",
+     "url": "https://www.bbc.co.uk/newsround/articles/c6x29wdj84ezo",
      "source": "BBC"
     },
     {
-     "title": "This Country star's 'very different' new job in Gloucestershire is hilarious and heartfelt",
-     "url": "https://www.gloucestershirelive.co.uk/whats-on/country-stars-very-different-new-11278587",
-     "source": "Gloucestershire Live"
+     "title": "Sports Direct makes boys’ football boots gender-neutral",
+     "url": "https://www.telegraph.co.uk/news/2026/12/13/sports-direct-makes-boys-football-boots-gender-neutral/",
+     "source": "The Telegraph"
     },
     {
-     "title": "This Country star's stage debut a 'baptism of fire'",
-     "url": "https://www.aol.com/articles/country-stars-stage-debut-baptism-063614000.html",
-     "source": "AOL.com"
-    }
-   ]
-  },
-  {
-   "geo": "GB",
-   "query": "cbbc",
-   "traffic": "1000+",
-   "published": "2026-12-18T09:20:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Harry Hill Plays Famous Last Words!",
-     "url": "https://www.bbc.co.uk/cbbc/watch/famous-last-words-harry-hill",
-     "source": "BBC"
-    },
-    {
-     "title": "Smartphone ban and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
-     "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Andy Burnham to ban children from owning smartphones in his 'plan for Britain' | ITV News",
-     "url": "https://www.itv.com/news/2026-12-16/andy-burnham-to-ban-children-from-owning-smartphones-in-his-plan-for-britain",
-     "source": "ITVX"
+     "title": "Sports Direct scraps 'junior boys' boot signs after Rob Beckett's daughter ask why girls are left out",
+     "url": "https://www.mirror.co.uk/sport/football/rob-beckett-sports-direct-boots-37976005",
+     "source": "The Mirror"
     }
    ]
   },
@@ -204,11 +228,6 @@
    "topic": "other",
    "news": [
     {
-     "title": "Moderna shares jump on promising bladder cancer results",
-     "url": "https://www.ft.com/content/48f9404c-eab0-4511-9383-52dafcc90fb6",
-     "source": "Financial Times"
-    },
-    {
      "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
      "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
      "source": "CNBC"
@@ -217,6 +236,11 @@
      "title": "An mRNA Vaccine Shows Promise for Bladder Cancer",
      "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html",
      "source": "The New York Times"
+    },
+    {
+     "title": "Moderna stock soars on early bladder cancer shot results",
+     "url": "https://finance.yahoo.com/healthcare/article/moderna-stock-soars-on-early-bladder-cancer-shot-results-131418080.html",
+     "source": "Yahoo Finance"
     }
    ]
   },
@@ -245,26 +269,26 @@
    ]
   },
   {
-   "geo": "GB",
-   "query": "amazon.com",
+   "geo": "US",
+   "query": "4",
    "traffic": "1000+",
-   "published": "2026-12-18T08:40:00Z",
+   "published": "2026-12-18T09:20:00Z",
    "topic": "ai_it",
    "news": [
     {
-     "title": "NYC Council passes Amazon delivery driver bill, 41-8",
-     "url": "https://abc7ny.com/post/nyc-delivery-protection-act-passes-city-council-amazon-warns-5-surcharge/20171273/",
-     "source": "ABC7 New York"
+     "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+     "source": "Yahoo Finance"
     },
     {
-     "title": "NYC Approves Bill Aimed at Regulating Amazon Deliveries",
-     "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
-     "source": "The New York Times"
+     "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
+     "url": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
+     "source": "NBC News"
     },
     {
-     "title": "Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas",
-     "url": "https://www.foxnews.com/politics/mamdani-backed-delivery-bill-vote-sparks-amazon-warning-5000-lost-jobs-days-before-christmas",
-     "source": "Fox News"
+     "title": "Nvidia options did something interesting during Lutnick's testimony",
+     "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+     "source": "CNBC"
     }
    ]
   },
@@ -289,6 +313,30 @@
      "title": "Chris Noth reacts to ex-Harvard student alleging affair months into marriage",
      "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/chris-noth-denies-affair-madeleine-frank-harvard/93276954007/",
      "source": "USA Today"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "gambit doomsday",
+   "traffic": "100+",
+   "published": "2026-12-18T08:10:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Channing Tatum Addresses Gambit’s Cajun Dialect Ahead Of Avengers: Doomsday",
+     "url": "https://www.bustle.com/entertainment/channing-tatum-gambit-cajun-accent-avengers-doomsday",
+     "source": "Bustle"
+    },
+    {
+     "title": "Channing Tatum Reveals Gambit’s Comic-Accurate Detail That Marvel Refused to Include in Doomsday [EXCLUSIVE]",
+     "url": "https://comicbook.com/movies/news/channing-tatum-reveals-gambits-comic-accurate-detail-that-marvel-refused-to-include-in-doomsday-exclusive/",
+     "source": "ComicBook.com"
+    },
+    {
+     "title": "Channing Tatum Started Preparing for Gambit MCU Role Way Earlier Than X-Men Fans Realize",
+     "url": "https://www.superherohype.com/news/718029-channing-tatum-manifestation-gambit-dream",
+     "source": "SuperHeroHype"
     }
    ]
   },
@@ -420,7 +468,7 @@
    "topic": "other",
    "news": [
     {
-     "title": "Joseph Fiennes, Danny Dyer & Summer H. Howell Join Ridley Scott’s ‘Treasure Island’",
+     "title": "Summer H. Howell & Joseph Fiennes Join 'Treasure Island' Movie At Sony",
      "url": "https://deadline.com/2026/12/summer-h-howell-joseph-fiennes-join-treasure-island-movie-sony-1237251196/",
      "source": "Deadline"
     },
@@ -444,67 +492,115 @@
    "topic": "other",
    "news": [
     {
-     "title": "Netanyahu calls for new rally against government after days of violent protests",
-     "url": "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
-     "source": "The Washington Post"
+     "title": "AirBaltic wins more time to secure rescue funding under Chapter 11",
+     "url": "https://www.reuters.com/legal/litigation/airbaltic-wins-more-time-secure-rescue-funding-under-chapter-11-2026-12-18/",
+     "source": "Reuters"
     },
     {
-     "title": "Police brace for violence as Netanyahu set to appear at right-wing rally Saturday night",
-     "url": "https://www.timesofisrael.com/police-brace-for-violence-as-netanyahu-set-to-appear-at-right-wing-rally-saturday-night/",
-     "source": "The Times of Israel"
+     "title": "Latvian parliament speaker urges Lithuania to invest in airBaltic amid €175mn rescue",
+     "url": "https://www.intellinews.com/latvian-parliament-speaker-urges-lithuania-to-invest-in-airbaltic-amid-e175mn-rescue/",
+     "source": "IntelliNews"
     },
     {
-     "title": "Shin Bet Declines to Investigate Pro-Netanyahu Mob Attacks on Arabs",
-     "url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-17/ty-article/.premium/shin-bet-declines-to-investigate-pro-netanyahu-mob-attacks-on-arabs/000001a2-834f-d69b-ada3-ebdf10070000",
-     "source": "Haaretz"
+     "title": "Latvian prime minister floats rebranding of Air Baltic after restructuring",
+     "url": "https://www.flightglobal.com/airlines/2026/12/latvian-prime-minister-floats-rebranding-of-air-baltic-after-restructuring/",
+     "source": "FlightGlobal"
     }
    ]
   },
   {
-   "geo": "US",
-   "query": "florence pugh",
+   "geo": "IN",
+   "query": "clat result 2027",
    "traffic": "1000+",
-   "published": "2026-12-18T07:30:00Z",
+   "published": "2026-12-18T09:30:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "5 Years Later, Florence Pugh’s 133-Minute Spy Thriller Is Still an Action Masterclass",
-     "url": "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/",
-     "source": "Collider"
+     "title": "CLAT 2027 75 to 80 Marks: NLU Chances & Admission Scope",
+     "url": "https://www.shiksha.com/law/articles/clat-2027-75-to-80-marks-nlu-chances-admission-scope-blogId-249112",
+     "source": "Shiksha.com"
     },
     {
-     "title": "Black Widow Showcases Florence Pugh in Marvel Spy Action",
-     "url": "https://cwibc.co.id/en/black-widow-florence-pugh-marvel",
-     "source": "cwibc.co.id"
+     "title": "CLAT Result 2027 LIVE: NLUs Released Final Answer Key at consortiumofnlus.ac.in; Result & Scorecard Out Shortly",
+     "url": "https://www.jagranjosh.com/news/clat-result-2027-live-download-nlus-scorecard-final-answer-key-at-consortiumofnlus-ac-in-check-topper-name-cut-off-latest-updates-here-lb-206908",
+     "source": "Jagran Josh"
     },
     {
-     "title": "Black Widow Establishes Florence Pughs Role in Marvels Future",
-     "url": "https://bsinews.id/en/black-widow-florence-pugh-marvel",
-     "source": "bsinews.id"
+     "title": "CLAT result 2027 Out? Check official result link, cut offs, counselling schedule, toppers and other latest",
+     "url": "https://m.economictimes.com/news/new-updates/clat-result-2027-out-check-official-result-link-cut-offs-counselling-schedule-toppers-and-other-latest-updates/articleshow/136841607.cms",
+     "source": "The Economic Times"
     }
    ]
   },
   {
-   "geo": "US",
-   "query": "sicario",
-   "traffic": "100+",
-   "published": "2026-12-18T07:30:00Z",
+   "geo": "IN",
+   "query": "ఇందిరమ్మ ఇళ్ల పథకం",
+   "traffic": "500+",
+   "published": "2026-12-18T09:30:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Asesinan a hombre y lesionan a mujer en estacionamiento",
-     "url": "https://diario.mx/juarez/2026/dec/17/asesinan-a-hombre-y-lesionan-a-mujer-en-estacionamiento-1153609.html",
-     "source": "El Diario"
+     "title": "ఇళ్ల పేరిట.. వసూళ్ల వేట",
+     "url": "https://www.eenadu.net/telugu-news/districts/nizamabad-news/535/126230233",
+     "source": "Eenadu"
     },
     {
-     "title": "Sujetos Armados Atacan a Pareja en Plaza Comercial de Ciudad Juárez; Hay un Muerto",
-     "url": "https://www.nmas.com.mx/chihuahua/seguridad/balaceras/sujetos-armados-atacan-a-pareja-en-plaza-comercial-de-ciudad-juarez-hay-un-muerto/",
-     "source": "N+"
+     "title": "అందని ద్రాక్షలా సొంత ఇంటి కల.. ఎమ్మెల్యే సార్ కాస్త పట్టించుకోండి",
+     "url": "https://www.dishadaily.com/telangana/rangareddy/the-dream-of-owning-a-home-remains-like-grapes-beyond-ones-reach-608978",
+     "source": "Disha daily"
     },
     {
-     "title": "Lo asesinan en estacionamiento de Plaza Juárez Mall🎦",
-     "url": "https://puentelibre.mx/local/ciudadjuarez-sspm-homicidio-plaza-comercial-17-diciembre-2026/",
-     "source": "Puente Libre"
+     "title": "పట్టాలిచ్చారు.. పనులు మరిచారు",
+     "url": "https://www.ntnews.com/medak/narsapur-double-bedroom-housing-beneficiaries-face-problems-after-house-allotment-2581644",
+     "source": "Namasthe Telangana"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "indw vs banw",
+   "traffic": "200+",
+   "published": "2026-12-18T09:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Womens U19 Asia Cup 2026 Points Table: लीग स्टेज के मुकाबलों के बाद अंकतालिका, पाकिस्तान से आगे रहा भारत",
+     "url": "https://www.jansatta.com/khel/womens-u19-asia-cup-2026-points-table-indian-u19-women-cricket-team-ahead-of-pakistan-team-sri-lanka-cricket-team-bangladesh-cricket-team/4823404/",
+     "source": "Jansatta"
+    },
+    {
+     "title": "अंडर-19 विमेंस एशिया कप श्रीलंका ने बांग्लादेश को 3 विकेट से हराया, उमयांगना प्लेयर ऑफ द मैच रहीं",
+     "url": "https://www.bhaskarhindi.com/other/ander-19-womens-asia-kap-srilanka-ne-bangladesh-ko-3-wicket-se-haraya-umayangna-player-off-the-match-rahin-1405630",
+     "source": "दैनिक भास्कर हिन्दी"
+    },
+    {
+     "title": "INDW U19 vs BANW U19: एशिया कप सेमीफाइनल में टक्कर",
+     "url": "https://www.prabhatkhabar.com/live/indw-vs-banw-u19-asia-cup-semifinal-live-score-updates-dubai-hindi",
+     "source": "Prabhat Khabar"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "মহুয়া মৈত্র",
+   "traffic": "200+",
+   "published": "2026-12-18T09:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Kirti Azad On Mahua Moitra: লিপস্টিক, পাউডারের জন্য আপনি দেশের সংসদকে বন্ধক রেখেছিলেন, মহুয়াকে",
+     "url": "https://bengali.abplive.com/district/you-held-the-country-s-parliament-hostage-for-the-sake-of-lipstick-and-powder-kirti-azad-says-attacking-mahua-1202406",
+     "source": "ABP Ananda"
+    },
+    {
+     "title": "‘কংগ্রেসে চলো, তুমিই বলেছিলে’, মহুয়াকে পাল্টা কীর্তির; ‘লিপস্টিক-পাউডার’ মন্তব্যে ব্যক্তি আক্রমণও",
+     "url": "https://www.thewall.in/west-bengal/kirti-azad-mahua-moitra-lipstick-powder-congress-remark-tmc-row/tid/212139",
+     "source": "TheWall"
+    },
+    {
+     "title": "দেশের নিরাপত্তার পক্ষে সন্দেহজনক মহুয়া, পালটা তোপ কীর্তি আজাদের",
+     "url": "https://bartamanpatrika.com/news/mahua-is-a-security-risk-to-the-nation-retorts-kirti-azad",
+     "source": "Bartaman Patrika"
     }
    ]
   },
@@ -529,6 +625,30 @@
      "title": "നേരത്തേ പാര്‍ട്ടി വിട്ടവര്‍ പ്രവര്‍ത്തകരെ വേദനിപ്പിച്ചിട്ടുണ്ട് ; പത്മജയെ പരോക്ഷമായി വിമര്‍ശിച്ച് ടി.എന്‍.പ്രതാപന്‍",
      "url": "https://www.mangalam.com/news/detail/888138-latest-news-Those-who-left-the-party-earlier-have-hurt-workers-T-N-Prathapan-indirectly-criticizes-Padmaja.html",
      "source": "Mangalam"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "सरकार",
+   "traffic": "200+",
+   "published": "2026-12-18T09:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "SpiceJet फिर भरेगी उड़ान? एयरलाइन को मिल गया संकटमोचक... इस कंपनी ने दिखाई दिलचस्पी",
+     "url": "https://www.aajtak.in/business/news/story/spicejet-crisis-cow-group-investment-proposal-expression-of-interest-revival-plan-dgca-moca-domx-smsr-2723789-2026-12-17",
+     "source": "AajTak"
+    },
+    {
+     "title": "कौन हैं लक्ष्मी प्रसाद जो डूब रहे स्पाइसजेट को बचाने के लिए करना चाहते हैं ₹30000 करोड़ का निवेश? | 'हम स्पाइसजेट में काफी क्षमता देख रहे हैं' | Inshorts",
+     "url": "https://inshorts.com/hi/news/%E0%A4%95-%E0%A4%A8-%E0%A4%B9---%E0%A4%B2%E0%A4%95-%E0%A4%B7-%E0%A4%AE--%E0%A4%AA-%E0%A4%B0%E0%A4%B8-%E0%A4%A6-%E0%A4%9C--%E0%A4%A1-%E0%A4%AC-%E0%A4%B0%E0%A4%B9--%E0%A4%B8-%E0%A4%AA-%E0%A4%87%E0%A4%B8%E0%A4%9C-%E0%A4%9F-%E0%A4%95--%E0%A4%AC%E0%A4%9A-%E0%A4%A8--%E0%A4%95--%E0%A4%B2-%E0%A4%8F-%E0%A4%95%E0%A4%B0%E0%A4%A8--%E0%A4%9A-%E0%A4%B9%E0%A4%A4--%E0%A4%B9----30000-%E0%A4%95%E0%A4%B0-%E0%A4%A1--%E0%A4%95--%E0%A4%A8-%E0%A4%B5-%E0%A4%B6--1797476466905",
+     "source": "Inshorts"
+    },
+    {
+     "title": "विमानन क्षेत्र: क्या बदलने वाली है स्पाइसजेट की तस्वीर? अमेरिकी कंपनी की तरफ से पेश प्रस्ताव में क्या?",
+     "url": "https://www.amarujala.com/india-news/aviation-sector-spicejet-set-outlook-change-plan-know-the-proposal-from-american-company-hindi-news-update-2026-12-18",
+     "source": "Amar Ujala"
     }
    ]
   },
@@ -566,8 +686,32 @@
   },
   {
    "geo": "IN",
-   "query": "সূর্য কান্ত",
+   "query": "golmaal",
    "traffic": "200+",
+   "published": "2026-12-18T09:10:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "गोलमाल 5 का ट्रेलर रिलीज, देखकर हंसी से हो जाएंगे लोट-पोट, अजय देवगन के साथ हुआ 'गोलमाल'",
+     "url": "https://www.indiatv.in/entertainment/bollywood/golmaal-5-trailer-released-it-will-leave-you-rolling-with-laughter-ajay-devgn-gets-caught-up-in-some-golmaal-2026-12-18-1260359",
+     "source": "India TV Hindi"
+    },
+    {
+     "title": "Golmaal 5 Trailer Review: कॉमेडी के नाम पर पकाई बीरबल की खिचड़ी, गंजे विलेन बनकर छाए अक्षय, फीकी पड़ी 'गोलमाल' मंडली",
+     "url": "https://www.aajtak.in/entertainment/bollywood-news/story/golmaal-5-trailer-review-akshay-kumar-surprises-horror-drama-ajay-devgn-villain-rohit-shetty-repeat-comedy-tmovh-dskc-2724755-2026-12-18",
+     "source": "AajTak"
+    },
+    {
+     "title": "सलमान खान की 'भांजी' बनी अजय देवगन की हिरोइन! जानिए 27 साल 'गायब' रहने के बाद कैसे मारी Golmaal 5 में एंट्री",
+     "url": "https://www.zeenews.com/entertainment/article-salman-khan-movie-kid-zoya-afroz-set-to-pair-opposite-ajay-devgn-in-rohit-shetty-golmaal-5-3428367",
+     "source": "Zee News"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "সূর্য কান্ত",
+   "traffic": "500+",
    "published": "2026-12-18T09:00:00Z",
    "topic": "other",
    "news": [
@@ -589,146 +733,122 @@
    ]
   },
   {
-   "geo": "IN",
-   "query": "സൗദി അറേബ്യ",
-   "traffic": "200+",
-   "published": "2026-12-18T09:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "യമനിലെ താഇസ് ഗവർണറേറ്റിലേക്ക് അടിയന്തര സഹായവുമായി സൗദി അറേബ്യ; കുടിവെള്ളവും ഇന്ധനവും എത്തിക്കും",
-     "url": "https://marunadanmalayalee.com/saudi-arabia/news-saudi-arabia/news-874367",
-     "source": "Marunadan Malayali"
-    },
-    {
-     "title": "കൈവിടില്ലെന്ന് സൗദി! യമൻ ജനതയ്ക്ക് കരുത്തായി അടിയന്തര പാക്കേജ്; കുടിവെള്ളവും ഡീസലും എത്തിച്ച് സൗദി അറേബ്യ",
-     "url": "https://www.expresskerala.com/news/saudi-arabia-pledges-not-to-abandon-the-people-of-yemen-an-emergency-aid-package-provides-vital-support-saudi-arabia-delivers-drinking-water-and-diesel.html",
-     "source": "Express Kerala"
-    },
-    {
-     "title": "ദിവസവും മൂന്ന് ലക്ഷം ലിറ്റർ വെള്ളം; യമനിലേക്ക് സൗദിയുടെ അടിയന്തര സഹായം",
-     "url": "https://www.mediaoneonline.com/gulf/saudi-arabia/300000-liters-of-water-daily-saudi-arabias-emergency-aid-to-yemen-347926",
-     "source": "Media One"
-    }
-   ]
-  },
-  {
-   "geo": "IN",
-   "query": "asa tribe cricketer",
+   "geo": "AU",
+   "query": "dune",
    "traffic": "500+",
-   "published": "2026-12-18T09:00:00Z",
+   "published": "2026-12-18T09:30:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "South Africa v England: Asa Tribe seizes his opportunity in Johannesburg",
-     "url": "https://www.bbc.com/sport/cricket/articles/cxlyll07zm1qo",
-     "source": "BBC"
+     "title": "Dune: Part Three doesn't know what to do with its women",
+     "url": "https://www.abc.net.au/news/2026-12-16/dune-part-three-review-zendaya-timothee-chalamet/107500282",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-     "title": "Tribe relishes Test debut, bat raise, bruises and all",
-     "url": "https://www.cricinfo.com/story/eng-vs-sa-tests-asa-tribe-relishes-test-debut-anrich-nortje-bouncer-and-all-1567492",
-     "source": "Cricinfo"
+     "title": "A visual feast with meaty performances but honestly? It lacked a little spice",
+     "url": "https://www.canberratimes.com.au/story/9404466/a-visual-feast-with-meaty-performances-but-honestly-it-lacked-a-little-spice/",
+     "source": "The Canberra Times"
     },
     {
-     "title": "'Mate, I am loving this!': England youngster shines on Test debut",
-     "url": "https://www.cricket.com.au/news/4625482/england-young-gun-asa-tribe-shines-on-test-debut-south-africa-v-england-test-series-latest-news-stats",
-     "source": "cricket.com.au"
+     "title": "Find the biggest screen you can for the epic final chapter of Dune",
+     "url": "https://www.smh.com.au/culture/movies/find-the-biggest-screen-you-can-for-the-epic-final-chapter-of-dune-20261216-p61mw2.html",
+     "source": "SMH.com.au"
     }
    ]
   },
   {
-   "geo": "IN",
-   "query": "u19 t20 asia cup",
+   "geo": "AU",
+   "query": "dune 2",
    "traffic": "200+",
-   "published": "2026-12-18T08:50:00Z",
+   "published": "2026-12-18T09:30:00Z",
+   "topic": "ai_it",
+   "news": [
+    {
+     "title": "Big swings, a risky text and no AI: Anya Taylor-Joy, Denis Villeneuve on spicing up ‘Dune’",
+     "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-16/anya-taylor-joy-denis-villeneuve-making-dune-part-three",
+     "source": "Los Angeles Times"
+    },
+    {
+     "title": "Video | Jason Momoa and Ana Taylor-Joy talk about the complicated characters in Dune 3 | RTÉ",
+     "url": "https://www.rte.ie/video/id/39357",
+     "source": "RTE.ie"
+    },
+    {
+     "title": "“Wasn’t She on the Press Tour?”: Fans Theorise Everyone Knew Anya Taylor-Joy Was in Dune Despite the Blood Oath Secret",
+     "url": "https://www.theunionstar.com/wasnt-she-on-the-press-tour-fans-theorise-everyone-knew-anya-taylor-joy-was-in-dune-despite-the-blood-oath-secret/",
+     "source": "The Union Star"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "udta teer",
+   "traffic": "100+",
+   "published": "2026-12-18T09:30:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "SLWU19 vs PAKWU19, Semi Final 1 (B1 v A2), ACC Women's U19 Asia Cup 2026 - Commentary",
-     "url": "https://www.cricbuzz.com/live-cricket-scores/180843/slwu19-vs-pakwu19-semi-final-1-b1-v-a2-acc-womens-u19-asia-cup-2026",
+     "title": "New OTT Releases Today (December 18, 2026) Aakasamlo Oka Tara, OM, Udta Teer and more movies and web...",
+     "url": "https://www.moneycontrol.com/entertainment/new-ott-releases-today-december-18-2026-aakasamlo-oka-tara-om-udta-teer-and-more-movies-and-web-series-to-watch-on-netflix-jiohotstar-and-zee-5-article-14106929.html",
+     "source": "Moneycontrol.com"
+    },
+    {
+     "title": "OM starring Dhanush, Mammootty & Sai Pallavi now streaming in 5 languages",
+     "url": "https://flipit.money/flips/om-starring-dhanush-mammootty-sai-pallavi-now-streaming-in-5-languages",
+     "source": "FlipItMoney"
+    },
+    {
+     "title": "New OTT releases this weekend: 10 new movies and shows coming on Netflix, JioHotstar, Prime Video and more",
+     "url": "https://m.economictimes.com/news/india/new-ott-releases-this-weekend-10-new-movies-and-shows-coming-on-netflix-jiohotstar-prime-video-and-more/slideshow/136846564.cms",
+     "source": "The Economic Times"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "wadia",
+   "traffic": "200+",
+   "published": "2026-12-18T09:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "PBKS to take legal action against Marco Jansen, says Ness Wadia",
+     "url": "https://www.cricbuzz.com/cricket-news/141330/pbks-to-take-legal-action-against-marco-jansen-cricbuzzcom",
      "source": "Cricbuzz"
     },
     {
-     "title": "Sri Lanka defeat Pakistan to enter U-19 Asia Cup final",
-     "url": "https://www.samaa.tv/2087362430-sri-lanka-defeat-pakistan-to-enter-u-19-asia-cup-final",
-     "source": "Samaa TV"
+     "title": "Josh Inglis was unprofessional, PBKS respect him even if he doesn't: Ness Wadia",
+     "url": "https://www.indiatoday.in/sports/cricket/story/josh-inglis-unprofessional-pbks-late-availability-update-ness-wadia-ipl-2027-3063316-2026-12-17",
+     "source": "India Today"
     },
     {
-     "title": "SLW19 vs PKW19 1st Semi-Final: Pitch Report, Player Stats & Form",
-     "url": "https://www.ai11.in/cricket/series/under-19-women-s-t20-asia-cup-2026-27/match/pakistan-women-under-19s-vs-sri-lanka-women-under-19s-1st-semi-final-2026",
-     "source": "AI11"
+     "title": "PBKS purse rises to INR 24.60 crore after Marco Jansen withdrawal",
+     "url": "https://www.crictracker.com/cricket-news/pbks-purse-rises-to-inr-2460-crore-after-marco-jansen-withdrawal-1115/",
+     "source": "CricTracker"
     }
    ]
   },
   {
-   "geo": "IN",
-   "query": "ಜ್ಯೋತಿಷ್ಯ",
+   "geo": "AU",
+   "query": "mark chapman",
    "traffic": "200+",
-   "published": "2026-12-18T08:50:00Z",
+   "published": "2026-12-18T09:20:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "ದಿನ ಭವಿಷ್ಯ 18 ಡಿಸೆಂಬರ್ 2026 : ಇಂದು ಈ ರಾಶಿಗೆ ಮಹಾಲಕ್ಷ್ಮಿ ಕೃಪೆಯಿಂದ ಅದೃಷ್ಟದ ಬಾಗಿಲು ಓಪನ್",
-     "url": "https://vijaykarnataka.com/astrology/daily/horoscope-18-december-2026-dina-rashi-bhavishya-these-zodiac-sign-receive-blessings-from-dhanalakshmi-today/articleshow/136823776.cms",
-     "source": "Vijay Karnataka"
+     "title": "Bairstow joins Islamabad United, two-year deal worth USD 600,000",
+     "url": "https://www.cricinfo.com/story/bairstow-joins-islamabad-united-in-multi-year-deal-worth-usd-600-000-1567334",
+     "source": "Cricinfo"
     },
     {
-     "title": "ದಿನ ಭವಿಷ್ಯ: 18-12-2026",
-     "url": "https://publictv.in/dina-bhavishya-daily-horoscope-18-12-2026/",
-     "source": "Public TV"
+     "title": "Mark Chapman opts for PSL over IPL as Islamabad United confirm trio of signings",
+     "url": "https://www.dawn.com/news/2052122/mark-chapman-opts-for-psl-over-ipl-as-islamabad-united-confirm-trio-of-signings",
+     "source": "Dawn"
     },
     {
-     "title": "ಇಂದು ವ್ಯತಿಪಾತ ಯೋಗ, ಮಕರ ಸೇರಿ ಈ 5 ರಾಶಿಯವರಿಗೆ ಸುಖ-ಸಮೃದ್ಧಿ",
-     "url": "https://vijaykarnataka.com/astrology/astrological-remedies/friday-18-december-2026-vyatipat-yog-enhance-happiness-and-wealth-for-makara-and-4-more-zodiac-sign-people/articleshow/136820537.cms",
-     "source": "Vijay Karnataka"
-    }
-   ]
-  },
-  {
-   "geo": "IN",
-   "query": "इंग्लंड वि दक्षिण आफ्रिका",
-   "traffic": "200+",
-   "published": "2026-12-18T08:50:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "IPL 2027 ऑक्शन में बिकते ही गुजरात टाइटंस के गेंदबाज ने बरपाया कहर, जोहान्सबर्ग टेस्ट में खोला पंजा",
-     "url": "https://www.indiatv.in/sports/cricket/anrich-nortje-takes-6-wickets-in-johannesburg-test-day-1-against-england-after-being-sold-in-the-ipl-2027-auction-for-gujarat-titans-2026-12-17-1260276",
-     "source": "India TV Hindi"
-    },
-    {
-     "title": "इंग्लैंड पहली पारी में 372 रन पर ऑलआउट: रॉबिन्सन 47 रन बनाकर नाबाद लौटे; नॉर्त्या ने 6 विकेट लिए",
-     "url": "https://www.bhaskar.com/sports/cricket/news/johannesburg-test-england-south-africa-robinson-nortje-cricket-news-140023798.html",
-     "source": "Dainik Bhaskar"
-    },
-    {
-     "title": "40 गेंदों पर तूफानी पचासा...62 साल पुराना रिकॉर्ड टूटा, बेन डकेट बने सबसे तेज अर्धशतक लगाने वाले ओपनर",
-     "url": "https://hindi.news18.com/cricket/sa-vs-eng-ben-duckett-fastest-test-fifty-by-an-opener-at-the-wanderers-cricket-ground-in-johannesburg-breaks-62-years-old-records-ws-n-11065893.html",
-     "source": "News18 Hindi"
-    }
-   ]
-  },
-  {
-   "geo": "IN",
-   "query": "aiden markram",
-   "traffic": "1000+",
-   "published": "2026-12-18T08:40:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "IPL 2027 Auction: अब 6.40 करोड़ में LSG के लिए खेलेंगे उदय सहारण, जानें गंगानगर से लखनऊ तक का दिलचस्प सफर",
-     "url": "https://www.etvbharat.com/hi/sports/ipl-2027-auction-sri-ganganagar-boy-ready-to-shine-in-ipl-the-inspiring-journey-of-uday-saharan-rjn26121800543",
-     "source": "ETV Bharat"
-    },
-    {
-     "title": "अर्जुन तेंदुलकर बाहर, सिद्धार्थ जून-एडन मार्करम ओपनर; IPL 2027 के लिए पूर्व भारतीय क्रिकेट ने चुनी लखनऊ की प्लेइंग 11",
-     "url": "https://www.jansatta.com/khel/arjun-tendulkar-out-siddharth-june-aiden-markram-opener-nicholas-pooran-ambati-rayudu-picks-lucknow-super-giants-playing-11-for-ipl-2027-prince-yadav-kuldeep-yadav/4824288/",
-     "source": "Jansatta"
-    },
-    {
-     "title": "Agra News: आईपीएल में आगरा के चार खिलाड़ी, तीन टीमों में दिखेगी ताजनगरी की ताकत",
-     "url": "https://www.amarujala.com/uttar-pradesh/agra/four-players-from-agra-in-the-ipl-the-strength-of-the-city-of-the-taj-will-be-on-display-across-three-teams-agra-news-c-25-agr1067-1240550-2026-12-18",
-     "source": "Amar Ujala"
+     "title": "IPL vs PSL | Jonny Bairstow Joins Islamabad United in $600,000 PSL Deal | 9PM HEADLINES 17 DEC 2026",
+     "url": "https://english.aaj.tv/news/330485355/ipl-vs-psl-jonny-bairstow-joins-islamabad-united-in-600000-psl-deal-9pm-headlines-17-dec-2026",
+     "source": "Aaj English TV"
     }
    ]
   },
@@ -740,14 +860,14 @@
    "topic": "other",
    "news": [
     {
-     "title": "Chor Nikal Ke Bhaga 2 Review: Predictable Thriller",
-     "url": "https://www.rediff.com/movies/review/chor-nikal-ke-bhaga-2-review-predictable-thriller/20261218.htm",
-     "source": "Rediff.com"
+     "title": "‘Chor Nikal Ke Bhaga 2’ Movie Review: A Heist Thriller That Robs The Audience",
+     "url": "https://www.hollywoodreporterindia.com/reviews/streaming/chor-nikal-ke-bhaga-2-movie-review-a-heist-thriller-that-robs-the-audience",
+     "source": "The Hollywood Reporter India"
     },
     {
-     "title": "‘Chor Nikal Ke Bhaga 2’: Netflix India’s Hit Heist Sequel Trades the Skies for the High Seas",
-     "url": "https://www.whats-on-netflix.com/news/chor-nikal-ke-bhaga-2-cruise-ship-plot-details/",
-     "source": "What's on Netflix"
+     "title": "EXCLUSIVE: Sharad Kelkar discusses the challenge of making thrillers for an audience familiar with global content ahead of Chor Nikal Ke Bhaga 2 release",
+     "url": "https://www.bollywoodhungama.com/news/features/exclusive-sharad-kelkar-discusses-the-challenge-of-making-thrillers-for-an-audience-familiar-with-global-content-ahead-of-chor-nikal-ke-bhaga-2-release/",
+     "source": "Bollywood Hungama"
     },
     {
      "title": "Chor Nikal Ke Bhaga 2 (2026) Recap & Ending Explained - Does Neha escape arrest again?",
@@ -782,6 +902,30 @@
   },
   {
    "geo": "AU",
+   "query": "armaguard",
+   "traffic": "500+",
+   "published": "2026-12-18T08:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "It’s the peak period for cash. But Armaguard is just about to go on strike",
+     "url": "https://www.afr.com/work-and-careers/workplace/pre-christmas-strike-threat-could-add-to-cyberattack-cash-woes-20261218-p61nh1",
+     "source": "AFR"
+    },
+    {
+     "title": "Cash deliveries may halt two days before Christmas following NAB shutdown",
+     "url": "https://www.news24.com.au/business/finance/cash-deliveries-may-halt-two-days-before-christmas-following-nab-shutdown-with-armaguard-proposing-a-strike/news-story/61d0674e43356d86a6816ffe6b089adc",
+     "source": "News24"
+    },
+    {
+     "title": "Who Keeps Cash Moving? Armaguard, Prosegur and Australia’s New Cash Rulebook",
+     "url": "https://kalkine.com.au/news/industrials/who-keeps-cash-moving-armaguard-prosegur-and-australias-new-cash-rulebook",
+     "source": "Kalkine"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
    "query": "melissa mccarthy",
    "traffic": "100+",
    "published": "2026-12-18T08:40:00Z",
@@ -807,7 +951,7 @@
   {
    "geo": "AU",
    "query": "pamela smart",
-   "traffic": "100+",
+   "traffic": "200+",
    "published": "2026-12-18T08:30:00Z",
    "topic": "other",
    "news": [
@@ -825,150 +969,6 @@
      "title": "What to watch tonight: 33 new shows and movies just added — including a shocking true crime documentary on Netflix and Beast Games on Prime Video (Dec. 16)",
      "url": "https://www.tomsguide.com/entertainment/streaming/what-to-watch-tonight-33-new-shows-and-movies-just-added-to-netflix-prime-video-and-more-including-a-shocking-true-crime-documentary-dec-16",
      "source": "Tom's Guide"
-    }
-   ]
-  },
-  {
-   "geo": "AU",
-   "query": "glenn maxwell",
-   "traffic": "200+",
-   "published": "2026-12-18T08:20:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "IPL franchises want base prices raised after PSL poaching raises 'red flag'",
-     "url": "https://www.cricinfo.com/story/ipl-franchises-want-base-prices-raised-after-psl-poaching-raises-red-flag-1567504",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "Pakistan Super League boss insists big-money signings are sustainable as tussle with IPL continues",
-     "url": "https://www.bbc.com/sport/cricket/articles/cke89rr7576mo",
-     "source": "BBC"
-    },
-    {
-     "title": "Greed is good? IPL and Pakistan league stage their own global cricket powerplay | Jonathan Liew",
-     "url": "https://www.theguardian.com/sport/2026/dec/17/ipl-pakistan-league-franchise-powerplay-cricket",
-     "source": "The Guardian"
-    }
-   ]
-  },
-  {
-   "geo": "AU",
-   "query": "ben stokes",
-   "traffic": "200+",
-   "published": "2026-12-18T08:20:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "‘Really happy with the price’ – KKR coach on bringing Ben Stokes back to IPL",
-     "url": "https://www.news.com.au/sport/really-happy-with-the-price-kkr-coach-on-bringing-ben-stokes-back-to-ipl/video/b140da15942019424d75df31f863415e",
-     "source": "News.com.au"
-    },
-    {
-     "title": "'Not much doubt about KKR's new captain'",
-     "url": "https://www.cricinfo.com/cricket-videos/ipl-2027-auction-not-much-doubt-that-ben-stokes-is-kkr-s-new-captain-1567357",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "Kolkata land Stokes for US$1.52m after IPL bidding war",
-     "url": "https://www.thestandard.com.hk/sports-updates/article/351557/Kolkata-land-Stokes-for-US152m-after-IPL-bidding-war",
-     "source": "The Standard (HK)"
-    }
-   ]
-  },
-  {
-   "geo": "AU",
-   "query": "paul walter",
-   "traffic": "500+",
-   "published": "2026-12-18T08:10:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "IPL 2027 Auction: Paul Walter sold to Delhi Capitals for Rs 5.2 crore",
-     "url": "https://www.rediff.com/cricket/commentary/2026/dec/16/ipl-2027-auction-paul-walter-sold-to-delhi-capitals-for-rs-5.2-crore/0ed2bd88ccb8404301da4c572c523c0e",
-     "source": "Rediff.com"
-    },
-    {
-     "title": "Who is Paul Walter? Delhi Capitals sign England all-rounder for ₹5.20 crore at IPL 2027 auction",
-     "url": "https://www.crictracker.com/cricket-news/who-is-paul-walter-delhi-capitals-sign-england-all-rounder-for-520-crore-at-ipl-2027-auction/",
-     "source": "CricTracker"
-    },
-    {
-     "title": "Who knew Paul Walter, Sonny Baker? For DC and LSG, they were already ‘family’",
-     "url": "https://indianexpress.com/article/sports/cricket/who-knew-paul-walter-sonny-baker-dc-lsg-already-family-11010302/",
-     "source": "The Indian Express"
-    }
-   ]
-  },
-  {
-   "geo": "AU",
-   "query": "steve witkoff",
-   "traffic": "200+",
-   "published": "2026-12-18T08:10:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
-     "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
-     "source": "The Guardian"
-    },
-    {
-     "title": "World news, G20 live: Donald Trump’s son-in-law and chief negotiator gives ‘jaw-dropping’ answer on Ukraine",
-     "url": "https://www.adelaidenow.com.au/news/world/world-news-g20-live/live-coverage/06b98f2a43de30943eb35ae864263e5e",
-     "source": "Adelaide Now"
-    },
-    {
-     "title": "Trump’s peace negotiating team won’t say Russia invaded Ukraine",
-     "url": "https://www.ms.now/11th-hour/watch/trump-s-peace-negotiating-team-won-t-say-russia-invaded-ukraine-2524152899900",
-     "source": "MS NOW"
-    }
-   ]
-  },
-  {
-   "geo": "AU",
-   "query": "sydney fc vs perth glory",
-   "traffic": "2000+",
-   "published": "2026-12-18T08:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "ALM Match Preview: Griff stresses the positives ahead of Sydney FC trip",
-     "url": "https://perthglory.com.au/news/alm-match-preview-griff-stresses-the-positives-ahead-of-sydney-fc-trip/",
-     "source": "Perth Glory"
-    },
-    {
-     "title": "Sydney FC vs Perth Glory Prediction, Betting Tips, Lineups & Odds | 18 Dec 2026",
-     "url": "https://www.sportsgambler.com/betting-tips/football/sydney-fc-vs-perth-glory-prediction-lineups-odds-2026-12-18/",
-     "source": "Sportsgambler"
-    },
-    {
-     "title": "Sydney FC v Perth Glory Prediction: 3.00 Sky Blues to send Perth packing",
-     "url": "https://news.bet365.com/en-gb/article/football-sydney-fc-perth-glory-prediction-and-tips/2026121614244410930",
-     "source": "news.bet365.com"
-    }
-   ]
-  },
-  {
-   "geo": "AU",
-   "query": "ash barty united cup perth",
-   "traffic": "100+",
-   "published": "2026-12-18T08:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "‘Really special’: Barty’s shock return",
-     "url": "https://www.theaustralian.com.au/breaking-news/ash-barty-to-make-return-alongside-mark-philippoussis-at-united-cup-in-perth/news-story/cd3e10c2eb1bd3092e5f9ee1e5f5f71b",
-     "source": "The Australian"
-    },
-    {
-     "title": "Ashleigh Barty set to participate in ‘legends match’ tennis event alongside Mark Philippoussis",
-     "url": "https://malaysia.news.yahoo.com/ashleigh-barty-set-participate-legends-113000546.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Ash Barty Joins United Cup Legends Match in Perth",
-     "url": "https://www.suaralandak.co.id/en/ash-barty-united-cup-perth",
-     "source": "www.suaralandak.co.id"
     }
    ]
   },
@@ -1010,7 +1010,7 @@
     },
     {
      "title": "FDA grants first approval to multicancer test for people 50 and older",
-     "url": "https://www.cnn.com/2026/12/15/health/fda-first-multicancer-detection-approval",
+     "url": "https://www.cnn.com/2026/12/15/health/fda-multicancer-test-galleri",
      "source": "CNN"
     },
     {
@@ -1038,9 +1038,9 @@
      "source": "cwibc.co.id"
     },
     {
-     "title": "Black Widow Establishes Florence Pughs Role in Marvels Future",
-     "url": "https://bsinews.id/en/black-widow-florence-pugh-marvel",
-     "source": "bsinews.id"
+     "title": "Marvel's Black Widow: A Post-Avengers: Endgame Prequel?",
+     "url": "https://www.yahoo.com/entertainment/videos/marvels-black-widow-post-avengers-180000204.html",
+     "source": "Yahoo"
     }
    ]
   },
@@ -1169,22 +1169,22 @@
    "query": "anya taylor-joy",
    "traffic": "500+",
    "published": "2026-12-18T05:00:00Z",
-   "topic": "other",
+   "topic": "ai_it",
    "news": [
     {
-     "title": "Anya Taylor-Joy Makes the Case for Winter Underboob in a Black Mugler Two-Piece",
-     "url": "https://www.elle.com/culture/celebrities/a74734057/anya-taylor-joy-mugler-underboob-outfit-december-2026-photos/",
-     "source": "ELLE"
+     "title": "Big swings, a risky text and no AI: Anya Taylor-Joy, Denis Villeneuve on spicing up ‘Dune’",
+     "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-16/anya-taylor-joy-denis-villeneuve-making-dune-part-three",
+     "source": "Los Angeles Times"
     },
     {
-     "title": "Anya Taylor-Joy Puts a Gothic Spin on Naked Dressing in Black Underboob-Baring Outfit",
-     "url": "https://www.instyle.com/anya-taylor-joy-wears-mugler-underboob-baring-ensemble-12389892",
-     "source": "InStyle"
+     "title": "Robert Pattinson, Anya Taylor-Joy praise 'Dune 3' director Denis Villeneuve",
+     "url": "https://www.philstar.com/entertainment/2026/12/18/2577677/robert-pattinson-anya-taylor-joy-praise-dune-3-director-denis-villeneuve",
+     "source": "Philstar.com"
     },
     {
-     "title": "Anya Taylor-Joy Shows Off Major Skin as She Continues Promoting ‘Dune: Part Three’ in NYC (Photos)",
-     "url": "https://www.justjared.com/2026/12/17/anya-taylor-joy-shows-off-major-skin-as-she-continues-promoting-dune-part-three-in-nyc-photos/",
-     "source": "Just Jared"
+     "title": "Video | Jason Momoa and Ana Taylor-Joy talk about the complicated characters in Dune 3 | RTÉ",
+     "url": "https://www.rte.ie/video/id/39357",
+     "source": "RTE.ie"
     }
    ]
   },

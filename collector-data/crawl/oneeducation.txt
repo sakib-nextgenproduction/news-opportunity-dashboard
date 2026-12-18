@@ -1,4 +1,4 @@
-BRAND	www.oneeducation.org.uk	index:200	courses:6107	posts:958
+BRAND	www.oneeducation.org.uk	index:200	courses:5971	posts:958
 H	course-sitemap.xml	200	199
 H	course-sitemap10.xml	200	200
 H	course-sitemap11.xml	200	200
@@ -36,7 +36,7 @@ H	post-sitemap3.xml	200	199
 H	post-sitemap4.xml	200	200
 H	post-sitemap5.xml	200	160
 N	cyber-awareness:c	3
-N	gdpr-staff:c	17
+N	gdpr-staff:c	16
 N	copilot-work:c	2
 N	agentic-ai:c	5
 N	ai-teachers:b	2
@@ -48,13 +48,13 @@ N	essential-digital-skills:s1	1
 N	essential-digital-skills:s4	1
 N	post-quantum:c	3
 N	incident-response:c	6
-N	ai-course:c	28
+N	ai-course:c	27
 N	ai-course:b	1
 N	ai-course:s1	1
 N	data-centre-technician:c	25
 N	eyfs-framework:c	28
 N	eyfs-framework:b	18
-N	ai-cyber-defence:c	12
+N	ai-cyber-defence:c	11
 N	ai-cyber-defence:s1	1
 N	ai-cyber-defence:s3	2
 N	ai-search-seo:c	29
@@ -66,74 +66,74 @@ N	ai-literacy:c	2
 N	ai-literacy:s4	1
 N	regulated-qualifications:c	27
 N	regulated-qualifications:s3	1
-N	open-source-ai:c	32
-Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4)
-Q	cyber-awareness:c	/course/cyber-security-awareness-training-course/	34.75	200	1	1	course	0		Cyber Security Awareness Training
-Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training (Intermediate)
-Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training
-Q	gdpr-staff:c	/course/gdpr-data-protection-training-for-receptionist/	30.70	200	1	1	course	0		GDPR/Data Protection Training for Receptionist
-Q	gdpr-staff:c	/course/gdpr-certificate-classroom-training-course/	21.75	200	1	1	course	0		GDPR Certificate - Classroom Training Course
-Q	copilot-work:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	5.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
-Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
-Q	agentic-ai:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
-Q	agentic-ai:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
-Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
-Q	ai-teachers:b	/ai-in-education-advantages-of-modern-technologies/	11.65	200	1	1	post	0	2024-06-11	AI in Education – Advantages of Modern Technologies
-Q	ai-teachers:b	/how-chat-gpt-ai-is-useful-for-education-on-daily-life/	11.45	200	1	1	post	0	2024-02-05	How ChatGPT (AI) is Useful for Education on Daily Life (You Won't Believe!)
-Q	ect-induction:c	/course/teaching-assistant/	5.90	200	1	1	course	0		Teaching Assistant
-Q	ect-induction:c	/course/teacher-training/	5.90	200	1	1	course	0		Teacher Training
-Q	ect-induction:c	/course/teaching-assistant-2/	5.85	200	1	1	course	0		Teaching Assistant
-Q	ect-induction:b	/reasons-to-become-a-nursery-teacher/	17.70	200	1	1	post	0	2026-02-03	Top 10 Reasons To Become A Nursery Teacher In 2025
-Q	essential-digital-skills:c	/course/digital-skills-for-teachers/	8.80	200	1	1	course	0		Digital Skills for Teachers
-Q	essential-digital-skills:c	/course/digital-marketing-advanced-skills/	8.80	200	1	1	course	0		Digital Marketing Advanced Skills
-Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills - IT
-Q	essential-digital-skills:b	/digital-skills/	9.90	200	1	1	post	0	2026-02-17	Digital Skills: The Ultimate Guide to Grow Your Career
-Q	essential-digital-skills:b	/basic-computer-skills/	9.85	200	1	1	post	0	2026-02-02	Basic Computer Skills You Must Have in 2023 - One Education
-Q	essential-digital-skills:s1	/basic-computer-skills/	23.85	200	1	1	post	0	2026-02-02	Basic Computer Skills You Must Have in 2023 - One Education
-Q	essential-digital-skills:s4	/digital-skills/	9.90	200	1	1	post	0	2026-02-17	Digital Skills: The Ultimate Guide to Grow Your Career
-Q	post-quantum:c	/course/cryptography/	9.95	200	1	1	course	0		Cryptography
-Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Certification Cryptography Architecture
-Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption
-Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response
-Q	incident-response:c	/course/cyber-security-ethical-hacking/	6.80	200	1	1	course	0		Cyber Security & Ethical Hacking
-Q	incident-response:c	/course/disaster-recovery/	5.90	200	1	1	course	0		Disaster Recovery
-Q	ai-course:c	/course/python-tensorflow-deep-dive-into-machine-learning/	11.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning
-Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence
-Q	ai-course:c	/course/robotics-engineering-artificial-intelligence-diploma/	9.75	200	1	1	course	0		Robotics Engineering & Artificial Intelligence Diploma
-Q	ai-course:b	/career-in-ai-vs-career-in-data-science/	23.70	200	1	1	post	0	2023-04-04	Career in AI vs Data Science - Which is Better?
-Q	ai-course:s1	/career-in-ai-vs-career-in-data-science/	9.70	200	1	1	post	0	2023-04-04	Career in AI vs Data Science - Which is Better?
-Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical
-Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling
-Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction
-Q	eyfs-framework:c	/course/eyfs-early-years-foundation-stage-teaching-assistant-diploma/	20.60	200	1	1	course	0		EYFS – Early Years Foundation Stage Teaching Assistant Diploma
-Q	eyfs-framework:c	/course/nursery-teacher-eyfs-job-ready-program-with-money-back-guarantee/	16.50	200	1	1	course	0		Nursery Teacher & EYFS Job Ready Program with Money Back Guarantee
-Q	eyfs-framework:c	/course/eyfs/	11.95	200	1	1	course	0		EYFS
-Q	eyfs-framework:b	/phonics-in-the-eyfs/	11.80	200	1	1	post	0	2026-12-11	Phonics in the EYFS: A Practical Guide for Practitioners
-Q	eyfs-framework:b	/eyfs-teaching-assistant-skills/	11.80	200	1	1	post	0	2026-12-15	EYFS Teaching Assistant Skills: 8 Essentials
-Q	ai-cyber-defence:c	/course/cyber-security-ethical-hacking/	10.80	200	1	1	course	0		Cyber Security & Ethical Hacking
-Q	ai-cyber-defence:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security
-Q	ai-cyber-defence:c	/course/cyber-security-fundamentals/	5.85	200	1	1	course	0		Cyber Security Fundamentals
-Q	ai-cyber-defence:s1	/big-data-security-management-best-practices-for-threat-detection-and-mitigation/	11.45	200	1	1	post	0	2026-06-13	Big Data Security Management: Threat Detection and Mitigation
-Q	ai-cyber-defence:s3	/tips-for-starting-your-cyber-security-analyst-career/	21.60	200	1	1	post	0	2024-06-26	5 Tips for Starting Your Cyber Security Analyst Career
-Q	ai-cyber-defence:s3	/cyber-security-career-with-no-experience-a-straightforward-guide/	21.55	200	1	1	post	0	2025-07-26	Cyber Security Career with No Experience: A Straightforward Guide
-Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		Search Engine Optimisation - SEO | Online Course 2023
-Q	ai-search-seo:c	/course/seo-search-engine-optimization-specialist/	21.75	200	1	1	course	0		SEO (Search Engine Optimization) Specialist
-Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation/	21.75	200	1	1	course	0		SEO – Master Search Engine Optimisation
-Q	ai-search-seo:b	/can-ai-generated-content-hurt-your-search-ranking/	11.60	200	1	1	post	0	2023-12-17	Can AI-Generated Content Hurt Your Search Ranking?
-Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing
-Q	ai-video-tools:c	/course/video-editing-strategy/	5.85	200	1	1	course	0		Video Editing Strategy
-Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing - DaVinci Resolve
-Q	ai-video-tools:s1	/is-ai-paraphrase-tool-helpful-for-students-while-writing-assignments/	9.50	200	1	1	post	0	2023-09-26	Is AI Paraphrase Tool Helpful For Students While Writing Assignments?
-Q	ai-video-tools:s1	/how-to-create-quality-content-for-your-website-using-ai-tools/	9.45	200	1	1	post	0	2023-07-29	How to Create Quality Content for Your Website Using AI Tools
-Q	ai-video-tools:s2	/ai-image-color-correction-in-fashion-photography/	11.65	200	1	1	post	0	2023-07-30	AI Image Color Correction in Fashion Photography
-Q	ai-video-tools:s2	/ai-generated-artistry-pushing-boundaries-with-image-upscaling/	11.60	200	1	1	post	0	2023-08-17	AI-Generated Artistry: Pushing Boundaries with Image Upscaling
-Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
-Q	ai-literacy:c	/course/robotics-engineering-artificial-intelligence-diploma/	5.75	200	1	1	course	0		Robotics Engineering & Artificial Intelligence Diploma
-Q	ai-literacy:s4	/career-in-ai-vs-career-in-data-science/	9.70	200	1	1	post	0	2023-04-04	Career in AI vs Data Science - Which is Better?
-Q	regulated-qualifications:c	/course/level-3-teaching-qualification-rqf-ofqual-regulated/	29.65	200	0	0	?	0		Home - One Education
-Q	regulated-qualifications:c	/course/level-5-leadership-and-management-diploma-rqf-ofqual-regulated/	24.55	200	1	1	course	0		Level 5 Leadership and Management Diploma (RQF) - Ofqual Regulated
-Q	regulated-qualifications:c	/course/level-3-wellbeing-diploma/	6.80	200	1	1	course	0		Level 3 Wellbeing Diploma
-Q	regulated-qualifications:s3	/gcses-vs-functional-skills-which-level-2-qualification-actually-fits-your-life/	9.40	200	1	1	post	0	2026-03-24	GCSEs vs. Functional Skills: Which Level 2 Qualification Actually Fits Your Life?
-Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning/	16.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning
-Q	open-source-ai:c	/course/machine-learning-with-python/	10.80	200	1	1	course	0		Machine Learning with Python
-Q	open-source-ai:c	/course/machine-learning-with-python-qls/	10.75	200	1	1	course	0		Machine Learning With Python Regression Models Course
+N	open-source-ai:c	31
+Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4) – One Education	
+Q	cyber-awareness:c	/course/cyber-security-awareness-training-course/	34.75	200	1	1	course	0		Cyber Security Awareness Training – One Education	
+Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training (Intermediate) – One Education	
+Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training – One Education	
+Q	gdpr-staff:c	/course/gdpr-data-protection-training-for-receptionist/	30.70	200	1	1	course	0		GDPR/Data Protection Training for Receptionist – One Education	
+Q	gdpr-staff:c	/course/gdpr-certificate-classroom-training-course/	21.75	200	1	1	course	0		GDPR Certificate - Classroom Training Course – One Education	
+Q	copilot-work:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	5.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI – One Education	
+Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT – One Education	
+Q	agentic-ai:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI – One Education	
+Q	agentic-ai:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT – One Education	
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence – One Education	
+Q	ai-teachers:b	/ai-in-education-advantages-of-modern-technologies/	11.65	200	1	1	post	0	2024-06-11	AI in Education – Advantages of Modern Technologies – One Education	
+Q	ai-teachers:b	/how-chat-gpt-ai-is-useful-for-education-on-daily-life/	11.45	200	1	1	post	0	2024-02-05	How ChatGPT (AI) is Useful for Education on Daily Life (You Won't Believe!) – One Educatio	
+Q	ect-induction:c	/course/teaching-assistant/	5.90	200	1	1	course	0		Teaching Assistant – One Education	
+Q	ect-induction:c	/course/teacher-training/	5.90	200	1	1	course	0		Teacher Training – One Education	
+Q	ect-induction:c	/course/teaching-assistant-2/	5.85	200	1	1	course	0		Teaching Assistant Training Course – One Education	
+Q	ect-induction:b	/reasons-to-become-a-nursery-teacher/	17.70	200	1	1	post	0	2026-02-03	Top 10 Reasons To Become A Nursery Teacher In 2025	
+Q	essential-digital-skills:c	/course/digital-skills-for-teachers/	8.80	200	1	1	course	0		Digital Skills for Teachers – One Education	
+Q	essential-digital-skills:c	/course/digital-marketing-advanced-skills/	8.80	200	1	1	course	0		Digital Marketing Advanced Skills – One Education	
+Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills ICT | CPD Accredited – One Education	og-differs
+Q	essential-digital-skills:b	/digital-skills/	9.90	200	1	1	post	0	2026-02-17	Digital Skills: The Ultimate Guide to Grow Your Career – One Education	
+Q	essential-digital-skills:b	/basic-computer-skills/	9.85	200	1	1	post	0	2026-02-02	21 Basic Computer Skills Everyone Should Learn (For Work & Daily Use) – One Education	og-differs
+Q	essential-digital-skills:s1	/basic-computer-skills/	23.85	200	1	1	post	0	2026-02-02	21 Basic Computer Skills Everyone Should Learn (For Work & Daily Use) – One Education	og-differs
+Q	essential-digital-skills:s4	/digital-skills/	9.90	200	1	1	post	0	2026-02-17	Digital Skills: The Ultimate Guide to Grow Your Career – One Education	
+Q	post-quantum:c	/course/cryptography/	9.95	200	1	1	course	0		Cryptography – One Education	
+Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Certification Cryptography Architecture – One Education	
+Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption – One Education	
+Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response – One Education	
+Q	incident-response:c	/course/cyber-security-ethical-hacking/	6.80	200	1	1	course	0		Cyber Security & Ethical Hacking – One Education	
+Q	incident-response:c	/course/disaster-recovery/	5.90	200	1	1	course	0		Disaster Recovery – One Education	
+Q	ai-course:c	/course/python-tensorflow-deep-dive-into-machine-learning/	11.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning – One Education	
+Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence – One Education	
+Q	ai-course:c	/course/robotics-engineering-artificial-intelligence-diploma/	9.75	200	1	1	course	0		Robotics Engineering & Artificial Intelligence Diploma Course – One Education	
+Q	ai-course:b	/career-in-ai-vs-career-in-data-science/	23.70	200	1	1	post	0	2023-04-04	Career in AI vs Data Science - Which is Better?	
+Q	ai-course:s1	/career-in-ai-vs-career-in-data-science/	9.70	200	1	1	post	0	2023-04-04	Career in AI vs Data Science - Which is Better?	
+Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical – One Education	
+Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling – One Education	
+Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction – One Education	
+Q	eyfs-framework:c	/course/eyfs-early-years-foundation-stage-teaching-assistant-diploma/	20.60	200	1	1	course	0		EYFS – Early Years Foundation Stage Teaching Assistant Diploma – One Education	
+Q	eyfs-framework:c	/course/nursery-teacher-eyfs-job-ready-program-with-money-back-guarantee/	16.50	200	1	1	course	0		Nursery Teacher & EYFS Job Ready Program with Money Back Guarantee – One Education	
+Q	eyfs-framework:c	/course/eyfs/	11.95	200	1	1	course	0		EYFS – One Education	
+Q	eyfs-framework:b	/phonics-in-the-eyfs/	11.80	200	1	1	post	0	2026-12-11	Phonics in the EYFS: A Practical Guide for Nursery and Reception	
+Q	eyfs-framework:b	/eyfs-teaching-assistant-skills/	11.80	200	1	1	post	0	2026-12-15	EYFS Teaching Assistant Skills: 8 Essentials	
+Q	ai-cyber-defence:c	/course/cyber-security-ethical-hacking/	10.80	200	1	1	course	0		Cyber Security & Ethical Hacking – One Education	
+Q	ai-cyber-defence:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security – One Education	
+Q	ai-cyber-defence:c	/course/cyber-security-fundamentals/	5.85	200	1	1	course	0		Cyber Security Fundamentals – One Education	
+Q	ai-cyber-defence:s1	/big-data-security-management-best-practices-for-threat-detection-and-mitigation/	11.45	200	1	1	post	0	2026-06-13	Big Data Security Management: Threat Detection and Mitigation – One Education	
+Q	ai-cyber-defence:s3	/tips-for-starting-your-cyber-security-analyst-career/	21.60	200	1	1	post	0	2024-06-26	5 Tips for Starting Your Cyber Security Analyst Career – One Education	
+Q	ai-cyber-defence:s3	/cyber-security-career-with-no-experience-a-straightforward-guide/	21.55	200	1	1	post	0	2025-07-26	Cyber Security Career with No Experience: A Straightforward Guide – One Education	
+Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		Search Engine Optimisation - SEO | Online Course	
+Q	ai-search-seo:c	/course/seo-search-engine-optimization-specialist/	21.75	200	1	1	course	0		SEO (Search Engine Optimization) Specialist – One Education	
+Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation/	21.75	200	1	1	course	0		SEO – Master Search Engine Optimisation – One Education	
+Q	ai-search-seo:b	/can-ai-generated-content-hurt-your-search-ranking/	11.60	200	1	1	post	0	2023-12-17	Can AI-Generated Content Hurt Your Search Ranking? – One Education	
+Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing – One Education	
+Q	ai-video-tools:c	/course/video-editing-strategy/	5.85	200	1	1	course	0		Video Editing Strategy – One Education	
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing - DaVinci Resolve – One Education	
+Q	ai-video-tools:s1	/is-ai-paraphrase-tool-helpful-for-students-while-writing-assignments/	9.50	200	1	1	post	0	2023-09-26	Is AI Paraphrase Tool Helpful For Students While Writing Assignments? – One Education	
+Q	ai-video-tools:s1	/how-to-create-quality-content-for-your-website-using-ai-tools/	9.45	200	1	1	post	0	2023-07-29	How to Create Quality Content for Your Website Using AI Tools – One Education	
+Q	ai-video-tools:s2	/ai-image-color-correction-in-fashion-photography/	11.65	200	1	1	post	0	2023-07-30	AI Image Color Correction in Fashion Photography – One Education	
+Q	ai-video-tools:s2	/ai-generated-artistry-pushing-boundaries-with-image-upscaling/	11.60	200	1	1	post	0	2023-08-17	AI-Generated Artistry: Pushing Boundaries with Image Upscaling – One Education	
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence – One Education	
+Q	ai-literacy:c	/course/robotics-engineering-artificial-intelligence-diploma/	5.75	200	1	1	course	0		Robotics Engineering & Artificial Intelligence Diploma Course – One Education	
+Q	ai-literacy:s4	/career-in-ai-vs-career-in-data-science/	9.70	200	1	1	post	0	2023-04-04	Career in AI vs Data Science - Which is Better?	
+Q	regulated-qualifications:c	/course/level-3-teaching-qualification-rqf-ofqual-regulated/	29.65	200	0	0	?	0		One Education | 5000+ Accredited Online Courses	og-differs
+Q	regulated-qualifications:c	/course/level-5-leadership-and-management-diploma-rqf-ofqual-regulated/	24.55	200	1	1	course	0		Level 5 Leadership and Management Diploma (RQF) - Ofqual Regulated – One Education	
+Q	regulated-qualifications:c	/course/level-3-wellbeing-diploma/	6.80	200	1	1	course	0		Level 3 Wellbeing Diploma – One Education	
+Q	regulated-qualifications:s3	/gcses-vs-functional-skills-which-level-2-qualification-actually-fits-your-life/	9.40	200	1	1	post	0	2026-03-24	GCSEs vs. Functional Skills: Which Level 2 Qualification Actually Fits Your Life? – One Ed	
+Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning/	16.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning – One Education	
+Q	open-source-ai:c	/course/machine-learning-with-python/	10.80	200	1	1	course	0		Machine Learning with Python – One Education	
+Q	open-source-ai:c	/course/machine-learning-with-python-course/	10.75	200	1	1	course	0		Machine Learning with Python Course – One Education	

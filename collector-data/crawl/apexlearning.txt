@@ -40,54 +40,54 @@ N	regulated-qualifications:b	2
 N	regulated-qualifications:s2	1
 N	regulated-qualifications:s3	2
 N	open-source-ai:c	15
-Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Apex Learning
-Q	cyber-awareness:c	/course/cyber-security-awareness-training-online-course/	34.70	200	1	1	course	0		Cyber Security Awareness Training | Online Course | Apex Learning
-Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training | Apex Learning
-Q	gdpr-staff:c	/course/gdpr-uk-training-online/	32.80	200	1	1	course	0		GDPR UK Training Online | Apex Learning
-Q	gdpr-staff:c	/course/advanced-diploma-in-uk-employment-law-gdpr-training/	32.60	200	1	1	course	0		Advanced Diploma in UK Employment Law & GDPR Training | Apex Learning
-Q	gdpr-staff:s4	/8-caldicott-principles-the-key-to-data-protection-explained/	11.55	200	1	1	post	0	2025-03-05	How to Become a Higher Level Teaching Assistant (HLTA)
-Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence | Apex Learning
-Q	agentic-ai:c	/course/artificial-intelligence-engineer-job-ready-program/	5.70	200	1	1	course	0		Cyber Security for Beginners Job Ready Program
-Q	ai-teachers:b	/revolutionising-e-learning-the-best-ai-tools-to-enhance-online-education/	11.45	200	1	1	post	0	2024-07-08	Revolutionising E-Learning: The Best AI Tools to Enhance Online Education | Apex Learning
-Q	ect-induction:c	/course/teaching-teacher-training/	5.85	200	1	1	course	0		Teaching: Teacher Training | Apex Learning
-Q	ect-induction:c	/course/teaching-assistant-3/	5.85	200	1	1	course	0		Teaching Assistant | Apex Learning
-Q	ect-induction:c	/course/send-teaching-assistant/	5.85	200	1	1	course	0		SEND Teaching Assistant | Apex Learning
-Q	ect-induction:s2	/teaching-assistant-to-teacher-uk/	15.75	200	1	1	post	0	2025-08-29	Top 15 Highest‑Paying Pharmacy Jobs in the UK 2025 (Including Salaries)
-Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills IT | Apex Learning
-Q	essential-digital-skills:c	/course/functional-skills-it-2/	5.80	200	1	1	course	0		Functional Skills IT | Apex Learning
-Q	essential-digital-skills:c	/course/functional-skills-it-level-2/	5.75	200	1	1	course	0		Functional Skills IT Level 2 | Apex Learning
-Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Certification Cryptography Architecture | Apex Learning
-Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption | Apex Learning
-Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response | Apex Learning
-Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence | Apex Learning
-Q	ai-course:c	/course/artificial-intelligence-engineer-job-ready-program/	9.70	200	1	1	course	0		Cyber Security for Beginners Job Ready Program
-Q	ai-course:c	/course/machine-learning-basics/	6.85	200	1	1	course	0		Machine Learning Basics | Apex Learning
-Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling | Apex Learning
-Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction | Apex Learning
-Q	data-centre-technician:c	/course/comptia-networking-level-4/	10.80	200	1	1	course	0		CompTIA Networking - Level 4 | Apex Learning
-Q	eyfs-framework:c	/course/eyfs-teaching-assistant/	11.85	200	1	1	course	0		EYFS Teaching Assistant | Apex Learning
-Q	eyfs-framework:c	/course/eyfs-teaching-level-3/	11.80	200	1	1	course	0		EYFS Teaching - Level 3 | Apex Learning
-Q	eyfs-framework:c	/course/eyfs-teaching-diploma-2/	11.80	200	1	1	course	0		EYFS Teaching Diploma | Apex Learning
-Q	ai-cyber-defence:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security | Apex Learning
-Q	ai-cyber-defence:c	/course/level-3-cyber-security/	5.80	200	1	1	course	0		Level 3 Cyber Security | Apex Learning
-Q	ai-cyber-defence:c	/course/cyber-security-level-3/	5.80	200	1	1	course	0		Cyber Security Level 3 | Apex Learning
-Q	ai-search-seo:c	/course/seo-search-engine-optimisation-level-5/	21.70	200	1	1	course	0		SEO - Search Engine Optimisation Level 5 | Apex Learning
-Q	ai-search-seo:c	/course/advanced-diploma-in-digital-marketing-social-media-ads-seo/	14.55	200	1	1	course	0		Advanced Diploma in Digital Marketing: Social Media, Ads & SEO | Apex Learning
-Q	ai-search-seo:c	/course/advanced-diploma-in-digital-marketing-social-media-ads-seo-3/	14.50	200	1	1	course	0		Advanced Diploma in Digital Marketing: Social Media, Ads & SEO | Apex Learning
-Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing | Apex Learning
-Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing- DaVinci Resolve | Apex Learning
-Q	ai-video-tools:c	/course/content-creation-and-content-marketing-certificate/	5.75	200	1	1	course	0		Content Creation and Content Marketing Certificate | Apex Learning
-Q	ai-video-tools:s1	/revolutionising-e-learning-the-best-ai-tools-to-enhance-online-education/	9.45	200	1	1	post	0	2024-07-08	Revolutionising E-Learning: The Best AI Tools to Enhance Online Education | Apex Learning
-Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence | Apex Learning
-Q	ai-literacy:c	/course/artificial-intelligence-engineer-job-ready-program/	5.70	200	1	1	course	0		Cyber Security for Beginners Job Ready Program
-Q	regulated-qualifications:c	/course/hlta-training-ofqual-regulated/	21.80	200	1	1	course	0		HLTA Training (Ofqual Regulated) | Apex Learning
-Q	regulated-qualifications:c	/course/copywriting-diploma-level-3/	6.80	200	1	1	course	0		Copywriting Diploma - Level 3 | Apex Learning
-Q	regulated-qualifications:c	/course/phonics-teaching-level-3-diploma/	6.75	200	1	1	course	0		Phonics Teaching Level 3 Diploma | Apex Learning
-Q	regulated-qualifications:b	/cpd-accredited-health-and-social-care-courses-from-home/	12.55	200	1	1	post	0	2025-09-24	Top 15 Highest‑Paying Pharmacy Jobs in the UK 2025 (Including Salaries)
-Q	regulated-qualifications:b	/the-best-ofqual-hlta-courses-in-the-uk/	9.65	200	1	1	post	0	2023-08-09	The Best OFQUAL HLTA Courses in the UK | Apex Learning
-Q	regulated-qualifications:s2	/cpd-accredited-health-and-social-care-courses-from-home/	19.55	200	1	1	post	0	2025-09-24	Top 15 Highest‑Paying Pharmacy Jobs in the UK 2025 (Including Salaries)
-Q	regulated-qualifications:s3	/cpd-rqf-qls-what-do-these-accreditations-really-mean-in-health-social-care/	11.35	200	1	1	post	0	2025-09-01	What does a nursing assistant do?
-Q	regulated-qualifications:s3	/level-3-vs-level-5-what-employers-expect-at-each-qualification-level/	9.50	200	1	1	post	0	2025-09-01	What does a nursing assistant do?
-Q	open-source-ai:c	/course/machine-learning-with-python/	10.80	200	1	1	course	0		Machine Learning with Python | Apex Learning
-Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python | Apex Learning
-Q	open-source-ai:c	/course/machine-learning-for-predictive-maps-in-python-and-leaflet/	10.55	200	1	1	course	0		Machine Learning for Predictive Maps in Python and Leaflet | Apex Learning
+Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Apex Learning	
+Q	cyber-awareness:c	/course/cyber-security-awareness-training-online-course/	34.70	200	1	1	course	0		Cyber Security Awareness Training | Online Course | Apex Learning	
+Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training | Apex Learning	
+Q	gdpr-staff:c	/course/gdpr-uk-training-online/	32.80	200	1	1	course	0		GDPR UK Training Online | Apex Learning	
+Q	gdpr-staff:c	/course/advanced-diploma-in-uk-employment-law-gdpr-training/	32.60	200	1	1	course	0		Advanced Diploma in UK Employment Law & GDPR Training | Apex Learning	
+Q	gdpr-staff:s4	/8-caldicott-principles-the-key-to-data-protection-explained/	11.55	200	1	1	post	0	2025-03-05	8 Caldicott Principles: The Key to Data Protection Explained | Apex Learning	og-differs
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence | Apex Learning	
+Q	agentic-ai:c	/course/artificial-intelligence-engineer-job-ready-program/	5.70	200	1	1	course	0		Artificial Intelligence Engineer Job Ready Program | Apex Learning	og-differs
+Q	ai-teachers:b	/revolutionising-e-learning-the-best-ai-tools-to-enhance-online-education/	11.45	200	1	1	post	0	2024-07-08	Revolutionising E-Learning: The Best AI Tools to Enhance Online Education | Apex Learning	
+Q	ect-induction:c	/course/teaching-teacher-training/	5.85	200	1	1	course	0		Teaching: Teacher Training | Apex Learning	
+Q	ect-induction:c	/course/teaching-assistant-3/	5.85	200	1	1	course	0		Teaching Assistant | Apex Learning	
+Q	ect-induction:c	/course/send-teaching-assistant/	5.85	200	1	1	course	0		SEND Teaching Assistant | Apex Learning	
+Q	ect-induction:s2	/teaching-assistant-to-teacher-uk/	15.75	200	1	1	post	0	2025-08-29	Can a Teaching Assistant Become a Teacher in the UK? (2025)	og-differs
+Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills IT | Apex Learning	
+Q	essential-digital-skills:c	/course/functional-skills-it-2/	5.80	200	1	1	course	0		Functional Skills IT | Apex Learning	
+Q	essential-digital-skills:c	/course/functional-skills-it-level-2/	5.75	200	1	1	course	0		Functional Skills IT Level 2 | Apex Learning	
+Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Certification Cryptography Architecture | Apex Learning	
+Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption | Apex Learning	
+Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response | Apex Learning	
+Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence | Apex Learning	
+Q	ai-course:c	/course/artificial-intelligence-engineer-job-ready-program/	9.70	200	1	1	course	0		Artificial Intelligence Engineer Job Ready Program | Apex Learning	og-differs
+Q	ai-course:c	/course/machine-learning-basics/	6.85	200	1	1	course	0		Machine Learning Basics | Apex Learning	
+Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling | Apex Learning	
+Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction | Apex Learning	
+Q	data-centre-technician:c	/course/comptia-networking-level-4/	10.80	200	1	1	course	0		CompTIA Networking - Level 4 | Apex Learning	
+Q	eyfs-framework:c	/course/eyfs-teaching-assistant/	11.85	200	1	1	course	0		EYFS Teaching Assistant | Apex Learning	
+Q	eyfs-framework:c	/course/eyfs-teaching-level-3/	11.80	200	1	1	course	0		EYFS Teaching - Level 3 | Apex Learning	
+Q	eyfs-framework:c	/course/eyfs-teaching-diploma-2/	11.80	200	1	1	course	0		EYFS Teaching Diploma | Apex Learning	
+Q	ai-cyber-defence:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security | Apex Learning	
+Q	ai-cyber-defence:c	/course/level-3-cyber-security/	5.80	200	1	1	course	0		Level 3 Cyber Security | Apex Learning	
+Q	ai-cyber-defence:c	/course/cyber-security-level-3/	5.80	200	1	1	course	0		Cyber Security Level 3 | Apex Learning	
+Q	ai-search-seo:c	/course/seo-search-engine-optimisation-level-5/	21.70	200	1	1	course	0		SEO - Search Engine Optimisation Level 5 | Apex Learning	
+Q	ai-search-seo:c	/course/advanced-diploma-in-digital-marketing-social-media-ads-seo/	14.55	200	1	1	course	0		Advanced Diploma in Digital Marketing: Social Media, Ads & SEO | Apex Learning	
+Q	ai-search-seo:c	/course/advanced-diploma-in-digital-marketing-social-media-ads-seo-3/	14.50	200	1	1	course	0		Advanced Diploma in Digital Marketing: Social Media, Ads & SEO | Apex Learning	
+Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing | Apex Learning	
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing- DaVinci Resolve | Apex Learning	
+Q	ai-video-tools:c	/course/content-creation-and-content-marketing-certificate/	5.75	200	1	1	course	0		Content Creation and Content Marketing Certificate | Apex Learning	
+Q	ai-video-tools:s1	/revolutionising-e-learning-the-best-ai-tools-to-enhance-online-education/	9.45	200	1	1	post	0	2024-07-08	Revolutionising E-Learning: The Best AI Tools to Enhance Online Education | Apex Learning	
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence | Apex Learning	
+Q	ai-literacy:c	/course/artificial-intelligence-engineer-job-ready-program/	5.70	200	1	1	course	0		Artificial Intelligence Engineer Job Ready Program | Apex Learning	og-differs
+Q	regulated-qualifications:c	/course/hlta-training-ofqual-regulated/	21.80	200	1	1	course	0		HLTA Training (Ofqual Regulated) | Apex Learning	
+Q	regulated-qualifications:c	/course/copywriting-diploma-level-3/	6.80	200	1	1	course	0		Copywriting Diploma - Level 3 | Apex Learning	
+Q	regulated-qualifications:c	/course/phonics-teaching-level-3-diploma/	6.75	200	1	1	course	0		Phonics Teaching Level 3 Diploma | Apex Learning	
+Q	regulated-qualifications:b	/cpd-accredited-health-and-social-care-courses-from-home/	12.55	200	1	1	post	0	2025-09-24	CPD-Accredited Health and Social Care Courses You Can Study from Home	og-differs
+Q	regulated-qualifications:b	/the-best-ofqual-hlta-courses-in-the-uk/	9.65	200	1	1	post	0	2023-08-09	The Best OFQUAL HLTA Courses in the UK | Apex Learning	
+Q	regulated-qualifications:s2	/cpd-accredited-health-and-social-care-courses-from-home/	19.55	200	1	1	post	0	2025-09-24	CPD-Accredited Health and Social Care Courses You Can Study from Home	og-differs
+Q	regulated-qualifications:s3	/cpd-rqf-qls-what-do-these-accreditations-really-mean-in-health-social-care/	11.35	200	1	1	post	0	2025-09-01	What Do These Accreditations Really Mean in Health & Social Care?	og-differs
+Q	regulated-qualifications:s3	/level-3-vs-level-5-what-employers-expect-at-each-qualification-level/	9.50	200	1	1	post	0	2025-09-01	Level 3 vs Level 5: What Employers Expect at Each Qualification Level	og-differs
+Q	open-source-ai:c	/course/machine-learning-with-python/	10.80	200	1	1	course	0		Machine Learning with Python | Apex Learning	
+Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python | Apex Learning	
+Q	open-source-ai:c	/course/machine-learning-for-predictive-maps-in-python-and-leaflet/	10.55	200	1	1	course	0		Machine Learning for Predictive Maps in Python and Leaflet | Apex Learning	

@@ -35,61 +35,61 @@ N	regulated-qualifications:c	72
 N	regulated-qualifications:b	2
 N	regulated-qualifications:s2	2
 N	open-source-ai:c	10
-Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training
-Q	cyber-awareness:c	/course/cyber-security-awareness-video-training-course/	34.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course
-Q	gdpr-staff:c	/course/gdpr-training-uk/	32.85	200	1	1	course	0		GDPR Training UK
-Q	gdpr-staff:c	/course/gdpr-data-protection-training-course/	30.75	200	1	1	course	0		GDPR Data Protection Training Course
-Q	gdpr-staff:c	/course/healthcare-gdpr-basics-course/	9.80	200	1	1	course	0		Healthcare GDPR Basics Course
-Q	gdpr-staff:s4	/8-principles-of-data-protection/	11.75	200	1	1	post	0	2021-05-26	The 8 Principles of Data Protection Act 1998
-Q	agentic-ai:c	/course/introduction-to-artificial-intelligence/	5.80	200	1	1	course	0		Introduction to Artificial Intelligence
-Q	agentic-ai:c	/course/generative-ai-for-beginners/	5.80	200	1	1	course	0		Generative AI for Beginners
-Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
-Q	agentic-ai:s2	/the-impact-of-ai-on-uk-jobs-risks-opportunities-and-future-trends/	9.40	200	1	1	post	0	2026-06-10	The Impact of AI on UK Jobs: Risks, Opportunities, and Future Trends
-Q	agentic-ai:s4	/ai-and-uk-jobs-in-2026-the-skills-employers-want-most/	11.45	200	1	1	post	0	2026-07-30	AI and UK Jobs in 2026: The Skills Employers Want Most
-Q	ai-teachers:b	/adapting-to-the-digital-era-how-ai-can-support-online-education/	11.45	200	1	1	post	0	2024-12-17	Adapting to the Digital Era: How AI Can Support Online Education
-Q	ect-induction:c	/course/teacher-training-teaching-assistant-course/	11.75	200	1	1	course	0		Teacher Training & Teaching Assistant Course
-Q	ect-induction:c	/course/primary-teacher-training/	5.85	200	1	1	course	0		Primary Teacher Training
-Q	ect-induction:c	/course/sen-teaching-assistant-diploma/	5.80	200	1	1	course	0		SEN Teaching Assistant Diploma
-Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills - IT
-Q	essential-digital-skills:b	/high-demand-skills-that-can-help-fast-track-your-career-in-the-digital-economy/	9.30	200	1	1	post	0	2024-04-22	9 High-Demand Skills That Can Help Fast-Track Your Career in the Digital Economy
-Q	essential-digital-skills:s3	/online-chainsaw-safety-course/	9.80	200	1	1	post	0	2026-02-10	Online Chainsaw Safety Course: Essential Training for Safe and Confident Operation
-Q	essential-digital-skills:s4	/high-demand-skills-that-can-help-fast-track-your-career-in-the-digital-economy/	9.30	200	1	1	post	0	2024-04-22	9 High-Demand Skills That Can Help Fast-Track Your Career in the Digital Economy
-Q	post-quantum:c	/course/personal-development-quantum-leap-strategy/	7.75	200	1	1	course	0		Personal Development: Quantum Leap Strategy
-Q	incident-response:c	/course/ransomware-essentials/	7.90	200	1	1	course	0		Ransomware Essentials
-Q	ai-course:c	/course/introduction-to-artificial-intelligence/	9.80	200	1	1	course	0		Introduction to Artificial Intelligence
-Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence
-Q	ai-course:c	/course/artificial-intelligence-job-ready-programme/	9.75	200	1	1	course	0		Artificial Intelligence – Job Ready Programme
-Q	ai-course:b	/ai-and-uk-jobs-in-2026-the-skills-employers-want-most/	9.45	200	1	1	post	0	2026-07-30	AI and UK Jobs in 2026: The Skills Employers Want Most
-Q	ai-course:b	/the-impact-of-ai-on-uk-jobs-risks-opportunities-and-future-trends/	9.40	200	1	1	post	0	2026-06-10	The Impact of AI on UK Jobs: Risks, Opportunities, and Future Trends
-Q	ai-course:s1	/ai-and-uk-jobs-in-2026-the-skills-employers-want-most/	11.45	200	1	1	post	0	2026-07-30	AI and UK Jobs in 2026: The Skills Employers Want Most
-Q	ai-course:s1	/the-impact-of-ai-on-uk-jobs-risks-opportunities-and-future-trends/	11.40	200	1	1	post	0	2026-06-10	The Impact of AI on UK Jobs: Risks, Opportunities, and Future Trends
-Q	ai-course:s2	/ai-essentials-and-machine-learning-a-beginners-guide-for-uk-learners-in-this-year/	9.30	200	1	1	post	0	2025-07-29	AI Essentials and Machine Learning: A Beginner’s Guide for UK Learners in this year
-Q	data-centre-technician:c	/course/ccna-networking-essentials-a-comprehensive-cisco-course/	9.65	200	1	1	course	0		CCNA Networking Essentials: A Comprehensive Cisco Course
-Q	data-centre-technician:c	/course/cisco-ccna-interconnecting-cisco-networking-devices-part-2-icnd2-training/	9.55	200	1	1	course	0		Cisco CCNA Interconnecting Cisco Networking Devices Part 2 (ICND2) Training
-Q	data-centre-technician:c	/course/cisco-ccent-ccna-interconnecting-cisco-networking-devices-part-1-icnd1-training/	9.50	200	1	1	course	0		Cisco CCENT/CCNA Interconnecting Cisco Networking Devices Part 1 (ICND1) Training
-Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs-teaching-diploma/	20.65	200	1	1	course	0		Early Years Foundation Stage (EYFS) Teaching Diploma
-Q	eyfs-framework:c	/course/eyfs-teaching-diploma-level-3/	11.75	200	1	1	course	0		EYFS Teaching Diploma Level 3
-Q	eyfs-framework:c	/course/eyfs-teaching-diploma-level-3-new/	11.70	200	1	1	course	0		EYFS Teaching Diploma Level 3
-Q	ai-cyber-defence:c	/course/cyber-security-course/	5.85	200	1	1	course	0		Cyber Security Course
-Q	ai-cyber-defence:c	/course/diploma-in-cyber-security/	5.80	200	1	1	course	0		Diploma in Cyber Security
-Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training
-Q	ai-governance:s2	/the-impact-of-ai-on-uk-jobs-risks-opportunities-and-future-trends/	11.40	200	1	1	post	0	2026-06-10	The Impact of AI on UK Jobs: Risks, Opportunities, and Future Trends
-Q	ai-search-seo:c	/course/search-engine-optimisation-seo-training/	21.75	200	1	1	course	0		Search Engine Optimisation (SEO) Training
-Q	ai-search-seo:c	/course/diploma-in-seo-and-digital-marketing/	14.70	200	1	1	course	0		Diploma in SEO and Digital Marketing
-Q	ai-search-seo:c	/course/diploma-in-seo/	9.85	200	1	1	course	0		Diploma in SEO
-Q	ai-video-tools:c	/course/youtube-instagram-video-production-editing-masterclass-2021/	5.65	200	1	1	course	0		Youtube & Instagram Video Production & Editing Masterclass
-Q	ai-video-tools:s1	/10-best-chatgpt-alternatives-in-2026-ai-tools-you-should-try/	9.45	200	1	1	post	0	2026-08-14	10 Best ChatGPT Alternatives in 2026: AI Tools You Should Try
-Q	ai-literacy:c	/course/introduction-to-artificial-intelligence/	5.80	200	1	1	course	0		Introduction to Artificial Intelligence
-Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
-Q	ai-literacy:c	/course/artificial-intelligence-job-ready-programme/	5.75	200	1	1	course	0		Artificial Intelligence – Job Ready Programme
-Q	ai-literacy:b	/ai-and-uk-jobs-in-2026-the-skills-employers-want-most/	9.45	200	1	1	post	0	2026-07-30	AI and UK Jobs in 2026: The Skills Employers Want Most
-Q	regulated-qualifications:c	/course/regulated-eating-strategies/	9.85	200	1	1	course	0		Regulated Eating Strategies
-Q	regulated-qualifications:c	/course/sociology-diploma-level-3/	6.80	200	1	1	course	0		Sociology Diploma Level 3
-Q	regulated-qualifications:c	/course/pilates-diploma-level-3/	6.80	200	1	1	course	0		Pilates Diploma Level 3
-Q	regulated-qualifications:b	/estate-agent-diploma-cpd-accredited/	12.75	200	1	1	post	0	2026-03-24	Estate Agent Diploma CPD Accredited: A Complete Guide to Skills, Property Knowledge, and C
-Q	regulated-qualifications:b	/best-cpd-accredited-online-courses-for-uk-care-workers-in-2025/	12.45	200	1	1	post	0	2025-08-26	Best CPD-Accredited Online Courses for UK Care Workers in 2025
-Q	regulated-qualifications:s2	/estate-agent-diploma-cpd-accredited/	19.75	200	1	1	post	0	2026-03-24	Estate Agent Diploma CPD Accredited: A Complete Guide to Skills, Property Knowledge, and C
-Q	regulated-qualifications:s2	/best-cpd-accredited-online-courses-for-uk-care-workers-in-2025/	19.45	200	1	1	post	0	2025-08-26	Best CPD-Accredited Online Courses for UK Care Workers in 2025
-Q	open-source-ai:c	/course/introduction-to-python-for-machine-learning/	10.70	200	1	1	course	0		Introduction to Python for Machine Learning
-Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python
-Q	open-source-ai:c	/course/python-for-data-science-and-machine-learning-bootcamp-course/	10.55	200	1	1	course	0		Python for Data Science and Machine Learning Bootcamp Course
+Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training	
+Q	cyber-awareness:c	/course/cyber-security-awareness-video-training-course/	34.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course | John Academy	
+Q	gdpr-staff:c	/course/gdpr-training-uk/	32.85	200	1	1	course	0		GDPR Training UK Course	
+Q	gdpr-staff:c	/course/gdpr-data-protection-training-course/	30.75	200	1	1	course	0		GDPR Data Protection Training Course | John Academy	
+Q	gdpr-staff:c	/course/healthcare-gdpr-basics-course/	9.80	200	1	1	course	0		Healthcare GDPR Basics Course | John Academy	
+Q	gdpr-staff:s4	/8-principles-of-data-protection/	11.75	200	1	1	post	0	2021-05-26	The 8 Principles of Data Protection Act 1998 | John Academy	
+Q	agentic-ai:c	/course/introduction-to-artificial-intelligence/	5.80	200	1	1	course	0		Artificial Intelligence	og-differs
+Q	agentic-ai:c	/course/generative-ai-for-beginners/	5.80	200	1	1	course	0		Generative AI for Beginners	
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence | John Academy	
+Q	agentic-ai:s2	/the-impact-of-ai-on-uk-jobs-risks-opportunities-and-future-trends/	9.40	200	1	1	post	0	2026-06-10	The Impact of AI on UK Jobs	og-differs
+Q	agentic-ai:s4	/ai-and-uk-jobs-in-2026-the-skills-employers-want-most/	11.45	200	1	1	post	0	2026-07-30	AI and UK Jobs in 2026: The Skills Employers Want Most	
+Q	ai-teachers:b	/adapting-to-the-digital-era-how-ai-can-support-online-education/	11.45	200	1	1	post	0	2024-12-17	Adapting to the Digital Era: How AI Can Support Online Education | John Academy	
+Q	ect-induction:c	/course/teacher-training-teaching-assistant-course/	11.75	200	1	1	course	0		Teacher Training & Teaching Assistant Course | John Academy	
+Q	ect-induction:c	/course/primary-teacher-training/	5.85	200	1	1	course	0		Primary Teacher Training | John Academy	
+Q	ect-induction:c	/course/sen-teaching-assistant-diploma/	5.80	200	1	1	course	0		SEN Teaching Assistant Diploma | John Academy	
+Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills - IT | John Academy	
+Q	essential-digital-skills:b	/high-demand-skills-that-can-help-fast-track-your-career-in-the-digital-economy/	9.30	200	1	1	post	0	2024-04-22	9 High-Demand Skills That Can Help Fast-Track Your Career in the Digital Economy | John Ac	
+Q	essential-digital-skills:s3	/online-chainsaw-safety-course/	9.80	200	1	1	post	0	2026-02-10	Online Chainsaw Safety Course	og-differs
+Q	essential-digital-skills:s4	/high-demand-skills-that-can-help-fast-track-your-career-in-the-digital-economy/	9.30	200	1	1	post	0	2024-04-22	9 High-Demand Skills That Can Help Fast-Track Your Career in the Digital Economy | John Ac	
+Q	post-quantum:c	/course/personal-development-quantum-leap-strategy/	7.75	200	1	1	course	0		Quantum Leap Strategy	og-differs
+Q	incident-response:c	/course/ransomware-essentials/	7.90	200	1	1	course	0		Ransomware Essentials	
+Q	ai-course:c	/course/introduction-to-artificial-intelligence/	9.80	200	1	1	course	0		Artificial Intelligence	og-differs
+Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence | John Academy	
+Q	ai-course:c	/course/artificial-intelligence-job-ready-programme/	9.75	200	1	1	course	0		Artificial Intelligence – Job Ready Programme	
+Q	ai-course:b	/ai-and-uk-jobs-in-2026-the-skills-employers-want-most/	9.45	200	1	1	post	0	2026-07-30	AI and UK Jobs in 2026: The Skills Employers Want Most	
+Q	ai-course:b	/the-impact-of-ai-on-uk-jobs-risks-opportunities-and-future-trends/	9.40	200	1	1	post	0	2026-06-10	The Impact of AI on UK Jobs	og-differs
+Q	ai-course:s1	/ai-and-uk-jobs-in-2026-the-skills-employers-want-most/	11.45	200	1	1	post	0	2026-07-30	AI and UK Jobs in 2026: The Skills Employers Want Most	
+Q	ai-course:s1	/the-impact-of-ai-on-uk-jobs-risks-opportunities-and-future-trends/	11.40	200	1	1	post	0	2026-06-10	The Impact of AI on UK Jobs	og-differs
+Q	ai-course:s2	/ai-essentials-and-machine-learning-a-beginners-guide-for-uk-learners-in-this-year/	9.30	200	1	1	post	0	2025-07-29	AI Essentials and Machine Learning: A Beginner’s Guide for UK Learners in this year | John	
+Q	data-centre-technician:c	/course/ccna-networking-essentials-a-comprehensive-cisco-course/	9.65	200	1	1	course	0		CCNA Networking Essentials: A Comprehensive Cisco Course	
+Q	data-centre-technician:c	/course/cisco-ccna-interconnecting-cisco-networking-devices-part-2-icnd2-training/	9.55	200	1	1	course	0		Cisco CCNA Interconnecting Cisco Networking Devices Part 2 (ICND2) Training | John Academy	
+Q	data-centre-technician:c	/course/cisco-ccent-ccna-interconnecting-cisco-networking-devices-part-1-icnd1-training/	9.50	200	1	1	course	0		Cisco CCENT/CCNA Interconnecting Cisco Networking Devices Part 1 (ICND1) Training | John A	
+Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs-teaching-diploma/	20.65	200	1	1	course	0		Early Years Foundation Stage	og-differs
+Q	eyfs-framework:c	/course/eyfs-teaching-diploma-level-3/	11.75	200	1	1	course	0		EYFS Teaching Diploma Level 3	
+Q	eyfs-framework:c	/course/eyfs-teaching-diploma-level-3-new/	11.70	200	1	1	course	0		EYFS Teaching Diploma Level 3 | John Academy	
+Q	ai-cyber-defence:c	/course/cyber-security-course/	5.85	200	1	1	course	0		Cyber Security Course	
+Q	ai-cyber-defence:c	/course/diploma-in-cyber-security/	5.80	200	1	1	course	0		Diploma in Cyber Security | John Academy	
+Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training	
+Q	ai-governance:s2	/the-impact-of-ai-on-uk-jobs-risks-opportunities-and-future-trends/	11.40	200	1	1	post	0	2026-06-10	The Impact of AI on UK Jobs	og-differs
+Q	ai-search-seo:c	/course/search-engine-optimisation-seo-training/	21.75	200	1	1	course	0		Search Engine Optimisation (SEO) Training | John Academy	
+Q	ai-search-seo:c	/course/diploma-in-seo-and-digital-marketing/	14.70	200	1	1	course	0		SEO and Digital Marketing	og-differs
+Q	ai-search-seo:c	/course/diploma-in-seo/	9.85	200	1	1	course	0		Diploma in SEO | John Academy	
+Q	ai-video-tools:c	/course/youtube-instagram-video-production-editing-masterclass-2021/	5.65	200	1	1	course	0		Youtube & Instagram Video Production & Editing Masterclass	
+Q	ai-video-tools:s1	/10-best-chatgpt-alternatives-in-2026-ai-tools-you-should-try/	9.45	200	1	1	post	0	2026-08-14	10 Best ChatGPT Alternatives in 2026: AI Tools You Should Try	
+Q	ai-literacy:c	/course/introduction-to-artificial-intelligence/	5.80	200	1	1	course	0		Artificial Intelligence	og-differs
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence | John Academy	
+Q	ai-literacy:c	/course/artificial-intelligence-job-ready-programme/	5.75	200	1	1	course	0		Artificial Intelligence – Job Ready Programme	
+Q	ai-literacy:b	/ai-and-uk-jobs-in-2026-the-skills-employers-want-most/	9.45	200	1	1	post	0	2026-07-30	AI and UK Jobs in 2026: The Skills Employers Want Most	
+Q	regulated-qualifications:c	/course/regulated-eating-strategies/	9.85	200	1	1	course	0		Regulated Eating Strategies | John Academy	
+Q	regulated-qualifications:c	/course/sociology-diploma-level-3/	6.80	200	1	1	course	0		Sociology Diploma Level 3	
+Q	regulated-qualifications:c	/course/pilates-diploma-level-3/	6.80	200	1	1	course	0		Pilates Diploma Level 3 | John Academy	
+Q	regulated-qualifications:b	/estate-agent-diploma-cpd-accredited/	12.75	200	1	1	post	0	2026-03-24	Estate Agent Diploma CPD Accredited	og-differs
+Q	regulated-qualifications:b	/best-cpd-accredited-online-courses-for-uk-care-workers-in-2025/	12.45	200	1	1	post	0	2025-08-26	Best CPD-Accredited Online Courses for UK Care Workers in 2025 | John Academy	
+Q	regulated-qualifications:s2	/estate-agent-diploma-cpd-accredited/	19.75	200	1	1	post	0	2026-03-24	Estate Agent Diploma CPD Accredited	og-differs
+Q	regulated-qualifications:s2	/best-cpd-accredited-online-courses-for-uk-care-workers-in-2025/	19.45	200	1	1	post	0	2025-08-26	Best CPD-Accredited Online Courses for UK Care Workers in 2025 | John Academy	
+Q	open-source-ai:c	/course/introduction-to-python-for-machine-learning/	10.70	200	1	1	course	0		Introduction to Python for Machine Learning	
+Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python | John Academy	
+Q	open-source-ai:c	/course/python-for-data-science-and-machine-learning-bootcamp-course/	10.55	200	1	1	course	0		Python for Data Science and Machine Learning Bootcamp Course	

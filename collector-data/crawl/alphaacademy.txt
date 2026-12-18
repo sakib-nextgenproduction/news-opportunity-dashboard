@@ -1,4 +1,4 @@
-BRAND	www.alphaacademy.org	index:200	courses:2520	posts:444
+BRAND	www.alphaacademy.org	index:200	courses:2518	posts:444
 H	course-sitemap.xml	200	997
 H	course-sitemap2.xml	200	998
 H	course-sitemap3.xml	200	528
@@ -9,7 +9,7 @@ N	copilot-work:c	3
 N	agentic-ai:c	4
 N	agentic-ai:s4	1
 N	ai-teachers:b	2
-N	ect-induction:c	18
+N	ect-induction:c	17
 N	ect-induction:b	1
 N	essential-digital-skills:c	6
 N	post-quantum:c	1
@@ -26,55 +26,55 @@ N	ai-video-tools:s1	1
 N	ai-literacy:b	1
 N	regulated-qualifications:c	175
 N	open-source-ai:c	16
-Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training
-Q	cyber-awareness:c	/course/cyber-security-awareness-training-diploma/	34.75	200	1	1	course	0		Cyber Security Awareness Training Diploma
-Q	cyber-awareness:c	/course/cyber-security-awareness-training-3/	34.75	200	1	1	course	0		Cyber Security Awareness Training
-Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training
-Q	gdpr-staff:c	/course/gdpr-uk-training-2/	32.80	200	1	1	course	0		GDPR UK Training
-Q	gdpr-staff:c	/course/gdpr-data-protection-training-course/	30.75	200	1	1	course	0		GDPR Data Protection Training Course
-Q	copilot-work:c	/course/microsoft-copilot-at-work/	21.80	200	1	1	course	0		Microsoft Copilot at Work Complete Course | Alpha Academy
-Q	copilot-work:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	5.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
-Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
-Q	agentic-ai:c	/course/agentic-ai-course/	11.85	200	1	1	course	0		Agentic AI Course Online – Build and Ship AI Agents
-Q	agentic-ai:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
-Q	agentic-ai:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT
-Q	agentic-ai:s4	/turn-ai-skills-into-income-23-freelance-work-ideas/	11.55	200	1	1	post	0	2026-07-09	Turn AI Skills Into Income: 23 Freelance Work Ideas
-Q	ai-teachers:b	/best-ai-resources-for-teachers-top-tools-to-transform-uk-classrooms/	23.45	200	1	1	post	0	2025-09-09	Best AI Resources for Teachers in 2025: Top Tools to Transform UK Classrooms
-Q	ai-teachers:b	/the-leading-10-ai-tutors-and-homework-helpers-revolutionizing-education/	11.50	200	1	1	post	0	2024-07-24	The Leading 10 AI Tutors and Homework Helpers Revolutionizing Education
-Q	ect-induction:c	/course/level-3-diploma-in-teacher-training-teaching-assistant/	11.60	200	1	1	course	0		Level 3 Diploma in Teacher Training & Teaching Assistant
-Q	ect-induction:c	/course/teacher-training-skills/	5.85	200	1	1	course	0		Teacher Training Skills
-Q	ect-induction:c	/course/sen-teaching-assistant/	5.85	200	1	1	course	0		SEN Teaching Assistant
-Q	ect-induction:b	/how-to-become-a-teacher-assistant/	17.70	200	1	1	post	0	2024-10-23	How to Become a Teacher Assistant?
-Q	essential-digital-skills:c	/course/level-3-diploma-in-digital-photography-skills/	8.65	200	1	1	course	0		Level 3 Diploma in Digital Photography Skills
-Q	essential-digital-skills:c	/course/computer-security-basics-training-certificate/	7.75	200	1	1	course	0		Computer Security Basics Training Certificate
-Q	essential-digital-skills:c	/course/computer-operating-system-skills-training-diploma/	7.70	200	1	1	course	0		Computer Operating System Skills Training Diploma
-Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption
-Q	incident-response:c	/course/business-continuity-crisis-management/	5.80	200	1	1	course	0		Business Continuity & Crisis Management
-Q	ai-course:c	/course/python-tensorflow-deep-dive-into-machine-learning/	11.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning
-Q	ai-course:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI
-Q	ai-course:c	/course/generative-ai-for-beginners-future-of-innovation-unlocked/	8.60	200	1	1	course	0		Generative AI for Beginners Future of Innovation Unlocked
-Q	data-centre-technician:c	/course/ccna-networking-essentials-a-comprehensive-cisco-course/	9.65	200	1	1	course	0		CCNA Networking Essentials: A Comprehensive Cisco Course
-Q	data-centre-technician:c	/course/cisco-ccna-interconnecting-cisco-networking-devices-part-2-video-training-course/	9.50	200	1	1	course	0		Cisco CCNA Interconnecting Cisco Networking Devices Part 2 Video Training Course
-Q	data-centre-technician:c	/course/cisco-ccent-ccna-interconnecting-cisco-networking-devices-part-1-advanced-diploma/	9.50	200	1	1	course	0		Cisco CCENT/CCNA Interconnecting Cisco Networking Devices Part 1 Advanced Diploma
-Q	eyfs-framework:c	/course/eyfs-teaching-assistant/	11.85	200	1	1	course	0		EYFS Teaching Assistant
-Q	eyfs-framework:c	/course/course-eyfs-training-course/	11.85	200	1	1	course	0		EYFS & Phonics Teaching Diploma
-Q	eyfs-framework:c	/course/inclusivity-in-early-years/	8.80	200	1	1	course	0		Inclusivity in Early Years
-Q	ai-cyber-defence:c	/course/comptia-cysa-cyber-security-analyst-course/	10.70	200	1	1	course	0		CompTIA CySA+ Cyber Security Analyst Course
-Q	ai-cyber-defence:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security
-Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training
-Q	ai-search-seo:c	/course/diploma-in-search-engine-optimisation-seo/	21.70	200	1	1	course	0		Diploma in Search Engine Optimisation (SEO)
-Q	ai-search-seo:c	/course/search-engine-optimisation-seo-diploma-level-3/	21.65	200	1	1	course	0		Search Engine Optimisation (SEO) Diploma Level 3
-Q	ai-search-seo:c	/course/level-3-diploma-in-search-engine-optimisation-seo-training/	21.55	200	1	1	course	0		Level 3 Diploma in Search Engine Optimisation (SEO) Training
-Q	ai-search-seo:s4	/10-skills-every-seo-professional-needs-to-succeed/	15.60	200	1	1	post	0	2024-08-23	10 Skills Every SEO Professional Needs to Succeed
-Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing - DaVinci Resolve
-Q	ai-video-tools:c	/course/camtasia-9-video-editing-tool/	5.75	200	1	1	course	0		Camtasia 9 : Video Editing Tool
-Q	ai-video-tools:c	/course/complete-content-creation-and-content-marketing-certificate/	5.70	200	1	1	course	0		Complete Content Creation and Content Marketing Certificate
-Q	ai-video-tools:b	/how-to-use-pollo-ais-ai-hug-generator-to-create-hugging-videos/	11.45	200	1	1	post	0	2024-11-13	How to Use Pollo ai's AI Hug Generator to Create Hugging Videos
-Q	ai-video-tools:s1	/best-ai-resources-for-teachers-top-tools-to-transform-uk-classrooms/	9.45	200	1	1	post	0	2025-09-09	Best AI Resources for Teachers in 2025: Top Tools to Transform UK Classrooms
-Q	ai-literacy:b	/turn-ai-skills-into-income-23-freelance-work-ideas/	17.55	200	1	1	post	0	2026-07-09	Turn AI Skills Into Income: 23 Freelance Work Ideas
-Q	regulated-qualifications:c	/course/yoga-training-diploma-level-3/	6.75	200	1	1	course	0		Yoga Training Diploma Level 3
-Q	regulated-qualifications:c	/course/stock-market-diploma-level-3/	6.75	200	1	1	course	0		Stock Market Investing Training Advanced
-Q	regulated-qualifications:c	/course/restoring-furniture-level-3-diploma/	6.75	200	1	1	course	0		Restoring Furniture: Level 3 Diploma
-Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning/	16.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning
-Q	open-source-ai:c	/course/python-for-machine-learning-the-complete-beginners-course/	10.60	200	1	1	course	0		Python for Machine Learning: The Complete Beginner's Course
-Q	open-source-ai:c	/course/python-for-data-science-machine-learning-zero-to-hero/	10.55	200	1	1	course	0		Python for Data Science & Machine Learning: Zero to Hero
+Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Alpha Academy	
+Q	cyber-awareness:c	/course/cyber-security-awareness-training-diploma/	34.75	200	1	1	course	0		Cyber Security Awareness Training Diploma | Alpha Academy	
+Q	cyber-awareness:c	/course/cyber-security-awareness-training-3/	34.75	200	1	1	course	0		Cyber Security Awareness Training | Alpha Academy	
+Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training | Alpha Academy	
+Q	gdpr-staff:c	/course/gdpr-uk-training-2/	32.80	200	1	1	course	0		GDPR UK Training | Alpha Academy	
+Q	gdpr-staff:c	/course/gdpr-data-protection-training-course/	30.75	200	1	1	course	0		GDPR Data Protection Training Course | Alpha Academy	
+Q	copilot-work:c	/course/microsoft-copilot-at-work/	21.80	200	1	1	course	0		Microsoft Copilot Course Online – Copilot at Work | Alpha Academy	og-differs
+Q	copilot-work:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	5.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI	
+Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT	
+Q	agentic-ai:c	/course/agentic-ai-course/	11.85	200	1	1	course	0		Agentic AI Course Online – Build and Ship AI Agents | Alpha Academy	
+Q	agentic-ai:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI	
+Q	agentic-ai:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT	
+Q	agentic-ai:s4	/turn-ai-skills-into-income-23-freelance-work-ideas/	11.55	200	1	1	post	0	2026-07-09	Turn AI Skills Into Income: 23 Freelance Work Ideas	
+Q	ai-teachers:b	/best-ai-resources-for-teachers-top-tools-to-transform-uk-classrooms/	23.45	200	1	1	post	0	2025-09-09	Best AI Resources for Teachers: Top Tools| Alpha Academy	og-differs
+Q	ai-teachers:b	/the-leading-10-ai-tutors-and-homework-helpers-revolutionizing-education/	11.50	200	1	1	post	0	2024-07-24	The Leading 10 AI Tutors and Homework Helpers Revolutionizing Education | Alpha Academy	
+Q	ect-induction:c	/course/level-3-diploma-in-teacher-training-teaching-assistant/	11.60	200	1	1	course	0		Level 3 Diploma in Teacher Training & Teaching Assistant	
+Q	ect-induction:c	/course/teacher-training-skills/	5.85	200	1	1	course	0		Teacher Training Skills | Alpha Academy	
+Q	ect-induction:c	/course/sen-teaching-assistant/	5.85	200	1	1	course	0		SEN Teaching Assistant | Alpha Academy	
+Q	ect-induction:b	/how-to-become-a-teacher-assistant/	17.70	200	1	1	post	0	2024-10-23	How to Become a Teacher Assistant? | Alpha Academy	
+Q	essential-digital-skills:c	/course/level-3-diploma-in-digital-photography-skills/	8.65	200	1	1	course	0		Level 3 Diploma in Digital Photography Skills	
+Q	essential-digital-skills:c	/course/computer-security-basics-training-certificate/	7.75	200	1	1	course	0		Computer Security Basics Training Certificate	
+Q	essential-digital-skills:c	/course/computer-operating-system-skills-training-diploma/	7.70	200	1	1	course	0		Computer Operating System Skills Training Diploma	
+Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption Course Online | Alpha Academy	
+Q	incident-response:c	/course/business-continuity-crisis-management/	5.80	200	1	1	course	0		Business Continuity and Crisis Management | Online Course	og-differs
+Q	ai-course:c	/course/python-tensorflow-deep-dive-into-machine-learning/	11.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning	
+Q	ai-course:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	8.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI	
+Q	ai-course:c	/course/generative-ai-for-beginners-future-of-innovation-unlocked/	8.60	200	1	1	course	0		Generative AI for Beginners Future of Innovation Unlocked	
+Q	data-centre-technician:c	/course/ccna-networking-essentials-a-comprehensive-cisco-course/	9.65	200	1	1	course	0		CCNA Networking Essentials: A Comprehensive Cisco Course	
+Q	data-centre-technician:c	/course/cisco-ccna-interconnecting-cisco-networking-devices-part-2-video-training-course/	9.50	200	1	1	course	0		Cisco CCNA Course Online: Enhance Your Skills	og-differs
+Q	data-centre-technician:c	/course/cisco-ccent-ccna-interconnecting-cisco-networking-devices-part-1-advanced-diploma/	9.50	200	1	1	course	0		Cisco CCENT/CCNA ICND1 Advanced Diploma | Alpha Academy	og-differs
+Q	eyfs-framework:c	/course/eyfs-teaching-assistant/	11.85	200	1	1	course	0		EYFS Teaching Assistant Course | Alpha Academy	
+Q	eyfs-framework:c	/course/course-eyfs-training-course/	11.85	200	1	1	course	0		EYFS Training Course Online | Alpha Academy	og-differs
+Q	eyfs-framework:c	/course/inclusivity-in-early-years/	8.80	200	1	1	course	0		Inclusivity in Early Years | Alpha Academy	
+Q	ai-cyber-defence:c	/course/comptia-cysa-cyber-security-analyst-course/	10.70	200	1	1	course	0		CompTIA CySA+ Cyber Security Analyst Course	
+Q	ai-cyber-defence:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security | Alpha Academy	
+Q	ai-cyber-defence:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training | Alpha Academy	
+Q	ai-search-seo:c	/course/diploma-in-search-engine-optimisation-seo/	21.70	200	1	1	course	0		Diploma in Search Engine Optimisation (SEO) | Alpha Academy	
+Q	ai-search-seo:c	/course/search-engine-optimisation-seo-diploma-level-3/	21.65	200	1	1	course	0		Search Engine Optimisation (SEO) Diploma Level 3	
+Q	ai-search-seo:c	/course/level-3-diploma-in-search-engine-optimisation-seo-training/	21.55	200	1	1	course	0		Level 3 Diploma in Search Engine Optimisation (SEO) Training	
+Q	ai-search-seo:s4	/10-skills-every-seo-professional-needs-to-succeed/	15.60	200	1	1	post	0	2024-08-23	10 Skills Every SEO Professional Needs to Succeed | Alpha Academy	
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing - DaVinci Resolve | Alpha Academy	
+Q	ai-video-tools:c	/course/camtasia-9-video-editing-tool/	5.75	200	1	1	course	0		Camtasia 9 : Video Editing Tool	
+Q	ai-video-tools:c	/course/complete-content-creation-and-content-marketing-certificate/	5.70	200	1	1	course	0		Complete Content Creation and Content Marketing Certificate	
+Q	ai-video-tools:b	/how-to-use-pollo-ais-ai-hug-generator-to-create-hugging-videos/	11.45	200	1	1	post	0	2024-11-13	How to Use Pollo ai's AI Hug Generator to Create Hugging Videos | Alpha Academy	
+Q	ai-video-tools:s1	/best-ai-resources-for-teachers-top-tools-to-transform-uk-classrooms/	9.45	200	1	1	post	0	2025-09-09	Best AI Resources for Teachers: Top Tools| Alpha Academy	og-differs
+Q	ai-literacy:b	/turn-ai-skills-into-income-23-freelance-work-ideas/	17.55	200	1	1	post	0	2026-07-09	Turn AI Skills Into Income: 23 Freelance Work Ideas	
+Q	regulated-qualifications:c	/course/yoga-training-diploma-level-3/	6.75	200	1	1	course	0		Yoga Course Level 3: Yoga Training Diploma | Alpha Academy	og-differs
+Q	regulated-qualifications:c	/course/stock-market-diploma-level-3/	6.75	200	1	1	course	0		Stock Market Investing Training Advanced | Alpha Academy	
+Q	regulated-qualifications:c	/course/restoring-furniture-level-3-diploma/	6.75	200	1	1	course	0		Restoring Furniture: Level 3 Diploma | Alpha Academy	
+Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning/	16.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning	
+Q	open-source-ai:c	/course/python-for-machine-learning-the-complete-beginners-course/	10.60	200	1	1	course	0		Python for Machine Learning: The Complete Beginner’s Course	
+Q	open-source-ai:c	/course/python-for-data-science-machine-learning-zero-to-hero/	10.55	200	1	1	course	0		Python for Data Science & Machine Learning: Zero to Hero	

@@ -32,58 +32,58 @@ N	ai-literacy:b	1
 N	ai-literacy:s4	3
 N	regulated-qualifications:c	19
 N	open-source-ai:c	18
-Q	cyber-awareness:c	/course/cyber-security-awareness-video-training-course/	34.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course
-Q	gdpr-staff:c	/course/gdpr-training/	21.90	200	1	1	course	0		GDPR Training
-Q	gdpr-staff:c	/course/gdpr-gdpr-training/	21.90	200	1	1	course	0		GDPR (GDPR Training)
-Q	gdpr-staff:c	/course/gdpr-certificate-classroom-training-course/	21.75	200	1	1	course	0		GDPR Certificate - Classroom Training Course
-Q	agentic-ai:s4	/what-experts-say-about-balancing-ai-and-human-skills/	11.55	200	1	1	post	0	2026-03-30	What Experts Say About Balancing AI and Human Skills
-Q	ai-teachers:b	/ai-in-education-how-artificial-intelligence-could-transform-human-learning/	11.50	200	1	1	post	0	2026-03-26	AI in Education: How Artificial Intelligence Could Transform Human Learning
-Q	ect-induction:c	/course/teaching-assistant/	5.90	200	1	1	course	0		Teaching Assistant
-Q	ect-induction:c	/course/teacher-training/	5.90	200	1	1	course	0		Teacher Training
-Q	ect-induction:c	/course/teaching-teacher-training/	5.85	200	1	1	course	0		Teaching: Teacher Training
-Q	essential-digital-skills:c	/course/digital-skills-for-teachers/	8.80	200	1	1	course	0		Digital Skills for Teachers
-Q	essential-digital-skills:c	/course/digital-marketing-advanced-skills/	8.80	200	1	1	course	0		Digital Marketing Advanced Skills
-Q	essential-digital-skills:c	/course/advanced-digital-marketing-seo-skills/	8.75	200	1	1	course	0		Advanced Digital Marketing & SEO Skills
-Q	essential-digital-skills:b	/the-essentials-of-digital-marketing-strategies-channels-and-core-principles/	11.50	200	1	1	post	0	2026-03-02	The Essentials of Digital Marketing: Strategies, Channels, and Core Principles
-Q	essential-digital-skills:s1	/the-basics-of-computer-networking-understanding-how-networks-communicate/	11.55	200	1	1	post	0	2026-03-05	The Basics of Computer Networking: Understanding How Networks Communicate
-Q	essential-digital-skills:s2	/the-essentials-of-digital-marketing-strategies-channels-and-core-principles/	11.50	200	1	1	post	0	2026-03-02	The Essentials of Digital Marketing: Strategies, Channels, and Core Principles
-Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Certification Cryptography Architecture
-Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption
-Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response
-Q	incident-response:c	/course/cyber-security-information-management-mastery-data-protection-risk-ethical-hacking/	6.50	200	1	1	course	0		Cyber Security & Information Management Mastery: Data Protection, Risk & Ethical Hacking
-Q	incident-response:c	/course/advanced-cyber-security-gdpr-mastery-ethical-hacking-web-security-it-skills/	6.50	200	1	1	course	0		Advanced Cyber Security & GDPR Mastery: Ethical Hacking, Web Security & IT Skills
-Q	ai-course:c	/course/machine-learning/	6.90	200	1	1	course	0		Machine Learning
-Q	ai-course:c	/course/python-machine-learning/	6.85	200	1	1	course	0		Python & Machine Learning
-Q	ai-course:c	/course/machine-learning-with-python/	6.80	200	1	1	course	0		Machine Learning with Python
-Q	ai-course:b	/career-opportunities-in-ai-powered-product-management/	23.65	200	1	1	post	0	2026-03-23	Career Opportunities in AI-Powered Product Management
-Q	ai-course:b	/how-career-opportunities-in-ai-are-transforming-industries/	23.60	200	1	1	post	0	2026-03-17	How Career Opportunities in AI Are Transforming Industries
-Q	ai-course:s1	/career-opportunities-in-ai-powered-product-management/	9.65	200	1	1	post	0	2026-03-23	Career Opportunities in AI-Powered Product Management
-Q	ai-course:s1	/how-career-opportunities-in-ai-are-transforming-industries/	9.60	200	1	1	post	0	2026-03-17	How Career Opportunities in AI Are Transforming Industries
-Q	ai-course:s2	/career-opportunities-in-artificial-intelligence-and-machine-learning/	9.60	200	1	1	post	0	2026-02-27	Career Opportunities in Artificial Intelligence and Machine Learning
-Q	ai-course:s2	/how-technology-ai-big-data-machine-learning-and-blockchain-are-shaping-the-future-of-finance/	9.25	200	1	1	post	0	2026-02-27	15 Essential Skills Every Successful CEO Must Master
-Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical
-Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling
-Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction
-Q	data-centre-technician:s3	/the-basics-of-computer-networking-understanding-how-networks-communicate/	21.55	200	1	1	post	0	2026-03-05	The Basics of Computer Networking: Understanding How Networks Communicate
-Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs/	20.75	200	1	1	course	0		Early Years Foundation Stage (EYFS)
-Q	eyfs-framework:c	/course/early-years-eyfs-teaching-techniques/	20.75	200	1	1	course	0		Early Years - EYFS Teaching Techniques
-Q	eyfs-framework:c	/course/eyfs-early-years-foundation-stage-teaching-assistant-diploma/	20.60	200	1	1	course	0		EYFS – Early Years Foundation Stage Teaching Assistant Diploma
-Q	ai-cyber-defence:c	/course/cyber-security-information-management-mastery-data-protection-risk-ethical-hacking/	10.50	200	1	1	course	0		Cyber Security & Information Management Mastery: Data Protection, Risk & Ethical Hacking
-Q	ai-cyber-defence:c	/course/advanced-cyber-security-gdpr-mastery-ethical-hacking-web-security-it-skills/	10.50	200	1	1	course	0		Advanced Cyber Security & GDPR Mastery: Ethical Hacking, Web Security & IT Skills
-Q	ai-cyber-defence:c	/course/complete-linux-and-cyber-security-expertise-advanced-system-administration-ethical-hacking/	10.45	200	1	1	course	0		Complete Linux and Cyber Security Expertise Advanced System Administration & Ethical Hacki
-Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		SEO - Search Engine Optimisation
-Q	ai-search-seo:c	/course/seo-search-engine-optimisation-2/	21.75	200	1	1	course	0		SEO - Search Engine Optimisation
-Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation/	21.75	200	1	1	course	0		SEO – Master Search Engine Optimisation
-Q	ai-video-tools:c	/course/linkedin-marketing-and-digital-advertising-with-social-media-seo-and-video-editing-skills/	8.40	200	1	1	course	0		LinkedIn Marketing and Digital Advertising with Social Media, SEO, and Video Editing Skill
-Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing
-Q	ai-video-tools:c	/course/video-editing-strategy/	5.85	200	1	1	course	0		Video Editing Strategy
-Q	ai-video-tools:s1	/how-to-use-ai-tools-to-improve-learning-outcomes/	9.60	200	1	1	post	0	2026-03-11	How to Use AI Tools to Improve Learning Outcomes
-Q	ai-literacy:b	/what-experts-say-about-balancing-ai-and-human-skills/	9.55	200	1	1	post	0	2026-03-30	What Experts Say About Balancing AI and Human Skills
-Q	ai-literacy:s4	/what-data-scientists-are-saying-about-ai-bias/	9.60	200	1	1	post	0	2026-03-04	What Data Scientists Are Saying About AI Bias
-Q	ai-literacy:s4	/how-technology-ai-big-data-machine-learning-and-blockchain-are-shaping-the-future-of-finance/	9.25	200	1	1	post	0	2026-02-27	15 Essential Skills Every Successful CEO Must Master
-Q	regulated-qualifications:c	/course/veterinary-assistant-diploma-level-3/	6.75	200	1	1	course	0		Veterinary Assistant Diploma Level 3
-Q	regulated-qualifications:c	/course/master-herbalist-diploma-level-3/	6.75	200	1	1	course	0		Master Herbalist Diploma Level 3
-Q	regulated-qualifications:c	/course/level-3-diploma-in-telemarketing/	6.75	200	1	1	course	0		Level 3 Diploma in Telemarketing
-Q	open-source-ai:c	/course/python-machine-learning/	10.85	200	1	1	course	0		Python & Machine Learning
-Q	open-source-ai:c	/course/machine-learning-with-python/	10.80	200	1	1	course	0		Machine Learning with Python
-Q	open-source-ai:c	/course/machine-learning-with-python-2/	10.75	200	1	1	course	0		Machine Learning with Python
+Q	cyber-awareness:c	/course/cyber-security-awareness-video-training-course/	34.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course	
+Q	gdpr-staff:c	/course/gdpr-training/	21.90	200	1	1	course	0		GDPR Training | Thames College	
+Q	gdpr-staff:c	/course/gdpr-gdpr-training/	21.90	200	1	1	course	0		GDPR (GDPR Training) | Thames College	
+Q	gdpr-staff:c	/course/gdpr-certificate-classroom-training-course/	21.75	200	1	1	course	0		GDPR Certificate - Classroom Training Course | Thames College	
+Q	agentic-ai:s4	/what-experts-say-about-balancing-ai-and-human-skills/	11.55	200	1	1	post	0	2026-03-30	What Experts Say About Balancing AI and Human Skills | Thames College	
+Q	ai-teachers:b	/ai-in-education-how-artificial-intelligence-could-transform-human-learning/	11.50	200	1	1	post	0	2026-03-26	AI in Education: How Artificial Intelligence Could Transform Human Learning | Thames Colle	
+Q	ect-induction:c	/course/teaching-assistant/	5.90	200	1	1	course	0		Teaching Assistant | Thames College	
+Q	ect-induction:c	/course/teacher-training/	5.90	200	1	1	course	0		Teacher Training | Thames College	
+Q	ect-induction:c	/course/teaching-teacher-training/	5.85	200	1	1	course	0		Teaching: Teacher Training | Thames College	
+Q	essential-digital-skills:c	/course/digital-skills-for-teachers/	8.80	200	1	1	course	0		Digital Skills for Teachers | Thames College	
+Q	essential-digital-skills:c	/course/digital-marketing-advanced-skills/	8.80	200	1	1	course	0		Digital Marketing Advanced Skills | Thames College	
+Q	essential-digital-skills:c	/course/advanced-digital-marketing-seo-skills/	8.75	200	1	1	course	0		Advanced Digital Marketing & SEO Skills Mastery	
+Q	essential-digital-skills:b	/the-essentials-of-digital-marketing-strategies-channels-and-core-principles/	11.50	200	1	1	post	0	2026-03-02	The Essentials of Digital Marketing: Strategies, Channels, and Core Principles | Thames Co	
+Q	essential-digital-skills:s1	/the-basics-of-computer-networking-understanding-how-networks-communicate/	11.55	200	1	1	post	0	2026-03-05	The Basics of Computer Networking: Understanding How Networks Communicate | Thames College	
+Q	essential-digital-skills:s2	/the-essentials-of-digital-marketing-strategies-channels-and-core-principles/	11.50	200	1	1	post	0	2026-03-02	The Essentials of Digital Marketing: Strategies, Channels, and Core Principles | Thames Co	
+Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Certification Cryptography Architecture | Thames College	
+Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption | Thames College	
+Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response | Thames College	
+Q	incident-response:c	/course/cyber-security-information-management-mastery-data-protection-risk-ethical-hacking/	6.50	200	1	1	course	0		Cyber Security & Information Management Mastery	
+Q	incident-response:c	/course/advanced-cyber-security-gdpr-mastery-ethical-hacking-web-security-it-skills/	6.50	200	1	1	course	0		Advanced Cyber Security & GDPR Mastery: Ethical Hacking & IT	
+Q	ai-course:c	/course/machine-learning/	6.90	200	1	1	course	0		Machine Learning | Thames College	
+Q	ai-course:c	/course/python-machine-learning/	6.85	200	1	1	course	0		Python & Machine Learning | Thames College	
+Q	ai-course:c	/course/machine-learning-with-python/	6.80	200	1	1	course	0		Machine Learning with Python | Thames College	
+Q	ai-course:b	/career-opportunities-in-ai-powered-product-management/	23.65	200	1	1	post	0	2026-03-23	Career Opportunities in AI-Powered Product Management | Thames College	
+Q	ai-course:b	/how-career-opportunities-in-ai-are-transforming-industries/	23.60	200	1	1	post	0	2026-03-17	How Career Opportunities in AI Are Transforming Industries | Thames College	
+Q	ai-course:s1	/career-opportunities-in-ai-powered-product-management/	9.65	200	1	1	post	0	2026-03-23	Career Opportunities in AI-Powered Product Management | Thames College	
+Q	ai-course:s1	/how-career-opportunities-in-ai-are-transforming-industries/	9.60	200	1	1	post	0	2026-03-17	How Career Opportunities in AI Are Transforming Industries | Thames College	
+Q	ai-course:s2	/career-opportunities-in-artificial-intelligence-and-machine-learning/	9.60	200	1	1	post	0	2026-02-27	Career Opportunities in Artificial Intelligence and Machine Learning | Thames College	
+Q	ai-course:s2	/how-technology-ai-big-data-machine-learning-and-blockchain-are-shaping-the-future-of-finance/	9.25	200	1	1	post	0	2026-02-27	15 Essential Skills Every Successful CEO Must Master | Thames College	
+Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical | Thames College	
+Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling | Thames College	
+Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction | Thames College	
+Q	data-centre-technician:s3	/the-basics-of-computer-networking-understanding-how-networks-communicate/	21.55	200	1	1	post	0	2026-03-05	The Basics of Computer Networking: Understanding How Networks Communicate | Thames College	
+Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs/	20.75	200	1	1	course	0		Early Years Foundation Stage (EYFS) | Thames College	
+Q	eyfs-framework:c	/course/early-years-eyfs-teaching-techniques/	20.75	200	1	1	course	0		Early Years - EYFS Teaching Techniques | Thames College	
+Q	eyfs-framework:c	/course/eyfs-early-years-foundation-stage-teaching-assistant-diploma/	20.60	200	1	1	course	0		EYFS Teaching Assistant Diploma UK	og-differs
+Q	ai-cyber-defence:c	/course/cyber-security-information-management-mastery-data-protection-risk-ethical-hacking/	10.50	200	1	1	course	0		Cyber Security & Information Management Mastery	
+Q	ai-cyber-defence:c	/course/advanced-cyber-security-gdpr-mastery-ethical-hacking-web-security-it-skills/	10.50	200	1	1	course	0		Advanced Cyber Security & GDPR Mastery: Ethical Hacking & IT	
+Q	ai-cyber-defence:c	/course/complete-linux-and-cyber-security-expertise-advanced-system-administration-ethical-hacking/	10.45	200	1	1	course	0		Advanced Linux & Cyber Security with Ethical Hacking	og-differs
+Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		SEO - Search Engine Optimisation | Thames College	
+Q	ai-search-seo:c	/course/seo-search-engine-optimisation-2/	21.75	200	1	1	course	0		SEO - Search Engine Optimisation | Thames College	
+Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation/	21.75	200	1	1	course	0		SEO – Master Search Engine Optimisation | Thames College	
+Q	ai-video-tools:c	/course/linkedin-marketing-and-digital-advertising-with-social-media-seo-and-video-editing-skills/	8.40	200	1	1	course	0		LinkedIn Marketing & Digital Advertising Mastery	og-differs
+Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing | Thames College	
+Q	ai-video-tools:c	/course/video-editing-strategy/	5.85	200	1	1	course	0		Video Editing Strategy | Thames College	
+Q	ai-video-tools:s1	/how-to-use-ai-tools-to-improve-learning-outcomes/	9.60	200	1	1	post	0	2026-03-11	How to Use AI Tools to Improve Learning Outcomes | Thames College	
+Q	ai-literacy:b	/what-experts-say-about-balancing-ai-and-human-skills/	9.55	200	1	1	post	0	2026-03-30	What Experts Say About Balancing AI and Human Skills | Thames College	
+Q	ai-literacy:s4	/what-data-scientists-are-saying-about-ai-bias/	9.60	200	1	1	post	0	2026-03-04	What Data Scientists Are Saying About AI Bias | Thames College	
+Q	ai-literacy:s4	/how-technology-ai-big-data-machine-learning-and-blockchain-are-shaping-the-future-of-finance/	9.25	200	1	1	post	0	2026-02-27	15 Essential Skills Every Successful CEO Must Master | Thames College	
+Q	regulated-qualifications:c	/course/veterinary-assistant-diploma-level-3/	6.75	200	1	1	course	0		Veterinary Assistant Diploma Level 3 | Thames College	
+Q	regulated-qualifications:c	/course/master-herbalist-diploma-level-3/	6.75	200	1	1	course	0		Master Herbalist Diploma Level 3 | Thames College	
+Q	regulated-qualifications:c	/course/level-3-diploma-in-telemarketing/	6.75	200	1	1	course	0		Level 3 Diploma in Telemarketing	
+Q	open-source-ai:c	/course/python-machine-learning/	10.85	200	1	1	course	0		Python & Machine Learning | Thames College	
+Q	open-source-ai:c	/course/machine-learning-with-python/	10.80	200	1	1	course	0		Machine Learning with Python | Thames College	
+Q	open-source-ai:c	/course/machine-learning-with-python-2/	10.75	200	1	1	course	0		Machine Learning with Python | Thames College	

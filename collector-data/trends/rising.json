@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T09:33:37+00:00",
+ "collected_at": "2026-12-18T09:45:08+00:00",
  "window": "past 30 days",
  "items": [
   {
@@ -12,7 +12,7 @@
     },
     {
      "query": "ai artificial intelligence",
-     "value": 99
+     "value": 100
     },
     {
      "query": "what is artificial intelligence",
@@ -31,20 +31,20 @@
      "value": 14
     },
     {
-     "query": "artificial intelligence movie",
-     "value": 13
+     "query": "gov.uk artificial intelligence un statement",
+     "value": 12
     },
     {
      "query": "generative artificial intelligence",
      "value": 12
     },
     {
-     "query": "gov.uk artificial intelligence un statement",
+     "query": "artificial intelligence jobs",
      "value": 12
     },
     {
-     "query": "artificial intelligence jobs",
-     "value": 12
+     "query": "artificial movie",
+     "value": 11
     }
    ],
    "rising": [
@@ -100,15 +100,15 @@
     },
     {
      "query": "chatgpt login",
-     "value": 86
+     "value": 87
     },
     {
-     "query": "free chatgpt",
-     "value": 86
+     "query": "chatgpt free",
+     "value": 87
     },
     {
      "query": "what is chatgpt",
-     "value": 85
+     "value": 86
     },
     {
      "query": "chatgpt uk",
@@ -203,7 +203,7 @@
      "value": 7
     },
     {
-     "query": "news cyber security",
+     "query": "cyber security news",
      "value": 6
     },
     {
@@ -256,11 +256,11 @@
     },
     {
      "query": "what is machine learning",
-     "value": 94
+     "value": 95
     },
     {
      "query": "ai and machine learning",
-     "value": 44
+     "value": 45
     },
     {
      "query": "machine learning engineer",
@@ -339,31 +339,27 @@
    "geo": "GB",
    "top": [
     {
-     "query": "free online courses",
+     "query": "online free courses",
      "value": 100
     },
     {
-     "query": "free courses",
-     "value": 99
-    },
-    {
      "query": "online courses uk",
-     "value": 55
+     "value": 56
     },
     {
      "query": "online university courses",
-     "value": 25
+     "value": 26
     },
     {
      "query": "online training courses",
-     "value": 24
-    },
-    {
-     "query": "college courses online",
-     "value": 20
+     "value": 25
     },
     {
      "query": "free online courses uk",
+     "value": 20
+    },
+    {
+     "query": "college courses online",
      "value": 20
     },
     {
@@ -372,7 +368,11 @@
     },
     {
      "query": "free online courses with certificates",
-     "value": 13
+     "value": 14
+    },
+    {
+     "query": "it courses online",
+     "value": 11
     },
     {
      "query": "online certificate courses",
@@ -390,35 +390,35 @@
     },
     {
      "query": "massive open online courses",
-     "growth": "+4,450%"
+     "growth": "+4,350%"
     },
     {
      "query": "harvard university free online courses with certificates",
-     "growth": "+1,250%"
+     "growth": "+1,200%"
     },
     {
      "query": "harvard university free online courses",
-     "growth": "+300%"
+     "growth": "+250%"
     },
     {
-     "query": "online nail courses",
-     "growth": "+170%"
-    },
-    {
-     "query": "harvard free online courses",
-     "growth": "+170%"
+     "query": "nail courses online",
+     "growth": "+160%"
     },
     {
      "query": "online health and social care courses",
      "growth": "+140%"
     },
     {
-     "query": "online gcse courses",
+     "query": "the online beauty courses",
+     "growth": "+60%"
+    },
+    {
+     "query": "gcse online courses",
      "growth": "+50%"
     },
     {
-     "query": "free courses online with certificates uk",
-     "growth": "+50%"
+     "query": "online language courses",
+     "growth": "+40%"
     }
    ]
   },
@@ -481,10 +481,6 @@
      "growth": "Breakout"
     },
     {
-     "query": "data analyst trainee jobs",
-     "growth": "Breakout"
-    },
-    {
      "query": "microsoft power bi data analyst associate",
      "growth": "Breakout"
     },
@@ -494,15 +490,11 @@
     },
     {
      "query": "data analyst jobs near me",
-     "growth": "+200%"
+     "growth": "+180%"
     },
     {
      "query": "data analyst jobs london",
      "growth": "+70%"
-    },
-    {
-     "query": "data analyst remote jobs",
-     "growth": "+60%"
     },
     {
      "query": "junior data analyst jobs",
@@ -557,6 +549,10 @@
    ],
    "rising": [
     {
+     "query": "best seo tool",
+     "growth": "Breakout"
+    },
+    {
      "query": "anthropic investor artificial intelligence risk",
      "growth": "Breakout"
     },
@@ -581,20 +577,16 @@
      "growth": "Breakout"
     },
     {
+     "query": "riemann hypothesis",
+     "growth": "Breakout"
+    },
+    {
      "query": "artificial intelligence reshaping cybersecurity risks",
      "growth": "Breakout"
     },
     {
      "query": "artificial intelligence impact indian workforce",
      "growth": "Breakout"
-    },
-    {
-     "query": "cia briefings artificial intelligence companies",
-     "growth": "+4,200%"
-    },
-    {
-     "query": "cathie wood artificial intelligence stock portfolio",
-     "growth": "+4,050%"
     }
    ]
   },
@@ -675,12 +667,16 @@
      "value": 38
     },
     {
+     "query": "cybersecurity",
+     "value": 38
+    },
+    {
      "query": "cyber security company",
      "value": 27
     },
     {
      "query": "cyber security salary",
-     "value": 26
+     "value": 27
     },
     {
      "query": "cyber security degree",
@@ -691,16 +687,12 @@
      "value": 26
     },
     {
-     "query": "cyber security attack",
+     "query": "cyber attack",
      "value": 23
     },
     {
-     "query": "cyber security services",
-     "value": 21
-    },
-    {
-     "query": "uk supermarket refrigeration cyber security",
-     "value": 20
+     "query": "cyber security attack",
+     "value": 23
     }
    ],
    "rising": [
@@ -751,7 +743,7 @@
    "geo": "Worldwide",
    "top": [
     {
-     "query": "machine learning ai",
+     "query": "ai machine learning",
      "value": 100
     },
     {
@@ -811,31 +803,31 @@
    "geo": "Worldwide",
    "top": [
     {
-     "query": "free courses online",
+     "query": "online courses free",
      "value": 100
     },
     {
      "query": "best online courses",
-     "value": 37
+     "value": 39
     },
     {
      "query": "online university courses",
-     "value": 27
+     "value": 28
     },
     {
      "query": "online certificate courses",
-     "value": 24
+     "value": 25
     },
     {
      "query": "online college courses",
-     "value": 23
+     "value": 24
     },
     {
      "query": "online courses with certificates",
      "value": 18
     },
     {
-     "query": "ai courses online",
+     "query": "online ai courses",
      "value": 17
     },
     {
@@ -844,7 +836,7 @@
     },
     {
      "query": "free certificate courses online",
-     "value": 16
+     "value": 17
     },
     {
      "query": "online training courses",
@@ -878,10 +870,6 @@
     },
     {
      "query": "government free online courses with certificates",
-     "growth": "+40%"
-    },
-    {
-     "query": "pharmacy tech online courses",
      "growth": "+40%"
     }
    ]

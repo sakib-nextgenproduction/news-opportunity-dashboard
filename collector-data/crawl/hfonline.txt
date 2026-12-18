@@ -45,54 +45,54 @@ N	regulated-qualifications:b	3
 N	regulated-qualifications:s2	1
 N	regulated-qualifications:s3	1
 N	open-source-ai:c	23
-Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training
-Q	cyber-awareness:c	/course/cyber-security-awareness-training-course/	34.75	200	1	1	course	0		Cyber Security Awareness Training
-Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-uk-training/	41.65	200	1	1	course	0		General Data Protection Regulation (GDPR) UK Training
-Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training
-Q	gdpr-staff:c	/course/gdpr-training/	21.90	200	1	1	course	0		GDPR Training
-Q	agentic-ai:c	/course/artificial-intelligence/	5.90	200	1	1	course	0		Artificial Intelligence
-Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
-Q	agentic-ai:c	/course/artificial-intelligence-job-ready-programme-with-career-guidance/	5.60	200	1	1	course	0		Artificial Intelligence Job Ready Programme with Complete Career Guide 2026
-Q	ai-teachers:b	/how-ai-and-technology-are-reshaping-health-and-social-care-education/	11.50	200	1	1	post	0	2025-08-15	How AI and Technology Are Reshaping Health and Social Care Education
-Q	ect-induction:c	/course/early-years-practitioner-job-ready-programme-with-career-guidance/	11.55	200	1	1	course	0		Early Years Practitioner Job Ready Programme with Complete Career Guide 2026
-Q	ect-induction:c	/course/teaching-assistant-certificate/	5.85	200	1	1	course	0		Teaching Assistant Certificate
-Q	ect-induction:c	/course/teaching-assistant-2/	5.85	200	1	1	course	0		Teaching Assistant
-Q	essential-digital-skills:c	/course/digital-skills-digital-marketing/	8.85	200	1	1	course	0		Digital Skills: Digital Marketing
-Q	essential-digital-skills:c	/course/computer-skills-job-ready-programme-with-career-guidance/	7.60	200	1	1	course	0		Computer Skills Job Ready Programme with Complete Career Guide 2026
-Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills IT
-Q	essential-digital-skills:b	/digital-skills-assistive-technology-how-the-updated-care-certificate-prepares-you-for-future-care/	9.35	200	1	1	post	0	2025-12-01	Digital Skills & Assistive Technology: How the Updated Care Certificate Prepares You for F
-Q	essential-digital-skills:s4	/digital-skills-assistive-technology-how-the-updated-care-certificate-prepares-you-for-future-care/	9.35	200	1	1	post	0	2025-12-01	Digital Skills & Assistive Technology: How the Updated Care Certificate Prepares You for F
-Q	post-quantum:c	/course/cryptography/	9.95	200	1	1	course	0		Cryptography
-Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption
-Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response
-Q	ai-course:c	/course/artificial-intelligence/	9.90	200	1	1	course	0		Artificial Intelligence
-Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence
-Q	ai-course:c	/course/artificial-intelligence-job-ready-programme-with-career-guidance/	9.60	200	1	1	course	0		Artificial Intelligence Job Ready Programme with Complete Career Guide 2026
-Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical
-Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling
-Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction
-Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs/	20.75	200	1	1	course	0		Early Years Foundation Stage (EYFS)
-Q	eyfs-framework:c	/course/early-years-teaching-and-childcare/	13.75	200	1	1	course	0		Early Years Teaching and Childcare
-Q	eyfs-framework:c	/course/eyfs/	11.95	200	1	1	course	0		EYFS
-Q	ai-cyber-defence:c	/course/the-ultimate-cyber-security-15-course-bundle-ceh-comptia-chfi-and-more/	10.40	200	1	1	course	0		The Ultimate Cyber Security 15 Course Bundle ( CEH, Comptia, CHFI And More )
-Q	ai-cyber-defence:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security
-Q	ai-cyber-defence:c	/course/it-cyber-security/	5.85	200	1	1	course	0		Cyber Security
-Q	ai-search-seo:c	/course/advanced-certificate-in-seo-search-engine-optimisation-at-qls-level-4/	21.45	200	1	1	course	0		Advanced Certificate in SEO - Search Engine Optimisation at QLS Level 4
-Q	ai-search-seo:c	/course/seo-digital-marketing-specialist-bundle/	14.75	200	1	1	course	0		SEO & Digital Marketing Specialist Bundle
-Q	ai-search-seo:c	/course/seo-and-digital-marketing-diploma/	14.75	200	1	1	course	0		SEO and Digital Marketing Diploma
-Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing
-Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing - DaVinci Resolve
-Q	ai-video-tools:c	/course/content-creation-and-content-marketing-certificate/	5.75	200	1	1	course	0		Content Creation and Content Marketing Certificate
-Q	ai-literacy:c	/course/artificial-intelligence/	5.90	200	1	1	course	0		Artificial Intelligence
-Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence
-Q	ai-literacy:c	/course/artificial-intelligence-job-ready-programme-with-career-guidance/	5.60	200	1	1	course	0		Artificial Intelligence Job Ready Programme with Complete Career Guide 2026
-Q	regulated-qualifications:c	/course/level-3-assessor-training-qualification-cava-or-a1-assessor-training/	7.60	200	1	1	course	0		Level 3 Assessor Training Qualification - CAVA or A1 Assessor Training
-Q	regulated-qualifications:c	/course/level-3-diploma-caregiving/	6.80	200	1	1	course	0		Level 3 Diploma Caregiving
-Q	regulated-qualifications:c	/course/teaching-assistant-level-3-diploma/	6.75	200	1	1	course	0		Teaching Assistant Level 3 Diploma
-Q	regulated-qualifications:b	/cpd-course-vs-regulated-qualification-what-is-the-difference/	16.55	200	1	1	post	0	2026-08-15	CPD Course vs Regulated Qualification: What Is the Difference?
-Q	regulated-qualifications:b	/cpd-course-vs-regulated-qualification-what-is-the-difference-2/	16.50	200	1	1	post	0	2026-08-17	CPD Course vs Regulated Qualification: What Is the Difference?
-Q	regulated-qualifications:s2	/best-cpd-accredited-health-and-social-care-diplomas-in-2025/	19.50	200	1	1	post	0	2025-07-23	Best CPD-Accredited Health and Social Care Diplomas in 2025
-Q	regulated-qualifications:s3	/what-does-a-level-5-health-and-social-care-qualification-cover/	9.45	200	1	1	post	0	2025-07-01	What Does a Level 5 Health and Social Care Qualification Cover?
-Q	open-source-ai:c	/course/machine-learning-with-python-course/	10.75	200	1	1	course	0		Machine Learning with Python Course
-Q	open-source-ai:c	/course/machine-learning-with-python-course-2/	10.70	200	1	1	course	0		Machine Learning with Python Course
-Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python
+Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training - Academy for Health & Fitness	
+Q	cyber-awareness:c	/course/cyber-security-awareness-training-course/	34.75	200	1	1	course	0		Cyber Security Awareness Training	
+Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-uk-training/	41.65	200	1	1	course	0		GDPR UK Training Online	og-differs
+Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training - Academy for Health & Fitness	
+Q	gdpr-staff:c	/course/gdpr-training/	21.90	200	1	1	course	0		GDPR Training - Academy for Health & Fitness	
+Q	agentic-ai:c	/course/artificial-intelligence/	5.90	200	1	1	course	0		Artificial Intelligence - Academy for Health & Fitness	
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence - Academy for Health & Fitness	
+Q	agentic-ai:c	/course/artificial-intelligence-job-ready-programme-with-career-guidance/	5.60	200	1	1	course	0		Artificial Intelligence Job Ready Programme with Career Guidance	
+Q	ai-teachers:b	/how-ai-and-technology-are-reshaping-health-and-social-care-education/	11.50	200	1	1	post	0	2025-08-15	How AI and Technology Are Reshaping Health and Social Care Education	
+Q	ect-induction:c	/course/early-years-practitioner-job-ready-programme-with-career-guidance/	11.55	200	1	1	course	0		Early Years Practitioner Job Ready Programme with Complete Career Guide 2026 - Academy for	
+Q	ect-induction:c	/course/teaching-assistant-certificate/	5.85	200	1	1	course	0		Teaching Assistant Certificate - Academy for Health & Fitness	
+Q	ect-induction:c	/course/teaching-assistant-2/	5.85	200	1	1	course	0		Teaching Assistant - Academy for Health & Fitness	
+Q	essential-digital-skills:c	/course/digital-skills-digital-marketing/	8.85	200	1	1	course	0		Digital Skills: Digital Marketing - Academy for Health & Fitness	
+Q	essential-digital-skills:c	/course/computer-skills-job-ready-programme-with-career-guidance/	7.60	200	1	1	course	0		Computer Skills Job Ready Programme with Complete Career Guide 2026 - Academy for Health &	
+Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills IT	
+Q	essential-digital-skills:b	/digital-skills-assistive-technology-how-the-updated-care-certificate-prepares-you-for-future-care/	9.35	200	1	1	post	0	2025-12-01	Digital Skills & Assistive Technology: How the Updated Care Certificate Prepares You for F	
+Q	essential-digital-skills:s4	/digital-skills-assistive-technology-how-the-updated-care-certificate-prepares-you-for-future-care/	9.35	200	1	1	post	0	2025-12-01	Digital Skills & Assistive Technology: How the Updated Care Certificate Prepares You for F	
+Q	post-quantum:c	/course/cryptography/	9.95	200	1	1	course	0		Cryptography - Academy for Health & Fitness	
+Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption - Academy for Health & Fitness	
+Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response - Academy for Health & Fitness	
+Q	ai-course:c	/course/artificial-intelligence/	9.90	200	1	1	course	0		Artificial Intelligence - Academy for Health & Fitness	
+Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence - Academy for Health & Fitness	
+Q	ai-course:c	/course/artificial-intelligence-job-ready-programme-with-career-guidance/	9.60	200	1	1	course	0		Artificial Intelligence Job Ready Programme with Career Guidance	
+Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical - Academy for Health & Fitness	
+Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling - Academy for Health & Fitness	
+Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction - Academy for Health & Fitness	
+Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs/	20.75	200	1	1	course	0		Early Years Foundation Stage (EYFS) - Academy for Health & Fitness	
+Q	eyfs-framework:c	/course/early-years-teaching-and-childcare/	13.75	200	1	1	course	0		Early Years Teaching and Childcare - Academy for Health & Fitness	
+Q	eyfs-framework:c	/course/eyfs/	11.95	200	1	1	course	0		EYFS - Academy for Health & Fitness	
+Q	ai-cyber-defence:c	/course/the-ultimate-cyber-security-15-course-bundle-ceh-comptia-chfi-and-more/	10.40	200	1	1	course	0		The Ultimate Cyber Security 15 Course Bundle ( CEH, Comptia, CHFI And More ) - Academy for	
+Q	ai-cyber-defence:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security - Academy for Health & Fitness	
+Q	ai-cyber-defence:c	/course/it-cyber-security/	5.85	200	1	1	course	0		Cyber Security - Academy for Health & Fitness	
+Q	ai-search-seo:c	/course/advanced-certificate-in-seo-search-engine-optimisation-at-qls-level-4/	21.45	200	1	1	course	0		Advanced Certificate in SEO - Search Engine Optimisation at QLS Level 4 - Academy for Heal	
+Q	ai-search-seo:c	/course/seo-digital-marketing-specialist-bundle/	14.75	200	1	1	course	0		SEO & Digital Marketing Specialist Bundle - Academy for Health & Fitness	
+Q	ai-search-seo:c	/course/seo-and-digital-marketing-diploma/	14.75	200	1	1	course	0		SEO and Digital Marketing Diploma - Academy for Health & Fitness	
+Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing - Academy for Health & Fitness	
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing - DaVinci Resolve	
+Q	ai-video-tools:c	/course/content-creation-and-content-marketing-certificate/	5.75	200	1	1	course	0		Content Creation and Content Marketing Certificate	
+Q	ai-literacy:c	/course/artificial-intelligence/	5.90	200	1	1	course	0		Artificial Intelligence - Academy for Health & Fitness	
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Foundations of Artificial Intelligence - Academy for Health & Fitness	
+Q	ai-literacy:c	/course/artificial-intelligence-job-ready-programme-with-career-guidance/	5.60	200	1	1	course	0		Artificial Intelligence Job Ready Programme with Career Guidance	
+Q	regulated-qualifications:c	/course/level-3-assessor-training-qualification-cava-or-a1-assessor-training/	7.60	200	1	1	course	0		Level 3 Assessor Training Qualification - CAVA or A1 Assessor Training - Academy for Healt	
+Q	regulated-qualifications:c	/course/level-3-diploma-caregiving/	6.80	200	1	1	course	0		Level 3 Diploma Caregiving	
+Q	regulated-qualifications:c	/course/teaching-assistant-level-3-diploma/	6.75	200	1	1	course	0		Teaching Assistant Level 3 Diploma	
+Q	regulated-qualifications:b	/cpd-course-vs-regulated-qualification-what-is-the-difference/	16.55	200	1	1	post	0	2026-08-15	CPD Course vs Regulated Qualification: What Is the Difference?	
+Q	regulated-qualifications:b	/cpd-course-vs-regulated-qualification-what-is-the-difference-2/	16.50	200	1	1	post	0	2026-08-17	CPD Course vs Regulated Qualification: What Is the Difference?	
+Q	regulated-qualifications:s2	/best-cpd-accredited-health-and-social-care-diplomas-in-2025/	19.50	200	1	1	post	0	2025-07-23	Best CPD-Accredited Health and Social Care Diplomas in 2025	
+Q	regulated-qualifications:s3	/what-does-a-level-5-health-and-social-care-qualification-cover/	9.45	200	1	1	post	0	2025-07-01	What Does a Level 5 Health and Social Care Qualification Cover?	
+Q	open-source-ai:c	/course/machine-learning-with-python-course/	10.75	200	1	1	course	0		Machine Learning with Python Course	
+Q	open-source-ai:c	/course/machine-learning-with-python-course-2/	10.70	200	1	1	course	0		Machine Learning with Python Course - Academy for Health & Fitness	
+Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python - Academy for Health & Fitness	

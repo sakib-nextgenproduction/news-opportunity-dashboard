@@ -25,52 +25,52 @@ N	ai-literacy:c	2
 N	regulated-qualifications:c	37
 N	regulated-qualifications:s3	1
 N	open-source-ai:c	18
-Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training
-Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-training-course/	30.65	200	1	1	course	0		General Data Protection Regulation (GDPR) training course
-Q	gdpr-staff:c	/course/data-protection-level-3-and-data-security-gdpr-training-certification/	30.55	200	1	1	course	0		Data Protection Level 3 and Data Security (GDPR) Training Certification
-Q	agentic-ai:c	/course/artificial-intelligence-basics/	5.85	200	1	1	course	0		Artificial Intelligence Basics
-Q	agentic-ai:c	/course/foundations-of-artificial-intelligence-building-intelligent-systems/	5.65	200	1	1	course	0		Foundations of Artificial Intelligence: Building Intelligent Systems
-Q	ect-induction:c	/course/pgce-fundamentals-in-early-years-and-secondary-education/	7.60	200	1	1	course	0		PGCE Fundamentals in Early Years and Secondary Education
-Q	ect-induction:c	/course/teaching-assistant-complete-course/	5.80	200	1	1	course	0		Teaching Assistant Complete Course
-Q	ect-induction:c	/course/sen-teaching-assistant-course/	5.80	200	1	1	course	0		SEN Teaching Assistant
-Q	ect-induction:b	/how-to-get-qts-qualified-teacher-status-certification/	23.60	200	1	1	post	0	2023-12-01	How to Get QTS (Qualified Teacher Status) Certification
-Q	ect-induction:s1	/how-to-get-qts-qualified-teacher-status-certification/	23.60	200	1	1	post	0	2023-12-01	How to Get QTS (Qualified Teacher Status) Certification
-Q	essential-digital-skills:c	/course/basic-computer-literacy/	15.85	200	1	1	course	0		Basic Computer Literacy
-Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills IT/ ICT Level 2
-Q	essential-digital-skills:c	/course/it-skills-for-it-non-it-professionals/	5.75	200	1	1	course	0		IT Skills for IT / Non - IT Professionals
-Q	essential-digital-skills:b	/20-basic-computer-literacy-skills-for-your-resume/	9.60	200	1	1	post	0	2024-04-12	20 Basic Computer Literacy Skills for Your Resume
-Q	essential-digital-skills:b	/the-top-10-digital-skills-you-need-for-career-success/	9.50	200	1	1	post	0	2024-06-05	The Top 10 Digital Skills You Need for Career Success
-Q	essential-digital-skills:s1	/20-basic-computer-literacy-skills-for-your-resume/	23.60	200	1	1	post	0	2024-04-12	20 Basic Computer Literacy Skills for Your Resume
-Q	essential-digital-skills:s4	/the-top-10-digital-skills-you-need-for-career-success/	9.50	200	1	1	post	0	2024-06-05	The Top 10 Digital Skills You Need for Career Success
-Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Certification Cryptography Architecture
-Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption
-Q	incident-response:c	/course/ransomware-uncovered-specialist-certificate/	7.80	200	1	1	course	0		Ransomware Uncovered Specialist Certificate
-Q	incident-response:c	/course/it-ethical-hacking-it-security-and-it-cyber-attacking/	6.65	200	1	1	course	0		It: Ethical Hacking, IT Security and IT Cyber Attacking
-Q	ai-course:c	/course/python-tensorflow-deep-dive-into-machine-learning/	11.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning
-Q	ai-course:c	/course/artificial-intelligence-basics/	9.85	200	1	1	course	0		Artificial Intelligence Basics
-Q	ai-course:c	/course/foundations-of-artificial-intelligence-building-intelligent-systems/	9.65	200	1	1	course	0		Foundations of Artificial Intelligence: Building Intelligent Systems
-Q	ai-course:s2	/machine-learning-applications-the-future-of-industry/	9.65	200	1	1	post	0	2023-07-24	Machine Learning Applications: The Future of Industry
-Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical
-Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling
-Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction
-Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs-2/	20.70	200	1	1	course	0		Early Years Foundation Stage (EYFS Practitioner) - Level 2 & 3 Diploma
-Q	eyfs-framework:c	/course/eyfs-teaching-diploma-2/	11.80	200	1	1	course	0		EYFS Teaching Diploma
-Q	eyfs-framework:c	/course/early-years-primary-teaching/	8.80	200	1	1	course	0		Early Years Primary Teaching
-Q	ai-cyber-defence:c	/course/it-ethical-hacking-it-security-and-it-cyber-attacking/	10.65	200	1	1	course	0		It: Ethical Hacking, IT Security and IT Cyber Attacking
-Q	ai-cyber-defence:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security
-Q	ai-cyber-defence:c	/course/cyber-security-law/	5.85	200	1	1	course	0		Cyber Security Law
-Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		SEO - Search Engine Optimisation
-Q	ai-search-seo:c	/course/digital-marketing-seo-and-virtual-advertising-diploma/	14.65	200	1	1	course	0		Digital Marketing, SEO and Virtual Advertising Diploma
-Q	ai-search-seo:c	/course/seo-masterclass/	9.90	200	1	1	course	0		SEO Masterclass
-Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing
-Q	ai-video-tools:c	/course/smartphone-video-editing/	5.85	200	1	1	course	0		Smartphone Video Editing
-Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing- DaVinci Resolve
-Q	ai-literacy:c	/course/artificial-intelligence-basics/	5.85	200	1	1	course	0		Artificial Intelligence Basics
-Q	ai-literacy:c	/course/foundations-of-artificial-intelligence-building-intelligent-systems/	5.65	200	1	1	course	0		Foundations of Artificial Intelligence: Building Intelligent Systems
-Q	regulated-qualifications:c	/course/interpreter-diploma-level-3/	6.80	200	1	1	course	0		Interpreter Diploma Level 3
-Q	regulated-qualifications:c	/course/electrician-diploma-level-3/	6.80	200	1	1	course	0		Electrician Diploma (Level 3)
-Q	regulated-qualifications:c	/course/medical-transcription-diploma-level-3/	6.75	200	1	1	course	0		Medical Transcription Diploma - Level 3
-Q	regulated-qualifications:s3	/interpreter-courses-uk-guide-level-3-qualifications/	9.65	200	1	1	post	0	2026-11-03	Interpreter Courses UK Guide to Level 3 Qualifications
-Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning/	16.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning
-Q	open-source-ai:c	/course/machine-learning-course-with-python/	10.75	200	1	1	course	0		Machine Learning Course with Python
-Q	open-source-ai:c	/course/complete-python-machine-learning-data-science-fundamentals/	10.65	200	1	1	course	0		Complete Python Machine Learning & Data Science Fundamentals
+Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training | Online Course & Certification	
+Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-training-course/	30.65	200	1	1	course	0		General Data Protection Regulation (GDPR) training course | Online Course & Certification	
+Q	gdpr-staff:c	/course/data-protection-level-3-and-data-security-gdpr-training-certification/	30.55	200	1	1	course	0		Data Protection Level 3 and Data Security (GDPR) Training Certification | Online Course & 	
+Q	agentic-ai:c	/course/artificial-intelligence-basics/	5.85	200	1	1	course	0		Artificial Intelligence Basics | Online Course & Certification	
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence-building-intelligent-systems/	5.65	200	1	1	course	0		Foundations of Artificial Intelligence: Building Intelligent Systems | Studyhub	
+Q	ect-induction:c	/course/pgce-fundamentals-in-early-years-and-secondary-education/	7.60	200	1	1	course	0		PGCE Fundamentals in Early Years and Secondary Education | Online Course & Certification	
+Q	ect-induction:c	/course/teaching-assistant-complete-course/	5.80	200	1	1	course	0		Teaching Assistant Complete Course | Online Course & Certification	
+Q	ect-induction:c	/course/sen-teaching-assistant-course/	5.80	200	1	1	course	0		SEN Teaching Assistant Level 3 - Online Course	
+Q	ect-induction:b	/how-to-get-qts-qualified-teacher-status-certification/	23.60	200	1	1	post	0	2023-12-01	How to Get QTS (Qualified Teacher Status) Certification | Studyhub	
+Q	ect-induction:s1	/how-to-get-qts-qualified-teacher-status-certification/	23.60	200	1	1	post	0	2023-12-01	How to Get QTS (Qualified Teacher Status) Certification | Studyhub	
+Q	essential-digital-skills:c	/course/basic-computer-literacy/	15.85	200	1	1	course	0		Basic Computer Literacy | Online Course & Certification	
+Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills IT/ ICT Level 2 | Online Course & Certification	
+Q	essential-digital-skills:c	/course/it-skills-for-it-non-it-professionals/	5.75	200	1	1	course	0		IT Skills for IT / Non - IT Professionals | Online Course & Certification	
+Q	essential-digital-skills:b	/20-basic-computer-literacy-skills-for-your-resume/	9.60	200	1	1	post	0	2024-04-12	20 Basic Computer Literacy Skills for Your Resume | Studyhub	
+Q	essential-digital-skills:b	/the-top-10-digital-skills-you-need-for-career-success/	9.50	200	1	1	post	0	2024-06-05	The Top 10 Digital Skills You Need for Career Success | Studyhub	
+Q	essential-digital-skills:s1	/20-basic-computer-literacy-skills-for-your-resume/	23.60	200	1	1	post	0	2024-04-12	20 Basic Computer Literacy Skills for Your Resume | Studyhub	
+Q	essential-digital-skills:s4	/the-top-10-digital-skills-you-need-for-career-success/	9.50	200	1	1	post	0	2024-06-05	The Top 10 Digital Skills You Need for Career Success | Studyhub	
+Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Certification Cryptography Architecture | Online Course & Certification	
+Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption | Online Course & Certification	
+Q	incident-response:c	/course/ransomware-uncovered-specialist-certificate/	7.80	200	1	1	course	0		Ransomware Uncovered Specialist Certificate | Studyhub	
+Q	incident-response:c	/course/it-ethical-hacking-it-security-and-it-cyber-attacking/	6.65	200	1	1	course	0		It: Ethical Hacking, IT Security and IT Cyber Attacking | Online Course & Certification	
+Q	ai-course:c	/course/python-tensorflow-deep-dive-into-machine-learning/	11.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning | Online Course & Certification	
+Q	ai-course:c	/course/artificial-intelligence-basics/	9.85	200	1	1	course	0		Artificial Intelligence Basics | Online Course & Certification	
+Q	ai-course:c	/course/foundations-of-artificial-intelligence-building-intelligent-systems/	9.65	200	1	1	course	0		Foundations of Artificial Intelligence: Building Intelligent Systems | Studyhub	
+Q	ai-course:s2	/machine-learning-applications-the-future-of-industry/	9.65	200	1	1	post	0	2023-07-24	Machine Learning Applications: The Future of Industry | Studyhub	
+Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical | Online Course & Certification	
+Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling | Online Course & Certification	
+Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction | Online Course & Certification	
+Q	eyfs-framework:c	/course/early-years-foundation-stage-eyfs-2/	20.70	200	1	1	course	0		Early Years Foundation Stage (EYFS Practitioner) - Level 2 & 3 Diploma | Online Course & C	
+Q	eyfs-framework:c	/course/eyfs-teaching-diploma-2/	11.80	200	1	1	course	0		EYFS Teaching Diploma | Online Course & Certification	
+Q	eyfs-framework:c	/course/early-years-primary-teaching/	8.80	200	1	1	course	0		Early Years Primary Teaching | Online Course & Certification	
+Q	ai-cyber-defence:c	/course/it-ethical-hacking-it-security-and-it-cyber-attacking/	10.65	200	1	1	course	0		It: Ethical Hacking, IT Security and IT Cyber Attacking | Online Course & Certification	
+Q	ai-cyber-defence:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security | Online Course & Certification	
+Q	ai-cyber-defence:c	/course/cyber-security-law/	5.85	200	1	1	course	0		Cyber Security Law | Online Course & Certification	
+Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		SEO - Search Engine Optimisation | Online Course & Certification	
+Q	ai-search-seo:c	/course/digital-marketing-seo-and-virtual-advertising-diploma/	14.65	200	1	1	course	0		Digital Marketing, SEO and Virtual Advertising Diploma | Online Course & Certification	
+Q	ai-search-seo:c	/course/seo-masterclass/	9.90	200	1	1	course	0		SEO Masterclass | Online Course & Certification	
+Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing | Online Course & Certification	
+Q	ai-video-tools:c	/course/smartphone-video-editing/	5.85	200	1	1	course	0		Smartphone Video Editing | Online Course & Certification	
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing- DaVinci Resolve | Online Course & Certification	
+Q	ai-literacy:c	/course/artificial-intelligence-basics/	5.85	200	1	1	course	0		Artificial Intelligence Basics | Online Course & Certification	
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence-building-intelligent-systems/	5.65	200	1	1	course	0		Foundations of Artificial Intelligence: Building Intelligent Systems | Studyhub	
+Q	regulated-qualifications:c	/course/interpreter-diploma-level-3/	6.80	200	1	1	course	0		Interpreter Diploma Level 3 | Online Course & Certification	
+Q	regulated-qualifications:c	/course/electrician-diploma-level-3/	6.80	200	1	1	course	0		Electrician Diploma (Level 3) | Online Course & Certification	
+Q	regulated-qualifications:c	/course/medical-transcription-diploma-level-3/	6.75	200	1	1	course	0		Medical Transcription Diploma - Level 3 | Online Certification	
+Q	regulated-qualifications:s3	/interpreter-courses-uk-guide-level-3-qualifications/	9.65	200	1	1	post	0	2026-11-03	Interpreter Courses UK: Fees, Hidden Costs and Funding	og-differs
+Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning/	16.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning | Online Course & Certification	
+Q	open-source-ai:c	/course/machine-learning-course-with-python/	10.75	200	1	1	course	0		Machine Learning Course with Python | Online Course & Certification	
+Q	open-source-ai:c	/course/complete-python-machine-learning-data-science-fundamentals/	10.65	200	1	1	course	0		Complete Python Machine Learning & Data Science Fundamentals | Online Course & Certificati	

@@ -48,71 +48,71 @@ N	regulated-qualifications:b	6
 N	regulated-qualifications:s2	1
 N	regulated-qualifications:s3	7
 N	open-source-ai:c	12
-Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training
-Q	cyber-awareness:c	/course/cyber-essentials-awareness-training/	9.80	200	1	1	course	0		Cyber Essentials Awareness Training
-Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training
-Q	gdpr-staff:c	/course/gdpr-training-for-data-protection-officers/	30.70	200	1	1	course	0		GDPR Training for Data Protection Officers
-Q	gdpr-staff:c	/course/kyc-aml-gdpr-training/	21.80	200	1	1	course	0		KYC, AML, & GDPR Training
-Q	copilot-work:c	/course/prompt-engineering-with-chatgpt-grok-deepseek/	5.70	200	1	1	course	0		Prompt Engineering with ChatGPT, Grok & DeepSeek
-Q	agentic-ai:c	/course/prompt-engineering-with-chatgpt-grok-deepseek/	6.70	200	1	1	course	0		Prompt Engineering with ChatGPT, Grok & DeepSeek
-Q	agentic-ai:c	/course/artificial-intelligence-basics/	5.85	200	1	1	course	0		Artificial Intelligence Basics
-Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Artificial Intelligence and Machine Learning Course
-Q	agentic-ai:s4	/ai-skills/	11.90	200	1	1	post	0	2026-12-08	The 7 AI Skills Employers Actually Want in 2027
-Q	ai-teachers:b	/best-ai-tools-for-teachers/	11.75	200	1	1	post	0	2026-06-03	Top 10 AI Tools for Teachers: Best AI Teaching Tools for Lesson Planning, Grading, Creativ
-Q	ect-induction:c	/course/sen-teaching-assistant/	5.85	200	1	1	course	0		SEN Teaching Assistant
-Q	ect-induction:c	/course/primary-teacher-training/	5.85	200	1	1	course	0		Primary Teacher Training
-Q	ect-induction:c	/course/level-3-teaching-assistant-course/	5.75	200	1	1	course	0		Level 3 Teaching Assistant Course
-Q	ect-induction:b	/work-jobs-training-and-advice-training-to-become-a-teacher-training-to-become-a-teaching-assistant-ta/	17.40	200	1	1	post	0	2026-07-14	Career Switch? Become a Teaching Assistant in Manchester: Complete 2027 Guide
-Q	ect-induction:s2	/work-jobs-training-and-advice-training-to-become-a-teacher-training-to-become-a-teaching-assistant-ta/	23.40	200	1	1	post	0	2026-07-14	Career Switch? Become a Teaching Assistant in Manchester: Complete 2027 Guide
-Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills - IT
-Q	essential-digital-skills:b	/essential-digital-tools-international-students-uk/	11.70	200	1	1	post	0	2026-09-17	Essential Digital Tools for International Students in the UK
-Q	essential-digital-skills:b	/computer-literacy-skills-for-resume/	9.75	200	1	1	post	0	2026-02-19	25 Computer Literacy Skills for Resume
-Q	essential-digital-skills:s1	/computer-literacy-skills-for-resume/	11.75	200	1	1	post	0	2026-02-19	25 Computer Literacy Skills for Resume
-Q	essential-digital-skills:s1	/essential-computer-skills-for-cv-top-15-with-examples/	11.55	200	1	1	post	0	2024-05-22	Essential Computer Skills For CV: Top 15 with Examples
-Q	essential-digital-skills:s2	/essential-digital-tools-international-students-uk/	11.70	200	1	1	post	0	2026-09-17	Essential Digital Tools for International Students in the UK
-Q	essential-digital-skills:s3	/online-safety-for-children/	9.80	200	1	1	post	0	2026-11-05	Online Safety for Children: A Practical Guide for Parents and Staff
-Q	post-quantum:c	/course/cryptography/	9.95	200	1	1	course	0		Cryptography
-Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Certification Cryptography Architecture
-Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption
-Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Response Course
-Q	ai-course:c	/course/artificial-intelligence-basics/	9.85	200	1	1	course	0		Artificial Intelligence Basics
-Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Artificial Intelligence and Machine Learning Course
-Q	ai-course:c	/course/azure-machine-learning/	6.85	200	1	1	course	0		azure machine learning course
-Q	ai-course:b	/will-ai-take-my-job/	9.75	200	1	1	post	0	2026-12-08	Worried AI will take your job? Check your tasks first
-Q	ai-course:s1	/will-ai-take-my-job/	11.75	200	1	1	post	0	2026-12-08	Worried AI will take your job? Check your tasks first
-Q	ai-course:s4	/prompt-engineering-course/	11.85	200	1	1	post	0	2026-12-08	Before You Pay for Prompt Engineering Training, Check These 6 Things
-Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Training Essentials: Power & Electrical
-Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling
-Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction
-Q	data-centre-technician:s2	/comptia-network-plus/	9.85	200	1	1	post	0	2026-12-09	CompTIA Network+: Exam Domains, UK Cost and Study Plan
-Q	eyfs-framework:c	/course/early-years-primary-teaching/	8.80	200	1	1	course	0		Early Years Primary Teaching
-Q	eyfs-framework:c	/course/introduction-to-early-years-foundation-stage/	8.70	200	1	1	course	0		EYFS Teaching Diploma
-Q	ai-cyber-defence:c	/course/cyber-security-advanced-training/	5.80	200	1	1	course	0		Cyber Security Advanced Training
-Q	ai-cyber-defence:c	/course/online-cyber-security-course-2/	5.75	200	1	1	course	0		Online Cyber Security Course
-Q	ai-cyber-defence:c	/course/level-3-cyber-security-course/	5.75	200	1	1	course	0		Level 3 Cyber Security Course
-Q	ai-governance:c	/course/ai-in-project-management-smarter-planning-risk-analysis/	9.60	200	1	1	course	0		AI in Project Management: Smarter Planning & Risk Analysis
-Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		SEO - Search Engine Optimisation
-Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation/	21.75	200	1	1	course	0		SEO – Master Search Engine Optimisation
-Q	ai-search-seo:c	/course/keyword-research-seo/	9.85	200	1	1	course	0		Keyword Research & SEO
-Q	ai-search-seo:b	/ai-transforming-search-engine-optimization/	17.75	200	1	1	post	0	2025-09-19	How AI Is Transforming SEO: What You Need to Know for 2027
-Q	ai-video-tools:c	/course/video-editing-davinci-resolve-2/	5.75	200	1	1	course	0		Video Editing - DaVinci Resolve
-Q	ai-video-tools:c	/course/content-creation-strategies-level-3/	5.75	200	1	1	course	0		Content Creation Strategies Level-3
-Q	ai-video-tools:c	/course/content-creation-and-content-marketing-certificate/	5.75	200	1	1	course	0		Content Creation and Content Marketing Certificate
-Q	ai-video-tools:s1	/best-free-ai-tools/	9.80	200	1	1	post	0	2026-04-27	The 25 Best Free AI Tools (Ranked by Category)
-Q	ai-video-tools:s1	/best-ai-tools-in-healthcare/	9.75	200	1	1	post	0	2026-08-04	15 Best AI Tools in Healthcare for Better Patient Care
-Q	ai-literacy:c	/course/prompt-engineering-with-chatgpt-grok-deepseek/	8.70	200	1	1	course	0		Prompt Engineering with ChatGPT, Grok & DeepSeek
-Q	ai-literacy:c	/course/artificial-intelligence-basics/	5.85	200	1	1	course	0		Artificial Intelligence Basics
-Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Artificial Intelligence and Machine Learning Course
-Q	ai-literacy:b	/ai-skills/	9.90	200	1	1	post	0	2026-12-08	The 7 AI Skills Employers Actually Want in 2027
-Q	ai-literacy:s3	/prompt-engineering-course/	17.85	200	1	1	post	0	2026-12-08	Before You Pay for Prompt Engineering Training, Check These 6 Things
-Q	regulated-qualifications:c	/course/interpreter-diploma-level-3/	6.80	200	1	1	course	0		Interpreter Diploma Level 3
-Q	regulated-qualifications:c	/course/veterinary-assistant-diploma-level-3/	6.75	200	1	1	course	0		Veterinary Assistant Diploma Level 3
-Q	regulated-qualifications:c	/course/level-3-diploma-in-business-administration/	6.70	200	1	1	course	0		Level 3 Diploma in Business Administration
-Q	regulated-qualifications:b	/why-employers-value-ofqual-regulated-qualifications/	21.70	200	1	1	post	0	2026-08-11	Why Employers Value Ofqual-Regulated Qualifications
-Q	regulated-qualifications:b	/what-makes-a-qualification-ofqual-regulated/	21.70	200	1	1	post	0	2026-08-11	What Makes a Qualification Ofqual-Regulated?
-Q	regulated-qualifications:s2	/mental-health-first-aid-course-cpd-accredited-online-course/	19.60	200	1	1	post	0	2025-08-06	Mental Health First Aid Course - CPD Accredited Online Course
-Q	regulated-qualifications:s3	/what-is-rqf/	11.85	200	1	1	post	0	2026-07-18	What is RQF? Explained for Teaching Assistant Qualifications
-Q	regulated-qualifications:s3	/rqf-level-3-vs-level-4/	11.75	200	1	1	post	0	2026-07-17	RQF Level 3 vs Level 4: Which Should You Choose?
-Q	open-source-ai:c	/course/machine-learning-with-python-course/	10.75	200	1	1	course	0		Machine Learning with Python Course
-Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python
-Q	open-source-ai:c	/course/spatial-data-visualization-and-machine-learning-in-python/	10.60	200	1	1	course	0		Spatial Data Visualization and Machine Learning in Python
+Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Course: Cyber Security Awareness Training	
+Q	cyber-awareness:c	/course/cyber-essentials-awareness-training/	9.80	200	1	1	course	0		Cyber Security Training – Cyber Essentials Awareness Course UK	og-differs
+Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training – UK GDPR Compliance Course UK	
+Q	gdpr-staff:c	/course/gdpr-training-for-data-protection-officers/	30.70	200	1	1	course	0		GDPR Training for Effective Data Protection Strategies	og-differs
+Q	gdpr-staff:c	/course/kyc-aml-gdpr-training/	21.80	200	1	1	course	0		KYC AML GDPR Training | Anti Money Laundering Course	og-differs
+Q	copilot-work:c	/course/prompt-engineering-with-chatgpt-grok-deepseek/	5.70	200	1	1	course	0		Prompt Engineering Course with ChatGPT, Grok & DeepSeek	og-differs
+Q	agentic-ai:c	/course/prompt-engineering-with-chatgpt-grok-deepseek/	6.70	200	1	1	course	0		Prompt Engineering Course with ChatGPT, Grok & DeepSeek	og-differs
+Q	agentic-ai:c	/course/artificial-intelligence-basics/	5.85	200	1	1	course	0		Artificial Intelligence Basics: Enhance Customer Support	
+Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Artificial Intelligence Course Online	og-differs
+Q	agentic-ai:s4	/ai-skills/	11.90	200	1	1	post	0	2026-12-08	AI Skills for Work: 7 Practical Skills to Build in 2027	og-differs
+Q	ai-teachers:b	/best-ai-tools-for-teachers/	11.75	200	1	1	post	0	2026-06-03	Top 10 AI Tools for Teachers: Best AI Teaching Tools	
+Q	ect-induction:c	/course/sen-teaching-assistant/	5.85	200	1	1	course	0		SEN Teaching Assistant Course Online | CPD Certified Training	
+Q	ect-induction:c	/course/primary-teacher-training/	5.85	200	1	1	course	0		Primary Teacher Training Course Online | Education Training	
+Q	ect-induction:c	/course/level-3-teaching-assistant-course/	5.75	200	1	1	course	0		Level 3 Teaching Assistant Course - CPD Certified Training 2025	
+Q	ect-induction:b	/work-jobs-training-and-advice-training-to-become-a-teacher-training-to-become-a-teaching-assistant-ta/	17.40	200	1	1	post	0	2026-07-14	Become a Teaching Assistant in Manchester | Career Guide	og-differs
+Q	ect-induction:s2	/work-jobs-training-and-advice-training-to-become-a-teacher-training-to-become-a-teaching-assistant-ta/	23.40	200	1	1	post	0	2026-07-14	Become a Teaching Assistant in Manchester | Career Guide	og-differs
+Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills IT Course Online UK	og-differs
+Q	essential-digital-skills:b	/essential-digital-tools-international-students-uk/	11.70	200	1	1	post	0	2026-09-17	Essential Digital Tools for International Students in the UK	
+Q	essential-digital-skills:b	/computer-literacy-skills-for-resume/	9.75	200	1	1	post	0	2026-02-19	25 Computer Literacy Skills for Resume	
+Q	essential-digital-skills:s1	/computer-literacy-skills-for-resume/	11.75	200	1	1	post	0	2026-02-19	25 Computer Literacy Skills for Resume	
+Q	essential-digital-skills:s1	/essential-computer-skills-for-cv-top-15-with-examples/	11.55	200	1	1	post	0	2024-05-22	Computer Skills For CV: Top 15 Mandatory Skills for Job Interviews	og-differs
+Q	essential-digital-skills:s2	/essential-digital-tools-international-students-uk/	11.70	200	1	1	post	0	2026-09-17	Essential Digital Tools for International Students in the UK	
+Q	essential-digital-skills:s3	/online-safety-for-children/	9.80	200	1	1	post	0	2026-11-05	Online Safety for Children: A Guide for Parents and Staff	og-differs
+Q	post-quantum:c	/course/cryptography/	9.95	200	1	1	course	0		Cryptography – Next Generation Learning	
+Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Cryptography Course: Certification & Security Training	og-differs
+Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption – Next Generation Learning	
+Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Response Course Online	
+Q	ai-course:c	/course/artificial-intelligence-basics/	9.85	200	1	1	course	0		Artificial Intelligence Basics: Enhance Customer Support	
+Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Artificial Intelligence Course Online	og-differs
+Q	ai-course:c	/course/azure-machine-learning/	6.85	200	1	1	course	0		Azure Machine Learning Course | Microsoft Azure AI Training	
+Q	ai-course:b	/will-ai-take-my-job/	9.75	200	1	1	post	0	2026-12-08	Will AI Take My Job? Risks, Safe Roles & Next Steps	og-differs
+Q	ai-course:s1	/will-ai-take-my-job/	11.75	200	1	1	post	0	2026-12-08	Will AI Take My Job? Risks, Safe Roles & Next Steps	og-differs
+Q	ai-course:s4	/prompt-engineering-course/	11.85	200	1	1	post	0	2026-12-08	Prompt Engineering Course: How to Choose the Right One	og-differs
+Q	data-centre-technician:c	/course/data-center-training-essentials-power-electrical/	11.70	200	1	1	course	0		Data Center Course: Power & Electrical Training	og-differs
+Q	data-centre-technician:c	/course/data-center-training-essentials-mechanical-cooling/	11.70	200	1	1	course	0		Data Center Training Essentials: Mechanical & Cooling	
+Q	data-centre-technician:c	/course/data-center-training-essentials-general-introduction/	11.70	200	1	1	course	0		Data Center Training Essentials: General Introduction – Next Generation Learning	
+Q	data-centre-technician:s2	/comptia-network-plus/	9.85	200	1	1	post	0	2026-12-09	CompTIA Network+: Exam Topics, UK Cost and How to Pass	og-differs
+Q	eyfs-framework:c	/course/early-years-primary-teaching/	8.80	200	1	1	course	0		Early Years Teaching Course Online | Primary Teaching Course	og-differs
+Q	eyfs-framework:c	/course/introduction-to-early-years-foundation-stage/	8.70	200	1	1	course	0		Early Years Foundation Stage Course UK | CPDQS Accredited	og-differs
+Q	ai-cyber-defence:c	/course/cyber-security-advanced-training/	5.80	200	1	1	course	0		Cyber Security Training - CPD Accredited	og-differs
+Q	ai-cyber-defence:c	/course/online-cyber-security-course-2/	5.75	200	1	1	course	0		Online Cyber Security Course | CPD Accredited Training	
+Q	ai-cyber-defence:c	/course/level-3-cyber-security-course/	5.75	200	1	1	course	0		Level 3 Cyber Security Course | CPD Accredited Online Training	
+Q	ai-governance:c	/course/ai-in-project-management-smarter-planning-risk-analysis/	9.60	200	1	1	course	0		AI in Project Management: Boosting Safety and Efficiency	og-differs
+Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		Search Engine Optimisation Training Course - CPD Accredited	og-differs
+Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation/	21.75	200	1	1	course	0		SEO – Master Search Engine Optimisation – Next Generation Learning	
+Q	ai-search-seo:c	/course/keyword-research-seo/	9.85	200	1	1	course	0		Keyword Research for SEO – SEO Keyword Research Course UK	og-differs
+Q	ai-search-seo:b	/ai-transforming-search-engine-optimization/	17.75	200	1	1	post	0	2025-09-19	Search Engine Optimization 2027: AI SEO, Local & Technical SEO	og-differs
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve-2/	5.75	200	1	1	course	0		Video Editing Course - Davinci Resolve Training (CPD Certified)	og-differs
+Q	ai-video-tools:c	/course/content-creation-strategies-level-3/	5.75	200	1	1	course	0		Content Creation Course Online	og-differs
+Q	ai-video-tools:c	/course/content-creation-and-content-marketing-certificate/	5.75	200	1	1	course	0		Content Creation & Marketing Certificate Online	og-differs
+Q	ai-video-tools:s1	/best-free-ai-tools/	9.80	200	1	1	post	0	2026-04-27	25 Best Free AI Tools in 2027 (Ranked by Category)	og-differs
+Q	ai-video-tools:s1	/best-ai-tools-in-healthcare/	9.75	200	1	1	post	0	2026-08-04	15 Best AI Tools in Healthcare for Better Patient Care – Next Generation Learning	
+Q	ai-literacy:c	/course/prompt-engineering-with-chatgpt-grok-deepseek/	8.70	200	1	1	course	0		Prompt Engineering Course with ChatGPT, Grok & DeepSeek	og-differs
+Q	ai-literacy:c	/course/artificial-intelligence-basics/	5.85	200	1	1	course	0		Artificial Intelligence Basics: Enhance Customer Support	
+Q	ai-literacy:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	course	0		Artificial Intelligence Course Online	og-differs
+Q	ai-literacy:b	/ai-skills/	9.90	200	1	1	post	0	2026-12-08	AI Skills for Work: 7 Practical Skills to Build in 2027	og-differs
+Q	ai-literacy:s3	/prompt-engineering-course/	17.85	200	1	1	post	0	2026-12-08	Prompt Engineering Course: How to Choose the Right One	og-differs
+Q	regulated-qualifications:c	/course/interpreter-diploma-level-3/	6.80	200	1	1	course	0		Interpreter Diploma Level 3 | Online Course & Certification	
+Q	regulated-qualifications:c	/course/veterinary-assistant-diploma-level-3/	6.75	200	1	1	course	0		Veterinary Assistant course - Veterinary Assistant Diploma Level 3	
+Q	regulated-qualifications:c	/course/level-3-diploma-in-business-administration/	6.70	200	1	1	course	0		Level 3 Diploma in Business Administration Online Course	
+Q	regulated-qualifications:b	/why-employers-value-ofqual-regulated-qualifications/	21.70	200	1	1	post	0	2026-08-11	Why Employers Value Ofqual-Regulated Qualifications	
+Q	regulated-qualifications:b	/what-makes-a-qualification-ofqual-regulated/	21.70	200	1	1	post	0	2026-08-11	What Makes a Qualification Ofqual-Regulated?	
+Q	regulated-qualifications:s2	/mental-health-first-aid-course-cpd-accredited-online-course/	19.60	200	1	1	post	0	2025-08-06	Mental Health First Aid Course - CPD Accredited Online Course	
+Q	regulated-qualifications:s3	/what-is-rqf/	11.85	200	1	1	post	0	2026-07-18	What Is RQF? Explained for Teaching Assistant Qualifications	
+Q	regulated-qualifications:s3	/rqf-level-3-vs-level-4/	11.75	200	1	1	post	0	2026-07-17	RQF Level 3 vs Level 4: Which Qualification Should You Choose?	og-differs
+Q	open-source-ai:c	/course/machine-learning-with-python-course/	10.75	200	1	1	course	0		Machine Learning with Python Course	
+Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python – Online Course	
+Q	open-source-ai:c	/course/spatial-data-visualization-and-machine-learning-in-python/	10.60	200	1	1	course	0		Spatial Data Visualization and Machine Learning in Python – Next Generation Learning	
