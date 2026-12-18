@@ -914,7 +914,7 @@ function newsUse(n,full){const ideas=(n.ideas||[]).map(i=>(D.course_ideas||[]).f
 function ideaDetail(id){const i=(D.course_ideas||[]).find(x=>x.id===id);if(!i)return '<p>Not found.</p>';const t=i.trend;
   return `<p class="msg" style="margin-top:18px">Potential new course · added ${E(i.added)}</p><h2 id="d-title">${E(i.title)}</h2>
   <p class="wbnote">Potential opportunity, not proof of demand: validate with keyword data, Google Trends and market research before deciding.</p>
-  <dl class="kv"><dt>Topic</dt><dd>${E(i.topic)}</dd><dt>Audience</dt><dd>${E(i.audience)}</dd><dt>Learning demand</dt><dd>${t?`Google Trends UK for “${E(t.keyword)}”, checked ${E(t.checked_on)} (relative interest, not volume).`:E(i.demand)}</dd></dl>
+  <dl class="kv"><dt>Topic</dt><dd>${E(i.topic)}</dd><dt>Audience</dt><dd>${E(i.audience)}</dd><dt>Learning demand</dt><dd>${t?`Google Trends UK for “${E(t.keyword)}”, checked ${E(t.checked_on)} (relative interest, not volume).`:`Not measured yet. Google Trends UK for “${E(i.trend_kw||i.topic)}” has no usable data yet; keyword volume needs a paid keyword tool.`}</dd></dl>
   ${t?spark(t.weekly,t.weekly_dates,{label:t.keyword+' interest, past year'}):''}
   <h3>Why now</h3><p>${E(i.reason)}</p>
   <h3>Supporting news</h3><ul>${i.story_ids.map(s=>D.byId[s]).filter(Boolean).map(n=>`<li><a href="#" data-s="${E(n.id)}">${E(n.title)}</a> <span class="msg">${E(n.publisher)}, ${E(fmtD(n.published))}${n.status?' · '+E(NST[n.status]):''}</span></li>`).join('')}</ul>
@@ -1451,7 +1451,7 @@ async function exportAds(){const rows=[['date','priority','source','idea','brand
   setTimeout(()=>b.textContent='Download ad copy (CSV)',2500)}
 function renderTodayIdeas(){const I=(D.course_ideas||[]).slice(0,4),B=(D.blog_ideas||[]).slice().sort((a,b)=>b.published.localeCompare(a.published)).slice(0,4);
   if(!I.length&&!B.length){$('ideas-today-wrap').hidden=true;return}
-  $('ideas-today').innerHTML=`<div class="ideas-g"><div class="panel"><span class="lbl">Possible new courses</span>${I.map(i=>`<div class="idea"><a href="#" data-idea="${E(i.id)}"><b>${E(i.title)}</b></a><small>${E(i.topic)} · needs validation</small></div>`).join('')}</div><div class="panel"><span class="lbl">Blog and SEO ideas</span>${B.map(b=>`<div class="idea"><a href="#" data-s="${E(b.story_id)}"><b>${E(b.title)}</b></a><small>${E(b.kw)} · ${E(IND[b.industry]||'')}</small></div>`).join('')}</div></div>`}
+  $('ideas-today').innerHTML=`<div class="ideas-g"><div class="panel"><span class="lbl">Possible new courses</span>${I.map(i=>`<div class="idea"><a href="#" data-idea="${E(i.id)}"><b>${E(i.title)}</b></a><small>${i.existing?.length?`similar course already at ${E([...new Set(i.existing.map(c=>c.brand))].slice(0,3).join(', '))}`:'no checked similar course yet'} · needs validation</small></div>`).join('')}</div><div class="panel"><span class="lbl">Blog and SEO ideas</span>${B.map(b=>`<div class="idea"><a href="#" data-s="${E(b.story_id)}"><b>${E(b.title)}</b></a><small>${E(b.kw)} · ${E(IND[b.industry]||'')}</small></div>`).join('')}</div></div>`}
 
 function renderAdsToday(){const M=MK(),t=lonToday();if(!M.items.length){$('ads-today-wrap').hidden=true;return}
   const top=M.items.filter(x=>!x.no_ad&&adDate(x)===t).sort((a,b)=>PRI[b.priority]-PRI[a.priority]||b.score-a.score).slice(0,3);
