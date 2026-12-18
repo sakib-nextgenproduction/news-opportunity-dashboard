@@ -10,7 +10,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["collector/**", ".github/workflows/collect.yml", "data/queries.txt", "data/trends_keywords.json", "data/brands_custom.json", "data/sources.json"]
+    paths: ["collector/**", ".github/workflows/collect.yml", "data/queries.txt", "data/trends_keywords.json", "data/brands_custom.json", "data/sources.json", "data/serp_*.json", "data/competitor_exclusions.json"]
 permissions:
   contents: write
 concurrency:

@@ -212,6 +212,84 @@ def collect_news_images(limit=60, keep_days=10):
     log('news images', got, 'saved,', fail, 'without image')
     return {'status': 'ok', 'saved': got, 'without_image': fail, 'checked': got + fail}
 
+# ---------------- competitor blog images ----------------
+def collect_competitor_images(per_keyword=6, limit=80):
+    """Featured image (og:image) of the competitor blogs that rank in the saved Google UK checks.
+
+    Same rules as news images: robots.txt respected, publisher default/logo images skipped,
+    images showing a person's face skipped, 640px WebP. Only pages the build counts as
+    competitor blogs (not large companies, news, official or job pages)."""
+    try:
+        from PIL import Image
+        import io, glob
+        sys.path.insert(0, str(ROOT / 'pipeline'))
+        import insights
+    except Exception as e:
+        return {'status': 'skipped', 'reason': str(e)[:120]}
+    out = ROOT / 'media' / 'competitors'; out.mkdir(parents=True, exist_ok=True)
+    idx_f = OUT / 'competitors' / 'images.json'; idx_f.parent.mkdir(parents=True, exist_ok=True)
+    idx = json.load(open(idx_f)) if idx_f.exists() else {}
+    urls = []
+    for f in sorted(glob.glob(str(ROOT / 'data' / 'serp_*.json'))):
+        d = json.load(open(f))
+        for kw, rec in d.get('keywords', {}).items():
+            n = 0
+            for r in rec.get('results', []):
+                if insights.page_kind(r['url'], r.get('title', '')) == 'Blog or article' and n < per_keyword:
+                    n += 1
+                    if r['url'] not in urls:
+                        urls.append(r['url'])
+    robots = {}
+    def allowed(u):
+        h = urlparse(u).scheme + '://' + urlparse(u).netloc
+        if h not in robots:
+            rp = robotparser.RobotFileParser()
+            try:
+                rr = get(h + '/robots.txt', timeout=10, tries=1)
+                rp.parse(rr.text.splitlines() if rr.status_code == 200 else [])
+            except Exception:
+                rp.parse([])
+            robots[h] = rp
+        return robots[h].can_fetch(UA, u)
+    got = fail = 0
+    for u in [x for x in urls if x not in idx][:limit]:
+        rec = {'page': u, 'checked': NOW.isoformat(timespec='seconds')}
+        try:
+            if not allowed(u):
+                raise RuntimeError('robots.txt disallows the page')
+            r = get(u, timeout=20, tries=1)
+            if r.status_code != 200:
+                raise RuntimeError(f'page HTTP {r.status_code}')
+            t = r.text[:500000]
+            img = meta(t, 'og:image') or meta(t, 'og:image:url') or meta(t, 'twitter:image') or meta(t, 'twitter:image:src')
+            if not img:
+                raise RuntimeError('no og:image or twitter:image on the page')
+            img = urljoin(r.url, unescape(img))
+            if re.search(r'(govuk-opengraph-image|/default[-_]?(og|share|social)|placeholder|logo)', img, re.I):
+                raise RuntimeError('site default image, not article-specific')
+            ir = get(img, timeout=20, tries=1)
+            if ir.status_code != 200 or not ir.headers.get('content-type', '').startswith('image/'):
+                raise RuntimeError(f'image HTTP {ir.status_code}')
+            im = Image.open(io.BytesIO(ir.content)).convert('RGB')
+            if im.width < 300 or im.height < 150:
+                raise RuntimeError('image too small to use')
+            w = 640; h = round(im.height * w / im.width)
+            im = im.resize((w, h), Image.LANCZOS)
+            from faces import has_face
+            if has_face(im):
+                raise RuntimeError("image shows a person's face; not reused")
+            name = hashlib.sha1(u.encode()).hexdigest()[:12] + '.webp'
+            im.save(out / name, 'WEBP', quality=62, method=4)
+            rec.update({'file': 'media/competitors/' + name, 'source_image': img, 'w': w, 'h': h})
+            got += 1
+        except Exception as e:
+            rec['error'] = str(e)[:160]; fail += 1
+        idx[u] = rec
+        time.sleep(0.5)
+    idx_f.write_text(json.dumps(idx, indent=1))
+    log('competitor images', got, 'saved,', fail, 'without image')
+    return {'status': 'ok', 'saved': got, 'without_image': fail}
+
 # ---------------- catalogue ----------------
 def ntok(t):
     t = t.lower()
@@ -550,9 +628,13 @@ if __name__ == '__main__':
         imgs = collect_news_images()
     except Exception as e:
         imgs = {'status': 'failed', 'error': str(e)[:200]}
+    try:
+        cimgs = collect_competitor_images()
+    except Exception as e:
+        cimgs = {'status': 'failed', 'error': str(e)[:200]}
     cat = collect_catalogue()
     tr = collect_trends(force='--trends' in sys.argv)
     tg = collect_trending()
     rs = collect_rising()
-    (OUT / 'status.json').write_text(json.dumps({'collected_at': NOW.isoformat(timespec='seconds'), 'news': news, 'news_images': imgs, 'catalogue': cat, 'trends': tr, 'trending': tg, 'rising': rs}, indent=1))
+    (OUT / 'status.json').write_text(json.dumps({'collected_at': NOW.isoformat(timespec='seconds'), 'news': news, 'news_images': imgs, 'competitor_images': cimgs, 'catalogue': cat, 'trends': tr, 'trending': tg, 'rising': rs}, indent=1))
     (OUT / 'run.log').write_text('\n'.join(LOG) + '\n')
