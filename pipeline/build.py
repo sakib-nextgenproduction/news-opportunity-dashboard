@@ -829,6 +829,7 @@ def main():
               'generated_at': NOW.isoformat(timespec='seconds'), 'schedule': {'cron': '0 9 * * *', 'tz': 'Europe/London'},
               'news': NEWS, 'events': EVENTS, 'opportunities': OUT_OPPS, 'brands': brands, 'sources': sources, 'rejected': REJECTED,
               'featured': FEATURED, 'competitors': COMP, 'trend_series': TSER,
+              'briefing': (lambda b: b if b.get('date') == NOW.astimezone(__import__('zoneinfo').ZoneInfo('Europe/London')).date().isoformat() else None)(insights._load(DATA / 'briefing.json', {})),
               'collector': insights._load(ROOT / 'collector-data' / 'status.json', {}),
               'stats': {'courses': sum(b['course_urls'] for b in brands), 'posts': sum(b['blog_urls'] for b in brands),
                         'brands_crawled': sum(1 for b in brands if b['last_crawl']), 'candidates_checked': len(CANDS),

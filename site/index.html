@@ -822,7 +822,8 @@ function renderToday(){
   const o=D.opportunities, s=D.stats;
   const ver=o.filter(x=>x.course).length, cross=o.filter(x=>x.match_type==='cross-brand').length;
   const upd=o.filter(x=>x.action==='update_article').length;
-  $('t-today').textContent=`A UK breach wave and new DfE and Ofqual rules lead ${o.length} opportunities today`;
+  {const lead=(D.featured?.items||[])[0],ln=lead&&D.byId[lead.id];
+   $('t-today').textContent=D.briefing?.headline||(ln?`${o.length} opportunities today, led by “${o[0].keyword}”, as ${CAT[ln.cat]} news is led by: ${ln.title}`:`${o.length} opportunities today, led by “${o[0]?.keyword||'—'}”`);}
   $('lede-p').textContent=`${D.news.length} stories from ${D.sources.filter(x=>x.status==='ok').length} live sources became ${o.length} keyword suggestions. ${upd} are best handled by updating an article we already have, and ${ver} link to a verified course (${cross} of them on a sister brand). None has a measured UK search volume yet; Google Trends and Google UK results were checked on ${o.find(x=>x.demand.checked_on)?.demand.checked_on||'—'}.`;
   $('nums').innerHTML=[[D.news.length,'stories in the feed'],[o.length,'keyword opportunities',1],[ver,'verified course matches'],[s.brands_crawled+'/16','brands crawled today'],[s.courses.toLocaleString('en-GB'),'course URLs read'],[s.pages_rejected??s.candidates_rejected,(s.pages_rejected!=null?'pages rejected on checking · '+s.pages_with_faults+' with site faults':'candidate pages rejected on checking'),1,'#sources/rejected']].map(([b,t,r,h])=>h?`<a class="num${r?' r':''}" href="#sources" data-jump="rejected" style="text-decoration:none;color:inherit"><b>${E(b)}</b><span style="text-decoration:underline">${E(t)}</span></a>`:`<div class="num${r?' r':''}"><b>${E(b)}</b><span>${E(t)}</span></div>`).join('');
   
