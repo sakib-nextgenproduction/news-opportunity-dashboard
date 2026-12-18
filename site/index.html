@@ -203,7 +203,7 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 
 <section class="view" id="v-competitors" aria-labelledby="t-comp">
   <h1 id="t-comp" class="ph">Competitor Ranking Opportunities</h1>
-  <p class="sub">Keywords from today's topics where external sites rank on Google UK and none of our 16 brands appears in the results checked. Keywords where one of our brands already ranks are listed separately at the bottom. Every row keeps its search, source, depth checked and date.</p>
+  <p class="sub">Keywords from today's topics where other sites' blogs and articles rank on Google UK and none of our 16 brands appears in the results checked. Only blog and article pages count as competitors; official and government pages, job listings, forums, help pages and course or product pages are listed separately. Keywords where one of our brands already ranks are listed separately at the bottom. Every row keeps its search, source, depth checked and date.</p>
   <div class="hl" id="hl-comp" aria-label="Competitor research summary"></div>
   <div class="dep" id="comp-dep" role="note"></div>
   <div class="ctrl">
@@ -741,6 +741,7 @@ button.bar.on .bl{color:var(--ink);font-weight:600}
 .ftile b{display:block;font-size:22px;font-weight:600;color:var(--ink)}.ftile span{display:block;font-size:13px;color:var(--ink2)}.ftile small{display:block;font-size:12px;color:var(--mut)}
 .gaps{margin:6px 0 0;padding-left:20px;display:grid;gap:9px}
 .gaps li b{display:block;font-size:14.5px}
+.ch{font-size:13px;font-weight:600;color:var(--mut);margin:4px 0 -4px}
 .gaps span{display:block;font-size:13.5px;color:var(--ink2);overflow-wrap:anywhere}
 .gaps small{display:block;font-size:12.5px;color:var(--mut)}
 @media(max-width:700px){
@@ -1093,11 +1094,13 @@ function renderComp(){
   $('c-list').innerHTML=L.length?L.map(r=>{const sts=status[r.id]?.status||'new';const vcls=r.verification==='Verified'?'ver':r.verification==='Domains only'?'warn':'';
     return `<details class="crow"><summary>
       <div class="cmain"><div class="ckw">${E(r.keyword)}</div><div class="row"><span class="pill">${E(r.topic)}</span><span class="pill brand">${E(r.recommended_brand)}</span><span class="pill ${vcls}">${E(r.verification)}</span><span class="pill">${E(r.intent)}</span>${sts!=='new'?`<span class="pill">${E(CST[sts])}</span>`:''}</div></div>
-      <div class="cside"><b>${r.competitors.length?r.competitors.filter(c=>!/Official|Forum/.test(c.kind)).length:'—'}</b><span>${r.competitors.length?(r.verification==='Verified'?'competitor pages':'competitor sites'):'not checked'}</span></div>
+      <div class="cside"><b>${r.verification==='Not checked'?'—':r.competitors.length}</b><span>${r.verification==='Verified'?'competitor blogs':r.verification==='Domains only'?'competitor sites':'not checked'}</span></div>
     </summary><div class="cbody">
       <dl class="kv"><dt>Our brand status</dt><dd>${E(r.status_note)}</dd><dt>Suggested action</dt><dd>${E(r.action)}</dd><dt>Search intent</dt><dd>${E(r.intent)} <span class="msg">(${E(r.intent_source)})</span></dd><dt>SERP source</dt><dd>${E(r.source||'None yet')}</dd><dt>Search and depth</dt><dd>"${E(r.query)}" on ${E(r.engine)}${r.depth?` · ${E(r.depth)} results checked`:''}</dd><dt>Verified on</dt><dd>${E(r.checked_on||'Not checked')}</dd></dl>
       ${r.serp_note?`<p class="msg">${E(r.serp_note)}</p>`:''}
-      ${r.competitors.length?`<div class="scroll"><table class="tbl stack"><thead><tr><th>${r.verification==='Verified'?'Google position':'Order recorded'}</th><th>Competitor domain</th><th>Ranking page title</th><th>Page type</th></tr></thead><tbody>${r.competitors.map(c=>`<tr><td><b>${E(c.position??('#'+c.order))}</b></td><td>${E(c.domain)}</td><td>${c.url?`<a href="${U(c.url)}" target="_blank" rel="noopener">${E(c.title||c.url)}</a>`:'<span class="msg">Page not recorded</span>'}</td><td>${E(c.kind)}</td></tr>`).join('')}</tbody></table></div>`:''}
+      <h4 class="ch">Competitor blogs ranking for this keyword</h4>
+      ${r.competitors.length?`<div class="scroll"><table class="tbl stack"><thead><tr><th>${r.verification==='Verified'?'Google position':'Order recorded'}</th><th>Competitor</th><th>Blog or article title</th></tr></thead><tbody>${r.competitors.map(c=>`<tr><td><b>${E(c.position??('#'+c.order))}</b></td><td>${E(c.domain)}</td><td>${c.url?`<a href="${U(c.url)}" target="_blank" rel="noopener">${E(c.title||c.url)}</a>`:'<span class="msg">Page not recorded</span>'}</td></tr>`).join('')}</tbody></table></div>`:`<p class="msg">${r.verification==='Not checked'?'Not checked yet.':'No competitor blogs in the results checked.'}</p>`}
+      ${(r.other_results||[]).length?`<details class="cl"><summary>Other results not counted as competitors (${r.other_results.length}): official sites, job listings, forums, help pages, course pages</summary><ul>${r.other_results.map(c=>`<li>${c.position!=null?'#'+E(c.position)+' ':''}${c.url?`<a href="${U(c.url)}" target="_blank" rel="noopener">${E(c.title||c.domain)}</a>`:E(c.domain)}<span>${E(c.domain)} · ${E(c.kind)}</span></li>`).join('')}</ul></details>`:''}
       <div class="dl"><a class="btn ghost" href="${U(r.google_url)}" target="_blank" rel="noopener">View Google UK results ↗</a>
       <label class="stl">Status <select class="st" data-st="${E(r.id)}">${Object.entries(CST).map(([k,t])=>`<option value="${k}"${k===sts?' selected':''}>${E(t)}</option>`).join('')}</select></label>
       <a href="#" data-open="${E(r.opportunity)}">Open the suggestion</a></div>
@@ -1168,13 +1171,13 @@ function renderHighlights(){
      <div class="panel"><span class="lbl">Stories kept in the last 7 days, by source</span>${bars([...S].sort((a,b)=>(b.kept_7d||0)-(a.kept_7d||0)).map(s=>({l:s.publisher+(s.status==='failed'?' (failed)':s.status==='not_run'?' (waiting)':''),v:s.kept_7d||0})))}</div></div>`}
   // Competitors summary
   {const C=D.competitors||{rows:[]};const v=C.rows.filter(r=>r.verification==='Verified').length,d=C.rows.filter(r=>r.verification==='Domains only').length;
-   const dom={};C.rows.forEach(r=>r.competitors.filter(c=>!/Official|Forum/.test(c.kind)).forEach(c=>dom[c.domain]=(dom[c.domain]||0)+1));
+   const dom={};C.rows.forEach(r=>r.competitors.forEach(c=>dom[c.domain]=(dom[c.domain]||0)+1));
    const cv=$('c-ver').value;const t=(val,b,l,sub)=>`<button type="button" class="tile ftile${cv===val?' on':''}" data-f="c-ver:${E(val)}" aria-pressed="${cv===val}"><b>${E(b)}</b><span>${E(l)}</span><small>${E(sub)}</small></button>`;
    const gaps=C.rows.filter(r=>r.verification==='Verified').slice(0,5);
    $('hl-comp').innerHTML=`<div class="hl-grid"><div class="hl-main"><div class="panel"><span class="lbl">Keywords tracked from today's topics (click a tile to filter)</span><div class="tiles">${t('Verified',v,'page-level verified','Google UK positions and URLs')}${t('Domains only',d,'domain-level evidence','Google UK, domains only')}${t('Not checked',C.rows.length-v-d,'not checked yet','needs a SERP provider')}<a class="tile ftile" href="#c-own" data-jump-own><b>${(C.existing_brand_rankings||[]).length}</b><span>already rank</span><small>for one of our brands ↓</small></a></div>
        ${activeFilter([['c-ver','Verification'],['c-dom','Competitor']])}
-       <span class="lbl" style="margin-top:14px">Strongest verified gaps</span>${gaps.length?`<ol class="gaps">${gaps.map(r=>{const c=r.competitors.find(x=>!/Official|Forum/.test(x.kind))||r.competitors[0];return `<li><b>${E(r.keyword)}</b><span>Top competitor: #${E(c.position)} <a href="${U(c.url)}" target="_blank" rel="noopener">${E(c.domain)}${E(new URL(c.url).pathname.slice(0,48))}</a></span><small>${E(r.competitor_blogs)} competitor blogs · ${E(r.depth)} Google UK results checked (2 pages) · ${E(r.checked_on)} · for ${E(r.recommended_brand)}</small></li>`}).join('')}</ol>`:'<p class="msg">No page-level verified gaps yet.</p>'}</div></div>
-     <div class="panel"><span class="lbl">Competitor sites appearing most often (click to filter; official and forum sites left out)</span>${Object.keys(dom).length?bars(Object.entries(dom).sort((a,b)=>b[1]-a[1]).slice(0,10).map(([l,v])=>({l,v,t:v+' keyword'+(v>1?'s':''),f:'c-dom:'+l}))):'<p class="msg">No ranking evidence yet.</p>'}</div></div>`}
+       <span class="lbl" style="margin-top:14px">Strongest verified gaps</span>${gaps.length?`<ol class="gaps">${gaps.map(r=>{const c=r.competitors[0];if(!c)return '';return `<li><b>${E(r.keyword)}</b><span>Top competitor blog: #${E(c.position)} <a href="${U(c.url)}" target="_blank" rel="noopener">${E(c.domain)}${E(new URL(c.url).pathname.slice(0,48))}</a></span><small>${E(r.competitor_blogs)} competitor blogs · ${E(r.depth)} Google UK results checked (2 pages) · ${E(r.checked_on)} · for ${E(r.recommended_brand)}</small></li>`}).join('')}</ol>`:'<p class="msg">No page-level verified gaps yet.</p>'}</div></div>
+     <div class="panel"><span class="lbl">Sites whose blogs rank most often (click to filter)</span>${Object.keys(dom).length?bars(Object.entries(dom).sort((a,b)=>b[1]-a[1]).slice(0,10).map(([l,v])=>({l,v,t:v+' keyword'+(v>1?'s':''),f:'c-dom:'+l}))):'<p class="msg">No ranking evidence yet.</p>'}</div></div>`}
 }
 
 /* ---------- routing & events ---------- */

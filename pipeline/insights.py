@@ -129,17 +129,36 @@ ARTICLE = re.compile(r'/(blog|blogs|news|article|articles|insights?|guides?|reso
 PRODUCT = re.compile(r'/(courses?|training|product|products|pricing|shop|qualifications?|certifications?|solutions?|services?)(/|$)', re.I)
 
 
-def page_kind(u):
+JOBS = re.compile(r'(indeed\.|reed\.co\.uk|totaljobs\.com|glassdoor\.|cv-library\.co\.uk|monster\.|jobsite\.co\.uk|adzuna\.|guardianjobs|nhsjobs|civilservicejobs|ziprecruiter\.|simplyhired\.)')
+DOCS = re.compile(r'^(support|docs|learn|help|developer|developers|kb|adoption)\.')
+ARTICLE_TITLE = re.compile(r'(^what (is|are|does)\b|^how (to|do|does|can)\b|^why\b|\bexplained\b|\bguide\b|\btips\b|\bvs\.?\b|\bversus\b|\bbest\b.*\b(20\d\d|tools|ways)\b|\bwhat you need to know\b|\b\d+ (ways|tips|steps|examples|reasons|things)\b|\?$|\bcomplete\b|\bintroduction\b|\bbeginner)', re.I)
+
+def page_kind(u, title=''):
+    """Classify a ranking page. Only 'Blog or article' pages count as competitors:
+    official and reference sites, job listings, forums and video, help documentation,
+    course or product pages, home pages and PDFs are other results, not blog competitors."""
     h, p = host(u), urlparse(u).path
     if OFFICIAL.search(h):
         return 'Official or reference'
+    if JOBS.search(h) or re.search(r'/(jobs?|vacanc(y|ies)|careers?)(/|$)', p, re.I):
+        return 'Job listing'
     if FORUM.search(h):
-        return 'Forum or social'
+        return 'Forum, social or video'
+    if p.lower().endswith('.pdf'):
+        return 'Document (PDF)'
+    if DOCS.search(h) or re.search(r'/(docs|documentation|help|support)(/|$)', p, re.I):
+        return 'Help documentation'
     if ARTICLE.search(p):
         return 'Blog or article'
     if PRODUCT.search(p):
         return 'Course or product page'
+    if p.strip('/') == '':
+        return 'Home page'
+    slug = [x for x in p.split('/') if x]
+    if ARTICLE_TITLE.search(title or '') or (slug and len(slug[-1].split('-')) >= 4):
+        return 'Blog or article'
     return 'Other page'
+
 
 
 def competitor_opportunities(opps, brands_registry, demand):
@@ -180,18 +199,22 @@ def competitor_opportunities(opps, brands_registry, demand):
             if full:
                 res = full.get('results', [])
                 ours = [dict(r, brand=our_brand(r['url'])) for r in res if our_brand(r['url'])]
-                comp = [dict(r, domain=host(r['url']), kind=page_kind(r['url'])) for r in res if not our_brand(r['url'])]
+                ext = [dict(r, domain=host(r['url']), kind=page_kind(r['url'], r.get('title', ''))) for r in res if not our_brand(r['url'])]
+                comp = [c for c in ext if c['kind'] == 'Blog or article']
                 n_org = full.get('organic_results_found', len(res))
                 ev = {'verification': 'Verified', 'checked_on': full.get('checked_on'), 'depth': n_org,
                       'source': full.get('source'), 'query': kw, 'engine': full.get('engine') or 'google.co.uk', 'file': full.get('file')}
                 if ours:
                     existing.append(dict(base, **ev, brand_rankings=[{'brand': r['brand'], 'position': r['pos'], 'url': r['url'], 'title': r.get('title', '')} for r in ours]))
                     continue
-                blogs = [c for c in comp if c['kind'] == 'Blog or article']
+                others = [c for c in ext if c['kind'] != 'Blog or article']
                 rows.append(dict(base, **ev, status_note=f"None of our 16 brands in the {n_org} Google UK organic results checked (first two results pages); deeper results not checked",
                                  competitors=[{'position': c['pos'], 'domain': c['domain'], 'title': c.get('title', ''), 'url': c['url'], 'kind': c['kind']} for c in comp],
-                                 competitor_blogs=len(blogs),
-                                 action='Create a content cluster (pillar and supporting posts)' if len(blogs) >= 3 else 'Create a new blog post'))
+                                 other_results=[{'position': c['pos'], 'domain': c['domain'], 'title': c.get('title', ''), 'url': c['url'], 'kind': c['kind']} for c in others],
+                                 competitor_blogs=len(comp),
+                                 action=('Create a content cluster (pillar and supporting posts)' if len(comp) >= 3 else
+                                         'Create a new blog post' if comp else
+                                         'Write a blog post: no competitor blogs rank yet, the results are official, product or help pages')))
                 continue
             part = partial.get(kw.lower())
             if part:
@@ -203,12 +226,15 @@ def competitor_opportunities(opps, brands_registry, demand):
                     existing.append(dict(base, **ev, brand_rankings=[{'brand': our_brand('https://' + d), 'position': None, 'order': i, 'url': '', 'title': ''} for i, d in ours]))
                     continue
                 rows.append(dict(base, **ev, status_note=f"No configured brand among the {len(part['top'])} domains recorded; deeper results not checked",
-                                 competitors=[{'position': None, 'order': i + 1, 'domain': d, 'title': '', 'url': '', 'kind': page_kind('https://' + d + '/')} for i, d in enumerate(part['top'])],
+                                 competitors=[{'position': None, 'order': i + 1, 'domain': d, 'title': '', 'url': '', 'kind': 'Page type not recorded'} for i, d in enumerate(part['top'])
+                                              if not (OFFICIAL.search(d) or FORUM.search(d) or JOBS.search(d))],
+                                 other_results=[{'position': None, 'order': i + 1, 'domain': d, 'title': '', 'url': '', 'kind': page_kind('https://' + d + '/')} for i, d in enumerate(part['top'])
+                                                if OFFICIAL.search(d) or FORUM.search(d) or JOBS.search(d)],
                                  competitor_blogs=None, serp_note=part['note'],
                                  action='Verify page-level rankings before writing'))
                 continue
             rows.append(dict(base, verification='Not checked', checked_on=None, depth=0, source=None, query=kw, engine='google.co.uk',
-                             status_note='No Google UK ranking data yet: needs a SERP data provider', competitors=[], competitor_blogs=None,
+                             status_note='No Google UK ranking data yet: needs a SERP data provider', competitors=[], other_results=[], competitor_blogs=None,
                              action='Check Google UK rankings first'))
     order = {'Verified': 0, 'Domains only': 1, 'Not checked': 2}
     rows.sort(key=lambda r: (order[r['verification']], -(r['competitor_blogs'] or 0), r['topic'], r['keyword']))
