@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T14:13:02+00:00",
+ "collected_at": "2026-12-18T14:51:13+00:00",
  "runs": [
   {
    "geo": "GB",
@@ -30,11 +30,198 @@
  "items": [
   {
    "geo": "GB",
+   "query": "xbox free play days",
+   "traffic": "200+",
+   "published": "2026-12-18T14:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Free Play Days – Call of Duty: Modern Warfare 4, NBA 2K27, Palworld, Mega Man Legacy Collection 2, and More",
+     "url": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/",
+     "source": "XBOX Wire"
+    },
+    {
+     "title": "Free Play Days: Try These Xbox Games For Free (December 17-20)",
+     "url": "https://www.purexbox.com/news/2026/12/free-play-days-try-these-xbox-games-for-free-december-17-20",
+     "source": "Pure Xbox"
+    },
+    {
+     "title": "All Xbox owners get six free games to play, no Xbox Game Pass required – but be quick, they won't be there forever",
+     "url": "https://www.t3.com/tech/gaming/all-xbox-owners-get-six-free-games-to-play-no-xbox-game-pass-required-but-be-quick-they-wont-be-there-forever",
+     "source": "T3"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "sex pistols",
+   "traffic": "100+",
+   "published": "2026-12-18T14:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Sex Pistols Cancel Tour After Steve Jones’ Hospitalization",
+     "url": "https://pitchfork.com/story/sex-pistols-cancel-tour-after-steve-jones-hospitalization/",
+     "source": "Pitchfork"
+    },
+    {
+     "title": "\"Heartbroken\" Sex Pistols and Frank Carter now cancel final shows together under doctor's orders for Steve Jones",
+     "url": "https://www.nme.com/news/music/heartbroken-sex-pistols-and-frank-carter-now-cancel-final-shows-together-under-doctors-orders-for-steve-jones-3979322",
+     "source": "NME"
+    },
+    {
+     "title": "Sex Pistols cancel London homecoming shows due to Steve Jones illness",
+     "url": "https://www.independent.co.uk/arts-entertainment/music/news/sex-pistols-cancelled-live-tour-london-steve-jones-b3105233.html",
+     "source": "The Independent"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "old firm",
+   "traffic": "100+",
+   "published": "2026-12-18T14:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Scottish Gossip: Tahirovic, Yegbe, Doumbia, Hassan, Mheuka, Cameron",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cr8688q9yxleo",
+     "source": "BBC"
+    },
+    {
+     "title": "Bosnian World Cup star claims he turned down Celtic and Rangers last summer",
+     "url": "https://www.thescottishsun.co.uk/sport/17203864/bosnian-world-cup-star-celtic-rangers-transfer/",
+     "source": "The Scottish Sun"
+    },
+    {
+     "title": "Celtic midfield target Benjamin Tahirovic reveals he opted against Parkhead move to join Genk",
+     "url": "https://www.67hailhail.com/transfers/celtic-midfield-target-benjamin-tahirovic-reveals-he-opted-against-parkhead-move-to-join-genk/",
+     "source": "67 Hail Hail"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "nico de boinville",
+   "traffic": "100+",
+   "published": "2026-12-18T14:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "‘Without him, I wouldn’t be anywhere’ - Nico de Boinville explains debt to Nicky Henderson and says legendary trainer is still ‘absolutely buzzing’",
+     "url": "https://www.racingpost.com/news/people/jockeys/without-him-i-wouldnt-be-anywhere-nico-de-boinville-explains-debt-to-nicky-henderson-and-says-legendary-trainer-is-still-absolutely-buzzing-akRsC8b6YoZd/",
+     "source": "Racing Post"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "man city premier league appeal",
+   "traffic": "1000+",
+   "published": "2026-12-18T14:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Players will be happy to join Man City - Maresca",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo",
+     "source": "BBC"
+    },
+    {
+     "title": "Man City transfer news: Enzo Maresca says appeal over Premier League charges will not impact players wanting to join in January window",
+     "url": "https://www.skysports.com/football/news/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "Denial or acceptance: The dilemma facing Manchester City fans",
+     "url": "https://www.nytimes.com/athletic/7870234/2026/12/18/manchester-city-fan-survey-punishment-future-premier-league/",
+     "source": "The New York Times"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "cher",
+   "traffic": "200+",
+   "published": "2026-12-18T14:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
+     "url": "https://www.bbc.co.uk/news/articles/c64gnyv3kd87o",
+     "source": "BBC"
+    },
+    {
+     "title": "Glastonbury buys more land to tackle overcrowding and queues",
+     "url": "https://www.thetimes.com/uk/media/article/glastonbury-festival-worthy-farm-capacity-m59lfvxrt",
+     "source": "The Times"
+    },
+    {
+     "title": "Glastonbury Festival to contribute £1 ticket levy to LIVE Trust from 2027",
+     "url": "https://www.radiox.co.uk/festivals/glastonbury/to-contribute-1-pound-ticket-levy-to-live-trust-from-2027/",
+     "source": "Radio X"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "naza",
+   "traffic": "200+",
+   "published": "2026-12-18T14:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "From a QR code to a counter-film: the backlash against NAZA",
+     "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/18/from-a-qr-code-to-a-counter-film-the-backlash-against-naza",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Documentary 'NAZA' examines the civilian casualties of Israel's war in Gaza",
+     "url": "https://www.pbs.org/newshour/show/documentary-naza-examines-the-civilian-casualties-of-israels-war-in-gaza",
+     "source": "PBS"
+    },
+    {
+     "title": "Watching ‘Naza’ and facing the destruction of Gaza",
+     "url": "https://forward.com/opinion/868938/watching-naza-documentary-and-jerusalem-riots-facing-destruction-in-gaza/",
+     "source": "The Forward"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "nocturne episode 9",
+   "traffic": "100+",
+   "published": "2026-12-18T14:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Nocturne can’t even make twin killers and a mine escape fun",
+     "url": "https://www.avclub.com/nocturne-recap-season-1-episode-9-reunion",
+     "source": "A.V. Club"
+    },
+    {
+     "title": "Nocturne season 1 episode 9 recap: Escaping the Walters",
+     "url": "https://showsnob.com/nocturne-season-1-episode-9-recap",
+     "source": "Show Snob"
+    },
+    {
+     "title": "Walter Escaped Prison?! The Manhunt Just Went Full Survival Mode",
+     "url": "https://www.mcgoo.com.au/walter-escaped-prison-the-manhunt-just-went-full-survival-mode/",
+     "source": "www.mcgoo.com.au"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
    "query": "tom shaw",
    "traffic": "200+",
    "published": "2026-12-18T14:00:00Z",
    "topic": "other",
    "news": [
+    {
+     "title": "Tom Shaw joins as First-Team Assistant Coach",
+     "url": "https://www.wwfc.com/news/2026/december/18/tom-shaw-joins/",
+     "source": "Wycombe Wanderers Football Club"
+    },
     {
      "title": "Former Lincoln City Head Coach Bags League One Role",
      "url": "https://staceywest.net/2026/12/18/former-lincoln-city-head-coach-bags-league-one-role/",
@@ -44,11 +231,6 @@
      "title": "Wycombe Wanderers appoint former Lincoln City boss as assistant coach",
      "url": "https://www.bucksfreepress.co.uk/highwycombe/26829358.ex-lincoln-city-boss-tom-shaw-joins-wycombe-wanderers/",
      "source": "Bucks Free Press"
-    },
-    {
-     "title": "Sacked Lincoln City Boss Finds New League One Role",
-     "url": "https://footballlowdown.com/sacked-lincoln-city-boss-finds-new-league-one-role/",
-     "source": "Football Lowdown"
     }
    ]
   },
@@ -57,8 +239,13 @@
    "query": "explosive",
    "traffic": "200+",
    "published": "2026-12-18T13:50:00Z",
-   "topic": "education",
+   "topic": "other",
    "news": [
+    {
+     "title": "2 children injured in explosion in rural Hama",
+     "url": "https://hawarnews.com/en/2-children-injured-in-explosion-in-rural-hama",
+     "source": "ANHA"
+    },
     {
      "title": "Grenade thrown at home of Arab family in northern Israel; Shin Bet, police suspect nationalist crime",
      "url": "https://www.timesofisrael.com/liveblog_entry/grenade-thrown-at-home-of-arab-family-in-northern-israel-shin-bet-police-suspect-nationalist-crime/",
@@ -68,227 +255,169 @@
      "title": "Explosive Device Thrown in Hadera: Blast Recorded Near Arab Family Homes, Suspects Fled",
      "url": "https://www.ynetnews.com/article/csi9ynzpt",
      "source": "Ynetnews"
-    },
-    {
-     "title": "Suspected explosives found in garden near school",
-     "url": "https://www.bbc.co.uk/news/articles/cw4gnngpvn31o",
-     "source": "BBC"
     }
    ]
   },
   {
-   "geo": "GB",
-   "query": "cornwall live",
-   "traffic": "100+",
-   "published": "2026-12-18T13:40:00Z",
+   "geo": "US",
+   "query": "richard allen",
+   "traffic": "1000+",
+   "published": "2026-12-18T14:30:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Church leader to be sentenced for molesting women for years",
-     "url": "https://www.cornwalllive.com/news/cornwall-news/cornwall-church-leader-sentenced-molesting-11284918",
-     "source": "Cornwall Live"
+     "title": "Richard Allen's convictions overturned by state appeals court in Delphi murders case",
+     "url": "https://www.wthr.com/article/news/crime/delphi-girls-murdered/richard-allen-convictions-overturned-by-state-appeals-court-delphi-murders-case/531-470becdd-1b4e-42ae-99ee-c95f558aab83",
+     "source": "WTHR"
     },
     {
-     "title": "Sentencing of former Methodist minister Rev Steven Wild due today",
-     "url": "https://www.thepost.uk.com/news/courts/sentencing-of-former-methodist-minister-due-today-982227",
-     "source": "Cornish & Devon Post"
+     "title": "Richard Allen’s conviction overturned in 2017 Delphi Murders case",
+     "url": "https://www.wishtv.com/news/crime-watch-8/richard-allen-conviction-overturned-appeals-court/",
+     "source": "WISH-TV"
     },
     {
-     "title": "Traffic chaos after two incidents on major Cornwall A-roads",
-     "url": "https://www.cornwalllive.com/news/cornwall-news/traffic-chaos-after-two-incidents-11285744",
-     "source": "Cornwall Live"
+     "title": "Richard Allen’s Murder Conviction in Delphi Murders Overturned",
+     "url": "https://wibc.com/905747/richard-allens-murder-conviction-in-delphi-murders-overturned/",
+     "source": "WIBC 93.1 FM"
     }
    ]
   },
   {
-   "geo": "GB",
-   "query": "louise millington",
-   "traffic": "2000+",
-   "published": "2026-12-18T13:30:00Z",
+   "geo": "US",
+   "query": "nick cannon",
+   "traffic": "500+",
+   "published": "2026-12-18T14:30:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Sir Ranulph Fiennes’s wife stripped of power of attorney",
-     "url": "https://www.telegraph.co.uk/news/2026/12/18/ranulph-fiennes-wife-stripped-of-power-of-attorney/",
-     "source": "The Telegraph"
+     "title": "Nick Cannon has shared 12 children with 6 women. Meet the mothers of his kids.",
+     "url": "https://www.yahoo.com/entertainment/tv/article/nick-cannon-has-shared-12-children-with-6-women-meet-the-mothers-of-his-kids-105839734.html",
+     "source": "Yahoo"
     },
     {
-     "title": "Ranulph Fiennes’s wife stripped of power of attorney by court",
-     "url": "https://www.thetimes.com/uk/law/article/ranulph-fiennes-wife-power-of-attorney-stripped-l6hjtrks9",
-     "source": "The Times"
+     "title": "Nick Cannon has 12 kids. Why he's 'not gonna say no' to having more",
+     "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/nick-cannon-netflix-raising-the-cannons-fatherhood-mariah-carey/93158813007/",
+     "source": "USA Today"
     },
     {
-     "title": "Ranulph Fiennes’ friends to seek court order to see explorer before ‘it’s too late’",
-     "url": "https://www.independent.co.uk/news/uk/home-news/ranulph-fiennes-courts-wife-b3099187.html",
-     "source": "The Independent"
+     "title": "Nick Cannon Shares the Jingle That Helps Him Remember All His 12 Kids’ Names",
+     "url": "https://www.today.com/parents/dads/nick-cannon-song-remember-names-12-kids-rcna613886",
+     "source": "TODAY.com"
     }
    ]
   },
   {
-   "geo": "GB",
-   "query": "jessica biel",
-   "traffic": "200+",
-   "published": "2026-12-18T13:30:00Z",
+   "geo": "US",
+   "query": "marlo thomas moves after phil donahue",
+   "traffic": "500+",
+   "published": "2026-12-18T14:20:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Jessica Biel admits deep resentment over Justin Timberlake’s acting career: ‘This is f–ked up’",
-     "url": "https://pagesix.com/2026/12/17/celebrity-news/jessica-biel-admits-resentment-over-husband-justin-timberlakes-acting-career/",
-     "source": "Page Six"
-    },
-    {
-     "title": "Justin Timberlake Felt ‘Abandoned’ After Jessica Biel Took Role That Kept Her from Tour",
-     "url": "https://people.com/justin-timberlake-felt-abandoned-after-jessica-biel-took-role-that-kept-her-from-tour-12383873",
+     "title": "Marlo Thomas Moved Out of Apartment She Shared with Phil Donahue (Exclusive)",
+     "url": "https://people.com/marlo-thomas-moved-out-apartment-phil-donahue-exclusive-12389871",
      "source": "People.com"
     },
     {
-     "title": "Jessica Biel Reveals Her NSFW First Instinct When Dating Justin Timberlake",
-     "url": "https://www.tmz.com/2026/12/18/jessica-biel-immediately-wanted-to-sleep-with-justin-timberlake/",
-     "source": "TMZ"
+     "title": "Marlo Thomas Reveals the Emotional Decision That Helped Her Start a New Chapter After Phil Donahue's Death",
+     "url": "https://parade.com/celebrities/marlo-thomas-reveals-the-emotional-decision-that-helped-her-start-a-new-chapter-after-phil-donahues-death",
+     "source": "Parade Magazine"
     }
    ]
   },
   {
-   "geo": "GB",
-   "query": "crime",
+   "geo": "US",
+   "query": "apple settlement claim",
+   "traffic": "500+",
+   "published": "2026-12-18T14:10:00Z",
+   "topic": "ai_it",
+   "news": [
+    {
+     "title": "iPhone owners have until Monday to claim up to $95 in the Apple smartphone settlement",
+     "url": "https://tech.yahoo.com/phones/breaking-news/article/iphone-owners-have-until-monday-to-claim-up-to-95-in-the-apple-smartphone-settlement-203619641.html",
+     "source": "Yahoo Tech"
+    },
+    {
+     "title": "Apple customers could get $95, but should act fast",
+     "url": "https://www.cleveland.com/news/2026/12/apple-customers-could-get-95-but-should-act-fast.html",
+     "source": "Cleveland.com"
+    },
+    {
+     "title": "Deadline approaches to file a claim for Apple’s $250M settlement",
+     "url": "https://www.newsnationnow.com/business/tech/apple-iphone-user-settlement-payout-deadline/",
+     "source": "NewsNation"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "today show",
    "traffic": "200+",
-   "published": "2026-12-18T13:30:00Z",
+   "published": "2026-12-18T14:00:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "'We're tackling mental health, not crime': Why police want to stop answering these 999 calls",
-     "url": "https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo",
-     "source": "BBC"
+     "title": "Savannah Guthrie's mid-show appearance change on TODAY shocks co-stars — watch",
+     "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/savannah-guthries-mid-show-appearance-205638318.html",
+     "source": "Yahoo"
     },
     {
-     "title": "Should the police be responding to mental health calls?",
-     "url": "https://www.bbc.co.uk/news/videos/cmjeqqk02g4vo",
-     "source": "BBC"
+     "title": "Savannah Guthrie questions her own outfit choice as she steps out in bold leopard look on TODAY",
+     "url": "https://www.hellomagazine.com/us/940879/savannah-guthrie-questions-bold-outfit-choice/",
+     "source": "HELLO!"
     },
     {
-     "title": "Police may need to be stricter about response to mental health calls – Farrell",
-     "url": "https://www.suffolknews.co.uk/national/police-may-need-to-be-stricter-about-response-to-mental-health-calls-farrell-175718/",
-     "source": "Suffolk News"
-    }
-   ]
-  },
-  {
-   "geo": "GB",
-   "query": "when is will best hosting itv's this morning",
-   "traffic": "200+",
-   "published": "2026-12-18T13:30:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Strictly's Will Best lands major TV hosting job after announcing radio exit",
-     "url": "https://www.digitalspy.com/tv/reality-tv/a74740893/strictly-will-best-tv-hosting-this-morning/",
-     "source": "Digital Spy"
-    },
-    {
-     "title": "'Nervous' Strictly star Will Best bags huge new TV hosting job in 'pinch-me moment' after quitting radio show",
-     "url": "https://www.thesun.co.uk/tv/41427631/strictly-star-bags-huge-tv-job/",
-     "source": "The Sun"
-    },
-    {
-     "title": "Will Best to host This Morning with Josie Gibson next week as he admits he's 'nervous'",
-     "url": "https://www.tvguide.co.uk/articles/will-best-this-morning-christmas-guest-host/",
-     "source": "TVGuide.co.uk"
-    }
-   ]
-  },
-  {
-   "geo": "GB",
-   "query": "vera",
-   "traffic": "1000+",
-   "published": "2026-12-18T13:30:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Beloved ITV detective series starring Brenda Blethyn set for reboot – with a twist",
-     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/vera-itv-prequel-series-brenda-blethyn-b3104732.html",
-     "source": "The Independent"
-    },
-    {
-     "title": "Huge ITV drama Vera set to be rebooted just a year after being axed – but with a major twist",
-     "url": "https://www.thesun.co.uk/tv/41415023/vera-itv-drama-reboot-twist/",
-     "source": "The Sun"
-    },
-    {
-     "title": "Brenda Blethyn's beloved detective Vera tipped to return to screens in new prequel series played by new star",
-     "url": "https://www.radiotimes.com/tv/drama/vera-brenda-blethyn-prequel-itv-newsupdate/",
-     "source": "Radio Times"
-    }
-   ]
-  },
-  {
-   "geo": "GB",
-   "query": "colchester united f.c.",
-   "traffic": "200+",
-   "published": "2026-12-18T13:20:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Teddy Sheringham makes his feelings clear on Cowleys and Colchester’s future",
-     "url": "https://www.gazette-news.co.uk/sport/colchesterunited/26828288.teddy-sheringham-danny-cowley-colchester-united/",
-     "source": "Colchester Gazette"
-    },
-    {
-     "title": "BACK THE BOYS AT EXETER",
-     "url": "https://www.cu-fc.com/news/2026/december/18/back-the-boys-at-exeter/",
-     "source": "Colchester United FC"
-    },
-    {
-     "title": "Colchester Opens Ticket Sales for Exeter Away Match",
-     "url": "https://cwibc.co.id/en/colchester-exeter-away-tickets",
-     "source": "cwibc.co.id"
-    }
-   ]
-  },
-  {
-   "geo": "GB",
-   "query": "luke smith",
-   "traffic": "1000+",
-   "published": "2026-12-18T13:20:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Former Capital and Heart presenter Luke Smith dies",
-     "url": "https://radiotoday.co.uk/2026/12/former-capital-and-heart-presenter-luke-smith-dies/",
-     "source": "RadioToday – UK"
-    },
-    {
-     "title": "Capital and Heart radio presenter Luke Smith dies aged 43 after cancer battle as tributes pour in",
-     "url": "https://www.thesun.co.uk/tvandshowbiz/41432676/luke-smith-dies-cancer/",
-     "source": "The Sun"
-    },
-    {
-     "title": "Capital and Heart radio presenter Luke Smith dies aged 43",
-     "url": "https://metro.co.uk/2026/12/18/capital-heart-radio-presenter-luke-smith-dies-aged-43-29856092/",
-     "source": "Metro.co.uk"
+     "title": "Savannah Guthrie Switches Outfits During TODAY Broadcast",
+     "url": "https://demokratis.co.id/en/savannah-guthrie-switches-outfits-during-today-broadcast",
+     "source": "Demokratis.co.id"
     }
    ]
   },
   {
    "geo": "US",
    "query": "japan earthquake",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "published": "2026-12-18T13:50:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire",
-     "url": "https://www.foxweather.com/weather-news/magnitude-7-2-earthquake-strikes-off-coast-northern-japan",
-     "source": "FOX Weather"
+     "title": "Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued",
+     "url": "https://www.usatoday.com/story/news/world/2026/12/18/earthquake-japan-russa-at-magnitude-tsunami-threat/93292557007/",
+     "source": "USA Today"
     },
     {
-     "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
-     "url": "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68",
-     "source": "AP News"
+     "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
+     "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
+     "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-     "title": "Powerful earthquake of magnitude 7.2 strikes Japan; tsunami warning issued",
-     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/powerful-earthquake-of-magnitude-7-2-strikes-japan-tsunami-warning-issued/articleshow/136853549.cms",
-     "source": "The Times of India"
+     "title": "Magnitude 7.1 earthquake strikes Russia's Shikotan region, USGS says",
+     "url": "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/",
+     "source": "Reuters"
+    }
+   ]
+  },
+  {
+   "geo": "US",
+   "query": "the handmaid's tale",
+   "traffic": "500+",
+   "published": "2026-12-18T13:50:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Yvonne Strahovski unpacks surprise ‘Handmaid’s Tale’ reunion in ‘Bad Monkey’ Season 2",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/yvonne-strahovski-unpacks-surprise-handmaid-204500243.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Hulu Thriller Draws Handmaids Tale Comparisons as Bad Monkey Reunites Cast",
+     "url": "https://beritajejaring.co.id/en/handmaids-tale-thriller-cast-reunion",
+     "source": "BeritaJejaring.co.id"
+    },
+    {
+     "title": "'Mare of Easttown' Meets 'The Handmaid's Tale' in Hulu's 7-Part Thriller Miniseries",
+     "url": "https://collider.com/under-the-banner-of-heaven-mare-of-easttown-meets-handmaids-tale-hulu-thriller/",
+     "source": "Collider"
     }
    ]
   },
@@ -319,7 +448,7 @@
   {
    "geo": "US",
    "query": "world chess",
-   "traffic": "200+",
+   "traffic": "500+",
    "published": "2026-12-18T13:40:00Z",
    "topic": "other",
    "news": [
@@ -329,33 +458,33 @@
      "source": "Yahoo Finance UK"
     },
     {
+     "title": "World Chess Signs Exclusive Three Year Partnership Agreement",
+     "url": "https://www.limapagi.id/en/world-chess-exclusive-partnership",
+     "source": "Limapagi"
+    },
+    {
      "title": "Betby signs MoU to bring more chess events to sportsbooks",
      "url": "https://www.intergameonline.com/sports-betting/news/betby-signs-mou-to-bring-more-chess-events-to-sportsbooks",
      "source": "InterGame Online"
-    },
-    {
-     "title": "World Chess Signs Exclusive Partnership Memorandum With BETBY",
-     "url": "https://demokratis.co.id/en/world-chess-betby-partnership",
-     "source": "Demokratis.co.id"
     }
    ]
   },
   {
    "geo": "US",
    "query": "netflix",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "published": "2026-12-18T13:30:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
-     "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
-     "source": "ESPN"
-    },
-    {
      "title": "U.S. Congressional reps question FIFA over Netflix World Cup deal",
      "url": "https://www.nytimes.com/athletic/7871644/2026/12/18/netflix-fifa-world-cup-congress-moments-caucus/",
      "source": "The New York Times"
+    },
+    {
+     "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
+     "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
+     "source": "ESPN"
     },
     {
      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
@@ -365,154 +494,10 @@
    ]
   },
   {
-   "geo": "US",
-   "query": "hbomax",
-   "traffic": "500+",
-   "published": "2026-12-18T13:30:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "An R-Rated Batman Movie Is Climbing The HBO Max Streaming Charts",
-     "url": "https://www.bgr.com/2348078/batman-knightfall-part-1-r-rated-movie-streaming-hbo-max/",
-     "source": "BGR"
-    },
-    {
-     "title": "‘Batman: Knightfall Part 2: Knightquest’ Review: DC’s Most Brutal Batman Movie in Years Is Nearly Perfect",
-     "url": "https://collider.com/batman-knightfall-part-2-knightquest-review/",
-     "source": "Collider"
-    },
-    {
-     "title": "DC Studios' 76-Minute R-Rated Batman Sequel Is a Streaming Hit After Just 1 Day",
-     "url": "https://www.cbr.com/batman-knightfall-part-2-knightquest-superhero-success-pvod-december-2026/",
-     "source": "Comic Book Resources"
-    }
-   ]
-  },
-  {
-   "geo": "US",
-   "query": "stranger things",
-   "traffic": "200+",
-   "published": "2026-12-18T13:20:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Stranger Things Meets It: Welcome To Derry In Netflix’s 26-Part Sci-Fi Masterpiece",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/stranger-things-meets-welcome-derry-020017293.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "HBO’s Best Stephen King Adaptation Highlights What Stranger Things Was Missing",
-     "url": "https://screenrant.com/it-welcome-to-derry-more-horror-than-stranger-things/",
-     "source": "ScreenRant"
-    },
-    {
-     "title": "Stranger Things Season 6: Netflix Reveals What's Next for the Franchise After the Finale",
-     "url": "https://aktualita.co/en/entertainment/stranger-things-season-6-netflix-spinoff",
-     "source": "Aktualita.co"
-    }
-   ]
-  },
-  {
-   "geo": "US",
-   "query": "denny hamlin",
-   "traffic": "200+",
-   "published": "2026-12-18T13:20:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Denny Hamlin 2026 season in review",
-     "url": "https://www.nascar.com/news-media/2026/12/15/denny-hamlin-2026-season-in-review/",
-     "source": "NASCAR.com"
-    },
-    {
-     "title": "Autosport Top 50 of 2026: #8 Denny Hamlin",
-     "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-8-denny-hamlin/10883292/",
-     "source": "Autosport"
-    },
-    {
-     "title": "Denny Hamlin, Chase Briscoe Rehash Indianapolis Controversy",
-     "url": "https://heavy.com/sports/nascar/denny-hamlin-chase-briscoe-rehash-indianapolis-controversy/",
-     "source": "Heavy.com"
-    }
-   ]
-  },
-  {
-   "geo": "US",
-   "query": "cilia flores",
-   "traffic": "200+",
-   "published": "2026-12-18T13:10:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Así lucieron Maduro y Flores en su última audiencia ante la corte en Nueva York, a la cual accedió CNN",
-     "url": "https://cnnespanol.cnn.com/2026/12/17/eeuu/maduro-flores-defensa-corte-nueva-york-orix",
-     "source": "CNN en Español"
-    },
-    {
-     "title": "Juicio Nicolás Maduro y Cilia Flores: se presenta el rechazo a inmunidad ante jueza en Nueva York",
-     "url": "https://www.univision.com/noticias/juicio-nicolas-maduro-y-cilia-flores-se-presenta-el-rechazo-a-inmunidad-ante-jueza-en-nueva-york-video",
-     "source": "Univision"
-    },
-    {
-     "title": "Esta es la jueza latina que tuvo por primera vez a Maduro en su corte tras asumir su caso",
-     "url": "https://www.telemundo.com/noticias/edicion-noticias-telemundo/justicia/video/esta-es-la-jueza-latina-que-tuvo-por-primera-vez-a-maduro-en-su-corte-tras-asumir-su-caso-tmvo13255691",
-     "source": "Telemundo"
-    }
-   ]
-  },
-  {
-   "geo": "US",
-   "query": "jeremiah smith reacts teammate exit",
-   "traffic": "500+",
-   "published": "2026-12-18T13:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Ohio State QB Luke Fahey Responds After Jermaine Mathews’ Career Announcement",
-     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-qb-luke-fahey-150500227.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Ohio State Safety Jaylen McClain Declares for the 2027 NFL Draft",
-     "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166306/ohio-state-safety-jaylen-mcclain-is-reportedly-expected-to-enter-the-2027-nfl-draft",
-     "source": "Eleven Warriors"
-    },
-    {
-     "title": "What Jaylen McClain, Jermaine Mathews NFL decisions mean for Buckeyes",
-     "url": "https://www.on3.com/teams/ohio-state-buckeyes/news/what-jaylen-mcclain-jermaine-mathews-nfl-decisions-mean-for-buckeyes/",
-     "source": "On3"
-    }
-   ]
-  },
-  {
-   "geo": "US",
-   "query": "wisconsin measles amish outbreak",
-   "traffic": "500+",
-   "published": "2026-12-18T13:00:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Wisconsin eclipses Pennsylvania with most measles cases in US",
-     "url": "https://www.cidrap.umn.edu/measles/wisconsin-eclipses-pennsylvania-most-measles-cases-us",
-     "source": "CIDRAP"
-    },
-    {
-     "title": "Wisconsin leads the nation in measles cases. Are you immune?",
-     "url": "https://captimes.com/news/health/wisconsin-leads-the-nation-in-measles-cases-are-you-immune/article_51fb9966-5f1d-48bb-b068-b7f10a9550a3.html",
-     "source": "The Capital Times"
-    },
-    {
-     "title": "Gaining access to the heart of Wisconsin’s measles outbreak",
-     "url": "https://www.nbcnews.com/news/us-news/gaining-access-heart-wisconsins-measles-outbreak-rcna615216",
-     "source": "NBC News"
-    }
-   ]
-  },
-  {
    "geo": "IN",
-   "query": "gulf giants vs dubai capitals players",
-   "traffic": "200+",
-   "published": "2026-12-18T14:00:00Z",
+   "query": "gulf giants vs dubai capitals match scorecard",
+   "traffic": "1000+",
+   "published": "2026-12-18T14:40:00Z",
    "topic": "other",
    "news": [
     {
@@ -534,224 +519,256 @@
   },
   {
    "geo": "IN",
-   "query": "রোহিত শর্মা",
+   "query": "एचएएल तेजस",
    "traffic": "200+",
+   "published": "2026-12-18T14:40:00Z",
+   "topic": "other",
+   "news": []
+  },
+  {
+   "geo": "IN",
+   "query": "rahmanullah gurbaz",
+   "traffic": "200+",
+   "published": "2026-12-18T14:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "IPL 2027 Player auction analysis Bowlers rule the roost as IPL franchises spend big in Goa",
+     "url": "https://www.cricbuzz.com/cricket-news/141321/ipl-2027-player-auction-analysis-bowlers-rule-the-roost-as-ipl-franchises-spend-big-in-goa-cricbuzzcom",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "MI’s slingshot of hope for slinger: Matheesha Pathirana comes with record Rs 28 crore bid",
+     "url": "https://www.telegraphindia.com/sports/mumbai-indians-back-matheesha-pathiranas-recovery-with-rs-28-crore-bid-at-ipl-mini-auction-prnt/cid/2194756",
+     "source": "Telegraph India"
+    },
+    {
+     "title": "We have rated Matheesha Pathirana highly for a long time: Akash Ambani",
+     "url": "https://www.iplt20.com/videos/s-we-have-rated-matheesha-pathirana-highly-for-a-long-time-akash-ambani-49pgkj",
+     "source": "IPL"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "nagarjuna",
+   "traffic": "500+",
+   "published": "2026-12-18T14:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "‘Don’t owe anyone explanation except my family’: Nagarjuna slams Netflix over misleading 'Megaverse' promo",
+     "url": "https://www.deccanherald.com/entertainment/dont-owe-anyone-explanation-except-my-family-nagarjuna-slams-netflix-over-misleading-megaverse-promo-4259379",
+     "source": "Deccan Herald"
+    },
+    {
+     "title": "Nagarjuna's Stunning Revelation: 'I Bought A House For Tabu'",
+     "url": "https://www.rediff.com/movies/report/nagarjunas-stunning-revelation-i-bought-a-house-for-tabu/20261217.htm",
+     "source": "Rediff.com"
+    },
+    {
+     "title": "Nagarjuna slams Netflix for 'clickbaiting' his remarks about Tabu | 'Don't owe anyone explanation except my family' | Inshorts",
+     "url": "https://inshorts.com/en/news/nagarjuna-slams-netflix-for--clickbaiting--his-remarks-about-tabu-1797589786352",
+     "source": "Inshorts"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "earthquake",
+   "traffic": "2000+",
+   "published": "2026-12-18T14:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Powerful earthquake of magnitude 7.2 strikes Japan; tsunami warning issued",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/powerful-earthquake-of-magnitude-7-2-strikes-japan-tsunami-warning-issued/articleshow/136853549.cms",
+     "source": "The Times of India"
+    },
+    {
+     "title": "Earthquake of magnitude 7.2 strikes Japan's Hokkaido, no danger of tsunami",
+     "url": "https://www.ndtv.com/world-news/earthquake-of-magnitude-7-2-strikes-japans-hokkaido-no-danger-of-tsunami-12483655",
+     "source": "NDTV"
+    },
+    {
+     "title": "Earthquake: Powerful 7.2 magnitude quake jolts region, no Tsunami warning issued",
+     "url": "https://www.india.com/news/world/earthquake-powerful-7-2-magnitude-quake-jolts-region-no-tsunami-warning-issued-8554679/",
+     "source": "India.com"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "ಮೋಹನ್ ಭಾಗವತ್",
+   "traffic": "500+",
+   "published": "2026-12-18T14:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "ಮಹಿಳೆಯ ಆರೋಗ್ಯಕ್ಕೆ ಮೂರು ಮಕ್ಕಳು ಒಳ್ಳೆಯದು ಎಂದ ಆರೆಸ್ಸೆಸ್‌ ಚೀಫ್‌ ಮೋಹನ್‌ ಭಾಗವತ್‌",
+     "url": "https://kannada.asianetnews.com/india-news/mohan-bhagwat-world-hindu-congress-2026-three-children-per-family-tfr-san/articleshow-vvgnzgh",
+     "source": "Asianet News Kannada"
+    },
+    {
+     "title": "ಸನಾತನ ಧರ್ಮವೇ ಹಿಂದೂ ರಾಷ್ಟ್ರ: ಹಿಂದೂಗಳು ಕ್ಷಮೆ ಕೇಳುವ ಅಗತ್ಯವಿಲ್ಲ ಎಂದ ಮೋಹನ್ ಭಾಗವತ್",
+     "url": "https://tv9kannada.com/national/mohan-bhagwat-sanatana-dharma-is-hindu-nations-core-no-apology-needed-1274736.html",
+     "source": "TV9 Kannada"
+    },
+    {
+     "title": "ಭಾರತದ ಏಳಿಗೆ ಶೋಷಣೆಯಿಂದಲ್ಲ, ನಿಸ್ವಾರ್ಥ ಸೇವೆಯಿಂದ ರೂಪಗೊಳ್ಳಬೇಕು: ಮೋಹನ್ ಭಾಗವತ್ | Mohan Bhagwat",
+     "url": "https://www.vijayavani.net/news/national/indias-progress-should-be-shaped-not-domination-but-by-selfless-service-mohan-bhagwat",
+     "source": "Vijayavani | Kannada News"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "मध्य प्रदेश",
+   "traffic": "500+",
+   "published": "2026-12-18T14:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "मध्य प्रदेश: सिंगरौली में PM आवास योजना में फर्जीवाड़ा! अपात्र लोगों को मिल गए 3.90 लाख, 11 पर FIR",
+     "url": "https://www.aajtak.in/madhya-pradesh/story/pm-awas-yojana-scam-singrauli-mp-fir-against-ceo-investigation-ntc-vdot-rptc-2724982-2026-12-18",
+     "source": "AajTak"
+    },
+    {
+     "title": "रीवा न्यूज: पीएम आवास योजना में फर्जीवाड़ा पर ईओडब्ल्यू ने की एफआईआर",
+     "url": "https://www.bhaskarhindi.com/city/rewa/eow-registers-fir-over-fraud-in-pm-awas-yojana-1408173",
+     "source": "दैनिक भास्कर हिन्दी"
+    },
+    {
+     "title": "Damoh News: ५१ करोड़ लोन पर ३५ करोड़ ब्याज चुका चुकी नगरपालिका, चुंगी राशि ब्याज में जा रही",
+     "url": "https://www.patrika.com/damoh-news/damoh-municipality-loan-interest-payment-issue-prt-21188645",
+     "source": "Patrika News"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "उद्घाटन",
+   "traffic": "500+",
+   "published": "2026-12-18T14:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "पीएम मोदी ने किया उद्घाटन, 1,800 करोड़ ख़र्च कर बने 30 हज़ार घर, फिर भी मज़दूर क्यों नहीं रहना चाहते यहां?",
+     "url": "https://www.bbc.com/hindi/articles/c64gnnkx89eqo",
+     "source": "BBC"
+    },
+    {
+     "title": "मुख्यमंत्री के कार्यक्रम में लोग जुटे: गोरखपुर की दूरदर्शन कॉलोनी में अस्थायी रैन बसेरे का उद्घाटन",
+     "url": "https://www.bhaskar.com/local/uttar-pradesh/gorakhpur/raptinagar-rapti-nagar/news/gorakhpur-doordarshan-colony-yogi-adityanath-rain-basera-inauguration-140025812.html",
+     "source": "Dainik Bhaskar"
+    },
+    {
+     "title": "गोरखपुर की सड़कों पर उतरेंगे सीएम योगी, रैन बसेरा का करेंगे निरीक्षण",
+     "url": "https://www.jagran.com/uttar-pradesh/gorakhpur-city-cm-yogi-adityanath-inspects-gorakhpur-night-shelters-distributes-blankets-40472634.html",
+     "source": "Jagran"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "ఆసియా కప్",
+   "traffic": "200+",
+   "published": "2026-12-18T14:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "India Women: ఫైనల్లోకి భారత మహిళల యువ జట్టు.. బంగ్లాపై ఘన విజయం",
+     "url": "https://www.eenadu.net/telugu-news/sports/india-women-u19-defeated-bangladesh-by-55-runs-in-the-semi-final/0401/126230598",
+     "source": "Eenadu"
+    },
+    {
+     "title": "బంగ్లాదేశ్‌ను చిత్తు చేసి.. ఆసియా కప్‌ ఫైనల్లో భారత్‌",
+     "url": "https://www.sakshi.com/telugu-news/sports/acc-womens-u19-asia-cup-2026-india-beat-bangladesh-enters-final-2991241",
+     "source": "Sakshi"
+    },
+    {
+     "title": "రాణించిన భారత ఓపెనర్, కెప్టెన్.. సెమీ ఫైనల్‌లో ఘన విజయం",
+     "url": "https://www.manatelangana.news/telangana-breaking-news/ind-u19-w-beat-ban-u19-w-in-asia-cup-semis-1662054",
+     "source": "మన తెలంగాణ"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
+   "query": "নরেন্দ্র মোদী",
+   "traffic": "200+",
+   "published": "2026-12-18T14:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "‘বাছুরের চামড়ার জুতো, দাম ১.৬৫ লাখ’! দশ লাখি স্যুটের পরে ফের ‘বৈভব বিতর্কে’ মোদী, খোঁচা দিয়ে ভাগবতকে প্রশ্ন রাহুলের",
+     "url": "https://www.anandabazar.com/india/rahul-gandhi-alleges-pm-narendra-modi-wore-calfskin-shoes-worth-1-65-lakhs-seeks-rss-chief-mohan-bhagwats-reaction-dgtl/cid/1733886",
+     "source": "Anandabazar Patrika"
+    },
+    {
+     "title": "‘১.৬৩ লক্ষের বাছুরের চামড়ার জুতো মোদীর পায়ে?’ ভাগবতকে প্রশ্ন রাহুলের, কেন এত দাম জেগনার?",
+     "url": "https://www.thewall.in/India/rahul-gandhi-pm-modi-zegna-triple-stitch-sneakers-price-calfskin-row/tid/212181",
+     "source": "TheWall"
+    },
+    {
+     "title": "মোদির পায়ে ‘গোমাতার চামড়া’ দিয়ে তৈরি ১ লাখ ৬৫ হাজার রুপির জুতা! তোপ রাহুল গান্ধীর",
+     "url": "https://dailyinqilab.com/international/news/976197",
+     "source": "দৈনিক ইনকিলাব"
+    }
+   ]
+  },
+  {
+   "geo": "AU",
+   "query": "john leguizamo interview",
+   "traffic": "2000+",
    "published": "2026-12-18T14:00:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "রোহিত ১৭৯, ভারত ৩৯৭, দ্বিতীয় ম্যাচে শ্রীলঙ্কাকে হারিয়ে সিরিজ়ে আশা জিইয়ে রাখলেন শুভমনেরা, তবু উদ্বেগে রাখল বোলিং",
-     "url": "https://www.anandabazar.com/sports/cricket/india-beats-sri-lanka-by-96-runs-in-2nd-odi-at-bengaluru-dgtl/cid/1733525",
-     "source": "Anandabazar Patrika"
+     "title": "John Leguizamo Says No Puppies Were Harmed When Shooting 'The Odyssey'",
+     "url": "https://variety.com/2026/film/news/john-leguizamo-no-puppies-harmed-odyssey-actors-on-actors-1236974247/",
+     "source": "Variety"
     },
     {
-     "title": "IND vs SL: মহা বিশ্বরেকর্ডের সামনে রোহিত শর্মা, ফাইনাল ম্যাচে করতে হবে শুধু এই কাজ...",
-     "url": "https://bengali.news18.com/photogallery/sports/rohit-sharma-need-just-2-sixes-to-create-world-record-first-batter-in-the-world-to-hit-400-odi-sixes-ind-vs-sl-3rd-odi-sup-3002531.html",
-     "source": "News18 Bengali"
+     "title": "Amid uproar, John Leguizamo swears he did not throw real puppies off cliff in ‘Odyssey’",
+     "url": "https://www.latimes.com/entertainment-arts/story/2026-12-14/john-leguizamo-swears-he-did-not-throw-real-puppies-off-cliff",
+     "source": "Los Angeles Times"
     },
     {
-     "title": "রোহিত ঝড়ে লণ্ডভণ্ড শ্রীলঙ্কা! ৯৬ রানে জিতে সিরিজে সমতা ফেরাল ভারত",
-     "url": "https://bartamanpatrika.com/news/sri-lanka-left-reeling-by-rohits-onslaught-india-win-by-96-runs-to-level-the-series",
-     "source": "Bartaman Patrika"
+     "title": "‘I sat there looking like an old testicle’: John Leguizamo on The Odyssey, the Oscars and boycotting You Can See Everything",
+     "url": "https://www.theguardian.com/film/2026/dec/18/john-leguizamo-the-odyssey-oscars-boycotting-you-can-see-everything",
+     "source": "The Guardian"
     }
    ]
   },
   {
-   "geo": "IN",
-   "query": "മുംബൈ ഇന്ത്യന്സ്",
-   "traffic": "500+",
-   "published": "2026-12-18T13:50:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "യുഗാന്ത്യം…മുംബൈ ഇന്ത്യൻസ് ഇതിഹാസം വിരമിച്ചു",
-     "url": "https://chandrikadaily.com/kieron-pollard-has-retired-from-mumbai-indians-as-a-player.html",
-     "source": "Chandrika Daily"
-    },
-    {
-     "title": "‘മുംബൈ എന്നും എന്റെ വീട്’: 16 വർഷത്തെ ബന്ധത്തിന് വിരാമമിട്ട് പൊള്ളാർഡ്; ഇനി പുതിയ ‘ഇന്നിങ്സ്’",
-     "url": "https://www.manoramanews.com/sports/ipl/2026/12/18/kieron-pollard-ends-16-year-mumbai-indians-playing-career-ipl-mi-head-coach.html",
-     "source": "Manorama News"
-    },
-    {
-     "title": "മുംബൈക്കുവേണ്ടിയല്ലെങ്കിൽ മുംബൈക്കെതിരേയുമില്ലെന്ന് പ്രഖ്യാപിച്ച താരം; മുംബൈ ഇന്ത്യൻസിന്റെ സ്വന്തം പൊള്ളാർഡ് | മുംബൈ ഇന്ത്യന്‍സിന്റെ സ്വന്തം പൊള്ളാര്‍ഡ്: കളിക്ക",
-     "url": "https://www.mathrubhumi.com/sports/features/kieron-pollard-mumbai-indians-player-to-head-coach-bnnwehbj",
-     "source": "Mathrubhumi"
-    }
-   ]
-  },
-  {
-   "geo": "IN",
-   "query": "మద్యం",
-   "traffic": "1000+",
+   "geo": "AU",
+   "query": "liberal mp",
+   "traffic": "2000+",
    "published": "2026-12-18T13:40:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Watch: వందే భారత్ ప్రయాణికుడి వద్ద 96 మద్యం సీసాలు.. తర్వాత ఏం జరిగిందంటే?",
-     "url": "https://www.ntnews.com/trending/96-liquor-bottles-found-on-vande-bharat-passenger-in-bihar-16-taped-to-body-video-goes-viral-2587431",
-     "source": "Namasthe Telangana"
+     "title": "Newly elected Victorian MP denies allegation of grooming teenager",
+     "url": "https://www.abc.net.au/news/2026-12-18/new-victorian-coalition-mp-accused-of-grooming-teenager/107515956",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-     "title": "షర్ట్‌ లోపల మద్యం బాటిళ్లు దాచి.. పట్టుబడిన యువకుడు (వీడియో)",
-     "url": "https://telugu.getlokalapp.com/telangana-news/young-man-caught-hiding-liquor-bottles-inside-his-shirt-video-17552168",
-     "source": "Lokal Telugu"
+     "title": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
+     "source": "The Guardian"
     },
     {
-     "title": "Jordar Varthalu: పుష్ప రేంజ్ ని మించిన స్మగ్లింగ్ ఇది!",
-     "url": "https://www.hmtvlive.com/telugu-news/videos/liquor-smuggling-in-milk-cans-busted-in-bihar-jordar-varthalu-report-225922",
-     "source": "HMTV"
-    }
-   ]
-  },
-  {
-   "geo": "IN",
-   "query": "india cricket match",
-   "traffic": "500+",
-   "published": "2026-12-18T13:40:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "INDWU19 vs BANWU19, Semi Final 2 (A1 v B2), ACC Women's U19 Asia Cup 2026 - Commentary",
-     "url": "https://www.cricbuzz.com/live-cricket-scores/180854/indwu19-vs-banwu19-semi-final-2-a1-v-b2-acc-womens-u19-asia-cup-2026",
-     "source": "Cricbuzz"
-    },
-    {
-     "title": "IND vs BAN: India Under-19s Women vs Bangladesh Under-19s Women, Semi-Final, 18 Dec 2026 – Commentary | DP World Women’s U19 Asia Cup 2026/27 | Match Centre",
-     "url": "https://www.bcci.tv/matches/3a717715-ab45-4aeb-938a-3bcdb6668704/india-under-19s-women-vs-bangladesh-under-19s-women/commentary",
-     "source": "BCCI"
-    },
-    {
-     "title": "India women beat Bangladesh to enter U-19 Asia Cup final",
-     "url": "https://sportstar.thehindu.com/cricket/womens-cricket/u19-asia-cup-women-india-beat-bangladesh-semifinal-report-results/article71831146.ece",
-     "source": "Sportstar"
-    }
-   ]
-  },
-  {
-   "geo": "IN",
-   "query": "అనిల్ రావిపూడి",
-   "traffic": "200+",
-   "published": "2026-12-18T13:40:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "January 12 Vidudala: బోలెడంత వినోదమున్న కుటుంబ కథా చిత్రమిది",
-     "url": "https://www.eenadu.net/telugu-news/movies/this-is-a-family-drama-film-packed-with-plenty-of-entertainment/0299/126230050",
-     "source": "Eenadu"
-    },
-    {
-     "title": "'జనవరి 12 విడుదల' మూవీ స్టోరీ ఇదేనా..? ఈసారి కూడా గట్టిగానే వర్క్ అవుట్ అయ్యేలా ఉందే..!",
-     "url": "https://telugu.oneindia.com/entertainment/movie-january-12-vidudala-the-story-looks-like-it-might-turn-out-to-be-quite-a-hit-this-time-too-519767.html",
-     "source": "Oneindia Telugu"
-    },
-    {
-     "title": "Pattaas 2: కళ్యాణ్ రామ్‌తో మరోసారి అనిల్ రావిపూడి.. సీక్వెల్‌పై క్లారిటీ!",
-     "url": "https://telugu.newsbytesapp.com/news/entertainment/anil-ravipudi-to-team-up-with-kalyan-ram-once-again-clarity-on-the-sequel/story",
-     "source": "NewsBytes Telugu"
-    }
-   ]
-  },
-  {
-   "geo": "IN",
-   "query": "government",
-   "traffic": "1000+",
-   "published": "2026-12-18T13:40:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Will Invoke Presidential Rule If Tamil Nadu Police Is Incompetent : Madras High Court Issues Warning",
-     "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-article-356-crticism-police-failure-follow-court-order-563071",
-     "source": "Live Law"
-    },
-    {
-     "title": "Madras HC warns of President’s Rule if TN government continues to defy court order",
-     "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/18/madras-hc-warns-of-presidents-rule-if-tn-government-continues-to-defy-court-order",
-     "source": "The New Indian Express"
-    },
-    {
-     "title": "High Court Warns Vijay Government Of President's Rule Over Non-Compliance Of Orders",
-     "url": "https://www.ndtv.com/india-news/madras-high-court-warns-tamil-nadu-of-presidents-rule-over-non-compliance-of-orders-12480035",
-     "source": "NDTV"
-    }
-   ]
-  },
-  {
-   "geo": "IN",
-   "query": "വേതനം",
-   "traffic": "200+",
-   "published": "2026-12-18T13:40:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "ഒമാനിലെ ജീവനക്കാർക്ക് ആശ്വാസം; മിനിമം വേതനം വര്‍ധിപ്പിക്കാന്‍ നീക്കം, തീരുമാനം ഉടന്‍",
-     "url": "https://www.manoramaonline.com/global-malayali/gulf/2026/12/15/oman-private-sector-salary-increase.html",
-     "source": "Manorama Online"
-    },
-    {
-     "title": "ഒമാനിൽ പാർട്ട് ടൈം ജീവനക്കാർക്ക് പ്രതിമാസം 240 റിയാൽ ശമ്പളവും 80 മണിക്കൂർ ജോലി സമയവും",
-     "url": "https://www.mediaoneonline.com/gulf/oman/oman-sets-ro-240-minimum-wage-and-80-hour-thresholds-part-time-workers-346955",
-     "source": "Media One"
-    },
-    {
-     "title": "ഒമാനിൽ മിനിമം വേതനം വർധന തീരുമാനം ഉട​നുണ്ടായേക്കുമെന്ന് സൂചന | Madhyamam",
-     "url": "https://www.madhyamam.com/gulf-news/oman/oman-expected-to-announce-minimum-wage-hike-soon-says-gfow-chairman-1582143",
-     "source": "Madhyamam"
-    }
-   ]
-  },
-  {
-   "geo": "IN",
-   "query": "ഗിരീഷ് എ.ഡി",
-   "traffic": "200+",
-   "published": "2026-12-18T13:30:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "‘പരീക്ഷ മമിത ബൈജു കൊണ്ടുപോയി’; പ്ലസ്ടു കംപ്യൂട്ടർ സയൻസ് ചോദ്യപേപ്പറിൽ നിറഞ്ഞ് മമിതയുടെ ഹിറ്റ് കഥാപാത്രങ്ങൾ",
-     "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/17/mamitha-baiju-characters-featured-in-plus-two-computer-science-exam.html",
-     "source": "Manorama Online"
-    },
-    {
-     "title": "Mamitha Baiju | കൂടുതൽ മാർക്ക് ആഷ്‌ലിക്ക്; പ്ലസ് ടു ചോദ്യപേപ്പറിൽ നിറഞ്ഞ് മമിത ബൈജു",
-     "url": "https://malayalam.news18.com/news/film/mamitha-baiju-characters-plus-two-computer-science-question-paper-viral-mm-798896.html",
-     "source": "News18 Malayalam"
-    },
-    {
-     "title": "പരീക്ഷാപേപ്പറിലും 'മമിത ബൈജു' തരംഗം; ആഷ്‌ലി, റീനു, സോന; വൈറലായി കമ്പ്യൂട്ടർ സയൻസ് ചോദ്യപേപ്പർ",
-     "url": "https://www.doolnews.com/the-question-paper-for-the-higher-secondary-computer-science-examination-held-recently-is-currently-a-topic-of-discussion-on-social-media-64-175.html",
-     "source": "DoolNews"
-    }
-   ]
-  },
-  {
-   "geo": "IN",
-   "query": "magistrate",
-   "traffic": "200+",
-   "published": "2026-12-18T13:30:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Supreme Court Orders Training For Magistrate Who Denied Bail In Defiance Of SC Order; Orders Recovery Of...",
-     "url": "https://www.livelaw.in/supreme-court/supreme-court-orders-training-for-magistrate-who-denied-bail-in-defiance-of-sc-order-orders-recovery-of-1-lakh-compensation-from-salary-563142",
-     "source": "Live Law"
-    },
-    {
-     "title": "Supreme Court orders Bihar magistrate to pay ₹1 lakh, undergo training for jailing man in defiance of its bail order",
-     "url": "https://www.thehindu.com/news/national/supreme-court-orders-bihar-magistrate-to-pay-1-lakh-undergo-training-for-jailing-man-in-defiance-of-its-bail-order/article71830822.ece",
-     "source": "The Hindu"
-    },
-    {
-     "title": "Supreme Court Directs Rs 1 Lakh Compensation From Bihar Magistrate's Salary For Jailing Accused Despite...",
-     "url": "https://www.verdictum.in/supreme-court/rs-1-lakh-compensation-bihar-magistrates-salary-jailing-accused-despite-pre-arrest-bail-order-1628029",
-     "source": "Verdictum"
+     "title": "Liberal MP on leave over allegations he groomed and assaulted a teenage boy",
+     "url": "https://www.theage.com.au/national/victoria/liberal-mp-on-leave-over-allegations-he-groomed-and-assaulted-a-teenage-boy-20261218-p61nlw.html",
+     "source": "The Age"
     }
    ]
   },
   {
    "geo": "AU",
    "query": "f1 news",
-   "traffic": "100+",
+   "traffic": "200+",
    "published": "2026-12-18T13:20:00Z",
    "topic": "other",
    "news": [
@@ -828,19 +845,19 @@
    "topic": "other",
    "news": [
     {
+     "title": "Every Timothée Chalamet Performance, Ranked",
+     "url": "https://www.esquire.com/entertainment/movies/a74712261/timothee-chalamet-movies-ranked-2026/",
+     "source": "Esquire"
+    },
+    {
+     "title": "Timothée Chalamet's Best Performances, Ranked",
+     "url": "https://www.complex.com/pop-culture/a/khal/timothee-chalamet-best-performances",
+     "source": "Complex"
+    },
+    {
      "title": "The famous filming locations that stood in for the sci-fi worlds of every Dune film",
      "url": "https://www.cntraveller.com/article/where-was-dune-filmed",
      "source": "CN Traveller"
-    },
-    {
-     "title": "‘Dune: Part Three’ is shaping up to be the blockbuster brand partner of the year",
-     "url": "https://www.marketingbrew.com/stories/dune-brand-partnerships-strategy-cerave-kfc-glamnetic",
-     "source": "Marketing Brew"
-    },
-    {
-     "title": "From Abu Dhabi to Jordan, the Shooting Locations Behind ‘Dune’ are Worth an Overnight",
-     "url": "https://www.prestigeonline.com/th/lifestyle/travel/dune-shooting-locations-liwa-wadi-rum-where-to-stay/",
-     "source": "Prestige Online Singapore"
     }
    ]
   },
@@ -941,50 +958,218 @@
    ]
   },
   {
-   "geo": "AU",
-   "query": "내일 날씨",
-   "traffic": "100+",
-   "published": "2026-12-18T11:00:00Z",
+   "geo": "CA",
+   "query": "games",
+   "traffic": "1000+",
+   "published": "2026-12-18T14:40:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "내일 서울 체감 -7도 강추위…일요일 곳곳 눈비",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261218152251II0",
-     "source": "연합뉴스TV"
+     "title": "Blackhawks vs. Senators projected lineups",
+     "url": "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-preview-december-18-2026",
+     "source": "NHL.com"
     },
     {
-     "title": "25도에 ‘겨울 장마’ 지나 영하 8도…동지 앞두고 진짜 겨울 온다",
-     "url": "https://www.kyeonggi.com/article/20261217580215",
-     "source": "경기일보"
+     "title": "Video - 2026 NHL Global Series: Senators Present Difficult Matchup For Blackhawks",
+     "url": "https://thehockeynews.com/nhl/chicago-blackhawks/video/2026-nhl-global-series-senators-present-difficult-matchup-for-blackhawks",
+     "source": "The Hockey News"
     },
     {
-     "title": "주말에 패딩 다시 꺼내세요…체감 영하 10도 한파에 눈까지",
-     "url": "https://news.jtbc.co.kr/article/NB12333608",
-     "source": "JTBC"
+     "title": "How to watch Blackhawks vs. Senators: TV channel and streaming options for December 18",
+     "url": "https://www.nytimes.com/athletic/7872546/2026/12/18/blackhawks-vs-senators-stream-how-to-watch-dec-18/",
+     "source": "The New York Times"
     }
    ]
   },
   {
-   "geo": "AU",
-   "query": "dune cast",
-   "traffic": "100+",
-   "published": "2026-12-18T10:50:00Z",
+   "geo": "CA",
+   "query": "tubi",
+   "traffic": "200+",
+   "published": "2026-12-18T14:40:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Denis Villeneuve Narrates a Scene From ‘Dune: Part Three’",
-     "url": "https://www.nytimes.com/2026/12/18/movies/denis-villeneuve-dune-part-three-clip.html",
-     "source": "The New York Times"
+     "title": "15 Best Black Movies to Watch on Tubi",
+     "url": "https://blackgirlnerds.com/15-best-black-movies-to-watch-on-tubi/",
+     "source": "Black Girl Nerds"
     },
     {
-     "title": "All the ways that 'Dune 3' is extremely different from 'Dune Messiah'",
-     "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/18/dune-part-three-messiah-book-movie/93268639007/",
+     "title": "Here’s What’s Coming to Tubi Canada in January 2027: Carrie, Venom and More",
+     "url": "https://www.iphoneincanada.ca/2026/12/18/tubi-january-2027/",
+     "source": "iPhone in Canada"
+    },
+    {
+     "title": "\"I AM A Barista\"—A New Coffee Documentary Film From Brazil Is Now On Tubi",
+     "url": "https://sprudge.com/i-am-a-barista-a-new-coffee-documentary-film-from-brazil-is-now-on-tubi-1794351.html",
+     "source": "Sprudge"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "russie otan",
+   "traffic": "100+",
+   "published": "2026-12-18T14:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Guerre en Ukraine : le président biélorusse affirme être «prêt à faire tout son possible» pour la fin de la guerre",
+     "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-le-president-bielorusse-affirme-etre-pret-a-faire-tout-son-possible-pour-la-fin-de-la-guerre-20261217",
+     "source": "Le Figaro"
+    },
+    {
+     "title": "Le président biélorusse appelle à une normalisation des relations avec l'UE et met en garde contre une escalade",
+     "url": "https://francais.cgtn.com/2026/12/18/ARTI1797561767011432",
+     "source": "CGTN Français"
+    },
+    {
+     "title": "Le Bélarus pourrait autoriser le transit de céréales ukrainiennes si cela ne nuit pas à la Russie, affirme Loukachenko",
+     "url": "https://www.zonebourse.com/actualite-bourse/le-belarus-pourrait-autoriser-le-transit-de-cereales-ukrainiennes-si-cela-ne-nuit-pas-a-la-russie-a-ce7850d8d18cf22d",
+     "source": "Zonebourse"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "vpn",
+   "traffic": "100+",
+   "published": "2026-12-18T14:40:00Z",
+   "topic": "ai_it",
+   "news": [
+    {
+     "title": "Liberals' lawful access bill receives royal assent, but its troubles aren't over",
+     "url": "https://www.cbc.ca/news/politics/bill-c-22-lawful-access-privacy-surveillance-court-9.7466004",
+     "source": "CBC"
+    },
+    {
+     "title": "Windscribe says it is fleeing Canada over Liberal ‘lawful access’ bill",
+     "url": "https://globalnews.ca/news/12196284/tech-company-fleeing-canada-bill-c22/",
+     "source": "Global News"
+    },
+    {
+     "title": "Lawful Access vs. Cyber Security: How Bill C-22 Creates the Data Target the Government's Own Threat Assessment Warns About",
+     "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+     "source": "Michael Geist -"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "nick cannon",
+   "traffic": "200+",
+   "published": "2026-12-18T14:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Meet the 6 Women Nick Cannon Shares His 12 Children With",
+     "url": "https://people.com/meet-the-mothers-of-nick-cannon-children-12383464",
+     "source": "People.com"
+    },
+    {
+     "title": "Nick Cannon's Kids Moroccan and Monroe Reveal Mom Mariah Carey's Approach to His Other Kids' Moms",
+     "url": "https://www.eonline.com/ca/news/1438763/mariah-carey-nick-cannons-kids-share-her-reaction-to-his-other-kids-moms",
+     "source": "E! News"
+    },
+    {
+     "title": "Nick Cannon has shared 12 children with 6 women. Meet the mothers of his kids.",
+     "url": "https://www.yahoo.com/entertainment/tv/article/nick-cannon-has-shared-12-children-with-6-women-meet-the-mothers-of-his-kids-105839734.html",
+     "source": "Yahoo"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "hau hoang",
+   "traffic": "200+",
+   "published": "2026-12-18T14:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Hậu Hoàng qua đời ở tuổi 31",
+     "url": "https://vnexpress.net/hau-hoang-qua-doi-o-tuoi-31-5156935.html",
+     "source": "VnExpress"
+    },
+    {
+     "title": "Ước nguyện còn dang dở của Hậu Hoàng",
+     "url": "https://kenh14.vn/uoc-nguyen-con-dang-do-cua-hau-hoang-215261218175029182.chn",
+     "source": "Kenh14.vn"
+    },
+    {
+     "title": "'Chị đẹp' Hậu Hoàng qua đời ở tuổi 31",
+     "url": "https://vietnamnet.vn/hau-hoang-qua-doi-o-tuoi-31-2585945.html",
+     "source": "Báo VietNamNet"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "japan",
+   "traffic": "100+",
+   "published": "2026-12-18T14:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued",
+     "url": "https://www.usatoday.com/story/news/world/2026/12/18/earthquake-japan-russa-at-magnitude-tsunami-threat/93292557007/",
      "source": "USA Today"
     },
     {
-     "title": "Dune: Part Three Is an Astonishing Spectacle That Forgets Something Crucial",
-     "url": "https://slate.com/culture/2026/12/dune-part-3-movie-reviews-zendaya-timothee-chalamet-florence-pugh.html",
-     "source": "Slate"
+     "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
+     "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
+     "source": "ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+     "title": "Magnitude 7.1 earthquake strikes Russia's Shikotan region, USGS says",
+     "url": "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/",
+     "source": "Reuters"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "le journal de montréal",
+   "traffic": "500+",
+   "published": "2026-12-18T14:10:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Un homme de 47 ans est mort dans l'indifférence à l'urgence",
+     "url": "https://www.journaldemontreal.com/2026/12/18/un-homme-de-47-ans-est-mort-dans-lindifference-a-lurgence",
+     "source": "Le Journal de Montréal"
+    },
+    {
+     "title": "Les élèves surprotégés, prise 8",
+     "url": "https://www.journaldemontreal.com/2026/12/18/les-eleves-surproteges-prise-8",
+     "source": "Le Journal de Montréal"
+    },
+    {
+     "title": "Sorties scolaires | Des élèves « pitchés » dans le bois sans (trop de) risques",
+     "url": "https://www.lapresse.ca/actualites/education/2026-12-14/sorties-scolaires/des-eleves-pitches-dans-le-bois-sans-trop-de-risques.php",
+     "source": "La Presse"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "new hampshire",
+   "traffic": "1000+",
+   "published": "2026-12-18T13:50:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Manhunt underway after American fugitive’s plane lands at Quebec airport",
+     "url": "https://www.ctvnews.ca/montreal/article/manhunt-underway-after-american-fugitives-plane-lands-at-quebec-airport/",
+     "source": "CTV News"
+    },
+    {
+     "title": "Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada",
+     "url": "https://www.wmur.com/article/andrew-mahn-search-plane/74742814",
+     "source": "WMUR"
+    },
+    {
+     "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+     "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
+     "source": "WIRED"
     }
    ]
   },
@@ -1001,230 +1186,14 @@
      "source": "People.com"
     },
     {
+     "title": "Marlo Thomas Reveals the Emotional Decision That Helped Her Start a New Chapter After Phil Donahue's Death",
+     "url": "https://parade.com/celebrities/marlo-thomas-reveals-the-emotional-decision-that-helped-her-start-a-new-chapter-after-phil-donahues-death",
+     "source": "Parade Magazine"
+    },
+    {
      "title": "Marlo Thomas Reflects on Father Danny Thomas’ St. Jude Legacy (Exclusive)",
      "url": "https://people.com/marlo-thomas-reflects-on-carrying-on-her-father-st-jude-legacy-exclusive-12388946",
      "source": "People.com"
-    },
-    {
-     "title": "Marlo Thomas visits with Mark Anthony about St. Jude Children's Research Hospital",
-     "url": "https://www.voiceofalexandria.com/news/marlo-thomas-visits-with-mark-anthony-about-st-jude-childrens-research-hospital/article_59b59764-6595-4d8b-a164-1a8a118988d9.html",
-     "source": "Voice of Alexandria"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
-   "query": "netflix",
-   "traffic": "500+",
-   "published": "2026-12-18T13:40:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
-     "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
-     "source": "ESPN"
-    },
-    {
-     "title": "U.S. Congressional reps question FIFA over Netflix World Cup deal",
-     "url": "https://www.nytimes.com/athletic/7871644/2026/12/18/netflix-fifa-world-cup-congress-moments-caucus/",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-     "url": "https://www.bbc.com/sport/football/articles/cmy9771elvwjo",
-     "source": "BBC"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
-   "query": "kerch railway bridge",
-   "traffic": "100+",
-   "published": "2026-12-18T13:40:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/18/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike_6807254_4.html",
-     "source": "Le Monde.fr"
-    },
-    {
-     "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-     "url": "https://www.bbc.com/news/articles/cvglrr7804rro",
-     "source": "BBC"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
-   "query": "ftq",
-   "traffic": "100+",
-   "published": "2026-12-18T13:40:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "adviso accueille le Fonds de solidarité FTQ et les Fonds régionaux de solidarité FTQ dans son actionnariat pour accélérer sa croissance",
-     "url": "https://www.lesaffaires.com/sans-section/adviso-accueille-le-fonds-de-solidarite-ftq-et-les-fonds-regionaux-de-solidarite-ftq-dans-son-actionnariat-pour-accelerer-sa-croissance/",
-     "source": "Les Affaires"
-    },
-    {
-     "title": "Le Fonds de solidarité FTQ et les Fonds régionaux de solidarité FTQ entrent dans l'actionnariat d'adviso",
-     "url": "https://lienmultimedia.com/spip.php",
-     "source": "Lien Multimédia"
-    },
-    {
-     "title": "adviso accueille le Fonds de solidarité FTQ dans son actionnariat",
-     "url": "https://www.grenier.qc.ca/actualites/60067/adviso-accueille-le-fonds-de-solidarite-ftq-et-les-fonds-regionaux-de-solidarite-ftq-dans-son-actionnariat",
-     "source": "| Grenier aux nouvelles"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
-   "query": "haïti",
-   "traffic": "200+",
-   "published": "2026-12-18T13:30:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "A rare chance to rescue Haiti from rule by gangsters",
-     "url": "https://www.economist.com/leaders/2026/12/17/a-rare-chance-to-rescue-haiti-from-rule-by-gangsters",
-     "source": "The Economist"
-    },
-    {
-     "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
-     "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "International force claims progress in fight against Haiti’s gangs",
-     "url": "https://www.semafor.com/article/12/17/2026/international-force-claims-progress-against-haitis-gangs-as-death-toll-rises",
-     "source": "Semafor"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
-   "query": "cryptocurrency",
-   "traffic": "100+",
-   "published": "2026-12-18T13:30:00Z",
-   "topic": "ai_it",
-   "news": [
-    {
-     "title": "Crypto thefts soar past $9bn to new high, researchers say",
-     "url": "https://www.bbc.com/news/articles/cr15ee24ll50o",
-     "source": "BBC"
-    },
-    {
-     "title": "Crypto Theft Hit a Record $9.6 Billion in 2026. Is Your Crypto Any Safer After a Record Year of Cryptocurrency Hacks?",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/AAPL/pressreleases/9320064/crypto-theft-hit-a-record-96-billion-in-2026-is-your-crypto-any-safer-after-a-record-year-of-cryptocurrency-hacks/",
-     "source": "The Globe and Mail"
-    },
-    {
-     "title": "Crypto Hacks Near USD 9 Billion in 2026",
-     "url": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
-     "source": "TRM Labs"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
-   "query": "prix",
-   "traffic": "100+",
-   "published": "2026-12-18T13:30:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Immobilier à Dubaï : 24 % de logements vacants d'ici 2028",
-     "url": "https://www.coface.fr/actualites-economie-conseils/immobilier-a-dubai-pres-d-un-logement-sur-quatre-pourrait-etre-vacant-des-2028",
-     "source": "Coface"
-    },
-    {
-     "title": "Immobilier à Dubaï : les prix reculent de 6,8 % sur un an, la vague de nouveaux logements inquiète",
-     "url": "https://www.ideal-investisseur.fr/immobilier/immobilier-a-dubai-les-prix-reculent-de-68-sur-un-an-la-vague-de-nouveaux-logements-inquiete-34290.html",
-     "source": "Idéal Investisseur"
-    },
-    {
-     "title": "Dubaï : la baisse des loyers offre de nouvelles opportunités pour 2027",
-     "url": "https://lepetitjournal.com/dubai/logement/dubai-la-baisse-des-loyers-offre-de-nouvelles-opportunites-pour-2027-462453",
-     "source": "Lepetitjournal.com"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
-   "query": "xbox game pass",
-   "traffic": "100+",
-   "published": "2026-12-18T13:30:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Six Bethesda DLC Packs Arrive for XBOX Game Pass",
-     "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
-     "source": "XBOX Wire"
-    },
-    {
-     "title": "Xbox Game Pass adds DLC for six Bethesda games, sewers and all",
-     "url": "https://digg.com/gaming/0t123s8w",
-     "source": "Digg"
-    },
-    {
-     "title": "Six Bethesda DLCs Are Now Available On Xbox Game Pass",
-     "url": "https://www.purexbox.com/news/2026/12/six-bethesda-dlcs-are-now-available-on-xbox-game-pass",
-     "source": "Pure Xbox"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
-   "query": "christmas music",
-   "traffic": "100+",
-   "published": "2026-12-18T13:30:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Kansas City Chiefs Reveal Santa Claus's Biggest Holiday Secret in New Musical Holiday Campaign, \"Santa Confessions'",
-     "url": "https://www.chiefs.com/news/kansas-city-chiefs-reveal-santa-claus-s-biggest-holiday-secret-in-new-musical-holiday-campaign-santa-confessions",
-     "source": "Kansas City Chiefs"
-    },
-    {
-     "title": "The latest Christmas song comes from… the Kansas City Chiefs?!",
-     "url": "https://musically.com/2026/12/18/the-latest-christmas-song-comes-from-the-kansas-city-chiefs/",
-     "source": "Music Ally"
-    },
-    {
-     "title": "How the Kansas City Chiefs Are Doing Christmas Differently This Year (Exclusive)",
-     "url": "https://people.com/how-kansas-city-chiefs-are-doing-christmas-differently-this-year-exclusive-12388387",
-     "source": "People.com"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
-   "query": "rumeur",
-   "traffic": "200+",
-   "published": "2026-12-18T13:20:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Mitch Marner : les Golden Knights démentent une rumeur (complètement) folle à son sujet",
-     "url": "https://www.danslescoulisses.com/mitch-marner-les-golden-knights-dementent-une-rumeur-completement-folle-a-son-sujet/",
-     "source": "DansLesCoulisses.com"
-    },
-    {
-     "title": "Graves allégations envers Mitch Marner: une sombre histoire d’escorte à bord d’un yacht",
-     "url": "https://hockey30.com/nouvelles/graves-allegations-envers-mitch-marner-une-sombre-histoire-descorte-a-bord-dun-yacht/",
-     "source": "Hockey30"
-    },
-    {
-     "title": "Psychologie de la rumeur : l’expérience d’Allport et Postman",
-     "url": "https://www.andlil.com/psychologie-de-la-rumeur-allport-postman-286617.html",
-     "source": "Andlil"
     }
    ]
   }

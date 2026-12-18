@@ -19,19 +19,25 @@ news ok aws-news 1
 news ok edsurge 14
 news ok elearning-industry 25
 news ok class-central 2
-news images 8 saved, 8 without image
+news ok gov-dhsc 20
+news ok gov-dwp 20
+news FAILED care-home-professional HTTP 403
+news FAILED schools-week HTTP 403
+news FAILED personnel-today HTTP 403
+news ok hr-dive 10
+news images 3 saved, 52 without image
 competitor images 0 saved, 0 without image
 crawl ok Janets {'index': 200, 'files': 21, 'failed_files': [], 'courses': 3581, 'posts': 229, 'verified_pages': 40}
 crawl ok One Education {'index': 200, 'files': 36, 'failed_files': [], 'courses': 6092, 'posts': 962, 'verified_pages': 55}
 crawl ok Apex Learning {'index': 200, 'files': 18, 'failed_files': [], 'courses': 3190, 'posts': 300, 'verified_pages': 38}
 crawl ok HF Online {'index': 200, 'files': 24, 'failed_files': [], 'courses': 4153, 'posts': 363, 'verified_pages': 37}
 crawl ok Alpha Academy {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2516, 'posts': 444, 'verified_pages': 42}
-crawl ok Teachers Training {'index': 200, 'files': 3, 'failed_files': [], 'courses': 1226, 'posts': 90, 'verified_pages': 24}
+crawl ok Teachers Training {'index': 200, 'files': 3, 'failed_files': [], 'courses': 1228, 'posts': 90, 'verified_pages': 24}
 crawl ok John Academy {'index': 200, 'files': 5, 'failed_files': [], 'courses': 3177, 'posts': 483, 'verified_pages': 38}
 crawl ok NextGen Learning {'index': 200, 'files': 12, 'failed_files': [], 'courses': 1957, 'posts': 382, 'verified_pages': 48}
-crawl ok StudyHub {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2927, 'posts': 259, 'verified_pages': 36}
-crawl ok IOMH {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2366, 'posts': 183, 'verified_pages': 33}
-crawl ok Thames College {'index': 200, 'files': 7, 'failed_files': [], 'courses': 5583, 'posts': 609, 'verified_pages': 42}
+crawl ok StudyHub {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2927, 'posts': 260, 'verified_pages': 36}
+crawl ok IOMH {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2366, 'posts': 185, 'verified_pages': 33}
+crawl ok Thames College {'index': 200, 'files': 7, 'failed_files': [], 'courses': 5583, 'posts': 610, 'verified_pages': 42}
 crawl ok Coursegate {'index': 200, 'files': 11, 'failed_files': [], 'courses': 1860, 'posts': 148, 'verified_pages': 30}
 crawl ok Skill Up {'index': 200, 'files': 5, 'failed_files': [], 'courses': 3746, 'posts': 202, 'verified_pages': 36}
 crawl ok Cambridge Open Academy {'index': 200, 'files': 3, 'failed_files': ['course-sitemap.xml'], 'courses': 312, 'posts': 36, 'verified_pages': 16}

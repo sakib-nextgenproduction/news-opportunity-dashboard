@@ -1,6 +1,6 @@
-BRAND	theteacherstraining.com	index:200	courses:1226	posts:90
+BRAND	theteacherstraining.com	index:200	courses:1228	posts:90
 H	course-sitemap.xml	200	1001
-H	course-sitemap2.xml	200	226
+H	course-sitemap2.xml	200	228
 H	post-sitemap.xml	200	91
 N	cyber-awareness:c	1
 N	gdpr-staff:c	8
@@ -12,7 +12,7 @@ N	ect-induction:s2	1
 N	essential-digital-skills:c	2
 N	ai-course:c	1
 N	data-centre-technician:c	1
-N	eyfs-framework:c	31
+N	eyfs-framework:c	32
 N	ai-cyber-defence:c	4
 N	ai-search-seo:c	1
 N	ai-video-tools:c	1

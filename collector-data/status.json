@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T14:13:02+00:00",
+ "collected_at": "2026-12-18T14:51:13+00:00",
  "news": [
   {
    "source": "bbc-tech",
@@ -105,13 +105,43 @@
    "source": "class-central",
    "status": "ok",
    "items_in_window": 2
+  },
+  {
+   "source": "gov-dhsc",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "gov-dwp",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "care-home-professional",
+   "status": "failed",
+   "error": "HTTP 403"
+  },
+  {
+   "source": "schools-week",
+   "status": "failed",
+   "error": "HTTP 403"
+  },
+  {
+   "source": "personnel-today",
+   "status": "failed",
+   "error": "HTTP 403"
+  },
+  {
+   "source": "hr-dive",
+   "status": "ok",
+   "items_in_window": 10
   }
  ],
  "news_images": {
   "status": "ok",
-  "saved": 8,
-  "without_image": 8,
-  "checked": 16
+  "saved": 3,
+  "without_image": 52,
+  "checked": 55
  },
  "competitor_images": {
   "status": "ok",
@@ -127,7 +157,7 @@
    "posts": 229,
    "verified_pages": 40,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   },
   "One Education": {
    "index": 200,
@@ -137,7 +167,7 @@
    "posts": 962,
    "verified_pages": 55,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   },
   "Apex Learning": {
    "index": 200,
@@ -147,7 +177,7 @@
    "posts": 300,
    "verified_pages": 38,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   },
   "HF Online": {
    "index": 200,
@@ -157,7 +187,7 @@
    "posts": 363,
    "verified_pages": 37,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   },
   "Alpha Academy": {
    "index": 200,
@@ -167,17 +197,17 @@
    "posts": 444,
    "verified_pages": 42,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   },
   "Teachers Training": {
    "index": 200,
    "files": 3,
    "failed_files": [],
-   "courses": 1226,
+   "courses": 1228,
    "posts": 90,
    "verified_pages": 24,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   },
   "John Academy": {
    "index": 200,
@@ -187,7 +217,7 @@
    "posts": 483,
    "verified_pages": 38,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   },
   "NextGen Learning": {
    "index": 200,
@@ -197,37 +227,37 @@
    "posts": 382,
    "verified_pages": 48,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   },
   "StudyHub": {
    "index": 200,
    "files": 4,
    "failed_files": [],
    "courses": 2927,
-   "posts": 259,
+   "posts": 260,
    "verified_pages": 36,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   },
   "IOMH": {
    "index": 200,
    "files": 4,
    "failed_files": [],
    "courses": 2366,
-   "posts": 183,
+   "posts": 185,
    "verified_pages": 33,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   },
   "Thames College": {
    "index": 200,
    "files": 7,
    "failed_files": [],
    "courses": 5583,
-   "posts": 609,
+   "posts": 610,
    "verified_pages": 42,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   },
   "Coursegate": {
    "index": 200,
@@ -237,7 +267,7 @@
    "posts": 148,
    "verified_pages": 30,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   },
   "Skill Up": {
    "index": 200,
@@ -247,7 +277,7 @@
    "posts": 202,
    "verified_pages": 36,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   },
   "Cambridge Open Academy": {
    "index": 200,
@@ -259,7 +289,7 @@
    "posts": 36,
    "verified_pages": 16,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   },
   "LIBM": {
    "index": 200,
@@ -269,7 +299,7 @@
    "posts": 57,
    "verified_pages": 29,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   },
   "Training Express": {
    "index": 200,
@@ -279,7 +309,7 @@
    "posts": 616,
    "verified_pages": 58,
    "status": "ok",
-   "at": "2026-12-18T14:13:02+00:00"
+   "at": "2026-12-18T14:51:13+00:00"
   }
  },
  "trends": {

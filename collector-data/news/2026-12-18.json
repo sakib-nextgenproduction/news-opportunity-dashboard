@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T14:13:02+00:00",
+ "collected_at": "2026-12-18T14:51:13+00:00",
  "source_runs": [
   {
    "source": "bbc-tech",
@@ -105,6 +105,36 @@
    "source": "class-central",
    "status": "ok",
    "items_in_window": 2
+  },
+  {
+   "source": "gov-dhsc",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "gov-dwp",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "care-home-professional",
+   "status": "failed",
+   "error": "HTTP 403"
+  },
+  {
+   "source": "schools-week",
+   "status": "failed",
+   "error": "HTTP 403"
+  },
+  {
+   "source": "personnel-today",
+   "status": "failed",
+   "error": "HTTP 403"
+  },
+  {
+   "source": "hr-dive",
+   "status": "ok",
+   "items_in_window": 10
   }
  ],
  "items": [
@@ -443,6 +473,14 @@
    "published": "2026-12-11T12:30:05Z",
    "desc": "Relive the excitement of Zelda through fresh eyes, build a Pokémon paradise, dance like only your family’s watching and get snap happy with Bluey There’s nothing quite like getting a video game for Ch",
    "id": "2d89c181f9"
+  },
+  {
+   "src": "register",
+   "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+   "published": "2026-12-18T14:27:00Z",
+   "desc": "Password manager's postmortem reveals holes in endpoint security and software release controls",
+   "id": "73562f1d93"
   },
   {
    "src": "register",
@@ -837,12 +875,20 @@
    "id": "733c287799"
   },
   {
-   "src": "register",
-   "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
-   "url": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
-   "published": "2026-12-16T09:35:00Z",
-   "desc": "Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to pounce",
-   "id": "e73b1b488f"
+   "src": "computer-weekly",
+   "title": "Quantum computing puts UAE cyber security in focus",
+   "url": "https://www.computerweekly.com/news/366655871/Quantum-computing-puts-UAE-cyber-security-in-focus",
+   "published": "2026-12-18T09:27:00Z",
+   "desc": "Quantum computing could transform drug discovery, artificial intelligence and scientific research, but its ability to undermine existing encryption methods is accelerating the need for organisations t",
+   "id": "6912d196e7"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "The agentic tightrope: balancing AI autonomy with enterprise control",
+   "url": "https://www.computerweekly.com/opinion/The-agentic-tightrope-balancing-AI-autonomy-with-enterprise-control",
+   "published": "2026-12-18T09:13:00Z",
+   "desc": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
+   "id": "6a681ce36d"
   },
   {
    "src": "computer-weekly",
@@ -987,22 +1033,6 @@
    "published": "2026-12-16T08:00:00Z",
    "desc": "Prominent Post Office scandal ‘survivors’ deliver a message to Downing Street in person, demanding action on hugely important but unresolved issues",
    "id": "e1741f92ad"
-  },
-  {
-   "src": "computer-weekly",
-   "title": "Yesterday’s business banking is costing you tomorrow's technology",
-   "url": "https://www.computerweekly.com/news/366655993/Yesterdays-business-banking-is-costing-you-tomorrows-technology",
-   "published": "2026-12-16T04:18:00Z",
-   "desc": "Recruitment remains subdued, operational costs are rising and business leaders are under increasing pressure to improve productivity while continuing to invest in technology and innovation",
-   "id": "48e9cb6324"
-  },
-  {
-   "src": "computer-weekly",
-   "title": "Do your agents have the same privileged access as you?",
-   "url": "https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you",
-   "published": "2026-12-15T16:24:00Z",
-   "desc": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
-   "id": "0eaad33c07"
   },
   {
    "src": "ncsc",
@@ -1766,6 +1796,30 @@
   },
   {
    "src": "the-verge",
+   "title": "The Snap Specs are a disaster",
+   "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+   "published": "2026-12-18T14:39:32Z",
+   "desc": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy the",
+   "id": "bd27f92cf1"
+  },
+  {
+   "src": "the-verge",
+   "title": "The first live-action Zelda movie footage is coming next week",
+   "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+   "published": "2026-12-18T14:21:39Z",
+   "desc": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action L",
+   "id": "1ad46f1099"
+  },
+  {
+   "src": "the-verge",
+   "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+   "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+   "published": "2026-12-18T14:18:28Z",
+   "desc": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements comin",
+   "id": "f32d97a58e"
+  },
+  {
+   "src": "the-verge",
    "title": "Silksong’s first expansion feels like a grand pirate adventure",
    "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
    "published": "2026-12-18T14:00:00Z",
@@ -1819,30 +1873,6 @@
    "published": "2026-12-17T23:52:44Z",
    "desc": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other compa",
    "id": "378c5fc4fe"
-  },
-  {
-   "src": "the-verge",
-   "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-   "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-   "published": "2026-12-17T23:05:35Z",
-   "desc": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuu",
-   "id": "e2f4185014"
-  },
-  {
-   "src": "the-verge",
-   "title": "Netflix will stream the World Cup in 2030 and 2034",
-   "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-   "published": "2026-12-17T23:04:20Z",
-   "desc": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World C",
-   "id": "6e037fee46"
-  },
-  {
-   "src": "the-verge",
-   "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-   "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-   "published": "2026-12-17T22:00:03Z",
-   "desc": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tes",
-   "id": "61634b92e5"
   },
   {
    "src": "ars-technica",
@@ -2667,6 +2697,406 @@
    "published": "2026-12-15T17:46:54Z",
    "desc": "Google's AI course is this year's most popular new course, with about 2 million enrollments, more than five times last year's #1. Also on the list: the psychology of psychopaths. The post The 250 Most",
    "id": "9b2cc3feab"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Independent report: Independent review into mental health conditions, ADHD and autism: final report",
+   "url": "https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report",
+   "published": "2026-12-18T14:34:53Z",
+   "desc": "Final report detailing the findings of the independent review into the prevalence and support for mental health conditions, ADHD and autism.",
+   "id": "32b613c360"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: Infant and follow-on formula and food for special medical purposes",
+   "url": "https://www.gov.uk/government/publications/infant-and-follow-on-formula-and-food-for-special-medical-purposes",
+   "published": "2026-12-18T11:00:04Z",
+   "desc": "Guidance on infant and follow-on formula, the application form for infant and follow-on formula made from protein hydrolysates, and forms to notify the authority.",
+   "id": "5aea4a8a88"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: Local Healthwatch and independent NHS complaints advocacy service grant allocations 2026 to 2027",
+   "url": "https://www.gov.uk/government/publications/local-healthwatch-and-independent-nhs-complaints-advocacy-service-grant-allocations-2026-to-2027",
+   "published": "2026-12-18T10:00:10Z",
+   "desc": "Allocations of local authority funding for local Healthwatch organisations and independent NHS complaints advocacy services for the financial year 2026 to 2027.",
+   "id": "568b185919"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "2027 rate published as government saves from off-patent medicines",
+   "url": "https://www.gov.uk/government/news/2027-rate-published-as-government-saves-from-off-patent-medicines",
+   "published": "2026-12-17T17:59:53Z",
+   "desc": "Government publishes the 2027 VPAG payment rate for branded medicines",
+   "id": "61994e52a9"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: DHSC public appointments: 2026 to 2027",
+   "url": "https://www.gov.uk/government/publications/dhsc-public-appointments-2026-to-2027",
+   "published": "2026-12-17T15:39:26Z",
+   "desc": "Non-executive appointments to the Department of Health and Social Care's public bodies and committees from April 2026 to March 2027.",
+   "id": "677ad5ad7e"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: The 2024 voluntary scheme for branded medicines pricing, access and growth: payment percentage for 2027",
+   "url": "https://www.gov.uk/government/publications/the-2024-voluntary-scheme-for-branded-medicines-pricing-access-and-growth-payment-percentage-for-2027",
+   "published": "2026-12-17T14:00:02Z",
+   "desc": "Sets out the payment due from members of the voluntary scheme for branded medicines pricing, access and growth in 2027.",
+   "id": "ed6aca9aca"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Transparency data: Voluntary scheme aggregate net sales and payment information: November 2026",
+   "url": "https://www.gov.uk/government/publications/voluntary-scheme-aggregate-net-sales-and-payment-information-november-2026",
+   "published": "2026-12-17T14:00:02Z",
+   "desc": "Information on how the 2024 voluntary scheme for branded medicines pricing, access and growth (VPAG) is controlling spend on branded medicines in the NHS.",
+   "id": "780bf2cd7f"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Young people urged to get free MenB jab as deadline extended",
+   "url": "https://www.gov.uk/government/news/young-people-urged-to-get-free-menb-jab-as-deadline-extended",
+   "published": "2026-12-17T13:06:30Z",
+   "desc": "Ministers have agreed the extension in England to give eligible young people more time to get vaccinated over the holidays and when they return to university",
+   "id": "397f1fada2"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: Ban on the sale of high-caffeine energy drinks to children under 16: draft implementation guidance",
+   "url": "https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance",
+   "published": "2026-12-17T10:21:29Z",
+   "desc": "Information for businesses and food authorities about the restrictions on sales of high-caffeine energy drinks to children under 16 in England.",
+   "id": "76701aad98"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Healthcare for UK nationals living in Portugal",
+   "url": "https://www.gov.uk/guidance/healthcare-in-portugal-including-madeira",
+   "published": "2026-12-17T10:02:08Z",
+   "desc": "How to get state healthcare if you live, work or study in Portugal.",
+   "id": "87b422c089"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: Adult social care outcomes framework: handbook of definitions",
+   "url": "https://www.gov.uk/government/publications/adult-social-care-outcomes-framework-handbook-of-definitions",
+   "published": "2026-12-17T09:30:05Z",
+   "desc": "Sets out the technical detail of each adult social care outcomes framework (ASCOF) measure.",
+   "id": "38a2eea1e3"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Official Statistics: Measures from the adult social care outcomes framework, England: 2025 to 2026",
+   "url": "https://www.gov.uk/government/statistics/measures-from-the-adult-social-care-outcomes-framework-england-2025-to-2026",
+   "published": "2026-12-17T09:30:04Z",
+   "desc": "Findings from ASCOF, which measures how well care services achieve outcomes including quality of life and whether long-term support needs are being met.",
+   "id": "98a890d2ed"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Banning the sale of high-caffeine energy drinks to children",
+   "url": "https://www.gov.uk/government/consultations/banning-the-sale-of-high-caffeine-energy-drinks-to-children",
+   "published": "2026-12-16T17:48:32Z",
+   "desc": "The government is seeking views on the proposed ban on the sale of high-caffeine energy drinks to children under the age of 16 years in England.",
+   "id": "3069208f26"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Impact assessment: Banning the sale of high-caffeine energy drinks to children: final impact assessment",
+   "url": "https://www.gov.uk/government/publications/banning-the-sale-of-high-caffeine-energy-drinks-to-children-final-impact-assessment",
+   "published": "2026-12-16T17:46:51Z",
+   "desc": "Sets out the department’s assessment of the ban and its impacts on children, the food and drink industry, enforcement authorities and the health and care sector.",
+   "id": "afe2ae8c8a"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Official Statistics: Adult social care client level data, England: quarterly update to March 2026",
+   "url": "https://www.gov.uk/government/statistics/announcements/adult-social-care-client-level-data-england-quarterly-update-to-march-2026--2",
+   "published": "2026-12-16T16:49:02Z",
+   "desc": "Official statistics in development on insights from client level data from local authorities, including information on assessments and long-term support. We are updating this release to correct a prev",
+   "id": "63c0464d7f"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Official Statistics: Adult social care client level data, England: quarterly update to March 2026",
+   "url": "https://www.gov.uk/government/statistics/adult-social-care-client-level-data-england-quarterly-update-to-march-2026",
+   "published": "2026-12-16T16:20:18Z",
+   "desc": "Official statistics in development on insights from client level data from local authorities, including information on assessments and long-term support.",
+   "id": "dd89293d74"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: Adult social care priorities for local authorities: 2027 to 2028",
+   "url": "https://www.gov.uk/government/publications/adult-social-care-priorities-for-local-authorities-2027-to-2028",
+   "published": "2026-12-16T15:41:00Z",
+   "desc": "Sets out national priorities for local authorities that deliver adult social care services.",
+   "id": "506c038daa"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Official Statistics: Children’s public health nursing: workforce and activity, 2025",
+   "url": "https://www.gov.uk/government/statistics/childrens-public-health-nursing-workforce-and-activity-2025",
+   "published": "2026-12-16T12:29:09Z",
+   "desc": "Official statistics in development on healthy child programme activity, school nursing services and associated workforces in England in 2025.",
+   "id": "5f132eae7d"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Policy paper: Government response to HSCC's report on fixing the food environment",
+   "url": "https://www.gov.uk/government/publications/government-response-to-hsccs-report-on-fixing-the-food-environment",
+   "published": "2026-12-16T11:43:00Z",
+   "desc": "The government's response to the House of Commons' Health and Social Care Committee's (HSCC) 'Food and Weight Management: fixing the food environment' report.",
+   "id": "f39917fefb"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Research: Dentistry cost survey: report and findings",
+   "url": "https://www.gov.uk/government/publications/dentistry-cost-survey-report-and-findings",
+   "published": "2026-12-16T11:00:01Z",
+   "desc": "Findings from a national survey of dental practices conducted to improve understanding of the costs of providing dental care in England.",
+   "id": "740c8b22ae"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Guidance: Disability Confident service providers",
+   "url": "https://www.gov.uk/government/publications/disability-confident-service-providers",
+   "published": "2026-12-18T14:26:03Z",
+   "desc": "This document gives the contact details of service providers who may be able to help businesses become Disability Confident employers.",
+   "id": "7339cecba0"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Research: Quantitative survey of NEET and non-NEET young people aged 16 to 24",
+   "url": "https://www.gov.uk/government/publications/quantitative-survey-of-neet-and-non-neet-young-people-aged-16-to-24",
+   "published": "2026-12-18T14:23:58Z",
+   "desc": "A quantitative survey commissioned by DWP to improve the understanding of the experiences, circumstances and aspirations of young people aged 16 to 24 who are not in education, employment or training ",
+   "id": "2c19ee1a83"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Temporary disruption to some DWP online services",
+   "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+   "published": "2026-12-18T13:05:37Z",
+   "desc": "A careful and phased recovery of DWP online systems is underway.",
+   "id": "6422c35a9a"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Research: Welfare cap report: December 2026",
+   "url": "https://www.gov.uk/government/publications/welfare-cap-report-december-2026",
+   "published": "2026-12-18T11:18:14Z",
+   "desc": "An annual report on the welfare cap.",
+   "id": "4a33435314"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Reclaiming childhood: Young people at heart of Government's Plan for Britain",
+   "url": "https://www.gov.uk/government/news/reclaiming-childhood-young-people-at-heart-of-governments-plan-for-britain",
+   "published": "2026-12-17T22:30:01Z",
+   "desc": "The Prime Minister has kickstarted his 10-year Plan for Britain, with a fundamental shift in support for young people.",
+   "id": "79e2ebe17d"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Accredited official statistics: Abstract of DWP benefit rate statistics 2026",
+   "url": "https://www.gov.uk/government/statistics/announcements/abstract-of-dwp-benefit-rate-statistics-2026",
+   "published": "2026-12-17T16:12:49Z",
+   "desc": "An annual publication covering statistics on benefit rates, their annual up-rating, and indices of prices and earnings in Great Britain.",
+   "id": "f96587c17d"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Guidance: Advice for decision making: staff guide",
+   "url": "https://www.gov.uk/government/publications/advice-for-decision-making-staff-guide",
+   "published": "2026-12-17T12:05:37Z",
+   "desc": "Advice for DWP decision makers on Universal Credit, PIP and contribution-based JSA and ESA for people who are eligible for Universal Credit.",
+   "id": "eb79a46a21"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Official Statistics: Use of Discretionary Housing Payments: April to September 2026",
+   "url": "https://www.gov.uk/government/statistics/use-of-discretionary-housing-payments-april-to-september-2026",
+   "published": "2026-12-17T09:30:00Z",
+   "desc": "Analysis of local authorities' use of Discretionary Housing Payments (Wales) from April to September 2026, based on local authority mid-year returns.",
+   "id": "5ebdf94a40"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Official Statistics: Connect to Work to September 2026",
+   "url": "https://www.gov.uk/government/statistics/connect-to-work-to-september-2026",
+   "published": "2026-12-17T08:23:55Z",
+   "desc": "Quarterly official statistics on Connect to Work. This release includes data covering the period from April 2025 to September 2026.",
+   "id": "8622a7ad59"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Research: List of upcoming releases of management information and ad hoc analyses",
+   "url": "https://www.gov.uk/government/publications/list-of-upcoming-releases-of-management-information-and-ad-hoc-analyses",
+   "published": "2026-12-16T17:05:11Z",
+   "desc": "List of upcoming releases of DWP management information and ad hoc analyses.",
+   "id": "e108370a44"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Official Statistics: Universal Credit Health statistics, April 2019 to September 2026",
+   "url": "https://www.gov.uk/government/statistics/universal-credit-health-statistics-april-2019-to-september-2026",
+   "published": "2026-12-16T16:50:01Z",
+   "desc": "These statistics cover the number of people on Universal Credit with a health condition or disability restricting their ability to work.",
+   "id": "20fe9331ff"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Transparency data: DWP: workforce management information September 2026",
+   "url": "https://www.gov.uk/government/publications/dwp-workforce-management-information-september-2026",
+   "published": "2026-12-16T15:35:58Z",
+   "desc": "Report on departmental staff numbers and costs.",
+   "id": "9ed833cd63"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Guidance: Housing Benefit adjudication circulars 2026",
+   "url": "https://www.gov.uk/government/publications/housing-benefit-adjudication-circulars-2026",
+   "published": "2026-12-16T15:30:48Z",
+   "desc": "Adjudication circulars provide updates to the Housing Benefit guidance manual for local authority staff.",
+   "id": "215df9ce69"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Form: DWP information leaflets: how to order them",
+   "url": "https://www.gov.uk/government/publications/dwp-information-leaflets-how-to-order-them",
+   "published": "2026-12-16T15:09:51Z",
+   "desc": "Guidance and order form for advisers and intermediaries who need to order DWP information leaflets and reply envelopes.",
+   "id": "76ef60438a"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Official Statistics: Child Maintenance Service statistics: data to September 2026",
+   "url": "https://www.gov.uk/government/statistics/child-maintenance-service-statistics-data-to-september-2026",
+   "published": "2026-12-16T14:03:07Z",
+   "desc": "Quarterly statistics on the Child Maintenance Service to September 2026.",
+   "id": "24adf5ec80"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Official Statistics: Pre-release access to DWP statistics",
+   "url": "https://www.gov.uk/government/statistics/pre-release-access-to-statistics-order-2008",
+   "published": "2026-12-16T13:14:12Z",
+   "desc": "Job titles of people with pre-release access to Department for Work and Pensions (DWP) statistics and the organisations they belong to.",
+   "id": "578ddb22f8"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Defined Benefit Pension Scheme Sponsor Swaps",
+   "url": "https://www.gov.uk/government/consultations/defined-benefit-pension-scheme-sponsor-swaps",
+   "published": "2026-12-16T12:00:00Z",
+   "desc": "This consultation sets out proposals for the regulation of Defined Benefit sponsor swaps.",
+   "id": "35f82abdc1"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Research: Upcoming DWP research publications",
+   "url": "https://www.gov.uk/government/publications/list-of-upcoming-research-publications",
+   "published": "2026-12-16T10:26:17Z",
+   "desc": "This document provides details of upcoming Department for Work and Pensions (DWP) research publications.",
+   "id": "fda1fadb60"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Official Statistics: Benefit cap: number of households capped to August 2026",
+   "url": "https://www.gov.uk/government/statistics/benefit-cap-number-of-households-capped-to-august-2026",
+   "published": "2026-12-16T09:30:07Z",
+   "desc": "Statistics on households that have had their benefits capped between 15 April 2013 and August 2026.",
+   "id": "524afd46b5"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Research: Cold Weather Payment estimates: 2026 to 2027",
+   "url": "https://www.gov.uk/government/publications/cold-weather-payment-estimates-2026-to-2027",
+   "published": "2026-12-16T09:30:03Z",
+   "desc": "Management Information for Cold Weather Payments made in England and Wales from 1 November 2026 to 11 December 2026 (estimated).",
+   "id": "817a2b5d6f"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
+   "url": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/",
+   "published": "2026-12-17T20:55:00Z",
+   "desc": "The FAIR Leave Act passed the Senate this week, and now the expanded Family and Medical Leave Act parameters await the president’s approval.",
+   "id": "937512c2aa"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Employees worry leaders will give AI the credit for their work, survey finds",
+   "url": "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/",
+   "published": "2026-12-17T20:55:00Z",
+   "desc": "If employees don’t know how their skills will be valued, organizations may not be ready for what’s next, a Perceptyx leader said.",
+   "id": "04c5efca72"
+  },
+  {
+   "src": "hr-dive",
+   "title": "6 tips to keep your HR team happy this holiday season",
+   "url": "https://www.hrdive.com/news/6-tips-to-keep-your-hr-team-happy-this-holiday-season/886118/",
+   "published": "2026-12-17T20:55:00Z",
+   "desc": "Employers should prioritize clear guidelines for PTO, gift giving and more, write attorneys from Jackson Lewis P.C.",
+   "id": "f1f99029a6"
+  },
+  {
+   "src": "hr-dive",
+   "title": "What is slowing time-to-hire?",
+   "url": "https://www.hrdive.com/news/what-is-slowing-time-to-hire/886186/",
+   "published": "2026-12-17T20:54:00Z",
+   "desc": "Moving from interview to offer is taking 26% longer now than it did ten years ago, per a new Glassdoor study.",
+   "id": "807f1edcf6"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Is the holiday bonus disappearing?",
+   "url": "https://www.hrdive.com/news/is-the-holiday-bonus-disappearing/886140/",
+   "published": "2026-12-17T17:09:00Z",
+   "desc": "Glassdoor reviews “often juxtapose holiday bonus cuts against record profits or productivity,” the company said, pointing to ongoing workforce tension.",
+   "id": "ce7b8b646f"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Less than a third of employers say they’re prioritizing pay changes",
+   "url": "https://www.hrdive.com/news/few-employers-prioritizing-compensation-changes/886058/",
+   "published": "2026-12-16T19:55:00Z",
+   "desc": "“Economic uncertainty and the need to remain competitive will put compensation dollars to the test during year-end pay review,” a workforce rewards solutions leader said.",
+   "id": "0c7f9ac5f0"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Front-line workers say they’re not empowered to help customers",
+   "url": "https://www.hrdive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886044/",
+   "published": "2026-12-16T19:54:00Z",
+   "desc": "Companies focus on training and development but just under 1 in 5 said they felt prepared to effectively deliver on customer service goals, per a new study.",
+   "id": "6f050d677f"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Most people say they want to work at companies that prioritize DEI",
+   "url": "https://www.hrdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886020/",
+   "published": "2026-12-16T15:48:00Z",
+   "desc": "When managers reinforce corporate diversity and inclusion efforts, workers are more likely to feel that the initiatives offer practical solutions, according to The Conference Board.",
+   "id": "154f8d69e2"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Lawsuit against Trane for dispatching female technician can proceed, judge rules",
+   "url": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/",
+   "published": "2026-12-15T21:40:00Z",
+   "desc": "Trane can plausibly argue segregating technicians by gender creates an undue hardship, but the facts of the case need to be weighed, a U.S. district court judge says.",
+   "id": "ddad901758"
+  },
+  {
+   "src": "hr-dive",
+   "title": "How Urban Outfitters kept holiday hiring moving amid fewer applicants",
+   "url": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/",
+   "published": "2026-12-15T21:40:00Z",
+   "desc": "The most overlooked pool in retail hiring is the people who have already raised their hand, writes Holly DeMarco of URBN.",
+   "id": "70b8487d7f"
   }
  ]
 }
