@@ -1,4 +1,4 @@
-BRAND	www.alphaacademy.org	index:200	courses:2517	posts:444
+BRAND	www.alphaacademy.org	index:200	courses:2516	posts:444
 H	course-sitemap.xml	200	997
 H	course-sitemap2.xml	200	998
 H	course-sitemap3.xml	200	528
@@ -18,7 +18,7 @@ N	ai-course:c	18
 N	data-centre-technician:c	17
 N	eyfs-framework:c	5
 N	ai-cyber-defence:c	11
-N	ai-search-seo:c	20
+N	ai-search-seo:c	21
 N	ai-search-seo:s4	1
 N	ai-video-tools:c	6
 N	ai-video-tools:b	1

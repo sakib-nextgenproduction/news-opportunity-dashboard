@@ -1,4 +1,4 @@
-BRAND	www.oneeducation.org.uk	index:200	courses:5913	posts:958
+BRAND	www.oneeducation.org.uk	index:200	courses:5913	posts:960
 H	course-sitemap.xml	200	199
 H	course-sitemap10.xml	200	200
 H	course-sitemap11.xml	200	200
@@ -34,7 +34,7 @@ H	post-sitemap.xml	200	200
 H	post-sitemap2.xml	200	200
 H	post-sitemap3.xml	200	199
 H	post-sitemap4.xml	200	200
-H	post-sitemap5.xml	200	160
+H	post-sitemap5.xml	200	162
 N	cyber-awareness:c	3
 N	gdpr-staff:c	16
 N	copilot-work:c	2
@@ -53,7 +53,7 @@ N	ai-course:b	1
 N	ai-course:s1	1
 N	data-centre-technician:c	25
 N	eyfs-framework:c	28
-N	eyfs-framework:b	18
+N	eyfs-framework:b	20
 N	ai-cyber-defence:c	11
 N	ai-cyber-defence:s1	1
 N	ai-cyber-defence:s3	2

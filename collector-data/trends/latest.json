@@ -6,7 +6,7 @@
    "trend_kw": "cyber security awareness",
    "weeks": 52,
    "avg12m": 20,
-   "last4w": 11,
+   "last4w": 12,
    "prior": 21,
    "zero_weeks": 29,
    "series": {
@@ -539,15 +539,15 @@
      0,
      5,
      20,
-     20
+     21
     ]
    }
   },
   "gdpr-staff": {
    "trend_kw": "GDPR training for staff",
    "weeks": 52,
-   "avg12m": 3,
-   "last4w": 41,
+   "avg12m": 4,
+   "last4w": 46,
    "prior": 0,
    "zero_weeks": 50,
    "series": {
@@ -1080,7 +1080,7 @@
      0,
      0,
      100,
-     64
+     82
     ]
    }
   },
@@ -1088,7 +1088,7 @@
    "trend_kw": "Microsoft Copilot training",
    "weeks": 52,
    "avg12m": 40,
-   "last4w": 10,
+   "last4w": 11,
    "prior": 42,
    "zero_weeks": 21,
    "series": {
@@ -1621,7 +1621,7 @@
      0,
      5,
      20,
-     17
+     19
     ]
    }
   },
@@ -2703,7 +2703,7 @@
      0,
      31,
      28,
-     29
+     30
     ]
    }
   },
@@ -2726,7 +2726,7 @@
    "trend_kw": "essential digital skills",
    "weeks": 52,
    "avg12m": 4,
-   "last4w": 14,
+   "last4w": 15,
    "prior": 3,
    "zero_weeks": 47,
    "series": {
@@ -3259,7 +3259,7 @@
      0,
      7,
      35,
-     15
+     19
     ]
    }
   },
@@ -3774,7 +3774,7 @@
      7,
      11,
      0,
-     8,
+     9,
      22,
      9,
      11,
@@ -3808,7 +3808,7 @@
    "trend_kw": "cyber incident response plan",
    "weeks": 52,
    "avg12m": 1,
-   "last4w": 10,
+   "last4w": 8,
    "prior": 0,
    "zero_weeks": 50,
    "series": {
@@ -4341,7 +4341,7 @@
      0,
      0,
      13,
-     29
+     18
     ]
    }
   },
@@ -4349,7 +4349,7 @@
    "trend_kw": "end point assessment",
    "weeks": 52,
    "avg12m": 35,
-   "last4w": 28,
+   "last4w": 29,
    "prior": 36,
    "zero_weeks": 8,
    "series": {
@@ -4882,7 +4882,7 @@
      39,
      6,
      36,
-     33
+     35
     ]
    }
   },
@@ -4890,7 +4890,7 @@
    "trend_kw": "artificial intelligence course",
    "weeks": 52,
    "avg12m": 46,
-   "last4w": 6,
+   "last4w": 7,
    "prior": 49,
    "zero_weeks": 9,
    "series": {
@@ -5423,7 +5423,7 @@
      0,
      3,
      12,
-     9
+     13
     ]
    }
   },
@@ -5431,7 +5431,7 @@
    "trend_kw": "data centre technician",
    "weeks": 52,
    "avg12m": 3,
-   "last4w": 14,
+   "last4w": 11,
    "prior": 2,
    "zero_weeks": 49,
    "series": {
@@ -5964,7 +5964,7 @@
      0,
      0,
      30,
-     26
+     14
     ]
    }
   },
@@ -6513,7 +6513,7 @@
    "trend_kw": "AI in cyber security",
    "weeks": 52,
    "avg12m": 34,
-   "last4w": 28,
+   "last4w": 27,
    "prior": 34,
    "zero_weeks": 9,
    "series": {
@@ -7046,7 +7046,7 @@
      41,
      6,
      32,
-     32
+     30
     ]
    }
   },
@@ -7595,7 +7595,7 @@
    "trend_kw": "SEO for AI search",
    "weeks": 52,
    "avg12m": 16,
-   "last4w": 20,
+   "last4w": 21,
    "prior": 16,
    "zero_weeks": 35,
    "series": {
@@ -8128,7 +8128,7 @@
      0,
      6,
      40,
-     32
+     39
     ]
    }
   },
@@ -8669,7 +8669,7 @@
      0,
      23,
      18,
-     20
+     18
     ]
    }
   },
@@ -8677,7 +8677,7 @@
    "trend_kw": "AI literacy",
    "weeks": 52,
    "avg12m": 49,
-   "last4w": 16,
+   "last4w": 15,
    "prior": 52,
    "zero_weeks": 0,
    "series": {
@@ -9208,7 +9208,7 @@
      11,
      16,
      14,
-     21,
+     20,
      14,
      13
     ]

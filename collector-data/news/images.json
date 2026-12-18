@@ -652,5 +652,404 @@
   "page": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
   "checked": "2026-12-18T09:54:25+00:00",
   "error": "robots.txt disallows the article page"
+ },
+ "https://www.computerweekly.com/news/366655866/Oracle-quarterly-results-show-a-trillion-tokens-used-in-enterprise-AI-consumption": {
+  "page": "https://www.computerweekly.com/news/366655866/Oracle-quarterly-results-show-a-trillion-tokens-used-in-enterprise-AI-consumption",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.computerweekly.com/news/366655588/More-UK-retailers-swamped-by-wave-of-breaches": {
+  "page": "https://www.computerweekly.com/news/366655588/More-UK-retailers-swamped-by-wave-of-breaches",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/fce4588c7048.webp",
+  "source_image": "https://www.computerweekly.com/visuals/ComputerWeekly/Hero Images/retail-supermarket-aisles-AlenKadr-adobe.jpg",
+  "w": 640,
+  "h": 213
+ },
+ "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656": {
+  "page": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/": {
+  "page": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/f539c31fd319.webp",
+  "source_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/MITTR-AI-at-Work-Social-Thumbnail-Soft-Mesh-Landscape-1920x1080-Square.png?resize=1200,600",
+  "w": 640,
+  "h": 320
+ },
+ "https://www.computerweekly.com/news/366655906/Celonis-and-Microsoft-tie-up-could-presage-strategic-counterweight-to-ERP-giants": {
+  "page": "https://www.computerweekly.com/news/366655906/Celonis-and-Microsoft-tie-up-could-presage-strategic-counterweight-to-ERP-giants",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/ea55b6547277.webp",
+  "source_image": "https://www.computerweekly.com/visuals/ComputerWeekly/Hero Images/chess-strategy-game-intelligence-1-adobe.jpeg",
+  "w": 640,
+  "h": 213
+ },
+ "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379": {
+  "page": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.computerweekly.com/news/366655958/HMRC-shows-positive-gains-in-phase-4-of-Copilot-trial": {
+  "page": "https://www.computerweekly.com/news/366655958/HMRC-shows-positive-gains-in-phase-4-of-Copilot-trial",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/01ec79ba2cbb.webp",
+  "source_image": "https://www.computerweekly.com/visuals/ComputerWeekly/Hero Images/HMRC-tax-income-finance-3-adobe.jpeg",
+  "w": 640,
+  "h": 213
+ },
+ "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906": {
+  "page": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.computerweekly.com/opinion/Agentic-autonomy-must-be-earned-not-granted": {
+  "page": "https://www.computerweekly.com/opinion/Agentic-autonomy-must-be-earned-not-granted",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/3c84c30ee1a8.webp",
+  "source_image": "https://www.computerweekly.com/visuals/ComputerWeekly/Hero Images/Security-Think-Tank-hero.jpg",
+  "w": 640,
+  "h": 213
+ },
+ "https://www.computerweekly.com/news/366655791/Subpostmasters-deliver-scandal-isnt-over-yet-message-to-Andy-Burnham": {
+  "page": "https://www.computerweekly.com/news/366655791/Subpostmasters-deliver-scandal-isnt-over-yet-message-to-Andy-Burnham",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/e1741f92ad6f.webp",
+  "source_image": "https://www.computerweekly.com/visuals/ComputerWeekly/HeroImages/Downing-Street-Westminster-Nigel-adobe.jpg",
+  "w": 640,
+  "h": 213
+ },
+ "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920": {
+  "page": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880": {
+  "page": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+  "page": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/4c652b419848.webp",
+  "source_image": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search": {
+  "page": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/0c6767dd7225.webp",
+  "source_image": "https://images.ctfassets.net/eflsecw4kznd/7p0VR0qRREtx1rYuC74Ubu/3838012f9a5c617be1137b4818601b8c/shutterstock_2523275931.jpg?w=1200",
+  "w": 640,
+  "h": 427
+ },
+ "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school": {
+  "page": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/25d68ac64d74.webp",
+  "source_image": "https://images.ctfassets.net/eflsecw4kznd/7CISHSHHff8ZdAoLB6LyPA/3e40efc2f87f4c481253524f08e3e316/shutterstock_2679983205.jpg?w=1200",
+  "w": 640,
+  "h": 427
+ },
+ "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858": {
+  "page": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://elearningindustry.com/partner-training": {
+  "page": "https://elearningindustry.com/partner-training",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/": {
+  "page": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/cfa097ca476c.webp",
+  "source_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png",
+  "w": 640,
+  "h": 360
+ },
+ "https://openai.com/index/dynamic-weird-machine-programming": {
+  "page": "https://openai.com/index/dynamic-weird-machine-programming",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/4474ad40f155.webp",
+  "source_image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.classcentral.com/report/most-popular-courses-2027/": {
+  "page": "https://www.classcentral.com/report/most-popular-courses-2027/",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/9b2cc3feab0d.webp",
+  "source_image": "https://www.classcentral.com/report/wp-content/uploads/2026/12/most-popular-courses-2027.png",
+  "w": 640,
+  "h": 320
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": {
+  "page": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/4655025a1918.webp",
+  "source_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you": {
+  "page": "https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/0eaad33c0702.webp",
+  "source_image": "https://www.computerweekly.com/visuals/ComputerWeekly/Hero Images/Security-Think-Tank-hero.jpg",
+  "w": 640,
+  "h": 213
+ },
+ "https://www.gov.uk/government/publications/types-of-regulated-qualifications": {
+  "page": "https://www.gov.uk/government/publications/types-of-regulated-qualifications",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.computerweekly.com/opinion/Trusting-agentic-AI-needs-evidence-not-vendor-claims": {
+  "page": "https://www.computerweekly.com/opinion/Trusting-agentic-AI-needs-evidence-not-vendor-claims",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/6abb45cc65c4.webp",
+  "source_image": "https://www.computerweekly.com/visuals/ComputerWeekly/Hero Images/Security-Think-Tank-hero.jpg",
+  "w": 640,
+  "h": 213
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/": {
+  "page": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/a4534d543522.webp",
+  "source_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.width-1300.png",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.gov.uk/guidance/ofqual-handbook-essential-digital-skills-qualifications/about-these-rules-and-guidance": {
+  "page": "https://www.gov.uk/guidance/ofqual-handbook-essential-digital-skills-qualifications/about-these-rules-and-guidance",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.gov.uk/guidance/ofqual-handbook-essential-digital-skills-qualifications": {
+  "page": "https://www.gov.uk/guidance/ofqual-handbook-essential-digital-skills-qualifications",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.gov.uk/government/publications/notice-of-withdrawal-of-the-essential-digital-skills-qualification-level-conditions-and-associated-requirements-and-guidance": {
+  "page": "https://www.gov.uk/government/publications/notice-of-withdrawal-of-the-essential-digital-skills-qualification-level-conditions-and-associated-requirements-and-guidance",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/": {
+  "page": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/77ed80f7ef22.webp",
+  "source_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.width-1300.png",
+  "w": 640,
+  "h": 360
+ },
+ "https://elearningindustry.com/beyond-the-completion-rate-how-to-quantify-the-business-impact-of-customer-and-partner-training": {
+  "page": "https://elearningindustry.com/beyond-the-completion-rate-how-to-quantify-the-business-impact-of-customer-and-partner-training",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos": {
+  "page": "https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/f1fd01d30abc.webp",
+  "source_image": "https://www.computerweekly.com/visuals/ComputerWeekly/Hero Images/Online-shopping-retail-2-adobe.jpg",
+  "w": 640,
+  "h": 213
+ },
+ "https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864": {
+  "page": "https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583": {
+  "page": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": {
+  "page": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/51ece29d8d93.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/": {
+  "page": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/7496165dde4f.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061": {
+  "page": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457": {
+  "page": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566": {
+  "page": "https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556": {
+  "page": "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o": {
+  "page": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/52b21c7294e5.webp",
+  "source_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072": {
+  "page": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon": {
+  "page": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/378c5fc4fee3.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
+  "w": 640,
+  "h": 331
+ },
+ "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble": {
+  "page": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/e2f418501409.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
+  "w": 640,
+  "h": 331
+ },
+ "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034": {
+  "page": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/": {
+  "page": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/9edbb4891a61.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-austin-giga-getty.jpg?resize=1200,805",
+  "w": 640,
+  "h": 429
+ },
+ "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab": {
+  "page": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/61634b92e5c4.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": {
+  "page": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504": {
+  "page": "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/": {
+  "page": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/6b561a800bd7.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2023/03/2023_03_03_ScoutMotors_SCplant.jpg?resize=1200,675",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theverge.com/tech/791574/best-switch-2-controllers": {
+  "page": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/fcc1744d1a84.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/": {
+  "page": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/": {
+  "page": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/1d68d5891672.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale": {
+  "page": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/": {
+  "page": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/edbdef6c7954.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454": {
+  "page": "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/": {
+  "page": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/": {
+  "page": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/d2aa08076f3d.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia": {
+  "page": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/dc4d4192a8d0.webp",
+  "source_image": "https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a2584f24da1b0d6b0b2870970ba456b7",
+  "w": 640,
+  "h": 336
+ },
+ "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale": {
+  "page": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/3a71274c8b85.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/": {
+  "page": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+  "checked": "2026-12-18T10:02:17+00:00",
+  "file": "media/news/b097f8584ac8.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-1.47.23-PM.png?resize=1200,632",
+  "w": 640,
+  "h": 337
  }
 }
