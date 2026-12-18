@@ -18,7 +18,7 @@ R = [
  ("""  dl=await window.claude?.use?.('downloads').catch(()=>null)||null;
   db=await window.claude?.use?.('db').catch(()=>null)||null;""", ""),
  ("""  else rm.textContent='Sign in to request a refresh. Daily refresh runs at 08:00 UK.';""", """  else rm.textContent='This page is republished automatically after the daily 08:00 UK refresh.';"""),
- ("Status changes are saved for the whole team.", "Status changes are saved in this browser."),
+ ("Stages are saved for the whole team;", "Stages are saved in this browser;"),
  ("Preview only: saving imports needs editor access.", "Preview only: imports are saved in the internal dashboard."),
 ]
 for a, c in R:

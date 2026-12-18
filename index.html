@@ -45,13 +45,14 @@ nav a[aria-current=page]{border-color:var(--red)}
 </style>
 <header><div class="wrap hd">
   <div class="brandmark">News &amp; Opportunity <span>Dashboard</span></div>
-  <nav aria-label="Views">
-    <a href="#today" data-v="today">Today</a><a href="#news" data-v="news">News</a><a href="#trends" data-v="trends">Trends</a><a href="#queue" data-v="queue">Opportunities</a><a href="#ads" data-v="ads">Paid Marketing</a><a href="#competitors" data-v="competitors">Competitors</a><a href="#brands" data-v="brands">Brands</a><a href="#sources" data-v="sources">Sources</a>
+  <nav aria-label="Sections">
+    <a href="#today" data-v="today">Today</a><a href="#news" data-v="news"><span class="ll">News &amp; Trends</span><span class="sl">News</span></a><a href="#queue" data-v="queue"><span class="ll">Opportunities</span><span class="sl">Content</span></a><a href="#ads" data-v="ads"><span class="ll">Paid Marketing</span><span class="sl">Ads</span></a><a href="#sources" data-v="sources">Settings</a>
   </nav>
   <div class="fresh" id="fresh">Loading data…</div>
 </div></header>
 
 <main class="wrap" id="main">
+<div class="subnav" id="subnav" hidden></div>
 <style>
 section.view{display:none;padding:28px 0 64px}section.view.on{display:block}
 .lede{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding:8px 0 28px;border-bottom:4px solid var(--ink)}
@@ -67,15 +68,13 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 .sub{color:var(--mut);margin:0 0 18px;max-width:70ch}
 </style>
 <section class="view" id="v-today" aria-labelledby="t-today">
-  <div class="lede today-top">
-    <div><h1 id="t-today">Loading today's briefing…</h1><p id="lede-p"></p></div>
-    <div class="nums" id="nums"></div>
+  <div class="hero">
+    <div class="hero-txt"><p class="eyebrow" id="t-date"></p><h1 id="t-today">Loading today's briefing…</h1><p id="lede-p"></p><div class="nums" id="nums"></div></div>
+    <div class="hero-lead"><div id="ts-lead"></div><div class="ts-hd ts-foot"><h2 class="sec" id="ts-h">Top stories</h2><span class="msg" id="ts-win"></span><a href="#news" class="more">All news →</a></div></div>
   </div>
-  <div class="tstories">
-    <div class="ts-grid"><div><div id="ts-lead"></div><div class="ts-hd ts-foot"><h2 class="sec" id="ts-h">Top stories</h2><span class="msg" id="ts-win"></span><a href="#news" class="more">All news →</a></div></div><div class="ts-side"><h3 class="ts-lh">Latest headlines</h3><div id="ts-latest"></div></div></div>
-  </div>
+  <div class="hstrip"><div class="ts-hd"><h2 class="sec">Industry headlines</h2><span class="msg">Latest AI, IT, education, care, business and careers news</span><a href="#news" class="more">All news →</a></div><div id="ts-latest"></div></div>
   <div class="act3">
-    <div class="ts-hd"><h2 class="sec">Act first</h2><span class="msg">Three highest-priority opportunities today</span><a href="#queue" class="more">Full queue →</a></div>
+    <div class="ts-hd"><h2 class="sec">Act first</h2><span class="msg">Validate or approve the three highest-priority opportunities</span><a href="#queue" class="more">Content queue →</a></div><div id="act-legend"></div>
     <div id="act3" class="act3-grid"></div>
   </div>
   <div class="adsum" id="ideas-today-wrap">
@@ -87,6 +86,7 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
     <div id="ads-today"></div>
   </div>
   <div class="insights" id="insights" aria-label="Key daily insights"></div>
+  <details class="more-today"><summary>More from today: full opportunity cards, worldwide topics, trending searches and latest news</summary>
   <h2 class="sec">Top opportunities in detail</h2>
   <p class="sub">Ranked by impact, topical confidence, effort and UK relevance. Search volume stays unverified until a paid keyword tool is connected; Google Trends and live Google UK results inform the ranking.</p>
   <div id="top-opps" class="cards two"></div>
@@ -99,6 +99,7 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
   <h2 class="sec">Latest news</h2>
   <p class="sub">Newest stories first across AI, IT and e-learning. Open a story to see why it matters and where it leads.</p>
   <div id="top-news"></div>
+  </details>
   <p><a href="#news">Search all stories</a></p>
 </section>
 
@@ -179,8 +180,8 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 </section>
 
 <section class="view" id="v-queue" aria-labelledby="t-queue">
-  <h1 id="t-queue" class="ph">Opportunity queue</h1>
-  <p class="sub">Each keyword suggestion has its own blog-cluster workbook directly beneath it. Status changes are saved in this browser.</p>
+  <h1 id="t-queue" class="ph">Content queue</h1>
+  <p class="sub">Review each opportunity, check its validation, then approve or dismiss it. Stages are saved in this browser; each brief keeps its blog-cluster workbook.</p>
   <div class="hl" id="hl-opps" aria-label="Opportunity highlights"></div>
   <div class="ctrl">
     <label>Brand<select id="q-brand"><option value="">All brands</option></select></label>
@@ -188,11 +189,12 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
     <label>Confidence<select id="q-conf"><option value="">Any</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option></select></label>
     <label>Source news<select id="q-orig"><option value="">UK and worldwide</option><option value="uk">UK news</option><option value="worldwide">Worldwide news</option></select></label>
     <label>Semrush<select id="q-sem"><option value="">Any</option><option value="v">Verified</option><option value="p">Pending verification</option></select></label>
-    <label>Status<select id="q-stat"><option value="">Any status</option><option value="new">Not triaged</option><option value="saved">Saved</option><option value="shortlisted">Shortlisted</option><option value="in_progress">In progress</option><option value="dismissed">Dismissed</option></select></label>
+    <label>Stage<select id="q-stat"><option value="">Any stage</option><option value="new">To review</option><option value="shortlisted">Validating</option><option value="approved">Approved</option><option value="in_progress">In production</option><option value="saved">Saved for later</option><option value="dismissed">Dismissed</option></select></label>
     <label>Export<button class="btn ghost" id="q-csv" type="button">Download filtered CSV</button></label>
   </div>
+  <div id="q-stages"></div>
   <div class="count" id="q-count" aria-live="polite"></div>
-  <div id="q-list" class="cards"></div>
+  <div id="q-list"></div>
 </section>
 
 <section class="view" id="v-trends" aria-labelledby="t-trends">
@@ -272,6 +274,66 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 .upl{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:8px}
 .upl li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:8px;font-size:14px;line-height:1.35}
 .upl li b{font-variant-numeric:tabular-nums}
+/* ---- UX pass: five sections, image-led home, staged queue ---- */
+nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav a{white-space:nowrap}
+.subnav{margin:14px 0 -6px}.subnav .seg a{all:unset;cursor:pointer;font-size:14px;font-weight:500;color:var(--mut);padding:7px 13px;border-radius:7px}
+.subnav .seg a:hover{color:var(--ink);background:var(--hover)}.subnav .seg a[aria-selected=true]{background:var(--bg);color:var(--ink);font-weight:600;box-shadow:0 1px 2px rgb(15 17 21/.08),0 0 0 1px var(--line)}
+section.view{padding-top:18px}h2.sec{margin-top:28px}
+.health{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:var(--ink2,var(--ink));font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:99px;background:var(--bg)}
+.health i{width:8px;height:8px;border-radius:99px;background:#16a34a}.health.h-warn i{background:#d97706}.health.h-bad i{background:var(--red)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;padding:4px 0 14px}
+@media(min-width:960px){.hero{grid-template-columns:minmax(0,.95fr) minmax(0,1.25fr);align-items:start}}
+.hero-txt h1{font-size:clamp(24px,3.2vw,38px);line-height:1.15;margin:4px 0 10px}
+.hero-txt h1 a{color:inherit;text-decoration:none}
+.eyebrow{font-size:13px;color:var(--mut);margin:0;text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+#lede-p{margin:0 0 14px;color:var(--ink2,var(--ink));font-size:16px}
+#nums.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;border:0}
+.kpi{display:block;text-decoration:none;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:var(--r-sm);padding:10px 12px}
+.kpi:hover{border-color:var(--ink)}.kpi b{display:block;font-size:24px;font-weight:600;line-height:1.1;font-variant-numeric:tabular-nums}.kpi span{font-size:12.5px;color:var(--mut)}
+.hero-lead .ts-foot{margin-top:6px}.hero-lead .ts-foot h2.sec{font-size:15px;margin:0}
+.hstrip{margin-top:10px}
+#ts-latest{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+#ts-latest .hrow{display:flex;flex-direction:column;scroll-snap-align:start;padding:0;overflow:hidden;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);margin:0}
+#ts-latest .hrow img,#ts-latest .hrow .hfb{width:100%!important;height:120px;object-fit:cover;border-radius:0}
+#ts-latest .hrow>div{padding:10px 12px}#ts-latest .hrow h4{font-size:15px;line-height:1.3}
+.act3{margin-top:22px}.act3-grid{gap:12px}
+.act{display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.act img,.act-fb{width:100%;height:120px;object-fit:cover;display:block;background:var(--soft)}.act-fb{display:flex;align-items:center;justify-content:center;color:var(--mut);font-weight:600}
+.act-b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.act-h{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.pri{font-size:12.5px;font-weight:600;color:var(--redink)}.act-k,.q-k{font-size:18px;font-weight:600;color:var(--ink);text-decoration:none;line-height:1.25}.act-k:hover,.q-k:hover{color:var(--redink)}
+.vchips{display:flex;flex-wrap:wrap;gap:5px}
+.vchip{display:inline-flex;align-items:center;gap:4px;font-size:12px;padding:2px 8px 2px 3px;border-radius:99px;border:1px solid var(--line);background:var(--soft);white-space:nowrap}
+.vchip i{font-style:normal;width:16px;height:16px;border-radius:99px;display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#fff;background:#9ca3af}
+.vchip b{font-weight:600}.v-ok i{background:#16a34a}.v-warn i{background:#d97706}.v-bad i{background:var(--red)}
+.v-ok{border-color:light-dark(#bbf7d0,#14532d)}.v-warn{border-color:light-dark(#fde68a,#713f12)}.v-bad{border-color:light-dark(#fecaca,#7f1d1d)}
+.qa{display:flex;flex-wrap:wrap;gap:6px}.btn.sm{min-height:34px;padding:0 12px;font-size:13.5px}
+.legend{margin:8px 0 4px;font-size:13px}.legend summary{cursor:pointer;color:var(--mut);font-weight:600}.legend .vchips{margin:8px 0 4px}
+#q-stages{margin:6px 0 6px}#q-stages .seg button small{color:var(--mut);font-weight:500;margin-left:3px}
+.qrow2{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;margin-bottom:10px}
+@media(min-width:900px){.qrow2{grid-template-columns:64px minmax(0,1fr) 168px}}
+.q-pri b{display:block;font-size:24px;font-weight:600;font-variant-numeric:tabular-nums}.q-pri span{font-size:11.5px;color:var(--mut)}
+.q-main{display:flex;flex-direction:column;gap:6px;min-width:0}.q-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.q-act{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}.q-act select{min-height:34px;border:1px solid var(--line);background:var(--bg);padding:0 8px;border-radius:6px}
+.q-img{display:none;width:168px;height:110px;object-fit:cover;border-radius:var(--r-sm)}@media(min-width:900px){.q-img{display:block}}
+.q-more summary{cursor:pointer;font-size:13px;color:var(--mut);font-weight:600}.q-more .card{border:0;padding-top:8px}
+.qrow2.st-approved{border-left:4px solid #16a34a}.qrow2.st-shortlisted{border-left:4px solid #d97706}.qrow2.st-dismissed{opacity:.6}
+.qprev{display:none}
+.sl{display:none}
+@media(max-width:700px){header nav{grid-template-columns:repeat(5,minmax(0,1fr))!important}header nav a{font-size:13px;padding:6px 2px}.ll{display:none}.sl{display:inline}}
+#v-queue.on{display:flex;flex-direction:column}#v-queue>*{order:1}#v-queue>#hl-opps{order:5;margin-top:18px}
+#hl-opps .hl-main{display:none}#hl-opps .hl-grid{grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){#hl-opps .hl-side{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#hl-opps::before{content:"Breakdown (click a bar to filter the queue)";display:block;font-weight:600;font-size:15px;margin-bottom:8px}
+
+.more-today{margin-top:26px;border-top:1px solid var(--line);padding-top:10px}.more-today>summary{cursor:pointer;font-weight:600;font-size:15px;padding:6px 0}
+.steps{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:8px 0}@media(min-width:900px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.step{background:var(--bg);border:1px solid var(--line);border-left:4px solid #16a34a;border-radius:var(--r-sm);padding:10px 12px}.step.s-bad{border-left-color:var(--red)}
+.step b{display:block;font-size:17px;font-weight:600}.step small{color:var(--mut);font-size:12.5px}
+.probs{background:var(--soft);border-radius:var(--r-sm);padding:10px 14px;margin:8px 0 14px}.probs ul{margin:4px 0 6px;padding-left:18px;font-size:14px}
+.comp-why{margin:0 0 10px;font-size:14px}.comp-why summary{cursor:pointer;color:var(--mut);font-weight:600}
+#c-quick{margin:4px 0 10px}
+@media(max-width:700px){#nums.nums{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi{padding:8px}.kpi b{font-size:19px}.kpi span{font-size:11px}.hero-txt h1{font-size:23px}#lede-p{font-size:14.5px}.act3-grid{grid-template-columns:minmax(0,1fr)}}
+
 .ideas-g{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-bottom:18px}@media(min-width:900px){.ideas-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .ideas-g .panel{margin:0}.idea{padding:8px 0;border-top:1px solid var(--line)}.idea:first-of-type{border-top:0}
 .idea a{color:var(--ink);text-decoration:none;font-size:15px}.idea a:hover{color:var(--redink)}.idea small{display:block;color:var(--mut);font-size:12.5px;margin-top:2px}
@@ -313,8 +375,9 @@ button.tile{text-align:left;font:inherit;cursor:pointer;width:100%;color:inherit
 </section>
 
 <section class="view" id="v-competitors" aria-labelledby="t-comp">
-  <h1 id="t-comp" class="ph">Competitor Ranking Opportunities</h1>
-  <p class="sub">Keywords from today's topics where other sites' blogs and articles rank on Google UK and none of our 16 brands appears in the results checked. Only blog and article pages from training providers, learning platforms and independent publishers count as competitors. Large companies and technology vendors (Microsoft, IBM, Google, Amazon and similar), news publishers, official and government pages, job listings, forums, help pages and course or product pages are listed separately. Keywords where one of our brands already ranks are listed separately at the bottom. Every row keeps its search, source, depth checked and date.</p>
+  <h1 id="t-comp" class="ph">Competitors on Google UK</h1>
+  <p class="sub">Keywords where other training providers' blogs rank on Google UK and none of our 16 brands appears.</p>
+  <details class="comp-why"><summary>How competitors are counted</summary><p>Keywords from today's topics where other sites' blogs and articles rank on Google UK and none of our 16 brands appears in the results checked. Only blog and article pages from training providers, learning platforms and independent publishers count as competitors. Large companies and technology vendors (Microsoft, IBM, Google, Amazon and similar), news publishers, official and government pages, job listings, forums, help pages and course or product pages are listed separately. Keywords where one of our brands already ranks are listed separately at the bottom. Every row keeps its search, source, depth checked and date.</p></details>
   <div class="hl" id="hl-comp" aria-label="Competitor research summary"></div>
   <div class="dep" id="comp-dep" role="note"></div>
   <div class="cfeat-hd ts-hd"><h2 class="sec">Competitor blogs to study</h2><span class="msg">The top-ranking competitor blog for each verified gap, with its own featured image and Google UK position</span></div>
@@ -330,6 +393,7 @@ button.tile{text-align:left;font:inherit;cursor:pointer;width:100%;color:inherit
     <label>Our status<select id="c-stat"><option value="">Any status</option><option value="new">Not triaged</option><option value="saved">Saved</option><option value="researching">Researching</option><option value="approved">Approved</option><option value="rejected">Rejected</option></select></label>
     <label>Export<button class="btn ghost" id="c-csv" type="button">Download filtered CSV</button></label>
   </div>
+  <div id="c-quick"><div class="seg"><button type="button" data-set="c-ver:">All keywords</button><button type="button" data-set="c-ver:Verified">Verified gaps</button><button type="button" data-set="c-ver:Domains only">Domains only</button><button type="button" data-set="c-ver:Not checked">Not checked yet</button></div> <a href="#" data-jump-own class="more">We already rank ↓</a></div>
   <div class="count" id="c-count" aria-live="polite"></div>
   <div id="c-list" class="clist"></div>
   <h2 class="sec">Already ranking for our brands</h2>
@@ -371,8 +435,9 @@ button.tile{text-align:left;font:inherit;cursor:pointer;width:100%;color:inherit
 .sched b{display:block;font-weight:800;font-size:34px;line-height:1}
 </style>
 <section class="view" id="v-sources" aria-labelledby="t-sources">
-  <h1 id="t-sources" class="ph">Sources &amp; catalogue</h1>
-  <p class="sub">What was fetched, when it last worked, and where coverage is incomplete. Failed sources keep their last successful data.</p>
+  <h1 id="t-sources" class="ph">Refresh &amp; sources</h1>
+  <p class="sub">When the data was last refreshed, what needs attention, and the health of every source. Failed sources keep their last successful data.</p>
+  <div id="health"></div>
   <div class="hl" id="hl-sources" aria-label="Source health highlights"></div>
   <div class="sched" id="sched"></div>
   <div class="panel" id="refresh-panel">
@@ -382,6 +447,10 @@ button.tile{text-align:left;font:inherit;cursor:pointer;width:100%;color:inherit
   </div>
   <h2 class="sec">News sources</h2>
   <div class="scroll"><table class="tbl stack" id="src-tbl"></table></div>
+</section>
+<section class="view" id="v-catalogue" aria-labelledby="t-cat">
+  <h1 id="t-cat" class="ph">Catalogue &amp; imports</h1>
+  <p class="sub">The 16 brand catalogues read each day, pages that failed checking, and a CSV import for course or blog URLs the sitemaps missed.</p>
   <h2 class="sec">16-brand catalogue</h2>
   <p class="sub" id="cat-sub"></p>
   <div class="scroll"><table class="tbl stack" id="cat-tbl"></table></div>
@@ -924,7 +993,7 @@ function renderIdeas(){const I=D.course_ideas||[],B=(D.blog_ideas||[]).slice().s
   $('n-ideas').innerHTML=`<div class="ideas-g"><div class="panel"><span class="lbl">Possible new courses from the news (${I.length})</span>${I.map(i=>`<div class="idea"><a href="#" data-idea="${E(i.id)}"><b>${E(i.title)}</b></a><small>${E(i.audience)} · ${i.existing?.length?`similar course at ${E([...new Set(i.existing.map(c=>c.brand))].join(', '))}`:'no checked similar course yet'} · needs validation</small></div>`).join('')||'<p class="msg">No course ideas yet.</p>'}</div>
   <div class="panel"><span class="lbl">Blog and SEO ideas from the news (${B.length})</span>${B.slice(0,8).map(b=>`<div class="idea"><a href="#" data-s="${E(b.story_id)}"><b>${E(b.title)}</b></a><small>${E(b.kw)} · ${E(IND[b.industry]||'')}${b.course?' · promotes '+E(b.course.brand):''} · volume not verified</small></div>`).join('')||'<p class="msg">No blog ideas yet.</p>'}</div></div>`}
 
-const ST={new:'Not triaged',saved:'Saved',shortlisted:'Shortlisted',in_progress:'In progress',dismissed:'Dismissed'};
+const ST={new:'To review',shortlisted:'Validating',approved:'Approved',in_progress:'In production',saved:'Saved for later',dismissed:'Dismissed'};
 const dl={save:async({filename,data})=>{const blob=data instanceof Blob?data:new Blob([data],{type:'text/csv'});const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);return {status:'saved'}}};
 let D=null,status={},db=null,canAdmin=false,stack=[];
 const fmtD=iso=>{const d=new Date(iso);return d.toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'Europe/London'})};
@@ -1475,10 +1544,93 @@ document.addEventListener('click',async e=>{
 });
 document.addEventListener('input',e=>{if(e.target.closest('#ad-ed'))edCounts()});
 
+/* ---------- five-section navigation ---------- */
+const SECS={today:{l:'Today',v:['today']},intel:{l:'News & Trends',v:['news','trends']},opps:{l:'Opportunities',v:['queue','competitors']},ads:{l:'Paid Marketing',v:['ads']},settings:{l:'Settings',v:['sources','brands','catalogue']}};
+const VLABEL={news:'News',trends:'Search trends',queue:'Content queue',competitors:'Competitors on Google UK',sources:'Refresh & sources',brands:'Brands',catalogue:'Catalogue & imports'};
+const secOf=v=>Object.keys(SECS).find(k=>SECS[k].v.includes(v))||'today';
+function route(){const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'today';const sec=secOf(v);
+  views.forEach(x=>{$('v-'+x).classList.toggle('on',x===v)});
+  document.querySelectorAll('nav a').forEach(a=>{const on=secOf(a.dataset.v)===sec;on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  const S=SECS[sec].v;$('subnav').innerHTML=S.length>1?`<div class="seg" role="tablist" aria-label="${E(SECS[sec].l)}">${S.map(x=>`<a href="#${x}" role="tab" aria-selected="${x===v}">${E(VLABEL[x])}</a>`).join('')}</div>`:'';
+  $('subnav').hidden=S.length<2;window.scrollTo(0,0)}
+
+/* ---------- validation status chips ---------- */
+const VC={ok:'✓',warn:'!',none:'–',bad:'✕'};
+const chip=(k,lab,val,tip)=>`<span class="vchip v-${k}" title="${E(tip||'')}"><i aria-hidden="true">${VC[k]}</i><b>${E(lab)}</b> ${E(val)}</span>`;
+function valChips(o){const out=[],t=o.demand?.trend,cr=(D.competitors?.rows||[]).filter(r=>r.opportunity===o.id);
+  // Google Trends
+  if(!t)out.push(chip('none','Google Trends','not checked','No Google Trends data for this keyword yet'));
+  else out.push(chip({rising:'ok',stable:'ok',steady:'ok',falling:'bad',sparse:'warn',nodata:'none'}[t.cls]||'warn','Google Trends',({rising:'rising',stable:'steady',steady:'steady',falling:'falling',sparse:'too little data',nodata:'no data'})[t.cls]||t.label,t.detail||t.label));
+  // Google UK results
+  const ver=cr.filter(r=>r.verification==='Verified').length,dom=cr.filter(r=>r.verification==='Domains only').length;
+  const rp=o.ranking_page,rpOn=o.demand?.serp?.serp_checked_on||'',vr=cr.filter(r=>r.verification==='Verified').sort((a,b)=>(b.checked_on||'').localeCompare(a.checked_on||''))[0];
+  if(rp&&vr&&(vr.checked_on||'')>rpOn&&!(D.competitors?.existing_brand_rankings||[]).some(x=>x.opportunity===o.id))out.push(chip('warn','Google UK',`not in top ${vr.depth} on ${fmtD(vr.checked_on)}`,`${rp.brand} ranked #${rp.position} on ${rpOn}; the newer check on ${vr.checked_on} found none of our brands in the ${vr.depth} results read`));
+  else if(rp)out.push(chip('ok','Google UK',`we rank #${rp.position}`,`${rp.brand} ranked #${rp.position} when checked on ${rpOn}`));
+  else if(ver)out.push(chip('ok','Google UK',`checked ${fmtD(cr.find(r=>r.verification==='Verified').checked_on)}`,`${ver} keyword${ver>1?'s':''} checked at page level on Google UK; see Competitors`));
+  else if(dom||o.demand?.serp)out.push(chip('warn','Google UK','domains only','Only the ranking domains were recorded, not the pages'));
+  else out.push(chip('none','Google UK','not checked','No Google UK results recorded for this keyword yet'));
+  // Semrush
+  const pk=(o.keywords||[]).find(k=>k.role.startsWith('Primary'));
+  if(o.semrush_verified&&pk&&pk.volume!=null)out.push(chip('ok','Semrush',`${Number(pk.volume).toLocaleString('en-GB')}/mo · KD ${pk.kd}`,'UK search volume and keyword difficulty from Semrush'));
+  else if(pk&&pk.status==='Below threshold')out.push(chip('warn','Semrush','below 90/mo or KD 50+','Checked in Semrush but below the volume or difficulty gate'));
+  else out.push(chip('warn','Semrush','pending','Semrush is not connected yet, so UK volume and difficulty are unverified'));
+  // Course
+  out.push(o.course?chip('ok','Course',`${o.course.brand}`,`Verified course page: ${o.course.title}`):chip('bad','Course','none found',o.course_status||'No verified course'));
+  return `<div class="vchips">${out.join('')}</div>`}
+const LEGEND=`<details class="legend"><summary>How to read the checks</summary><div class="vchips">${chip('ok','Checked','and good')}${chip('warn','Checked','with a caveat, or waiting for a tool')}${chip('none','Not checked','yet')}${chip('bad','Checked','and failed')}</div><p class="msg">Google Trends shows relative interest, not volume. Google UK means the live results page was read. Semrush gives UK volume and difficulty once the connector is available. Course means a course page passed the daily page check.</p></details>`;
+
+/* ---------- workflow actions ---------- */
+const NEXT={new:[['shortlisted','Validate'],['approved','Approve'],['dismissed','Dismiss']],shortlisted:[['approved','Approve'],['dismissed','Dismiss']],approved:[['in_progress','Start production']],in_progress:[],saved:[['shortlisted','Validate'],['approved','Approve']],dismissed:[['new','Restore']]};
+const stOf=o=>status[o.id]?.status||'new';
+function actBtns(o){return `<div class="qa">${(NEXT[stOf(o)]||[]).map(([s,l],i)=>`<button type="button" class="btn ${i?'ghost':''} sm" data-qs="${E(o.id)}:${s}">${E(l)}</button>`).join('')}<button type="button" class="btn ghost sm" data-open="${E(o.id)}">Open brief</button></div>`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-qs]');if(!b)return;e.preventDefault();const [id,s]=b.dataset.qs.split(':');setStatus(id,s)});
+function storyImg(o){const n=o.story_ids.map(i=>D.byId[i]).find(x=>x&&IMG(x.img));return n?IMG(n.img):''}
+
+/* ---------- Today: hero, KPIs, act first ---------- */
+function renderTodayTop(){const o=D.opportunities,M=D.marketing||{items:[]},t=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'});
+  const toReview=o.filter(x=>stOf(x)==='new'),hi=toReview.filter(x=>+x.priority>=13);
+  const adsToday=M.items.filter(x=>!x.no_ad&&x.kind==='Trend').length,ideas=(D.course_ideas||[]).length;
+  const src=(D.sources||[]).filter(s=>s.enabled!==false),okS=src.filter(s=>s.status==='ok').length;
+  const gaps=(D.competitors?.rows||[]).filter(r=>r.verification==='Verified').length;
+  $('t-date').textContent=new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'Europe/London'})+' · daily briefing';
+  $('lede-p').innerHTML=`<b>${hi.length} high-priority opportunit${hi.length===1?'y':'ies'}</b> to review, <b>${adsToday} ad idea${adsToday===1?'':'s'}</b> from today's trends and <b>${ideas} possible new course${ideas===1?'':'s'}</b> from the news.`;
+  const K=[[toReview.length,'to review','#queue','q-stat:new'],[o.filter(x=>stOf(x)==='approved').length,'approved','#queue','q-stat:approved'],[adsToday,'ad ideas today','#ads'],[gaps,'competitor gaps','#competitors'],[ideas,'course ideas','#news'],[`${okS}/${src.length}`,'sources working','#sources']];
+  $('nums').innerHTML=K.map(([b,l,h,f])=>`<a class="kpi" href="${h}"${f?` data-set="${f}" data-go="${h.slice(1)}"`:''}><b>${E(b)}</b><span>${E(l)}</span></a>`).join('');
+  const L=o.filter(x=>['new','shortlisted','saved'].includes(stOf(x))).slice(0,3);
+  $('act3').innerHTML=L.map(x=>{const p=storyImg(x);return `<article class="act">${p?`<img src="${E(p)}" alt="" loading="lazy">`:`<div class="act-fb">${E(x.publish_brand)}</div>`}<div class="act-b"><div class="act-h"><span class="pri">Priority ${E(x.priority)}</span><span class="pill">${E(ST[stOf(x)])}</span></div><a href="#" data-open="${E(x.id)}" class="act-k">${E(x.keyword)}</a><span class="msg">${E(x.publish_brand)} · ${E(A[x.action])}</span>${valChips(x)}${actBtns(x)}</div></article>`}).join('')||'<p class="msg">Everything is triaged. Open the content queue to see approved work.</p>';
+  $('act-legend').innerHTML=LEGEND;}
+
+/* ---------- Opportunities: staged queue ---------- */
+function oppRow(o){const p=storyImg(o),st=stOf(o);
+  return `<article class="qrow2 st-${E(st)}"><div class="q-pri"><b>${E(o.priority)}</b><span>priority</span></div>
+  <div class="q-main"><div class="q-top"><a href="#" data-open="${E(o.id)}" class="q-k">${E(o.keyword)}</a><span class="pill">${E(ST[st])}</span></div>
+  <div class="msg">${E(o.publish_brand)} · ${E(A[o.action])}${o.origin==='worldwide'?' · from worldwide news':''}${o.course?` · course: <a href="${U(o.course.url)}" target="_blank" rel="noopener">${E(o.course.title)}</a>`:''}</div>
+  ${valChips(o)}
+  <div class="q-act">${actBtns(o)}<label class="msg">Stage <select class="st" data-st="${E(o.id)}">${Object.entries(ST).map(([k,v])=>`<option value="${k}"${k===st?' selected':''}>${v}</option>`).join('')}</select></label></div>
+  <details class="q-more"><summary>Full brief, keywords and downloads</summary>${oppCard(o)}</details></div>
+  ${p?`<img class="q-img" src="${E(p)}" alt="" loading="lazy">`:''}</article>`}
+function renderQueue(){const L=filteredOpps(),all=D.opportunities,cur=$('q-stat').value;
+  $('q-stages').innerHTML=`<div class="seg">${[['','All'],...Object.entries(ST)].map(([k,l])=>`<button type="button" data-set="q-stat:${k}" aria-pressed="${cur===k}">${E(l)} <small>${k?all.filter(x=>stOf(x)===k).length:all.length}</small></button>`).join('')}</div>${LEGEND}`;
+  $('q-count').textContent=`${L.length} of ${all.length} opportunities · highest priority first`;
+  $('q-list').innerHTML=L.length?L.map(oppRow).join(''):'<p class="empty">Nothing at this stage. Pick another stage above.</p>';}
+
+/* ---------- refresh status ---------- */
+function renderHealth(){const age=(Date.now()-new Date(D.generated_at))/36e5,C=D.collector||{};
+  const src=(D.sources||[]).filter(s=>s.enabled!==false),bad=src.filter(s=>s.status!=='ok');
+  const cat=Object.entries(C.catalogue||{}),catBad=cat.filter(([b,c])=>c.failed_files?.length);
+  const lvl=age>26?'bad':bad.length>2||catBad.length>2?'warn':'ok';
+  $('fresh').innerHTML=`<a class="health h-${lvl}" href="#sources"><i aria-hidden="true"></i>${age>26?'Stale: last refresh did not publish':'Refreshed '+E(fmtDT(D.generated_at))} · ${src.length-bad.length}/${src.length} sources working · next ${E(fmtT(nextRun().toISOString()))} UK</a>`;
+  const nr=nextRun();
+  $('health').innerHTML=`<div class="steps">
+   <div class="step s-${C.collected_at?'ok':'bad'}"><span class="lbl">1 · Collect</span><b>${C.collected_at?E(fmtDT(C.collected_at)):'Not run'}</b><small>News from ${src.length} sources, ${cat.length} brand catalogues and Google Trends (${E(C.trends?.status||'—')})</small></div>
+   <div class="step s-${age>26?'bad':'ok'}"><span class="lbl">2 · Build briefing</span><b>${E(fmtDT(D.generated_at))}</b><small>Stories, opportunities, ad ideas and workbooks rebuilt</small></div>
+   <div class="step s-ok"><span class="lbl">3 · Next refresh</span><b>${E(fmtDT(nr.toISOString()))}</b><small>Every day at 08:00 UK, collection runs first at 05:45 UTC</small></div></div>
+   <div class="probs">${bad.length||catBad.length?`<span class="lbl">Needs attention</span><ul>${bad.map(s=>`<li><b>${E(s.publisher)}</b> news feed: ${E(s.error||s.status)}. Earlier stories are kept.</li>`).join('')}${catBad.map(([b,c])=>`<li><b>${E(b)}</b> catalogue: ${E(c.failed_files.join(', '))} failed; other sitemap files loaded.</li>`).join('')}</ul>`:'<p class="ok">All sources and catalogues worked in the last refresh.</p>'}
+   <p class="msg">${D.news.length} stories in the feed · ${D.stats.brands_crawled}/16 brands crawled · ${D.stats.courses.toLocaleString('en-GB')} course URLs read · <a href="#catalogue" data-jump="rejected">${D.stats.pages_rejected} pages rejected on checking</a></p></div>`;}
+
 /* ---------- routing & events ---------- */
-const views=['today','news','trends','queue','ads','competitors','brands','sources'];
-function route(){const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'today';views.forEach(x=>{$('v-'+x).classList.toggle('on',x===v)});document.querySelectorAll('nav a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===v)||a.dataset.v===v&&a.setAttribute('aria-current','page'));window.scrollTo(0,0)}
-function render(){if(!D)return;renderToday();renderNews();renderIdeas();renderTodayIdeas();renderTrends();renderQueue();renderComp();renderBrands();renderSources();renderHighlights();renderAds();renderAdsHl();renderAdsToday()}
+const views=['today','news','trends','queue','ads','competitors','brands','sources','catalogue'];
+function render(){if(!D)return;renderToday();renderNews();renderIdeas();renderTodayIdeas();renderTrends();renderQueue();renderComp();renderBrands();renderSources();renderHighlights();renderAds();renderAdsHl();renderAdsToday();renderTodayTop();renderHealth()}
 document.addEventListener('click',e=>{
   const t=e.target.closest('[data-kdl],[data-dl],[data-open],[data-s]');if(!t)return;
   if(t.dataset.kdl){e.preventDefault();download(t.dataset.kdl,t,'kw')}
@@ -1499,7 +1651,7 @@ $('q-csv').onclick=exportCSV;
 ['c-q','c-topic','c-dom','c-brand','c-intent','c-ver','c-date','c-stat'].forEach(i=>$(i).addEventListener('input',()=>{renderComp();renderHighlights()}));
 document.addEventListener('click',e=>{const a=e.target.closest('[data-jump-q],[data-jump-own]');if(!a)return;e.preventDefault();($(a.dataset.jumpQ!==undefined?'q-list':'c-own')).scrollIntoView({behavior:'smooth'})});
 $('c-csv').onclick=exportComp;
-document.addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j){e.preventDefault();location.hash='sources';setTimeout(()=>$(j.dataset.jump).scrollIntoView(),60)}});
+document.addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j){e.preventDefault();const tg=$(j.dataset.jump);location.hash=tg.closest('section.view').id.slice(2);setTimeout(()=>tg.scrollIntoView(),60)}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-edit]');if(!b)return;const name=b.dataset.edit;const br=D.brands.find(x=>x.brand===name);const s=((D.scope||[]).find(x=>x.brand===name)||{}).scope||{};$('bf-name').value=name;$('bf-site').value=br?.site||'';$('bf-map').value=br?.index_url||'';$('bf-topics').value=(s.topics||[]).join(', ');$('bf-aud').value=s.audience||'';$('bf-excl').value=(s.exclude||[]).join(', ');$('br-form').scrollIntoView({behavior:'smooth'});$('bf-name').focus()});
 $('br-form').addEventListener('submit',async e=>{
   e.preventDefault();const m=$('bf-msg'),btn=$('bf-save');
@@ -1552,7 +1704,7 @@ $('imp-file').addEventListener('change',async e=>{
   const pubs=[...new Set(D.news.map(n=>n.publisher))].sort();$('n-pub').innerHTML+=pubs.map(p=>`<option>${E(p)}</option>`).join('');
   const brands=[...new Set(D.opportunities.flatMap(o=>[o.publish_brand,o.course?.brand]).filter(Boolean))].sort();$('q-brand').innerHTML+=brands.map(b=>`<option>${E(b)}</option>`).join('');
   const age=(Date.now()-new Date(D.generated_at))/36e5;
-  $('fresh').innerHTML=`Updated ${E(fmtDT(D.generated_at))}${age>26?' · <b class="bad">Stale: the last daily refresh did not publish</b>':''} · next refresh 08:00 UK`;
+  renderHealth();
   status=ls.get('opp-status')||{};adEdits=ls.get('ad-copy')||{};
   {const M=D.marketing||{items:[],stages:[]};$('a-brand').innerHTML+=[...new Set(M.items.map(x=>x.brand).filter(Boolean))].sort().map(b=>`<option>${E(b)}</option>`).join('');$('a-stage').innerHTML+=(M.stages||[]).map(s=>`<option>${E(s)}</option>`).join('');const af=ls.get('af');if(af)['a-win','a-brand','a-pri','a-stage','a-kind'].forEach((x,i)=>$(x).value=af[i]||(x==='a-win'?'today':''))}
   const nf=ls.get('nf');if(nf)['n-q','n-cat','n-date','n-pub','n-uk','n-reg'].forEach((x,i)=>$(x).value=(x==='n-cat'&&nf[i]==='elearning')?'education':(nf[i]||''));
