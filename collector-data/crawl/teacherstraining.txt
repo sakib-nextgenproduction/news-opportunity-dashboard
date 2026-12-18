@@ -1,10 +1,10 @@
-BRAND	theteacherstraining.com	index:200	courses:1211	posts:86
+BRAND	theteacherstraining.com	index:200	courses:1211	posts:87
 H	course-sitemap.xml	200	1001
 H	course-sitemap2.xml	200	211
-H	post-sitemap.xml	200	87
+H	post-sitemap.xml	200	88
 N	cyber-awareness:c	1
 N	gdpr-staff:c	8
-N	ai-teachers:b	1
+N	ai-teachers:b	2
 N	ect-induction:c	66
 N	ect-induction:b	7
 N	ect-induction:s1	3
@@ -22,6 +22,7 @@ Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Trainin
 Q	gdpr-staff:c	/course/gdpr-training-for-teachers/	21.80	200	1	1	course	0		GDPR Training for Teachers • The Teachers Training
 Q	gdpr-staff:c	/course/gdpr-training-for-schools/	21.80	200	1	1	course	0		GDPR Training for Schools • The Teachers Training
 Q	ai-teachers:b	/ai-in-the-classroom-supercharging-teachers-with-powerful-tools/	23.55	200	1	1	post	0	2024-04-18	AI in the Classroom: Supercharging Teachers with Powerful Tools • The Teachers Training
+Q	ai-teachers:b	/chatgpt-astra-for-teachers/	11.80	200	1	1	post	0	2026-12-17	ChatGPT Astra for Teachers: UK Cost, DfE Rules & 12 Uses
 Q	ect-induction:c	/course/classroom-management-training-for-teachers/	10.75	200	1	1	course	0		Classroom Management Training for Teachers • The Teachers Training
 Q	ect-induction:c	/course/teaching-assistant/	5.90	200	1	1	course	0		Teaching Assistant Advanced Diploma • The Teachers Training
 Q	ect-induction:c	/course/teaching-assistant-training/	5.85	200	1	1	course	0		Level 3 Teaching Assistant Course

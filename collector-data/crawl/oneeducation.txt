@@ -1,9 +1,9 @@
-BRAND	www.oneeducation.org.uk	index:200	courses:6124	posts:957
+BRAND	www.oneeducation.org.uk	index:200	courses:6107	posts:958
 H	course-sitemap.xml	200	199
 H	course-sitemap10.xml	200	200
 H	course-sitemap11.xml	200	200
-H	course-sitemap12.xml	200	200
-H	course-sitemap13.xml	200	196
+H	course-sitemap12.xml	200	199
+H	course-sitemap13.xml	200	197
 H	course-sitemap14.xml	200	199
 H	course-sitemap15.xml	200	200
 H	course-sitemap16.xml	200	197
@@ -22,8 +22,8 @@ H	course-sitemap27.xml	200	200
 H	course-sitemap28.xml	200	200
 H	course-sitemap29.xml	200	199
 H	course-sitemap3.xml	200	193
-H	course-sitemap30.xml	200	200
-H	course-sitemap31.xml	200	158
+H	course-sitemap30.xml	200	194
+H	course-sitemap31.xml	200	139
 H	course-sitemap4.xml	200	200
 H	course-sitemap5.xml	200	200
 H	course-sitemap6.xml	200	200
@@ -34,9 +34,9 @@ H	post-sitemap.xml	200	200
 H	post-sitemap2.xml	200	200
 H	post-sitemap3.xml	200	199
 H	post-sitemap4.xml	200	200
-H	post-sitemap5.xml	200	159
+H	post-sitemap5.xml	200	160
 N	cyber-awareness:c	3
-N	gdpr-staff:c	18
+N	gdpr-staff:c	17
 N	copilot-work:c	2
 N	agentic-ai:c	5
 N	ai-teachers:b	2

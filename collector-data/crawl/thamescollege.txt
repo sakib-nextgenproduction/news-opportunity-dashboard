@@ -1,10 +1,10 @@
-BRAND	thamescollege.org	index:200	courses:5581	posts:609
+BRAND	thamescollege.org	index:200	courses:5583	posts:609
 H	course-sitemap.xml	200	998
 H	course-sitemap2.xml	200	989
 H	course-sitemap3.xml	200	998
 H	course-sitemap4.xml	200	998
 H	course-sitemap5.xml	200	1000
-H	course-sitemap6.xml	200	605
+H	course-sitemap6.xml	200	604
 H	post-sitemap.xml	200	610
 N	cyber-awareness:c	1
 N	gdpr-staff:c	18

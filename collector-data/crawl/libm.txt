@@ -1,6 +1,6 @@
-BRAND	www.libm.co.uk	index:200	courses:1075	posts:57
+BRAND	www.libm.co.uk	index:200	courses:1077	posts:57
 H	course-sitemap.xml	200	1001
-H	course-sitemap2.xml	200	75
+H	course-sitemap2.xml	200	77
 H	post-sitemap.xml	200	58
 N	gdpr-staff:c	1
 N	agentic-ai:c	4

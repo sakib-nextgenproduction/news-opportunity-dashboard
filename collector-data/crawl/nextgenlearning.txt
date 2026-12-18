@@ -1,16 +1,16 @@
-BRAND	nextgenlearning.org.uk	index:200	courses:1957	posts:384
+BRAND	nextgenlearning.org.uk	index:200	courses:1957	posts:386
 H	course-sitemap.xml	200	200
 H	course-sitemap10.xml	200	163
 H	course-sitemap2.xml	200	197
 H	course-sitemap3.xml	200	200
 H	course-sitemap4.xml	200	200
 H	course-sitemap5.xml	200	200
-H	course-sitemap6.xml	200	200
-H	course-sitemap7.xml	200	199
+H	course-sitemap6.xml	200	199
+H	course-sitemap7.xml	200	200
 H	course-sitemap8.xml	200	200
 H	course-sitemap9.xml	200	199
 H	post-sitemap.xml	200	198
-H	post-sitemap2.xml	200	187
+H	post-sitemap2.xml	200	189
 N	cyber-awareness:c	2
 N	gdpr-staff:c	7
 N	copilot-work:c	1
