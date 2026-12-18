@@ -903,7 +903,7 @@ def main():
             e['group'] = 'fault'
     REJECTED = sorted(rej_pages.values(), key=lambda e: (e['group'] != 'fault', e['brand'], e['url']))
     bundle = {'trending': trending, 'rising': rising, 'scope': scope_rows,
-              'generated_at': NOW.isoformat(timespec='seconds'), 'schedule': {'cron': '0 9 * * *', 'tz': 'Europe/London'},
+              'generated_at': NOW.isoformat(timespec='seconds'), 'schedule': {'cron': '0 8 * * *', 'tz': 'Europe/London'},
               'news': NEWS, 'events': EVENTS, 'opportunities': OUT_OPPS, 'brands': brands, 'sources': sources, 'rejected': REJECTED,
               'featured': FEATURED, 'competitors': COMP, 'trend_series': TSER,
               'headline': insights.daily_headline(FEATURED, NEWS, insights._load(DATA / 'briefing.json', {}), NOW.astimezone(__import__('zoneinfo').ZoneInfo('Europe/London')).date().isoformat()),

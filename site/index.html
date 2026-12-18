@@ -930,7 +930,7 @@ const fmtT=iso=>new Date(iso).toLocaleTimeString('en-GB',{hour:'2-digit',minute:
 const fmtDT=iso=>iso?new Date(iso).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'})+' UK':'never';
 const ls={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
-function nextRun(){const now=new Date();for(let i=0;i<3;i++){const d=new Date(now.getTime()+i*864e5);const ymd=d.toLocaleDateString('en-CA',{timeZone:'Europe/London'});const off=new Date(ymd+'T12:00:00Z').toLocaleString('en-GB',{timeZone:'Europe/London',timeZoneName:'short'}).includes('BST')?1:0;const t=new Date(ymd+'T09:00:00Z');t.setUTCHours(9-off);if(t>now)return t}}
+function nextRun(){const now=new Date();for(let i=0;i<3;i++){const d=new Date(now.getTime()+i*864e5);const ymd=d.toLocaleDateString('en-CA',{timeZone:'Europe/London'});const off=new Date(ymd+'T12:00:00Z').toLocaleString('en-GB',{timeZone:'Europe/London',timeZoneName:'short'}).includes('BST')?1:0;const t=new Date(ymd+'T08:00:00Z');t.setUTCHours(8-off);if(t>now)return t}}
 
 function oppCard(o,compact){
   const st=status[o.id]?.status||'new';
@@ -1035,7 +1035,7 @@ function renderQueue(){
 
 function renderSources(){
   const nx=nextRun();
-  $('sched').innerHTML=`<div><span class="lbl">Daily refresh</span><b>09:00</b><span class="msg">Europe/London, including daylight saving</span></div><div><span class="lbl">Next scheduled run</span><b>${E(nx?nx.toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'Europe/London'}):'')}</b><span class="msg">${E(nx?nx.toLocaleString('en-GB',{weekday:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'})+' UK':'')}</span></div><div><span class="lbl">Data generated</span><b>${E(fmtD(D.generated_at))}</b><span class="msg">${E(fmtDT(D.generated_at))}</span></div>`;
+  $('sched').innerHTML=`<div><span class="lbl">Daily refresh</span><b>08:00</b><span class="msg">Europe/London, including daylight saving</span></div><div><span class="lbl">Next scheduled run</span><b>${E(nx?nx.toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'Europe/London'}):'')}</b><span class="msg">${E(nx?nx.toLocaleString('en-GB',{weekday:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'})+' UK':'')}</span></div><div><span class="lbl">Data generated</span><b>${E(fmtD(D.generated_at))}</b><span class="msg">${E(fmtDT(D.generated_at))}</span></div>`;
   $('src-tbl').innerHTML='<thead><tr><th>Source</th><th>Feed</th><th>Status</th><th>Stories kept</th><th>Last success</th><th>Note</th></tr></thead><tbody>'+D.sources.map(s=>`<tr><td><b>${E(s.publisher)}</b></td><td><a href="${U(s.feed)}" target="_blank" rel="noopener">feed</a></td><td class="${s.status==='ok'?'ok':'bad'}">${s.status==='ok'?'Working':'Failed'}</td><td>${E(s.kept)}</td><td>${E(fmtDT(s.last_success))}</td><td>${E(s.error)}</td></tr>`).join('')+'</tbody>';
   const comp=D.brands.filter(b=>b.coverage.status==='complete').length;
   $('cat-sub').textContent=`${comp} of 16 brands fully crawled; ${D.stats.courses.toLocaleString('en-GB')} course and ${D.stats.posts.toLocaleString('en-GB')} blog URLs read from live sitemaps. ${D.stats.candidates_checked} candidate pages were fetched to verify matches.`;
@@ -1552,7 +1552,7 @@ $('imp-file').addEventListener('change',async e=>{
   const pubs=[...new Set(D.news.map(n=>n.publisher))].sort();$('n-pub').innerHTML+=pubs.map(p=>`<option>${E(p)}</option>`).join('');
   const brands=[...new Set(D.opportunities.flatMap(o=>[o.publish_brand,o.course?.brand]).filter(Boolean))].sort();$('q-brand').innerHTML+=brands.map(b=>`<option>${E(b)}</option>`).join('');
   const age=(Date.now()-new Date(D.generated_at))/36e5;
-  $('fresh').innerHTML=`Updated ${E(fmtDT(D.generated_at))}${age>26?' · <b class="bad">Stale: the last daily refresh did not publish</b>':''} · next refresh 09:00 UK`;
+  $('fresh').innerHTML=`Updated ${E(fmtDT(D.generated_at))}${age>26?' · <b class="bad">Stale: the last daily refresh did not publish</b>':''} · next refresh 08:00 UK`;
   status=ls.get('opp-status')||{};adEdits=ls.get('ad-copy')||{};
   {const M=D.marketing||{items:[],stages:[]};$('a-brand').innerHTML+=[...new Set(M.items.map(x=>x.brand).filter(Boolean))].sort().map(b=>`<option>${E(b)}</option>`).join('');$('a-stage').innerHTML+=(M.stages||[]).map(s=>`<option>${E(s)}</option>`).join('');const af=ls.get('af');if(af)['a-win','a-brand','a-pri','a-stage','a-kind'].forEach((x,i)=>$(x).value=af[i]||(x==='a-win'?'today':''))}
   const nf=ls.get('nf');if(nf)['n-q','n-cat','n-date','n-pub','n-uk','n-reg'].forEach((x,i)=>$(x).value=(x==='n-cat'&&nf[i]==='elearning')?'education':(nf[i]||''));
@@ -1568,11 +1568,11 @@ $('imp-file').addEventListener('change',async e=>{
     try{await db.doc('refresh_requests/probe').get();canAdmin=true}catch(e){}
     try{db.collection('brand_submissions').onSnapshot(snap=>{const applied=new Set((D.scope||[]).filter(x=>x.scope&&x.scope.updated).map(x=>x.brand+'|'+x.scope.updated));pending=snap.docs.map(d=>d.data()).filter(p=>!applied.has(p.brand+'|'+p.updated));renderBrands()},()=>{})}catch(e){}
   }
-  $('br-perm').innerHTML=db&&canAdmin?'<p class="msg" style="margin:0">You can edit brands. Saved changes are applied at the next daily refresh (09:00 UK).</p>':'<p class="msg" style="margin:0">View only. Brand scope and catalogue lists are edited by the owner and editors in the team dashboard.</p>';
+  $('br-perm').innerHTML=db&&canAdmin?'<p class="msg" style="margin:0">You can edit brands. Saved changes are applied at the next daily refresh (08:00 UK).</p>':'<p class="msg" style="margin:0">View only. Brand scope and catalogue lists are edited by the owner and editors in the team dashboard.</p>';
   const rb=$('refresh-btn'),rm=$('refresh-msg');
-  if(db){rm.textContent='Requests a full refresh (news, 16-brand catalogue, matching and workbooks). The owner\'s scheduled task picks it up; it otherwise runs daily at 09:00 UK. Only the owner and editors can request one.';rb.hidden=false;
+  if(db){rm.textContent='Requests a full refresh (news, 16-brand catalogue, matching and workbooks). The owner\'s scheduled task picks it up; it otherwise runs daily at 08:00 UK. Only the owner and editors can request one.';rb.hidden=false;
     rb.onclick=async()=>{rb.disabled=true;try{await db.doc('refresh_requests/latest').set({requested:Date.now()});rm.textContent='Refresh requested at '+new Date().toLocaleTimeString('en-GB',{timeZone:'Europe/London'})+' UK. Ask Claude to "run the dashboard refresh now" to start it immediately.'}catch(e){rm.textContent='Only the owner and editors can request a refresh.'}rb.disabled=false}}
-  else rm.textContent='Sign in to request a refresh. Daily refresh runs at 09:00 UK.';
+  else rm.textContent='Sign in to request a refresh. Daily refresh runs at 08:00 UK.';
 })();
 }
 </script>
