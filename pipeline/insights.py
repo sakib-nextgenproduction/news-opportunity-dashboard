@@ -95,13 +95,17 @@ def featured_news(news, opps, now):
             why.append('worldwide development')
         if ev in linked:
             why.append('feeds a keyword suggestion')
-        cards.append({'id': rep['id'], 'event': ev, 'score': round(score, 1), 'coverage': len(pubs),
+        cards.append({'id': rep['id'], 'event': ev, 'latest_report': max(m['published'] for m in members), 'score': round(score, 1), 'coverage': len(pubs),
                       'publishers': pubs[:6], 'related': [g['id'] for g in group if g['id'] != rep['id']][:6],
                       'why': ', '.join(why) or 'recent and relevant', 'cat': rep['cat']})
     cards.sort(key=lambda c: (-c['score'], c['id']))
     picked, cats = [], set()
     if cards:
-        lead = cards[0]  # the most consequential development leads, image or not
+        # The lead is the strongest development; among the three strongest, one with a usable
+        # publisher image is preferred so the homepage opens on a real article picture.
+        imgd = {n['id'] for n in news if n.get('img')}
+        lead = next((c for c in cards[:3] if c['id'] in imgd), cards[0])
+        lead['lead_reason'] = 'highest impact score' if lead is cards[0] else 'one of the three highest impact scores, with a publisher image'
         picked.append(lead); cats.add(lead['cat'])
     for c in cards:  # one per remaining sector first
         if len(picked) >= 4:

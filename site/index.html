@@ -67,24 +67,23 @@ section.view{display:none;padding:28px 0 64px}section.view.on{display:block}
 h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
 .sub{color:var(--mut);margin:0 0 18px;max-width:70ch}
 </style>
-<section class="view" id="v-today" aria-labelledby="t-today">
+<section class="view" id="v-today" aria-labelledby="ts-h">
+  <div class="tstories">
+    <div class="ts-hd"><h2 class="sec" id="ts-h">Top stories</h2><span class="msg" id="ts-win"></span><a href="#news" class="more">All news →</a></div>
+    <div class="ts-grid"><div id="ts-lead"></div><div class="ts-side"><h3 class="ts-lh">Latest headlines</h3><div id="ts-latest"></div></div></div>
+  </div>
+  <div class="act3">
+    <div class="ts-hd"><h2 class="sec">Act first</h2><span class="msg">Three highest-priority opportunities today</span><a href="#queue" class="more">Full queue →</a></div>
+    <div id="act3" class="act3-grid"></div>
+  </div>
   <div class="lede">
     <div><h1 id="t-today">Loading today's briefing…</h1><p id="lede-p"></p></div>
     <div class="nums" id="nums"></div>
   </div>
-  <div class="act-row">
-    <div class="act-intro">
-      <h2 class="sec">Act first</h2>
-      <p class="sub">The strongest opportunities, ranked by impact, topical confidence, effort and UK relevance. Search volume stays unverified until a paid keyword tool is connected; Google Trends and live Google UK results inform the ranking.</p>
-      <div class="insights" id="insights" aria-label="Key daily insights"></div>
-    </div>
-    <aside class="feat" aria-labelledby="feat-h">
-      <div class="feat-hd"><h2 class="sec" id="feat-h">Featured news</h2><a href="#news" class="more">View all news →</a></div>
-      <p class="msg" id="feat-sub"></p>
-      <div id="feat"></div>
-    </aside>
-    <div id="top-opps" class="cards act-opps"></div>
-  </div>
+  <div class="insights" id="insights" aria-label="Key daily insights"></div>
+  <h2 class="sec">Top opportunities in detail</h2>
+  <p class="sub">Ranked by impact, topical confidence, effort and UK relevance. Search volume stays unverified until a paid keyword tool is connected; Google Trends and live Google UK results inform the ranking.</p>
+  <div id="top-opps" class="cards two"></div>
   <h2 class="sec">Topics from worldwide news</h2>
   <p class="sub">Blog and course topics drawn from global AI, IT and e-learning stories, with why each matters to a UK audience.</p>
   <div id="ww-opps" class="cards two"></div>
@@ -152,6 +151,12 @@ h2.sec{font-size:clamp(24px,3vw,32px);margin:40px 0 6px}
   <h1 id="t-news" class="ph">News explorer</h1>
   <p class="sub">Every story keeps its publisher, publication date and original link. Duplicate reporting of one event is grouped in the story detail.</p>
   <div class="hl" id="hl-news" aria-label="News highlights"></div>
+  <div class="nchips" role="group" aria-label="News view">
+    <div class="seg" id="seg-cat"><button type="button" data-set="n-cat:">All sectors</button><button type="button" data-set="n-cat:ai">AI</button><button type="button" data-set="n-cat:it">IT &amp; Cyber</button><button type="button" data-set="n-cat:elearning">eLearning</button></div>
+    <div class="seg" id="seg-uk"><button type="button" data-set="n-uk:">Worldwide</button><button type="button" data-set="n-uk:medium">UK-relevant</button></div>
+    <div class="seg" id="seg-sort"><button type="button" data-set="n-sort:latest">Latest</button><button type="button" data-set="n-sort:covered">Most covered</button></div>
+    <input type="hidden" id="n-sort" value="latest">
+  </div>
   <div class="ctrl">
     <label class="q">Search<input id="n-q" type="search" placeholder="Headline, summary or publisher" autocomplete="off"></label>
     <label>Sector<select id="n-cat"><option value="">All sectors</option><option value="ai">AI</option><option value="it">IT and cyber</option><option value="elearning">E-learning and skills</option></select></label>
@@ -630,6 +635,114 @@ a.num span::after{content:" →";color:var(--accent)}
   .fside .nimg{width:34%}
 }
 </style>
+<style id="ui-home">
+/* ---- Today: top stories first ---- */
+#v-today{padding-top:18px}
+.ts-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:10px}
+.ts-hd h2.sec{margin:0}
+.ts-hd .msg{flex:1 1 260px;font-size:13px}
+.ts-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media(min-width:900px){.ts-grid{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:start}}
+.lead{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.limg{display:block;aspect-ratio:16/9;max-height:min(40vh,380px);width:100%;overflow:hidden;background:var(--soft)}
+.limg img{width:100%;height:100%;object-fit:cover;display:block}
+.limg.fb{display:flex;flex-direction:column;justify-content:flex-end;gap:2px;padding:16px 18px;max-height:140px;aspect-ratio:auto;height:120px;background:linear-gradient(135deg,light-dark(#eef1f5,#1d2026),light-dark(#e3e7ee,#24282f))}
+.limg.fb span{font-size:12px;font-weight:600;color:var(--mut)}.limg.fb b{font-size:17px;color:var(--ink2)}
+.lbody{padding:14px 18px 16px;display:grid;gap:8px}
+.lead h3{font-size:clamp(20px,2.1vw,26px);line-height:1.25;font-weight:600;letter-spacing:-.015em;margin:0}
+.lead h3 a{color:var(--ink);text-decoration:none}.lead h3 a:hover{color:var(--accent)}
+.lead p{margin:0;font-size:15px;color:var(--ink2)}
+.ts-lh{font-size:13px;font-weight:600;color:var(--mut);margin:0 0 8px}
+.ts-side #ts-latest{display:grid;gap:10px}
+.hrow{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:10px;box-shadow:var(--shadow);align-items:start}
+.hrow img,.hfb{width:112px;aspect-ratio:16/10;object-fit:cover;border-radius:7px;display:block;background:var(--soft)}
+.hfb{display:flex;flex-direction:column;justify-content:flex-end;padding:6px 8px;gap:1px;background:linear-gradient(135deg,light-dark(#eef1f5,#1d2026),light-dark(#e3e7ee,#24282f))}
+.hfb b{font-size:11.5px;color:var(--ink2);line-height:1.2}.hfb span{font-size:10.5px;color:var(--mut)}
+.hfb.c-ai,.limg.fb.c-ai{border-left:3px solid light-dark(#5b4bd6,#9d91ff)}.hfb.c-it,.limg.fb.c-it{border-left:3px solid light-dark(#0b7285,#5fc6d6)}.hfb.c-elearning,.limg.fb.c-elearning{border-left:3px solid light-dark(#b45309,#f0a35c)}
+.hrow h4{font-size:14.5px;line-height:1.35;font-weight:600;margin:3px 0 0}
+.hrow h4 a{color:var(--ink);text-decoration:none}.hrow h4 a:hover{color:var(--accent)}
+.hrow .nmeta{font-size:12px}
+.olink{display:inline-block;margin-top:4px;font-size:13px;font-weight:600;color:var(--accent)!important;text-decoration:none}
+.olink:hover{text-decoration:underline}
+/* act first (compact) */
+.act3{margin-top:26px}
+.act3-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+@media(min-width:760px){.act3-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.a3{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-decoration:none;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;box-shadow:var(--shadow)}
+.a3:hover{border-color:var(--line2);box-shadow:var(--shadow-h)}
+.a3p{font-size:12px;color:var(--mut)}.a3p b{font-size:15px;color:var(--ink)}
+.a3k{font-size:17px;font-weight:600;line-height:1.3;color:var(--ink)}
+.a3m{font-size:13.5px;color:var(--ink2)}
+.a3n{font-size:13px;color:var(--mut);line-height:1.45}
+#v-today .lede{margin-top:30px}
+#v-today .insights{margin-top:14px}
+#v-today .ins-grid{grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){#v-today .ins-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* ---- clickable charts and segments ---- */
+button.bar{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) minmax(2.6em,auto);gap:10px;align-items:center;font-size:13.5px;cursor:pointer;border-radius:6px;padding:2px 4px;margin:0 -4px}
+button.bar:hover{background:var(--hover)}
+button.bar:focus-visible{outline:2px solid var(--accent)}
+button.bar.on{background:var(--accent-bg)}
+button.bar.on .bt i{background:var(--accent)}
+button.bar.on .bl{color:var(--ink);font-weight:600}
+.af{margin:10px 0 0;font-size:13.5px;color:var(--mut)}
+.af .chip button{all:unset;cursor:pointer;margin-left:4px;color:var(--accent);font-weight:700}
+.nchips{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 12px}
+.seg{display:inline-flex;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px;flex-wrap:wrap}
+.seg button{all:unset;cursor:pointer;font-size:14px;font-weight:500;color:var(--mut);padding:7px 13px;border-radius:7px;min-height:22px}
+.seg button:hover{color:var(--ink);background:var(--hover)}
+.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);font-weight:600;box-shadow:0 1px 2px rgb(15 17 21/.08),0 0 0 1px var(--line)}
+.seg button:focus-visible{outline:2px solid var(--accent)}
+/* ---- grouped news ---- */
+#n-list{display:grid;gap:10px;background:none;border:0;box-shadow:none;overflow:visible}
+.ng{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.ng[open]{box-shadow:var(--shadow-h)}
+.ng>summary{list-style:none;cursor:pointer;padding:12px 14px}
+.ng>summary::-webkit-details-marker{display:none}
+.ngm{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;align-items:start}
+.ngm img,.ngm .hfb{width:132px;aspect-ratio:16/10;object-fit:cover;border-radius:8px}
+.ng h3{font-size:16px;font-weight:600;line-height:1.35;margin:4px 0}
+.ng .why{font-size:14px;color:var(--ink2);margin:0}
+.cov{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:0 8px;font-weight:600;color:var(--ink2)}
+.cov.op{background:var(--accent-bg);border-color:light-dark(#fbd0d6,#4a1d24);color:var(--accent)}
+.ngb{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 28px;padding:4px 16px 16px;border-top:1px solid var(--line)}
+@media(min-width:800px){.ngb{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ngc h4{font-size:13px;font-weight:600;color:var(--mut);margin:14px 0 4px}
+.ngc p{margin:0 0 6px;font-size:15px}
+.nops{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:8px}
+.nops li{display:grid;gap:1px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--soft)}
+.nops a{color:var(--ink);text-decoration:none}.nops a:hover{color:var(--accent)}
+.nops span{font-size:13px;color:var(--mut)}
+.cl{margin-top:12px}.cl summary{cursor:pointer;font-weight:600;font-size:14px}
+.cl ul{margin:8px 0 0;padding-left:18px;display:grid;gap:6px}.cl li span{display:block;font-size:12.5px;color:var(--mut)}
+/* ---- queue preview, competitor tiles and gaps ---- */
+.qprev{margin-top:14px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;box-shadow:var(--shadow)}
+.qrow{display:grid;grid-template-columns:2.6em minmax(0,1.4fr) minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 4px;border-top:1px solid var(--line);text-decoration:none;color:inherit;font-size:14px}
+.qrow:first-of-type{border-top:0}
+.qrow:hover{background:var(--hover)}
+.qp{font-variant-numeric:tabular-nums}.qk{font-weight:600;color:var(--ink)}.qm{color:var(--mut);font-size:13px}
+.ftile{all:unset;box-sizing:border-box;cursor:pointer;display:block;background:var(--soft);border:1px solid var(--line);border-radius:var(--r-sm);padding:10px 12px;text-decoration:none;color:inherit}
+.ftile:hover{border-color:var(--mut)}
+.ftile.on{background:var(--accent-bg);border-color:var(--accent)}
+.ftile:focus-visible{outline:2px solid var(--accent)}
+.ftile b{display:block;font-size:22px;font-weight:600;color:var(--ink)}.ftile span{display:block;font-size:13px;color:var(--ink2)}.ftile small{display:block;font-size:12px;color:var(--mut)}
+.gaps{margin:6px 0 0;padding-left:20px;display:grid;gap:9px}
+.gaps li b{display:block;font-size:14.5px}
+.gaps span{display:block;font-size:13.5px;color:var(--ink2);overflow-wrap:anywhere}
+.gaps small{display:block;font-size:12.5px;color:var(--mut)}
+@media(max-width:700px){
+  #v-today{padding-top:12px}
+  .limg{max-height:none}
+  .hrow{grid-template-columns:96px minmax(0,1fr);padding:8px}
+  .hrow img,.hfb{width:96px}
+  .ngm{grid-template-columns:92px minmax(0,1fr);gap:10px}
+  .ngm img,.ngm .hfb{width:92px}
+  .qrow{grid-template-columns:2.2em minmax(0,1fr);}
+  .qrow .qm,.qrow .pill{grid-column:2}
+  button.bar{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 3em}
+}
+</style>
+
 
 
 
@@ -712,7 +825,7 @@ function renderToday(){
   $('t-today').textContent=`A UK breach wave and new DfE and Ofqual rules lead ${o.length} opportunities today`;
   $('lede-p').textContent=`${D.news.length} stories from ${D.sources.filter(x=>x.status==='ok').length} live sources became ${o.length} keyword suggestions. ${upd} are best handled by updating an article we already have, and ${ver} link to a verified course (${cross} of them on a sister brand). None has a measured UK search volume yet; Google Trends and Google UK results were checked on ${o.find(x=>x.demand.checked_on)?.demand.checked_on||'—'}.`;
   $('nums').innerHTML=[[D.news.length,'stories in the feed'],[o.length,'keyword opportunities',1],[ver,'verified course matches'],[s.brands_crawled+'/16','brands crawled today'],[s.courses.toLocaleString('en-GB'),'course URLs read'],[s.pages_rejected??s.candidates_rejected,(s.pages_rejected!=null?'pages rejected on checking · '+s.pages_with_faults+' with site faults':'candidate pages rejected on checking'),1,'#sources/rejected']].map(([b,t,r,h])=>h?`<a class="num${r?' r':''}" href="#sources" data-jump="rejected" style="text-decoration:none;color:inherit"><b>${E(b)}</b><span style="text-decoration:underline">${E(t)}</span></a>`:`<div class="num${r?' r':''}"><b>${E(b)}</b><span>${E(t)}</span></div>`).join('');
-  $('top-opps').className='cards two act-opps';
+  
   $('top-opps').innerHTML=o.filter(x=>x.origin!=='worldwide').slice(0,4).map(x=>oppCard(x)).join('');
   $('ww-opps').innerHTML=o.filter(x=>x.origin==='worldwide').map(x=>oppCard(x)).join('')||'<p class="msg">No worldwide topics today.</p>';
   {const T=D.trending;const GN={GB:'UK',US:'US',IN:'India',AU:'Australia',CA:'Canada'};const L=T?T.items.filter(i=>i.topic!=='other').slice(0,8):[];$('top-trend').innerHTML=L.length?'<div class="scroll"><table class="tbl stack"><thead><tr><th>Search</th><th>Country</th><th>Searches</th><th>In the news</th></tr></thead><tbody>'+L.map(i=>`<tr><td><b>${E(i.query)}</b></td><td>${E(GN[i.geo]||i.geo)}</td><td>${E(i.traffic)}</td><td>${i.news[0]?`<a href="${U(i.news[0].url)}" target="_blank" rel="noopener">${E(i.news[0].title)}</a>`:''}</td></tr>`).join('')+'</tbody></table></div>':'<p class="msg">No AI, tech or education searches are trending in these markets right now.</p>'}
@@ -721,12 +834,28 @@ function renderToday(){
 }
 
 function renderNews(){
-  const reg=$('n-reg').value,q=$('n-q').value.trim().toLowerCase(),cat=$('n-cat').value,days=+$('n-date').value,pub=$('n-pub').value,uk=$('n-uk').value;
+  const reg=$('n-reg').value,q=$('n-q').value.trim().toLowerCase(),cat=$('n-cat').value,days=+$('n-date').value,pub=$('n-pub').value,uk=$('n-uk').value,sort=$('n-sort').value||'latest';
   const now=Date.now();
   const L=D.news.filter(n=>(!q||(n.title+' '+n.summary+' '+n.publisher+' '+n.why).toLowerCase().includes(q))&&(!cat||n.cat===cat)&&(!days||now-new Date(n.published)<days*864e5)&&(!pub||n.publisher===pub)&&(!uk||(uk==='high'?n.uk==='high':n.uk!=='low'))&&(!reg||n.region===reg));
-  $('n-count').textContent=`${L.length} of ${D.news.length} stories`;
-  $('n-list').innerHTML=L.length?L.map(storyRow).join(''):'<p class="empty">No stories match these filters. Clear the search or widen the date range.</p>';
+  // one entry per development; coverage counts every publisher that reported it
+  const G=new Map();for(const n of L){const k=n.event||n.id;if(!G.has(k))G.set(k,[]);G.get(k).push(n)}
+  let groups=[...G.values()].map(ms=>{ms.sort((a,b)=>b.published.localeCompare(a.published));const all=groupOf(ms[0]);const pubs=new Set(all.map(x=>x.publisher));return {rep:ms[0],newest:ms[0].published,all,pubs:pubs.size}});
+  groups.sort(sort==='covered'?(a,b)=>b.pubs-a.pubs||b.newest.localeCompare(a.newest):(a,b)=>b.newest.localeCompare(a.newest));
+  $('n-count').textContent=`${groups.length} ${groups.length===1?'story':'stories'} (${L.length} reports) of ${D.news.length} reports · ${sort==='covered'?'most covered first':'latest first'}`;
+  $('n-list').innerHTML=groups.length?groups.slice(0,120).map(g=>newsGroup(g)).join(''):'<p class="empty">No stories match these filters. Clear the search or widen the date range.</p>';
+  syncSeg();
 }
+function newsGroup(g){const n=g.rep,os=oppsFor(n),p=IMG(n.img);
+  return `<details class="ng"><summary>
+    <div class="ngm">${p?`<img src="${E(p)}" alt="" loading="lazy" decoding="async">`:`<div class="hfb c-${E(n.cat)}"><b>${E(n.publisher)}</b><span>${E(CAT[n.cat])}</span></div>`}
+    <div><div class="nmeta"><span class="tag ${E(n.cat)}">${E(CAT[n.cat])}</span><span>${E(n.publisher)}</span><time datetime="${E(n.published)}">${E(fmtDT2(n.published))}</time>${g.pubs>1?`<span class="cov">${g.pubs} publishers</span>`:''}${os.length?`<span class="cov op">${os.length} UK opportunit${os.length>1?'ies':'y'}</span>`:''}</div>
+    <h3>${E(n.title)}</h3><p class="why">${E(n.summary||'')}</p></div></div></summary>
+    <div class="ngb">
+      <div class="ngc"><h4>What happened</h4><p>${E(n.summary||'—')}</p><h4>Why it matters</h4><p>${E(n.why||'—')}</p>
+      <p><a class="btn ghost" href="${U(n.url)}" target="_blank" rel="noopener">Read at ${E(n.publisher)} ↗</a></p></div>
+      <div class="ngc"><h4>UK blog or course opportunities</h4>${os.length?`<ul class="nops">${os.map(o=>`<li><a href="#" data-open="${E(o.id)}"><b>${E(o.keyword)}</b></a><span>${E(o.publish_brand)} · ${E(A[o.action])} · ${o.semrush_verified?'Semrush verified':'Pending Semrush verification'}</span></li>`).join('')}</ul>`:'<p class="msg">No matching UK blog or course opportunity for this story yet.</p>'}
+      ${g.all.length>1?`<details class="cl"><summary>Coverage from ${g.pubs} publishers (${g.all.length} reports)</summary><ul>${g.all.sort((a,b)=>b.published.localeCompare(a.published)).map(x=>`<li><a href="${U(x.url)}" target="_blank" rel="noopener">${E(x.title)}</a><span>${E(x.publisher)} · ${E(fmtDT2(x.published))}</span></li>`).join('')}</ul></details>`:''}</div>
+    </div></details>`}
 
 function filteredOpps(){
   const b=$('q-brand').value,a=$('q-act').value,c=$('q-conf').value,s=$('q-stat').value,og=$('q-orig').value,sm=$('q-sem').value;
@@ -876,7 +1005,16 @@ function newsCard(n,lead){const f=(D.featured?.items||[]).find(x=>x.id===n.id);
     ${lead||n.summary?`<p>${E(lead?n.summary:(n.summary||'').split(/(?<=\.)\s/)[0])}</p>`:''}
     <div class="nlinks"><a href="${U(n.url)}" target="_blank" rel="noopener">Original article ↗</a><a href="#" data-s="${E(n.id)}">Details${f&&f.coverage>1?` · ${f.coverage} publishers`:''}</a></div>
   </div></article>`}
-function bars(rows,o={}){const max=o.max||Math.max(1,...rows.map(r=>r.v));return `<div class="bars">${rows.map(r=>`<div class="bar" title="${E(r.l)}: ${E(r.t??r.v)}"><span class="bl">${r.h?`<a href="${E(r.h)}">${E(r.l)}</a>`:E(r.l)}</span><span class="bt"><i style="width:${Math.max(r.v?2:0,r.v/max*100).toFixed(1)}%"></i></span><span class="bv">${E(r.t??r.v.toLocaleString('en-GB'))}</span></div>`).join('')}</div>`}
+function bars(rows,o={}){const max=o.max||Math.max(1,...rows.map(r=>r.v));return `<div class="bars">${rows.map(r=>{const inner=`<span class="bl">${E(r.l)}</span><span class="bt"><i style="width:${Math.max(r.v?2:0,r.v/max*100).toFixed(1)}%"></i></span><span class="bv">${E(r.t??r.v.toLocaleString('en-GB'))}</span>`;
+  if(r.f){const [id,val]=r.f.split(/:(.*)/s);const on=$(id)&&$(id).value===val;return `<button type="button" class="bar fbar${on?' on':''}" data-f="${E(r.f)}"${r.go?` data-go="${E(r.go)}"`:''} aria-pressed="${on}" title="${on?'Clear filter':'Filter by '+E(r.l)}">${inner}</button>`}
+  return `<div class="bar" title="${E(r.l)}: ${E(r.t??r.v)}">${inner}</div>`}).join('')}</div>`}
+function activeFilter(pairs){const on=pairs.filter(([id,l])=>$(id)&&$(id).value);return on.length?`<p class="af">Filtered: ${on.map(([id,l])=>`<span class="chip">${E(l)}: ${E($(id).selectedOptions?$(id).selectedOptions[0].text:$(id).value)} <button type="button" data-f="${E(id)}:${E($(id).value)}" aria-label="Clear ${E(l)} filter">✕</button></span>`).join(' ')}</p>`:''}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-f],[data-set]');if(!b)return;e.preventDefault();
+  const spec=b.dataset.f||b.dataset.set;const [id,val]=spec.split(/:(.*)/s);const el=$(id);if(!el)return;
+  el.value=b.dataset.f&&el.value===val?'':val;el.dispatchEvent(new Event('input',{bubbles:true}));
+  if(b.dataset.go&&location.hash!=='#'+b.dataset.go){location.hash=b.dataset.go}
+  renderHighlights();syncSeg()});
+function syncSeg(){document.querySelectorAll('.seg [data-set]').forEach(b=>{const [id,val]=b.dataset.set.split(/:(.*)/s);b.setAttribute('aria-pressed',String(($(id)?.value||'')===val))})}
 function spark(vals,labels,o={}){if(!vals||vals.length<2)return '<p class="msg">No series yet.</p>';const w=300,h=o.h||64,mx=Math.max(1,...vals);const pts=vals.map((v,i)=>[(i/(vals.length-1)*w).toFixed(1),(h-2-(v/mx)*(h-6)).toFixed(1)]);
   return `<div class="spark" data-v="${E(JSON.stringify(vals))}" data-l="${E(JSON.stringify(labels))}" data-u="${E(o.unit||'')}"><svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img" aria-label="${E(o.label||'Trend line')}"><path class="area" d="M0,${h} L${pts.map(p=>p.join(',')).join(' L')} L${w},${h} Z"/><polyline points="${pts.map(p=>p.join(',')).join(' ')}"/></svg><i class="sx" hidden></i><span class="tip" hidden></span></div>`}
 document.addEventListener('pointermove',e=>{const sp=e.target.closest('.spark');document.querySelectorAll('.spark .tip:not([hidden])').forEach(t=>{if(!sp||!sp.contains(t)){t.hidden=true;t.previousElementSibling.hidden=true}});if(!sp)return;
@@ -885,22 +1023,40 @@ document.addEventListener('pointermove',e=>{const sp=e.target.closest('.spark');
 function tile(b,t,sub){return `<div class="tile"><b>${E(b)}</b><span>${E(t)}</span>${sub?`<small>${E(sub)}</small>`:''}</div>`}
 const ago=iso=>{if(!iso)return 'never';const h=(Date.now()-new Date(iso))/36e5;return h<1?'<1 h ago':h<48?Math.round(h)+' h ago':Math.round(h/24)+' days ago'};
 
-/* ---------- Today: featured news and key insights ---------- */
+/* ---------- Today: top stories, act first, key insights ---------- */
+const fmtDT2=iso=>{const d=new Date(iso);return d.toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'})+' UK'};
+function oppsFor(n){if(!n)return [];return D.opportunities.filter(o=>o.story_ids.includes(n.id)||(n.event&&(o.events||[]).includes(n.event)))}
+function groupOf(n){return (D.events[n.event]||[n.id]).map(i=>D.byId[i]).filter(Boolean)}
+function oppLink(n){const o=oppsFor(n)[0];return o?`<a href="#" data-open="${E(o.id)}" class="olink">UK opportunity: ${E(o.keyword)} →</a>`:''}
+function leadCard(n,f){const g=groupOf(n);const pubs=new Set(g.map(x=>x.publisher)).size;const p=IMG(n.img);const lr=f&&f.latest_report&&f.latest_report>n.published?f.latest_report:null;
+  return `<article class="lead">${p?`<a class="limg" href="${U(n.url)}" target="_blank" rel="noopener"><img src="${E(p)}" alt="" fetchpriority="high" decoding="async"></a>`:`<div class="limg fb c-${E(n.cat)}"><span>${E(CAT[n.cat])}</span><b>${E(n.publisher)}</b></div>`}
+    <div class="lbody"><div class="nmeta"><span class="tag ${E(n.cat)}">${E(CAT[n.cat])}</span><span>${E(n.publisher)}</span><time datetime="${E(n.published)}">${E(fmtDT2(n.published))}</time>${lr?`<span>latest report ${E(fmtDT2(lr))}</span>`:''}</div>
+    <h3><a href="${U(n.url)}" target="_blank" rel="noopener">${E(n.title)}</a></h3>
+    <p>${E(n.summary||'')}</p>
+    <div class="nlinks"><a href="${U(n.url)}" target="_blank" rel="noopener">Read at ${E(n.publisher)} ↗</a><a href="#" data-s="${E(n.id)}">${pubs>1?pubs+' publishers covered this':'Details'}</a>${oppLink(n)}</div></div></article>`}
+function headRow(n){const p=IMG(n.img);
+  return `<article class="hrow">${p?`<img src="${E(p)}" alt="" loading="lazy" decoding="async">`:`<div class="hfb c-${E(n.cat)}"><b>${E(n.publisher)}</b><span>${E(CAT[n.cat])}</span></div>`}
+    <div><div class="nmeta"><span class="tag ${E(n.cat)}">${E(CAT[n.cat])}</span><span>${E(n.publisher)}</span><time datetime="${E(n.published)}">${E(fmtDT2(n.published))}</time></div>
+    <h4><a href="${U(n.url)}" target="_blank" rel="noopener">${E(n.title)}</a></h4>${oppLink(n)}</div></article>`}
 function renderFeatured(){
-  const F=D.featured||{items:[]};const items=F.items.map(f=>D.byId[f.id]).filter(Boolean);
-  const win=F.window_hours===24?'past 24 hours':F.window_hours===72?'past 72 hours':'past 7 days (few stories in the last 72 hours)';
-  $('feat-sub').textContent=items.length?`Biggest AI, IT and e-learning developments of the ${win}, ranked by how many publishers covered them, worldwide reach and links to our suggestions.`:'';
-  $('feat').innerHTML=items.length?`<div class="fgrid">${newsCard(items[0],1)}<div class="fside">${items.slice(1).map(n=>newsCard(n)).join('')}</div></div>`:'<p class="msg">No stories in the last 7 days.</p>';
-  const o=D.opportunities,top=o[0],ev=(D.featured?.items||[])[0];
-  const now=Date.now(),last=D.news.filter(n=>now-new Date(n.published)<864e5);
-  const cats=['ai','it','elearning'].map(c=>({l:CAT[c],v:last.filter(n=>n.cat===c).length}));
-  const C=D.competitors||{rows:[]};const gaps=C.rows.filter(r=>r.verification!=='Not checked').length;
+  const F=D.featured||{items:[],window_hours:168};const lead=F.items.length?D.byId[F.items[0].id]:null;const hours=F.window_hours||168;
+  const now=Date.now();const inWin=D.news.filter(n=>now-new Date(n.published)<=hours*36e5);
+  const seen=new Set(lead?[lead.event||lead.id]:[]);const latest=[];
+  for(const n of [...inWin].sort((a,b)=>b.published.localeCompare(a.published))){const ev=n.event||n.id;if(seen.has(ev))continue;seen.add(ev);
+    const g=groupOf(n).filter(x=>now-new Date(x.published)<=hours*36e5);const rep=g.find(x=>x.img)||n;latest.push(n.img?n:(rep.img&&rep.published>=n.published?rep:n));if(latest.length===3)break}
+  $('ts-win').textContent=`AI, IT & Cyber and eLearning · developments reported in the past ${hours===24?'24 hours':hours===72?'72 hours (fewer than six in 24 hours)':'7 days (few stories in 72 hours)'} · lead chosen by impact, recency and how many publishers covered it · each card shows its own publication time`;
+  $('ts-lead').innerHTML=lead?leadCard(lead,F.items[0]):'<p class="msg">No stories in the selection window.</p>';
+  $('ts-latest').innerHTML=latest.map(headRow).join('')||'<p class="msg">No other stories in this window.</p>';
+  // Act first: three highest-priority opportunities
+  $('act3').innerHTML=D.opportunities.slice(0,3).map(o=>`<a class="a3" href="#" data-open="${E(o.id)}"><span class="a3p">Priority <b>${E(o.priority)}</b></span><b class="a3k">${E(o.keyword)}</b><span class="a3m">${E(o.publish_brand)} · ${E(A[o.action])}</span><span class="pill ${o.semrush_verified?'ver':'warn'}">${o.semrush_verified?'Semrush verified':'Pending Semrush verification'}</span><span class="a3n">${E((o.next_step||'').split(/(?<=\.)\s/)[0])}</span></a>`).join('');
+  const o=D.opportunities,ev=F.items[0];
+  const last=D.news.filter(n=>now-new Date(n.published)<864e5);
+  const C=D.competitors||{rows:[]};const gaps=C.rows.filter(r=>r.verification==='Verified').length;
   $('insights').innerHTML=`<div class="ins-grid">
-    ${top?`<a class="ins" href="#queue"><span class="lbl">Top opportunity</span><b>${E(top.keyword)}</b><small>Priority ${E(top.priority)} · ${E(top.publish_brand)} · ${E(A[top.action])}</small></a>`:''}
     ${ev?`<a class="ins" href="#" data-s="${E(ev.id)}"><span class="lbl">Most-covered development</span><b>${E(D.byId[ev.id]?.title||'')}</b><small>${E(ev.why.charAt(0).toUpperCase()+ev.why.slice(1))}</small></a>`:''}
-    <a class="ins" href="#competitors"><span class="lbl">Competitor research</span><b>${gaps} keyword${gaps===1?'':'s'} with Google UK evidence</b><small>${C.rows.length} keywords tracked · ${(C.existing_brand_rankings||[]).length} already rank for our brands</small></a>
-  </div>
-  <div class="ins-mix"><span class="lbl">Stories in the last 24 hours by sector</span>${bars(cats)}</div>`;
+    <a class="ins" href="#competitors"><span class="lbl">Competitor research</span><b>${gaps} verified competitor gap${gaps===1?'':'s'} on Google UK</b><small>${C.rows.length} keywords tracked · ${(C.existing_brand_rankings||[]).length} already rank for our brands</small></a>
+    <div class="ins"><span class="lbl">Stories in the last 24 hours by sector</span>${bars(['ai','it','elearning'].map(c=>({l:CAT[c],v:last.filter(n=>n.cat===c).length,f:'n-cat:'+c,go:'news'})))}</div>
+  </div>`;
 }
 
 /* ---------- Competitor Ranking Opportunities ---------- */
@@ -947,8 +1103,8 @@ function renderHighlights(){
    const evs=Object.entries(D.events).map(([k,ids])=>{const ns=ids.map(i=>D.byId[i]).filter(n=>n&&now-new Date(n.published)<7*864e5);return {ns,p:new Set(ns.map(n=>n.publisher)).size}}).filter(x=>x.p>1).sort((a,b)=>b.p-a.p).slice(0,5);
    $('hl-news').innerHTML=`<div class="hl-grid news">
      <div class="hl-main"><div class="hl-h"><span class="lbl">Featured headlines</span></div><div class="nrow">${F.map(n=>newsCard(n)).join('')||'<p class="msg">No featured stories.</p>'}</div></div>
-     <div class="hl-side"><div class="panel"><span class="lbl">Stories this week by sector</span>${bars(['ai','it','elearning'].map(c=>({l:CAT[c],v:wk.filter(n=>n.cat===c).length})))}
-       <span class="lbl" style="margin-top:14px">By source region</span>${bars([{l:'UK sources',v:wk.filter(n=>n.region==='uk').length},{l:'Worldwide sources',v:wk.filter(n=>n.region==='global').length}])}</div>
+     <div class="hl-side"><div class="panel"><span class="lbl">Stories this week by sector (click to filter)</span>${bars(['ai','it','elearning'].map(c=>({l:CAT[c],v:wk.filter(n=>n.cat===c).length,f:'n-cat:'+c})))}
+       <span class="lbl" style="margin-top:14px">By source region</span>${bars([{l:'UK sources',v:wk.filter(n=>n.region==='uk').length,f:'n-reg:uk'},{l:'Worldwide sources',v:wk.filter(n=>n.region==='global').length,f:'n-reg:global'}])}</div>
        <div class="panel"><span class="lbl">Major developments this week</span>${evs.length?`<ol class="devs">${evs.map(x=>`<li><a href="#" data-s="${E(x.ns[0].id)}">${E(x.ns[0].title)}</a><small>${x.p} publishers</small></li>`).join('')}</ol>`:'<p class="msg">No development was covered by more than one publisher this week.</p>'}</div></div>
    </div>`}
   // Trends
@@ -966,14 +1122,15 @@ function renderHighlights(){
      ${cards||'<p class="msg">The 5-year Google Trends series arrive with the next collection run.</p>'}
      ${brk.length?`<div class="panel"><span class="lbl">Breakout searches, past 30 days</span><div class="chips">${brk.map(b=>`<span class="chip">${E(b.q)} <small>${E(b.geo==='GB'?'UK':b.geo)} · ${E(b.seed)}</small></span>`).join('')}</div></div>`:''}`}
   // Opportunities
-  {const o=D.opportunities;const top=o.slice(0,3);const byA=Object.keys(A).map(k=>({l:A[k],v:o.filter(x=>x.action===k).length}));
+  {const o=D.opportunities;const top=o.slice(0,3);const byA=Object.keys(A).map(k=>({l:A[k],v:o.filter(x=>x.action===k).length,f:'q-act:'+k}));
    const byB={};o.forEach(x=>byB[x.publish_brand]=(byB[x.publish_brand]||0)+1);
    const ver=o.filter(x=>x.course).length,cross=o.filter(x=>x.match_type==='cross-brand').length;
    $('hl-opps').innerHTML=`<div class="hl-grid">
-     <div class="hl-main"><div class="otop">${top.map(x=>{const ss=x.story_ids.map(i=>D.byId[i]).filter(Boolean);const n=ss.find(z=>z.img)||ss[0];return `<a class="ohl" href="#" data-open="${E(x.id)}">${n?newsImg(n,'sm'):''}<div><span class="lbl">Priority ${E(x.priority)} · ${E(A[x.action])}</span><b>${E(x.keyword)}</b><small>${E(x.publish_brand)}${n&&n.img?' · image from the source story ('+E(n.publisher)+')':''}</small></div></a>`}).join('')}</div></div>
-     <div class="hl-side"><div class="panel"><span class="lbl">Suggested action</span>${bars(byA)}</div>
+     <div class="hl-main">${activeFilter([['q-act','Action'],['q-brand','Brand']])}<div class="otop">${top.map(x=>{const ss=x.story_ids.map(i=>D.byId[i]).filter(Boolean);const n=ss.find(z=>z.img)||ss[0];return `<a class="ohl" href="#" data-open="${E(x.id)}">${n?newsImg(n,'sm'):''}<div><span class="lbl">Priority ${E(x.priority)} · ${E(A[x.action])}</span><b>${E(x.keyword)}</b><small>${E(x.publish_brand)}${n&&n.img?' · image from the source story ('+E(n.publisher)+')':''}</small></div></a>`}).join('')}</div>
+       <div class="qprev"><div class="ts-hd"><span class="lbl">Next in the queue</span><a href="#q-list" class="more" data-jump-q>See all ${filteredOpps().length} below ↓</a></div>${filteredOpps().filter(x=>!top.includes(x)).slice(0,6).map(x=>`<a class="qrow" href="#" data-open="${E(x.id)}"><b class="qp">${E(x.priority)}</b><span class="qk">${E(x.keyword)}</span><span class="qm">${E(x.publish_brand)} · ${E(A[x.action])}</span><span class="pill ${x.semrush_verified?'ver':'warn'}">${x.semrush_verified?'Verified':'Pending Semrush'}</span></a>`).join('')||'<p class="msg">No other opportunities match the active filter.</p>'}</div></div>
+     <div class="hl-side"><div class="panel"><span class="lbl">Suggested action (click to filter)</span>${bars(byA)}</div>
        <div class="panel"><span class="lbl">Course matching</span><div class="tiles">${tile(ver+'/'+o.length,'have a verified course')}${tile(cross,'matched on a sister brand')}</div>
-       <span class="lbl" style="margin-top:12px">Suggestions by recommended brand</span>${bars(Object.entries(byB).sort((a,b)=>b[1]-a[1]).map(([l,v])=>({l,v})))}</div></div></div>`}
+       <span class="lbl" style="margin-top:12px">Suggestions by recommended brand (click to filter)</span>${bars(Object.entries(byB).sort((a,b)=>b[1]-a[1]).map(([l,v])=>({l,v,f:'q-brand:'+l})))}</div></div></div>`}
   // Brands
   {const B=D.brands;const o=D.opportunities;const opp={};o.forEach(x=>opp[x.publish_brand]=(opp[x.publish_brand]||0)+1);
    const topics=o.filter(x=>B.some(b=>b.depth&&b.depth[x.id]!=null)).slice(0,10);
@@ -993,8 +1150,12 @@ function renderHighlights(){
   // Competitors summary
   {const C=D.competitors||{rows:[]};const v=C.rows.filter(r=>r.verification==='Verified').length,d=C.rows.filter(r=>r.verification==='Domains only').length;
    const dom={};C.rows.forEach(r=>r.competitors.filter(c=>!/Official|Forum/.test(c.kind)).forEach(c=>dom[c.domain]=(dom[c.domain]||0)+1));
-   $('hl-comp').innerHTML=`<div class="hl-grid"><div class="panel"><span class="lbl">Keywords tracked from today's topics</span><div class="tiles">${tile(v,'page-level verified','Google UK positions and URLs')}${tile(d,'domain-level evidence','Google UK, domains only')}${tile(C.rows.length-v-d,'not checked yet','needs a SERP provider')}${tile((C.existing_brand_rankings||[]).length,'already rank','for one of our brands')}</div></div>
-     <div class="panel"><span class="lbl">Competitor sites appearing most often (official and forum sites left out)</span>${Object.keys(dom).length?bars(Object.entries(dom).sort((a,b)=>b[1]-a[1]).slice(0,8).map(([l,v])=>({l,v,t:v+' keyword'+(v>1?'s':'')}))):'<p class="msg">No ranking evidence yet.</p>'}</div></div>`}
+   const cv=$('c-ver').value;const t=(val,b,l,sub)=>`<button type="button" class="tile ftile${cv===val?' on':''}" data-f="c-ver:${E(val)}" aria-pressed="${cv===val}"><b>${E(b)}</b><span>${E(l)}</span><small>${E(sub)}</small></button>`;
+   const gaps=C.rows.filter(r=>r.verification==='Verified').slice(0,5);
+   $('hl-comp').innerHTML=`<div class="hl-grid"><div class="hl-main"><div class="panel"><span class="lbl">Keywords tracked from today's topics (click a tile to filter)</span><div class="tiles">${t('Verified',v,'page-level verified','Google UK positions and URLs')}${t('Domains only',d,'domain-level evidence','Google UK, domains only')}${t('Not checked',C.rows.length-v-d,'not checked yet','needs a SERP provider')}<a class="tile ftile" href="#c-own" data-jump-own><b>${(C.existing_brand_rankings||[]).length}</b><span>already rank</span><small>for one of our brands ↓</small></a></div>
+       ${activeFilter([['c-ver','Verification'],['c-dom','Competitor']])}
+       <span class="lbl" style="margin-top:14px">Strongest verified gaps</span>${gaps.length?`<ol class="gaps">${gaps.map(r=>{const c=r.competitors.find(x=>!/Official|Forum/.test(x.kind))||r.competitors[0];return `<li><b>${E(r.keyword)}</b><span>Top competitor: #${E(c.position)} <a href="${U(c.url)}" target="_blank" rel="noopener">${E(c.domain)}${E(new URL(c.url).pathname.slice(0,48))}</a></span><small>${E(r.competitor_blogs)} competitor blogs · ${E(r.depth)} Google UK results checked (2 pages) · ${E(r.checked_on)} · for ${E(r.recommended_brand)}</small></li>`}).join('')}</ol>`:'<p class="msg">No page-level verified gaps yet.</p>'}</div></div>
+     <div class="panel"><span class="lbl">Competitor sites appearing most often (click to filter; official and forum sites left out)</span>${Object.keys(dom).length?bars(Object.entries(dom).sort((a,b)=>b[1]-a[1]).slice(0,10).map(([l,v])=>({l,v,t:v+' keyword'+(v>1?'s':''),f:'c-dom:'+l}))):'<p class="msg">No ranking evidence yet.</p>'}</div></div>`}
 }
 
 /* ---------- routing & events ---------- */
@@ -1012,12 +1173,13 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer();if((e.
 document.addEventListener('change',e=>{if(e.target.matches('[data-st]'))setStatus(e.target.dataset.st,e.target.value)});
 $('d-close').onclick=closeDrawer;$('scrim').onclick=closeDrawer;
 $('d-back').onclick=()=>{const h=stack.pop();if(h!=null){$('d-body').innerHTML=h;$('d-back').hidden=!stack.length}};
-['n-q','n-cat','n-date','n-pub','n-uk','n-reg'].forEach(i=>$(i).addEventListener('input',()=>{renderNews();ls.set('nf',['n-q','n-cat','n-date','n-pub','n-uk'].map(x=>$(x).value))}));
-['q-brand','q-act','q-conf','q-stat','q-orig','q-sem'].forEach(i=>$(i).addEventListener('input',()=>{renderQueue();ls.set('qf',['q-brand','q-act','q-conf','q-stat'].map(x=>$(x).value))}));
+['n-q','n-cat','n-date','n-pub','n-uk','n-reg','n-sort'].forEach(i=>$(i).addEventListener('input',()=>{renderNews();ls.set('nf',['n-q','n-cat','n-date','n-pub','n-uk'].map(x=>$(x).value))}));
+['q-brand','q-act','q-conf','q-stat','q-orig','q-sem'].forEach(i=>$(i).addEventListener('input',()=>{renderQueue();renderHighlights();ls.set('qf',['q-brand','q-act','q-conf','q-stat'].map(x=>$(x).value))}));
 $('q-csv').onclick=exportCSV;
 ['tr-topic','tr-geo'].forEach(i=>$(i).addEventListener('input',renderTrends));
 ['rj-grp','rj-brand','rj-q'].forEach(i=>$(i).addEventListener('input',renderRejected));
-['c-q','c-topic','c-dom','c-brand','c-intent','c-ver','c-date','c-stat'].forEach(i=>$(i).addEventListener('input',renderComp));
+['c-q','c-topic','c-dom','c-brand','c-intent','c-ver','c-date','c-stat'].forEach(i=>$(i).addEventListener('input',()=>{renderComp();renderHighlights()}));
+document.addEventListener('click',e=>{const a=e.target.closest('[data-jump-q],[data-jump-own]');if(!a)return;e.preventDefault();($(a.dataset.jumpQ!==undefined?'q-list':'c-own')).scrollIntoView({behavior:'smooth'})});
 $('c-csv').onclick=exportComp;
 document.addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j){e.preventDefault();location.hash='sources';setTimeout(()=>$(j.dataset.jump).scrollIntoView(),60)}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-edit]');if(!b)return;const name=b.dataset.edit;const br=D.brands.find(x=>x.brand===name);const s=((D.scope||[]).find(x=>x.brand===name)||{}).scope||{};$('bf-name').value=name;$('bf-site').value=br?.site||'';$('bf-map').value=br?.index_url||'';$('bf-topics').value=(s.topics||[]).join(', ');$('bf-aud').value=s.audience||'';$('bf-excl').value=(s.exclude||[]).join(', ');$('br-form').scrollIntoView({behavior:'smooth'});$('bf-name').focus()});

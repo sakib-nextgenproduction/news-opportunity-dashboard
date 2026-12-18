@@ -16,13 +16,13 @@ def _load():
                      ('haarcascade_frontalface_default.xml', 'haarcascade_frontalface_alt2.xml', 'haarcascade_profileface.xml')]
     return _CASCADES
 
-def has_face(pil_image, min_frac=0.06):
+def has_face(pil_image, min_frac=0.045):
     """True when a face at least min_frac of the image width is detected."""
     g = cv2.cvtColor(np.array(pil_image.convert('RGB')), cv2.COLOR_RGB2GRAY)
     g = cv2.equalizeHist(g)
     w = g.shape[1]
     m = max(24, int(w * min_frac))
     for c in _load():
-        if len(c.detectMultiScale(g, scaleFactor=1.1, minNeighbors=6, minSize=(m, m))):
+        if len(c.detectMultiScale(g, scaleFactor=1.1, minNeighbors=5, minSize=(m, m))):
             return True
     return False

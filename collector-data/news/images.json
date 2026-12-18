@@ -8,10 +8,8 @@
  "https://www.bbc.co.uk/news/articles/cq8e00j065nro": {
   "page": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
   "checked": "2026-12-18T09:45:08+00:00",
-  "file": "media/news/8444b6121ce4.webp",
   "source_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
-  "w": 640,
-  "h": 360
+  "error": "image shows a person's face; not reused"
  },
  "https://www.bbc.co.uk/news/articles/cr15ee24ll50o": {
   "page": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
@@ -616,10 +614,8 @@
  "https://www.computerweekly.com/news/366655941/UK-must-plan-better-to-combat-evolving-ransomware-threat": {
   "page": "https://www.computerweekly.com/news/366655941/UK-must-plan-better-to-combat-evolving-ransomware-threat",
   "checked": "2026-12-18T09:54:25+00:00",
-  "file": "media/news/fdc72479919f.webp",
   "source_image": "https://www.computerweekly.com/visuals/ComputerWeekly/HeroImages/security-ransomware-conceptw-adobe.jpg",
-  "w": 640,
-  "h": 213
+  "error": "image shows a person's face; not reused"
  },
  "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017": {
   "page": "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017",
@@ -768,10 +764,8 @@
  "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/": {
   "page": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
   "checked": "2026-12-18T10:02:17+00:00",
-  "file": "media/news/cfa097ca476c.webp",
   "source_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png",
-  "w": 640,
-  "h": 360
+  "error": "image shows a person's face; not reused"
  },
  "https://openai.com/index/dynamic-weird-machine-programming": {
   "page": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -979,10 +973,8 @@
  "https://www.theverge.com/tech/791574/best-switch-2-controllers": {
   "page": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
   "checked": "2026-12-18T10:02:17+00:00",
-  "file": "media/news/fcc1744d1a84.webp",
   "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-  "w": 640,
-  "h": 333
+  "error": "image shows a person's face; not reused"
  },
  "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/": {
   "page": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
@@ -992,10 +984,8 @@
  "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/": {
   "page": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
   "checked": "2026-12-18T10:02:17+00:00",
-  "file": "media/news/1d68d5891672.webp",
   "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
-  "w": 640,
-  "h": 360
+  "error": "image shows a person's face; not reused"
  },
  "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale": {
   "page": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
@@ -1031,10 +1021,8 @@
  "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia": {
   "page": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
   "checked": "2026-12-18T10:02:17+00:00",
-  "file": "media/news/dc4d4192a8d0.webp",
   "source_image": "https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a2584f24da1b0d6b0b2870970ba456b7",
-  "w": 640,
-  "h": 336
+  "error": "image shows a person's face; not reused"
  },
  "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale": {
   "page": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
