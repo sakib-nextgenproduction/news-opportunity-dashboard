@@ -134,6 +134,13 @@ JOBS = re.compile(r'(indeed\.|reed\.co\.uk|totaljobs\.com|glassdoor\.|cv-library
 DOCS = re.compile(r'^(support|docs|learn|help|developer|developers|kb|adoption)\.')
 ARTICLE_TITLE = re.compile(r'(^what (is|are|does)\b|^how (to|do|does|can)\b|^why\b|\bexplained\b|\bguide\b|\btips\b|\bvs\.?\b|\bversus\b|\bbest\b.*\b(20\d\d|tools|ways)\b|\bwhat you need to know\b|\b\d+ (ways|tips|steps|examples|reasons|things)\b|\?$|\bcomplete\b|\bintroduction\b|\bbeginner)', re.I)
 
+_EX = _load(DATA / 'competitor_exclusions.json', {})
+LARGE = sorted(set(_EX.get('large_companies', [])) - set(_EX.get('news_publishers', [])))
+NEWS = sorted(set(_EX.get('news_publishers', [])))
+
+def _in(h, doms):
+    return any(h == d or h.endswith('.' + d) or h.startswith(d + '.') for d in doms)
+
 def page_kind(u, title=''):
     """Classify a ranking page. Only 'Blog or article' pages count as competitors:
     official and reference sites, job listings, forums and video, help documentation,
@@ -141,6 +148,10 @@ def page_kind(u, title=''):
     h, p = host(u), urlparse(u).path
     if OFFICIAL.search(h):
         return 'Official or reference'
+    if _in(h, LARGE):
+        return 'Large company or technology vendor'
+    if _in(h, NEWS):
+        return 'News publisher'
     if JOBS.search(h) or re.search(r'/(jobs?|vacanc(y|ies)|careers?)(/|$)', p, re.I):
         return 'Job listing'
     if FORUM.search(h):
@@ -228,9 +239,9 @@ def competitor_opportunities(opps, brands_registry, demand):
                     continue
                 rows.append(dict(base, **ev, status_note=f"No configured brand among the {len(part['top'])} domains recorded; deeper results not checked",
                                  competitors=[{'position': None, 'order': i + 1, 'domain': d, 'title': '', 'url': '', 'kind': 'Page type not recorded'} for i, d in enumerate(part['top'])
-                                              if not (OFFICIAL.search(d) or FORUM.search(d) or JOBS.search(d))],
+                                              if not (OFFICIAL.search(d) or FORUM.search(d) or JOBS.search(d) or _in(d, LARGE) or _in(d, NEWS))],
                                  other_results=[{'position': None, 'order': i + 1, 'domain': d, 'title': '', 'url': '', 'kind': page_kind('https://' + d + '/')} for i, d in enumerate(part['top'])
-                                                if OFFICIAL.search(d) or FORUM.search(d) or JOBS.search(d)],
+                                                if OFFICIAL.search(d) or FORUM.search(d) or JOBS.search(d) or _in(d, LARGE) or _in(d, NEWS)],
                                  competitor_blogs=None, serp_note=part['note'],
                                  action='Verify page-level rankings before writing'))
                 continue
