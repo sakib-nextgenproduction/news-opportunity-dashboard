@@ -1,4 +1,4 @@
-BRAND	apexlearning.org.uk	index:200	courses:3191	posts:299
+BRAND	apexlearning.org.uk	index:200	courses:3191	posts:300
 H	course-sitemap.xml	200	201
 H	course-sitemap10.xml	200	200
 H	course-sitemap11.xml	200	200
@@ -16,7 +16,7 @@ H	course-sitemap7.xml	200	200
 H	course-sitemap8.xml	200	200
 H	course-sitemap9.xml	200	199
 H	post-sitemap.xml	200	201
-H	post-sitemap2.xml	200	99
+H	post-sitemap2.xml	200	100
 N	cyber-awareness:c	2
 N	gdpr-staff:c	18
 N	gdpr-staff:s4	1

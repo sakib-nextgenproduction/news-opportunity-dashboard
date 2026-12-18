@@ -5,7 +5,7 @@ news ok computer-weekly 20
 news ok ncsc 1
 news ok gov-dfe 20
 news ok gov-dsit 9
-news ok gov-skills-england 7
+news ok gov-skills-england 6
 news ok gov-ofqual 20
 news FAILED fe-week HTTP 403
 news ok google-ai-blog 20
@@ -13,27 +13,28 @@ news ok techcrunch 20
 news ok the-verge 10
 news ok ars-technica 20
 news ok mit-tech-review 10
-news ok openai-news 32
+news ok openai-news 31
 news ok microsoft-blog 1
 news ok aws-news 1
-news ok edsurge 13
+news ok edsurge 14
 news ok elearning-industry 25
-news FAILED class-central HTTP 403
-news images 17 saved, 43 without image
-crawl ok Janets {'index': 200, 'files': 21, 'failed_files': [], 'courses': 3581, 'posts': 227, 'verified_pages': 43}
-crawl ok One Education {'index': 200, 'files': 36, 'failed_files': [], 'courses': 6093, 'posts': 960, 'verified_pages': 59}
-crawl ok Apex Learning {'index': 200, 'files': 18, 'failed_files': [], 'courses': 3191, 'posts': 299, 'verified_pages': 45}
+news ok class-central 2
+news images 10 saved, 11 without image
+competitor images 34 saved, 27 without image
+crawl ok Janets {'index': 200, 'files': 21, 'failed_files': [], 'courses': 3581, 'posts': 229, 'verified_pages': 43}
+crawl ok One Education {'index': 200, 'files': 36, 'failed_files': [], 'courses': 6088, 'posts': 962, 'verified_pages': 59}
+crawl ok Apex Learning {'index': 200, 'files': 18, 'failed_files': [], 'courses': 3191, 'posts': 300, 'verified_pages': 45}
 crawl ok HF Online {'index': 200, 'files': 24, 'failed_files': [], 'courses': 4153, 'posts': 360, 'verified_pages': 44}
-crawl ok Alpha Academy {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2515, 'posts': 444, 'verified_pages': 45}
-crawl ok Teachers Training {'index': 200, 'files': 3, 'failed_files': [], 'courses': 1220, 'posts': 87, 'verified_pages': 28}
+crawl ok Alpha Academy {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2520, 'posts': 444, 'verified_pages': 45}
+crawl ok Teachers Training {'index': 200, 'files': 3, 'failed_files': [], 'courses': 1220, 'posts': 88, 'verified_pages': 28}
 crawl ok John Academy {'index': 200, 'files': 5, 'failed_files': [], 'courses': 3177, 'posts': 483, 'verified_pages': 43}
 crawl ok NextGen Learning {'index': 200, 'files': 12, 'failed_files': [], 'courses': 1957, 'posts': 387, 'verified_pages': 56}
 crawl ok StudyHub {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2927, 'posts': 258, 'verified_pages': 40}
-crawl ok IOMH {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2366, 'posts': 181, 'verified_pages': 36}
+crawl ok IOMH {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2366, 'posts': 183, 'verified_pages': 36}
 crawl ok Thames College {'index': 200, 'files': 7, 'failed_files': [], 'courses': 5583, 'posts': 609, 'verified_pages': 45}
 crawl ok Coursegate {'index': 200, 'files': 11, 'failed_files': [], 'courses': 1860, 'posts': 148, 'verified_pages': 33}
-crawl ok Skill Up {'index': 200, 'files': 5, 'failed_files': [], 'courses': 3746, 'posts': 200, 'verified_pages': 39}
-crawl ok Cambridge Open Academy {'index': 200, 'files': 3, 'failed_files': ['course-sitemap.xml'], 'courses': 312, 'posts': 32, 'verified_pages': 18}
+crawl ok Skill Up {'index': 200, 'files': 5, 'failed_files': [], 'courses': 3746, 'posts': 201, 'verified_pages': 39}
+crawl ok Cambridge Open Academy {'index': 200, 'files': 3, 'failed_files': ['course-sitemap.xml'], 'courses': 312, 'posts': 34, 'verified_pages': 18}
 crawl ok LIBM {'index': 200, 'files': 3, 'failed_files': [], 'courses': 1077, 'posts': 57, 'verified_pages': 32}
 crawl ok Training Express {'index': 200, 'files': 24, 'failed_files': [], 'courses': 3934, 'posts': 615, 'verified_pages': 63}
 trends 18 ok of 18

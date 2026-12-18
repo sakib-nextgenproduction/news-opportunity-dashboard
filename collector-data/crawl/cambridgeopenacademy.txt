@@ -1,7 +1,7 @@
-BRAND	cambridgeopenacademy.com	index:200	courses:312	posts:32
+BRAND	cambridgeopenacademy.com	index:200	courses:312	posts:34
 H	course-sitemap.xml	500	0
 H	course-sitemap2.xml	200	312
-H	post-sitemap.xml	200	33
+H	post-sitemap.xml	200	35
 N	cyber-awareness:c	2
 N	copilot-work:c	1
 N	agentic-ai:c	2
