@@ -101,7 +101,7 @@ def featured_news(news, opps, now):
     cards.sort(key=lambda c: (-c['score'], c['id']))
     picked, cats = [], set()
     if cards:
-        lead = next((c for c in cards if any(n['id'] == c['id'] and n.get('img') for n in news)), cards[0])
+        lead = cards[0]  # the most consequential development leads, image or not
         picked.append(lead); cats.add(lead['cat'])
     for c in cards:  # one per remaining sector first
         if len(picked) >= 4:
@@ -119,8 +119,8 @@ def featured_news(news, opps, now):
 
 
 # ---------------------------------------------------------------- competitor rankings
-OFFICIAL = re.compile(r'(\.gov\.uk$|\.gov$|\.nhs\.uk$|ico\.org\.uk$|ncsc\.gov\.uk$|europa\.eu$|wikipedia\.org$|\.ac\.uk$|\.edu$|legislation\.gov\.uk$|ofqual|parliament\.uk$)')
-FORUM = re.compile(r'(reddit\.com|quora\.com|youtube\.com|linkedin\.com|facebook\.com|x\.com|twitter\.com|medium\.com|tiktok\.com)$')
+OFFICIAL = re.compile(r'((^|\.)gov\.uk$|(^|\.)gov$|(^|\.)nhs\.uk$|(^|\.)ico\.org\.uk$|(^|\.)europa\.eu$|wikipedia\.org$|(^|\.)ac\.uk$|(^|\.)edu$|(^|\.)police\.uk$|ofqual|parliament\.uk$|(^|\.)unesco\.org$|(^|\.)oecd\.org$|(^|\.)nist\.gov$|(^|\.)arxiv\.org$|sciencedirect\.com$|tandfonline\.com$|(^|\.)turing\.ac\.uk$)')
+FORUM = re.compile(r'(reddit\.com|quora\.com|youtube\.com|linkedin\.com|facebook\.com|(^|\.)x\.com|twitter\.com|medium\.com|tiktok\.com|amazon\.co\.uk|github\.com)$')
 ARTICLE = re.compile(r'/(blog|blogs|news|article|articles|insights?|guides?|resources|learn|learning-centre|knowledge|hub|library|explained|what-is|topics?|academy|post|posts|magazine|stories)(/|$)|/what-is-|/how-to-|/\d{4}/\d{2}/', re.I)
 PRODUCT = re.compile(r'/(courses?|training|product|products|pricing|shop|qualifications?|certifications?|solutions?|services?)(/|$)', re.I)
 
@@ -177,13 +177,14 @@ def competitor_opportunities(opps, brands_registry, demand):
                 res = full.get('results', [])
                 ours = [dict(r, brand=our_brand(r['url'])) for r in res if our_brand(r['url'])]
                 comp = [dict(r, domain=host(r['url']), kind=page_kind(r['url'])) for r in res if not our_brand(r['url'])]
-                ev = {'verification': 'Verified', 'checked_on': full.get('checked_on'), 'depth': full.get('depth'),
+                n_org = full.get('organic_results_found', len(res))
+                ev = {'verification': 'Verified', 'checked_on': full.get('checked_on'), 'depth': n_org,
                       'source': full.get('source'), 'query': kw, 'engine': full.get('engine') or 'google.co.uk', 'file': full.get('file')}
                 if ours:
                     existing.append(dict(base, **ev, brand_rankings=[{'brand': r['brand'], 'position': r['pos'], 'url': r['url'], 'title': r.get('title', '')} for r in ours]))
                     continue
                 blogs = [c for c in comp if c['kind'] == 'Blog or article']
-                rows.append(dict(base, **ev, status_note=f"No configured brand in the top {full.get('depth')} Google UK organic results checked",
+                rows.append(dict(base, **ev, status_note=f"None of our 16 brands in the {n_org} Google UK organic results checked (first two results pages); deeper results not checked",
                                  competitors=[{'position': c['pos'], 'domain': c['domain'], 'title': c.get('title', ''), 'url': c['url'], 'kind': c['kind']} for c in comp],
                                  competitor_blogs=len(blogs),
                                  action='Create a content cluster (pillar and supporting posts)' if len(blogs) >= 3 else 'Create a new blog post'))

@@ -123,7 +123,7 @@ def collect_news():
 # ---------------- news images ----------------
 MEDIA = ROOT / 'media' / 'news'
 
-def collect_news_images(limit=40, keep_days=10):
+def collect_news_images(limit=60, keep_days=10):
     """Download the publisher's own featured image (og:image / twitter:image) for recent stories.
 
     Only stories from the last 72 hours, curated stories first. Each image is the article's own

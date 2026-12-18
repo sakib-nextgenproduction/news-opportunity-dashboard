@@ -585,6 +585,7 @@ a.num span::after{content:" →";color:var(--accent)}
 .tc-h b{font-size:14.5px;font-weight:600}
 .tc-f{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:8px;margin-top:4px}
 .tc-f b{display:block;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}
+.more-t{margin:-2px 0 14px}.more-t summary{cursor:pointer;font-weight:600;font-size:14.5px;padding:6px 0 12px;color:var(--ink)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .chip{font-size:13.5px;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:4px 11px}
 .chip small{color:var(--mut);font-size:12px}
@@ -614,7 +615,7 @@ a.num span::after{content:" →";color:var(--accent)}
 .crow summary::-webkit-details-marker{display:none}
 .crow summary::after{content:"▾";color:var(--mut);font-size:14px;transition:transform .15s}
 .crow[open] summary::after{transform:rotate(180deg)}
-.cmain{display:grid;gap:8px;min-width:0;flex:1}
+.cmain{display:grid;gap:8px;min-width:0;flex:1}.cmain .row{display:flex;flex-wrap:wrap;gap:6px}
 .ckw{font-size:17px;font-weight:600}
 .cside{text-align:center;min-width:86px}.cside b{display:block;font-size:22px;font-weight:600;font-variant-numeric:tabular-nums}.cside span{font-size:12px;color:var(--mut)}
 .cbody{padding:4px 18px 18px;border-top:1px solid var(--line);display:grid;gap:12px}
@@ -954,14 +955,15 @@ function renderHighlights(){
   {const T=D.trend_series||{};const ids=Object.keys(T);const R=D.rising?.items||[];
    const brk=R.flatMap(r=>(r.rising||[]).filter(x=>/breakout/i.test(x.growth)).map(x=>({q:x.query,seed:r.seed,geo:r.geo}))).slice(0,14);
    const mon=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-   const cards=ids.map(id=>{const t=T[id];const w=t.weekly,last=w.slice(-52),m=t.monthly,mk=t.months;
+   const cardsArr=ids.map(id=>{const t=T[id];const w=t.weekly,last=w.slice(-52),m=t.monthly,mk=t.months;
      const yr1=m.slice(-12),yr0=m.slice(-24,-12);const a1=yr1.reduce((x,y)=>x+y,0)/Math.max(1,yr1.length),a0=yr0.reduce((x,y)=>x+y,0)/Math.max(1,yr0.length);
      const byM=Array(12).fill(0).map(()=>[]);mk.forEach((k,i)=>byM[+k.slice(5,7)-1].push(m[i]));const avgM=byM.map(a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0);const peak=avgM.indexOf(Math.max(...avgM));
      const ch=a0?Math.round((a1-a0)/a0*100):null;
      return `<div class="tcard"><div class="tc-h"><b>${E(t.keyword)}</b><span class="msg">Google Trends, UK</span></div>${spark(m,mk.map(k=>mon[+k.slice(5,7)-1]+' '+k.slice(0,4)),{label:t.keyword+' monthly interest, 5 years'})}
-       <div class="tc-f"><span><span class="lbl">Last 12 months vs previous</span><b>${ch==null?'—':(ch>0?'+':'')+ch+'%'}</b></span><span><span class="lbl">Usual peak month</span><b>${mon[peak]}</b></span></div></div>`}).join('');
+       <div class="tc-f"><span><span class="lbl">Last 12 months vs previous</span><b>${ch==null?'—':(ch>0?'+':'')+ch+'%'}</b></span><span><span class="lbl">Usual peak month</span><b>${mon[peak]}</b></span></div></div>`});
+   const cards=cardsArr.length?`<div class="tgrid">${cardsArr.slice(0,8).join('')}</div>${cardsArr.length>8?`<details class="more-t"><summary>Show all ${cardsArr.length} keywords</summary><div class="tgrid">${cardsArr.slice(8).join('')}</div></details>`:''}`:'';
    $('hl-trends').innerHTML=`<div class="hl-h"><span class="lbl">Search interest for our suggestion keywords, past 5 years (monthly, 0–100 relative interest; hover for values)</span></div>
-     ${cards?`<div class="tgrid">${cards}</div>`:'<p class="msg">The 5-year Google Trends series arrive with the next collection run.</p>'}
+     ${cards||'<p class="msg">The 5-year Google Trends series arrive with the next collection run.</p>'}
      ${brk.length?`<div class="panel"><span class="lbl">Breakout searches, past 30 days</span><div class="chips">${brk.map(b=>`<span class="chip">${E(b.q)} <small>${E(b.geo==='GB'?'UK':b.geo)} · ${E(b.seed)}</small></span>`).join('')}</div></div>`:''}`}
   // Opportunities
   {const o=D.opportunities;const top=o.slice(0,3);const byA=Object.keys(A).map(k=>({l:A[k],v:o.filter(x=>x.action===k).length}));

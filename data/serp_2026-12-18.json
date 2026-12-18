@@ -1,0 +1,1630 @@
+{
+ "source": "Google UK results pages viewed in the owner's Chrome (google.co.uk, gl=uk, hl=en-GB, pws=0), pages 1–2",
+ "engine": "google.co.uk",
+ "params": {
+  "gl": "uk",
+  "hl": "en-GB",
+  "pws": "0",
+  "pages": 2
+ },
+ "checked_on": "2026-12-18",
+ "method_notes": "Positions count standard organic results across results pages 1 and 2 in order; ads, People Also Ask, AI Overviews and other Google features are not counted. Query strings were removed from result URLs. The browser was outside the UK, so gl=uk approximates a UK searcher. Checking stopped at the 18th keyword when Google returned a page without results; it was not retried.",
+ "keywords": {
+  "UK GDPR explained": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:43:27.067Z",
+   "depth": 20,
+   "organic_results_found": 18,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://www.gov.uk/data-protection",
+     "title": "The UK's data protection legislation"
+    },
+    {
+     "pos": 2,
+     "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/",
+     "title": "A guide to the data protection principles"
+    },
+    {
+     "pos": 3,
+     "url": "https://www.gdprsummary.com/gdpr-summary/",
+     "title": "An overview of the General Data Protection Act"
+    },
+    {
+     "pos": 4,
+     "url": "https://www.knowsley.gov.uk/council-and-elections/privacy-and-data-protection/uk-general-data-protection-regulation-uk-gdpr",
+     "title": "UK General Data Protection Regulation (UK GDPR)"
+    },
+    {
+     "pos": 5,
+     "url": "https://schoolleaders.thekeysupport.com/administration-and-management/record-keeping/data-protection/general-data-protection-regulations/",
+     "title": "The UK GDPR: summary"
+    },
+    {
+     "pos": 6,
+     "url": "https://www.twobirds.com/en/twoventure/shared/insights/2024/uk/gdpr-explained",
+     "title": "GDPR Explained"
+    },
+    {
+     "pos": 7,
+     "url": "https://legalsolutions.thomsonreuters.co.uk/en/insights/documents/overview-of-uk-gdpr-I968a9c521afe11e89bf099c0ee06c731",
+     "title": "Overview of UK GDPR | Legal Solutions UK"
+    },
+    {
+     "pos": 8,
+     "url": "https://www.gdpradvisor.co.uk/what-is-gdpr",
+     "title": "What Is GDPR? Meaning, Definition & Compliance Guide ..."
+    },
+    {
+     "pos": 9,
+     "url": "https://www.legislation.gov.uk/eur/2016/679/contents",
+     "title": "Regulation (EU) 2016/679 of the European Parliament and ..."
+    },
+    {
+     "pos": 10,
+     "url": "https://www.dlapiperdataprotection.com/",
+     "title": "Data protection laws in the United Kingdom"
+    },
+    {
+     "pos": 11,
+     "url": "https://www.urmconsulting.com/data-protection/gdpr",
+     "title": "What is GDPR? A Complete Guide to UK GDPR"
+    },
+    {
+     "pos": 12,
+     "url": "https://www.didomi.io/blog/uk-gdpr",
+     "title": "UK GDPR: Everything you need to know"
+    },
+    {
+     "pos": 13,
+     "url": "https://www.local.gov.uk/sites/default/files/documents/The+General+Protection+Data+Regulation+(GDPR)+-+Guidance+for+Members.pdf",
+     "title": "The General Data Protection Regulation (GDPR) Guidance ..."
+    },
+    {
+     "pos": 14,
+     "url": "https://ico.org.uk/for-organisations/advice-for-small-organisations/getting-started-with-gdpr/data-protection-principles-definitions-and-key-terms/",
+     "title": "Data protection principles, definitions, and key terms"
+    },
+    {
+     "pos": 15,
+     "url": "https://ukdataservice.ac.uk/learning-hub/data-producer-support/legal-and-ethical-responsibilities/legal-and-contractual-requirements/data-protection-legislation-uk-gdpr-dpa-2018/the-uk-gdpr/",
+     "title": "The UK GDPR"
+    },
+    {
+     "pos": 16,
+     "url": "https://www.bbc.co.uk/bitesize/guides/zmjwcqt/revision/1",
+     "title": "General Data Protection Regulation (GDPR) - BBC Bitesize"
+    },
+    {
+     "pos": 17,
+     "url": "https://www.transunion.co.uk/blog/the-gdpr-a-short-guide",
+     "title": "The GDPR – A Short and Useful Guide"
+    },
+    {
+     "pos": 18,
+     "url": "https://www.educare.co.uk/resources/video:-what-is-the-general-data-protection-regulation",
+     "title": "Video: What is the General Data Protection Regulation?"
+    }
+   ]
+  },
+  "EYFS framework": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:43:40.029Z",
+   "depth": 20,
+   "organic_results_found": 15,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2",
+     "title": "Early years foundation stage (EYFS) statutory framework"
+    },
+    {
+     "pos": 2,
+     "url": "https://assets.publishing.service.gov.uk/media/6a5f8e4fb00f3323bf1a23a1/EYFS_group_and_school_based_from_September_2026.pdf",
+     "title": "Early years foundation stage statutory framework"
+    },
+    {
+     "pos": 3,
+     "url": "https://ndna.org.uk/early-years-foundation-stage-eyfs/",
+     "title": "Early Years Foundation Stage (EYFS) 2026"
+    },
+    {
+     "pos": 4,
+     "url": "https://learning.nspcc.org.uk/research-resources/early-years-foundation-stage-eyfs-statutory-framework-summary-of-requirements",
+     "title": "Early years foundation stage (EYFS) framework 2026"
+    },
+    {
+     "pos": 5,
+     "url": "https://www.teacheractive.com/resources/what-is-the-eyfs-framework-a-complete-guide-for-educators/",
+     "title": "What is the EYFS framework? A complete guide for educators"
+    },
+    {
+     "pos": 6,
+     "url": "https://www.eyalliance.org.uk/advice-and-information/early-years-practice/eyfs/",
+     "title": "The Early Years Foundation Stage | www.eyalliance.org. ..."
+    },
+    {
+     "pos": 7,
+     "url": "https://newcastlesafeguardingchildren.org.uk/nspcc-summary-of-the-early-years-foundation-stage-eyfs-statutory-framework/",
+     "title": "Summary of the Early years foundation stage (EYFS) statutory ..."
+    },
+    {
+     "pos": 8,
+     "url": "https://www.northnorthants.gov.uk/advice-and-support-early-education-and-childcare-providers/early-years-foundation-stage",
+     "title": "The Early years foundation stage"
+    },
+    {
+     "pos": 9,
+     "url": "https://www.twinkl.co.uk/teaching-wiki/eyfs-statutory-framework",
+     "title": "What is the EYFS Statutory Framework?"
+    },
+    {
+     "pos": 10,
+     "url": "https://www.aspirepeople.co.uk/blog/2026/06/what-is-the-eyfs-complete-breakdown",
+     "title": "What Is the EYFS? A Complete Breakdown for New"
+    },
+    {
+     "pos": 11,
+     "url": "https://www.theabcis.com/blogs/early-years-foundation-stage-eyfs/",
+     "title": "What Is EYFS? Meaning, Curriculum and 7 Areas of Learning"
+    },
+    {
+     "pos": 12,
+     "url": "https://app.croneri.co.uk/topics/early-years-foundation-stage-eyfs-statutory-framework/summary",
+     "title": "The Early Years Foundation Stage (EYFS) Statutory ..."
+    },
+    {
+     "pos": 13,
+     "url": "https://www.ambition.org.uk/blog/understanding-the-unique-child-the-foundational-principle-of-early-years-education/",
+     "title": "Understanding the unique child: The foundational principle ..."
+    },
+    {
+     "pos": 14,
+     "url": "https://littleoakswavendon.co.uk/wordpress/wp-content/uploads/2014/03/EYFS_Parents_Guide-_Little-Oaks.pdf",
+     "title": "Parents' Guide to the Early Years Foundation Stage ..."
+    },
+    {
+     "pos": 15,
+     "url": "https://www.youtube.com/watch",
+     "title": "Part 1 - The Early Years Foundation Stage Framework Explained"
+    }
+   ]
+  },
+  "cyber security awareness": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:43:55.261Z",
+   "depth": 20,
+   "organic_results_found": 17,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://cybersecurityawareness.co.uk/",
+     "title": "Cyber Security Awareness: Experts at Solving Human Risk"
+    },
+    {
+     "pos": 2,
+     "url": "https://www.trendmicro.com/en_gb/what-is/cloud-security/cybersecurity-awareness.html",
+     "title": "Cyber Security Awareness - Definition & Training"
+    },
+    {
+     "pos": 3,
+     "url": "https://www.ncsc.gov.uk/section/advice-guidance/you-your-family",
+     "title": "Cyber security advice for you & your family"
+    },
+    {
+     "pos": 4,
+     "url": "https://www.spanning.com/blog/cybersecurity-awareness/",
+     "title": "Cybersecurity Awareness: Definition, Importance & More"
+    },
+    {
+     "pos": 5,
+     "url": "https://www.mimecast.com/content/cyber-security-awareness-training/",
+     "title": "What Is Cyber Awareness? Key Concepts Explained"
+    },
+    {
+     "pos": 6,
+     "url": "https://crc.police.uk/northeastcrc/what-is-the-purpose-of-cyber-security-awareness/",
+     "title": "What is the Purpose of Cyber Security Awareness?"
+    },
+    {
+     "pos": 7,
+     "url": "https://www.fortinet.com/uk/resources/cyberglossary/cybersecurity-awareness",
+     "title": "Cybersecurity awareness: Employees training & best ..."
+    },
+    {
+     "pos": 8,
+     "url": "https://www.cisa.gov/cybersecurity-awareness-month",
+     "title": "Cybersecurity Awareness Month"
+    },
+    {
+     "pos": 9,
+     "url": "https://careskillsacademy.co.uk/courses/cyber-security-awareness/",
+     "title": "Cyber Security Awareness"
+    },
+    {
+     "pos": 10,
+     "url": "https://www.it.cam.ac.uk/security/cyber-security-awareness",
+     "title": "Cyber security awareness | IT Help and Support"
+    },
+    {
+     "pos": 11,
+     "url": "https://www.security.gov.uk/services-resources/gsecs/security-education-and-awareness-centre-seac/campaigns/cyber-security-behaviours-campaign/",
+     "title": "Cyber Security Behaviours Campaign"
+    },
+    {
+     "pos": 12,
+     "url": "https://blog.awarego.com/what-is-cyber-security-awareness",
+     "title": "What Is Cyber Security Awareness?"
+    },
+    {
+     "pos": 13,
+     "url": "https://www.bill.com/blog/cyber-security-awareness",
+     "title": "Cybersecurity Awareness: 7 Tips for Business Security"
+    },
+    {
+     "pos": 14,
+     "url": "https://en.wikipedia.org/wiki/Internet_security_awareness",
+     "title": "Internet security awareness"
+    },
+    {
+     "pos": 15,
+     "url": "https://www.infosecpeople.co.uk/cybersecurity-awareness/",
+     "title": "Cybersecurity Awareness"
+    },
+    {
+     "pos": 16,
+     "url": "https://www.youtube.com/watch",
+     "title": "Key Ways to Stay Secure Online: Cybersecurity Awareness ..."
+    },
+    {
+     "pos": 17,
+     "url": "https://www.learningtree.co.uk/blog/cyber-security-awareness-care-get/",
+     "title": "What is cyber security awareness, why should I care, and ..."
+    }
+   ]
+  },
+  "AI literacy": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:44:07.467Z",
+   "depth": 20,
+   "organic_results_found": 19,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://en.wikipedia.org/wiki/AI_literacy",
+     "title": "AI literacy"
+    },
+    {
+     "pos": 2,
+     "url": "https://digitalpromise.org/articles/ai-literacy-a-framework-to-understand-evaluate-and-use-emerging-technology/",
+     "title": "AI Literacy: A Framework to Understand, Evaluate, and Use ..."
+    },
+    {
+     "pos": 3,
+     "url": "https://www.ncl.ac.uk/academic-skills-kit/information-and-digital-skills/ai-literacy/",
+     "title": "Artificial Intelligence Literacy | Academic Skills Kit"
+    },
+    {
+     "pos": 4,
+     "url": "https://www.ai-literacy.se/",
+     "title": "AI Literacy"
+    },
+    {
+     "pos": 5,
+     "url": "https://literacytrust.org.uk/information/what-is-literacy/ai-and-literacy/",
+     "title": "AI and Literacy"
+    },
+    {
+     "pos": 6,
+     "url": "https://teachingcommons.stanford.edu/teaching-guides/artificial-intelligence-teaching-guide/understanding-ai-literacy",
+     "title": "Understanding AI Literacy - Stanford Teaching Commons"
+    },
+    {
+     "pos": 7,
+     "url": "https://hsph.harvard.edu/advanced-learning-academy/news/ai-literacy/",
+     "title": "What is AI literacy? | AI Glossary"
+    },
+    {
+     "pos": 8,
+     "url": "https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers",
+     "title": "AI Literacy - Questions & Answers"
+    },
+    {
+     "pos": 9,
+     "url": "https://www.sciencedirect.com/science/article/pii/S2666920X21000357",
+     "title": "Conceptualizing AI literacy: An exploratory review"
+    },
+    {
+     "pos": 10,
+     "url": "https://www.ibm.com/think/insights/ai-literacy",
+     "title": "AI Literacy: Closing the Artificial Intelligence Skills Gap"
+    },
+    {
+     "pos": 11,
+     "url": "https://efs.consulting/en/insights/article/artificial-intelligence/ai-literacy/",
+     "title": "What is AI Literacy (AI Competence)"
+    },
+    {
+     "pos": 12,
+     "url": "https://connect.unevoc.unesco.org/home/TVETipedia+Glossary/lang=e/show=term/lang=e/term=AI+literacy",
+     "title": "AI literacy"
+    },
+    {
+     "pos": 13,
+     "url": "https://ailiteracyframework.org/",
+     "title": "AILit Framework: Home"
+    },
+    {
+     "pos": 14,
+     "url": "https://www.youtube.com/watch",
+     "title": "AI Literacy"
+    },
+    {
+     "pos": 15,
+     "url": "https://ace.edu/blog/what-is-ai-literacy/",
+     "title": "What Is AI Literacy? | ACE Blog"
+    },
+    {
+     "pos": 16,
+     "url": "https://www.oecd.org/en/publications/empowering-learners-for-the-age-of-ai_65cd27d4-en.html",
+     "title": "Empowering Learners for the Age of AI"
+    },
+    {
+     "pos": 17,
+     "url": "https://ai.google/literacy/",
+     "title": "Gain AI knowledge and literacy - Google AI"
+    },
+    {
+     "pos": 18,
+     "url": "https://www.tandfonline.com/doi/full/10.1080/10494820.2025.2514372",
+     "title": "AI literacy and competency: definitions, frameworks, ..."
+    },
+    {
+     "pos": 19,
+     "url": "https://www.nldigitalgovernment.nl/featured-stories/what-you-need-to-know-about-ai-literacy/",
+     "title": "What you need to know about AI literacy - Digital Government"
+    }
+   ]
+  },
+  "incident response plan": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:44:22.632Z",
+   "depth": 20,
+   "organic_results_found": 15,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://www.cisa.gov/sites/default/files/publications/Incident-Response-Plan-Basics_508c.pdf",
+     "title": "Incident Response Plan (IRP) Basics"
+    },
+    {
+     "pos": 2,
+     "url": "https://www.gov.uk/government/publications/emergency-preparedness-resilience-and-response-concept-of-operations/incident-response-plan",
+     "title": "Incident response plan"
+    },
+    {
+     "pos": 3,
+     "url": "https://www.microsoft.com/en-gb/security/business/security-101/what-is-incident-response",
+     "title": "What is Incident Response? Plan and Steps"
+    },
+    {
+     "pos": 4,
+     "url": "https://www.wiz.io/academy/detection-and-response/incident-response-plan",
+     "title": "Incident Response Plans: Templates, Examples & Checklist"
+    },
+    {
+     "pos": 5,
+     "url": "https://www.cisco.com/site/us/en/learn/topics/security/what-is-an-incident-response-plan.html",
+     "title": "What Is an Incident Response Plan for IT?"
+    },
+    {
+     "pos": 6,
+     "url": "https://www.ncsc.gov.uk/collection/incident-management/cyber-incident-response-processes",
+     "title": "Plan: Your cyber incident response processes"
+    },
+    {
+     "pos": 7,
+     "url": "https://csrc.nist.gov/glossary/term/incident_response_plan",
+     "title": "incident response plan - Glossary | CSRC"
+    },
+    {
+     "pos": 8,
+     "url": "https://www.ibm.com/think/topics/incident-response",
+     "title": "What is Incident Response?"
+    },
+    {
+     "pos": 9,
+     "url": "https://www.techtarget.com/news/How-to-build-an-incident-response-plan-with-examples-template/836294/",
+     "title": "How to build an incident response plan, with examples ..."
+    },
+    {
+     "pos": 10,
+     "url": "https://www.securitymetrics.com/blog/6-phases-incident-response-plan",
+     "title": "6 Phases in the Incident Response Plan"
+    },
+    {
+     "pos": 11,
+     "url": "https://www.england.nhs.uk/wp-content/uploads/2017/07/PRN02102-incident-response-plan-v5.pdf",
+     "title": "Incident Response Plan (National)"
+    },
+    {
+     "pos": 12,
+     "url": "https://www.paloaltonetworks.co.uk/cyberpedia/incident-response-plan",
+     "title": "What Is an Incident Response Plan (IRP)?"
+    },
+    {
+     "pos": 13,
+     "url": "https://primacentral.org/wp-content/uploads/2023/05/Incident-Response-Plan-Template.pdf",
+     "title": "Incident Response Plan Template"
+    },
+    {
+     "pos": 14,
+     "url": "https://www.sentinelone.com/cybersecurity-101/services/incident-response-plan-2/",
+     "title": "Incident Response Plan: Components, Process & Template"
+    },
+    {
+     "pos": 15,
+     "url": "https://security.uconn.edu/incident-response-plan/",
+     "title": "Incident Response Plan | IT Security | Information Technology ..."
+    }
+   ]
+  },
+  "AI for teachers": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:44:37.107Z",
+   "depth": 20,
+   "organic_results_found": 18,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://www.eduaide.ai/",
+     "title": "AI Tools for Teachers | Eduaide"
+    },
+    {
+     "pos": 2,
+     "url": "https://www.aiforteachers.ai/",
+     "title": "AI For Teachers | Free AI for Teachers"
+    },
+    {
+     "pos": 3,
+     "url": "https://labs.thenational.academy/",
+     "title": "Oak AI Experiments"
+    },
+    {
+     "pos": 4,
+     "url": "https://educationhub.blog.gov.uk/tag/best-ai-tools-for-teachers/",
+     "title": "best AI tools for teachers - The Education Hub - GOV.UK blogs"
+    },
+    {
+     "pos": 5,
+     "url": "https://www.magicschool.ai/magic-tools",
+     "title": "AI Tools for Teachers"
+    },
+    {
+     "pos": 6,
+     "url": "https://www.unesco.org/en/articles/ai-competency-framework-teachers",
+     "title": "AI competency framework for teachers"
+    },
+    {
+     "pos": 7,
+     "url": "https://www.briskteaching.com/",
+     "title": "Brisk Teaching: Free AI Tools for Teachers and Educators"
+    },
+    {
+     "pos": 8,
+     "url": "https://nationalcollege.com/pages/teacher-and-leader-ai",
+     "title": "Teacher & Leader AI"
+    },
+    {
+     "pos": 9,
+     "url": "https://www.yourteacher.ai/",
+     "title": "Teacher AI · Unlimited speaking practice with AI teachers"
+    },
+    {
+     "pos": 10,
+     "url": "https://www.facebook.com/groups/703007927897194/",
+     "title": "AI for Teachers"
+    },
+    {
+     "pos": 11,
+     "url": "https://askcolin.uk/blog/ai-for-teachers-uk-best-tools.html",
+     "title": "Best AI Tools for UK Teachers 2026 (Free and Paid)"
+    },
+    {
+     "pos": 12,
+     "url": "https://www.canva.com/ai-for-teachers/",
+     "title": "AI for Teachers: Create Educational Materials With AI"
+    },
+    {
+     "pos": 13,
+     "url": "https://learn.microsoft.com/en-us/training/paths/ai-education/",
+     "title": "AI for educators - Training"
+    },
+    {
+     "pos": 14,
+     "url": "https://www.youtube.com/watch",
+     "title": "Free AI Tools for Teachers: 5 I'd Keep If I Could Only Keep 5"
+    },
+    {
+     "pos": 15,
+     "url": "https://www.gov.uk/government/collections/using-ai-in-education-settings-support-materials",
+     "title": "Using AI in education settings: support materials"
+    },
+    {
+     "pos": 16,
+     "url": "https://chalkie.ai/en-gb",
+     "title": "AI for Teachers: National Curriculum Lessons"
+    },
+    {
+     "pos": 17,
+     "url": "https://www.reddit.com/r/teachingresources/comments/1m77azh/essential_ai_tools_for_teachers_and_professors/",
+     "title": "Essential AI tools for teachers and professors"
+    },
+    {
+     "pos": 18,
+     "url": "https://www.teacherguide.co.uk/ai/best-free-ai-tools-for-teachers",
+     "title": "Best Free AI Tools for Teachers | TeacherGuide"
+    }
+   ]
+  },
+  "ECT induction": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:44:50.739Z",
+   "depth": 20,
+   "organic_results_found": 18,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://www.gov.uk/government/publications/induction-for-early-career-teachers-england",
+     "title": "Induction for early career teachers (England)"
+    },
+    {
+     "pos": 2,
+     "url": "https://assets.publishing.service.gov.uk/media/6a26d8238e85b4e5346ac0e6/induction-for-early-career-teachers-England-june-2026.pdf",
+     "title": "Induction for early career teachers (England)"
+    },
+    {
+     "pos": 3,
+     "url": "https://www.eani.org.uk/services/early-career-teachers-induction-and-early-professional-development",
+     "title": "Early Career Teachers Induction and ..."
+    },
+    {
+     "pos": 4,
+     "url": "https://getintoteaching.education.gov.uk/life-as-a-teacher/teaching-as-a-career/early-career-teachers",
+     "title": "Early career teachers (ECTs) | Get Into Teaching GOV.UK"
+    },
+    {
+     "pos": 5,
+     "url": "https://schoolleaders.thekeysupport.com/staff/recruitment-and-induction/early-career-teacher-induction/",
+     "title": "Early career teacher (ECT) induction"
+    },
+    {
+     "pos": 6,
+     "url": "https://neu.org.uk/latest/library/your-guide-induction-england",
+     "title": "Your guide to induction in England"
+    },
+    {
+     "pos": 7,
+     "url": "https://www.cobis.org.uk/professional-learning/itt-ect-induction/ect-induction",
+     "title": "ECT Induction"
+    },
+    {
+     "pos": 8,
+     "url": "https://www.saffronteachingschoolhub.net/news/",
+     "title": "ECT Induction and the Early Career Teacher Entitlement"
+    },
+    {
+     "pos": 9,
+     "url": "https://www.harrow.gov.uk/jobs/early-career-teachers",
+     "title": "Early Career Teachers induction arrangements"
+    },
+    {
+     "pos": 10,
+     "url": "https://www.nasuwt.org.uk/advice/in-the-classroom/professionalism/teacher-training-professionalism-england-/early-career-teacher-entitlement-england.html",
+     "title": "Early Career Teacher Entitlement (formerly Induction) ..."
+    },
+    {
+     "pos": 11,
+     "url": "https://www.tes.com/en-gb/for-schools/blog/article/your-ect-induction-what-expect",
+     "title": "Your ECT induction: what to expect"
+    },
+    {
+     "pos": 12,
+     "url": "https://www.stockessex.co.uk/attachments/download.asp",
+     "title": "early career teachers (ect) statutory induction policy"
+    },
+    {
+     "pos": 13,
+     "url": "https://teflinstitute.com/gb/blog/what-is-an-ect/",
+     "title": "What Is an ECT? Early Career Teacher Status Explained"
+    },
+    {
+     "pos": 14,
+     "url": "https://headteacherchat.com/ect-induction",
+     "title": "Early career teacher induction in England"
+    },
+    {
+     "pos": 15,
+     "url": "https://register-ects-service-manual.education.gov.uk/policy/induction-for-early-career-teachers/",
+     "title": "Induction for early career teachers (England) - GOV.UK"
+    },
+    {
+     "pos": 16,
+     "url": "https://neu.org.uk/advice/member-groups/new-teachers/ecte-and-ittecf",
+     "title": "ECTE and ITTECF"
+    },
+    {
+     "pos": 17,
+     "url": "https://schools.essex.gov.uk/staff-support-and-wellbeing/early-career-teacher-ect-induction-guidance",
+     "title": "Early Career Teacher (ECT) Induction Guidance | Essex ..."
+    },
+    {
+     "pos": 18,
+     "url": "https://engage-education.com/blog/early-career-teacher-ect-induction-explained-your-complete-guide-to-qts-in-england/",
+     "title": "Early Career Teacher (ECT) induction: A guide to QTS in ..."
+    }
+   ]
+  },
+  "AI career change": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:45:05.437Z",
+   "depth": 20,
+   "organic_results_found": 19,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://abmagazine.accaglobal.com/global/articles/2024/jul/practice/ai-career-change.html",
+     "title": "AI career change"
+    },
+    {
+     "pos": 2,
+     "url": "https://itcareerswitch.co.uk/traineeships/ai-engineer-traineeship/",
+     "title": "AI Engineer Traineeship job training, job guarantee ..."
+    },
+    {
+     "pos": 3,
+     "url": "https://www.coursera.org/resources/guide-to-changing-your-career-to-artificial-intelligence",
+     "title": "How to Make a Successful Career Change to AI"
+    },
+    {
+     "pos": 4,
+     "url": "https://www.findmylane.co.uk/",
+     "title": "Find My Lane: AI Career Change Tool for the UK | Find Your ..."
+    },
+    {
+     "pos": 5,
+     "url": "https://uk.indeed.com/career-advice/career-development/switch-career-artificial-intelligence",
+     "title": "How to switch career to artificial intelligence (With FAQs)"
+    },
+    {
+     "pos": 6,
+     "url": "https://www.reddit.com/r/Futurology/comments/zrr1kr/mid_life_career_change_what_to_avoid_with_a_view/",
+     "title": "Mid life career change - what to avoid with a view to AI ..."
+    },
+    {
+     "pos": 7,
+     "url": "https://feweek.co.uk/ai-wont-just-change-our-jobs-it-will-change-how-we-value-ourselves/",
+     "title": "AI won't just change our jobs. It will change how we value ..."
+    },
+    {
+     "pos": 8,
+     "url": "https://www.weforum.org/publications/artificial-intelligence-and-the-future-of-entry-level-work-a-framework-for-safeguarding-and-reinventing-early-career-pathways",
+     "title": "Artificial Intelligence and the Future of Entry-Level Work"
+    },
+    {
+     "pos": 9,
+     "url": "https://whitehat-seo.co.uk/blog/how-ai-is-reshaping-careers",
+     "title": "How AI Is Reshaping Careers in the UK (2026 Update)"
+    },
+    {
+     "pos": 10,
+     "url": "https://www.youtube.com/watch",
+     "title": "The Simplest AI Career Pivot That Actually Works in 2026"
+    },
+    {
+     "pos": 11,
+     "url": "https://careerspro.co.uk/",
+     "title": "CareersPro - The AI-powered career planning platform"
+    },
+    {
+     "pos": 12,
+     "url": "https://www.simplilearn.com/best-ai-career-switches-article",
+     "title": "Best AI Career Switches in 2027: 7 Roles and How to Start"
+    },
+    {
+     "pos": 13,
+     "url": "https://www.prospects.ac.uk/the-topic/the-impact-of-ai-on-making-early-career-decisions/",
+     "title": "The impact of AI on making early career decisions"
+    },
+    {
+     "pos": 14,
+     "url": "https://medium.com/skillstuff/7-ways-ai-is-quietly-changing-what-it-means-to-have-a-career-06188068ca95",
+     "title": "7 Ways AI Is Quietly Changing What It Means to Have a ..."
+    },
+    {
+     "pos": 15,
+     "url": "https://itcareerswitch.co.uk/traineeships/jobs-and-career-paths/ai-jobs/",
+     "title": "AI Jobs and Career Paths"
+    },
+    {
+     "pos": 16,
+     "url": "https://www.pwc.com/gx/en/services/ai/ai-jobs-barometer.html",
+     "title": "PwC's 2026 AI Jobs Barometer"
+    },
+    {
+     "pos": 17,
+     "url": "https://www.bbc.co.uk/news/articles/cn7nllr4vd6o",
+     "title": "Will your job be replaced by AI? Here are the roles most ..."
+    },
+    {
+     "pos": 18,
+     "url": "https://grow.google/career-dreamer",
+     "title": "Explore Your Possibilities with Career Dreamer"
+    },
+    {
+     "pos": 19,
+     "url": "https://jakobnielsenphd.substack.com/p/ai-transition-career-transition",
+     "title": "Use the AI Transition Period to Transition Your Career"
+    }
+   ]
+  },
+  "AI in cyber security": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:45:15.225Z",
+   "depth": 20,
+   "organic_results_found": 18,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://www.microsoft.com/en-gb/security/business/security-101/what-is-ai-for-cybersecurity",
+     "title": "What Is AI for Cybersecurity? | Microsoft Security"
+    },
+    {
+     "pos": 2,
+     "url": "https://www.ncsc.gov.uk/guidance/ai-and-cyber-security-what-you-need-to-know",
+     "title": "AI and cyber security: what you need to know"
+    },
+    {
+     "pos": 3,
+     "url": "https://www.fortinet.com/uk/resources/cyberglossary/artificial-intelligence-in-cybersecurity",
+     "title": "Artificial Intelligence (AI) in Cybersecurity: The Future of ..."
+    },
+    {
+     "pos": 4,
+     "url": "https://extension.harvard.edu/blog/ai-and-the-future-of-cybersecurity/",
+     "title": "AI and the Future of Cybersecurity | Harvard Extension School"
+    },
+    {
+     "pos": 5,
+     "url": "https://www.sophos.com/en-us/cybersecurity-explained/ai-in-cybersecurity",
+     "title": "What Is AI in Cybersecurity?"
+    },
+    {
+     "pos": 6,
+     "url": "https://www.cisco.com/site/us/en/learn/topics/artificial-intelligence/what-is-ai-in-cybersecurity.html",
+     "title": "What is AI in Cybersecurity?"
+    },
+    {
+     "pos": 7,
+     "url": "https://www.ibm.com/solutions/ai-cybersecurity",
+     "title": "Artificial Intelligence (AI) Cybersecurity Solutions"
+    },
+    {
+     "pos": 8,
+     "url": "https://www.morganstanley.com/articles/ai-cybersecurity-new-era",
+     "title": "10 AI Cybersecurity Risks and How to Help Prevent Them"
+    },
+    {
+     "pos": 9,
+     "url": "https://www.cloudflare.com/learning/ai/ai-for-cybersecurity/",
+     "title": "AI for cybersecurity"
+    },
+    {
+     "pos": 10,
+     "url": "https://www.elastic.co/what-is/ai-cybersecurity",
+     "title": "AI in cybersecurity comprehensive guide"
+    },
+    {
+     "pos": 11,
+     "url": "https://www.tenable.com/cybersecurity-guide/principles/ai-cybersecurity",
+     "title": "What is AI cybersecurity? Risks, benefits, and best practices"
+    },
+    {
+     "pos": 12,
+     "url": "https://www.coursera.org/articles/ai-in-cybersecurity",
+     "title": "AI in Cybersecurity: How It's Being Used and Risks to ..."
+    },
+    {
+     "pos": 13,
+     "url": "https://cycode.com/blog/ai-cybersecurity-tools/",
+     "title": "The 10 Best AI Cybersecurity Tools in 2026"
+    },
+    {
+     "pos": 14,
+     "url": "https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice/code-of-practice-for-the-cyber-security-of-ai",
+     "title": "Code of Practice for the Cyber Security of AI"
+    },
+    {
+     "pos": 15,
+     "url": "https://www.capgemini.com/insights/research-library/agentic-ai-in-cybersecurity/",
+     "title": "Agentic AI in cybersecurity"
+    },
+    {
+     "pos": 16,
+     "url": "https://www.youtube.com/watch",
+     "title": "Intro to Using AI in Cybersecurity"
+    },
+    {
+     "pos": 17,
+     "url": "https://www.trendmicro.com/en_gb/what-is/ai/ai-cybersecurity.html",
+     "title": "What Is AI in Cybersecurity?"
+    },
+    {
+     "pos": 18,
+     "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
+     "title": "Artificial intelligence and cyber intrusion"
+    }
+   ]
+  },
+  "Ofqual regulated qualifications": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:45:26.363Z",
+   "depth": 20,
+   "organic_results_found": 19,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://www.gov.uk/find-a-regulated-qualification",
+     "title": "Find a regulated qualification"
+    },
+    {
+     "pos": 2,
+     "url": "https://find-a-qualification.services.ofqual.gov.uk/find-regulated-qualifications",
+     "title": "Find a regulated qualification - Ofqual"
+    },
+    {
+     "pos": 3,
+     "url": "https://www.gov.uk/government/organisations/ofqual",
+     "title": "Ofqual"
+    },
+    {
+     "pos": 4,
+     "url": "https://athe.co.uk/ofqual-regulated-qualifications/",
+     "title": "Ofqual Regulated Qualifications"
+    },
+    {
+     "pos": 5,
+     "url": "https://nextgenlearning.org.uk/what-is-an-ofqual-regulated-qualification/",
+     "title": "What Is an Ofqual-Regulated Qualification?"
+    },
+    {
+     "pos": 6,
+     "url": "https://www.gatewayqualifications.org.uk/qualifications/",
+     "title": "Qualifications (RQF) Regulated by Ofqual"
+    },
+    {
+     "pos": 7,
+     "url": "https://focusawards.org.uk/ofqual-regulated-training-qualifications-uk/",
+     "title": "Ofqual Regulated Qualifications in the UK"
+    },
+    {
+     "pos": 8,
+     "url": "https://www.onlinebusinessschool.com/what-are-ofqual-regulated-qualifications-and-why-do-they-matter/",
+     "title": "What Are Ofqual-Regulated Qualifications and Why Do ..."
+    },
+    {
+     "pos": 9,
+     "url": "https://servicehub.tquk.org/knowledge/how-to-check-if-a-qualification-is-regulated",
+     "title": "How can I check if a qualification is regulated?"
+    },
+    {
+     "pos": 10,
+     "url": "https://inspirelondoncollege.co.uk/online-regulated-qualifications/",
+     "title": "Online Regulated RQF Qualifications | Courses and ..."
+    },
+    {
+     "pos": 11,
+     "url": "https://www.nqual.co.uk/ofqual-regulated-qualifications",
+     "title": "Ofqual-Regulated Qualifications for Training Providers"
+    },
+    {
+     "pos": 12,
+     "url": "https://www.coursesonline.co.uk/recognitions/ofqual/",
+     "title": "Online Ofqual Courses - Certified & UK Based"
+    },
+    {
+     "pos": 13,
+     "url": "https://teflinstitute.com/gb/blog/what-is-ofqual/",
+     "title": "What Is Ofqual? Ofqual Regulated TEFL Explained"
+    },
+    {
+     "pos": 14,
+     "url": "https://www.ipetnetwork.co.uk/who-are-ofqual/",
+     "title": "Who are Ofqual?"
+    },
+    {
+     "pos": 15,
+     "url": "https://internationalcollege-online.uk/news/details/how-to-verify-ofqual-regulated-qualification-a-professional-guide",
+     "title": "How to Verify Ofqual Regulated Qualification: 3-Minute Guide"
+    },
+    {
+     "pos": 16,
+     "url": "https://ukpdacademy.co.uk/what-does-ofqual-regulated-mean/",
+     "title": "What Does Ofqual-Regulated Mean in 2026?"
+    },
+    {
+     "pos": 17,
+     "url": "https://hellotrainingcourses.co.uk/what-is-ofqual/",
+     "title": "What Is Ofqual? Understanding the UK's Qualification ..."
+    },
+    {
+     "pos": 18,
+     "url": "https://www.protrainings.uk/courses/regulated-qualifications",
+     "title": "Regulated Qualifications by Ofqual from ProTrainings Europe"
+    },
+    {
+     "pos": 19,
+     "url": "https://ictqual.co.uk/blogs/what-is-ofqual-how-it-ensures-quality-in-uk-qualifications/",
+     "title": "What Is Ofqual? How It Ensures Quality in UK Qualifications"
+    }
+   ]
+  },
+  "Microsoft Copilot guide": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:45:41.347Z",
+   "depth": 20,
+   "organic_results_found": 17,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-start-using-copilot",
+     "title": "Copilot tutorial: Start using Copilot"
+    },
+    {
+     "pos": 2,
+     "url": "https://learn.microsoft.com/en-us/copilot/",
+     "title": "Microsoft Copilot hub"
+    },
+    {
+     "pos": 3,
+     "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/",
+     "title": "Get help with Copilot"
+    },
+    {
+     "pos": 4,
+     "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-meet-microsoft-365-copilot",
+     "title": "Copilot tutorial: Meet Microsoft Copilot"
+    },
+    {
+     "pos": 5,
+     "url": "https://nbold.com/ultimate-guide-to-microsoft-copilot-across-teams-outlook-and-more/",
+     "title": "Ultimate Guide to Microsoft 365 Copilot across Teams ..."
+    },
+    {
+     "pos": 6,
+     "url": "https://www.youtube.com/watch",
+     "title": "Microsoft 365 Copilot for Beginners: What Everything Actually ..."
+    },
+    {
+     "pos": 7,
+     "url": "https://adoption.microsoft.com/en-gb/copilot/success-kit/",
+     "title": "Copilot Success Kit"
+    },
+    {
+     "pos": 8,
+     "url": "https://info.lse.ac.uk/staff/divisions/Human-Resources/Organisational-learning/Understanding-Copilot",
+     "title": "Understanding Copilot"
+    },
+    {
+     "pos": 9,
+     "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/learn-copilot-today",
+     "title": "30-Day AI Productivity Journey | Microsoft Copilot"
+    },
+    {
+     "pos": 10,
+     "url": "https://www.abdn.ac.uk/uploads/toolkit/documents/copilot-gettingstarted.pdf",
+     "title": "Getting started with Microsoft Copilot"
+    },
+    {
+     "pos": 11,
+     "url": "https://www.youtube.com/watch",
+     "title": "Microsoft Copilot for Individuals | Complete Tutorial"
+    },
+    {
+     "pos": 12,
+     "url": "https://aka.ms/Copilot/TechnicalReadinessGuide",
+     "title": "Microsoft Copilot Technical Readiness Guide"
+    },
+    {
+     "pos": 13,
+     "url": "https://www.qa.com/resources/guides/what-is-microsoft-copilot/",
+     "title": "What is Microsoft Copilot? A Complete Guide For Businesses"
+    },
+    {
+     "pos": 14,
+     "url": "https://www.amazon.co.uk/Microsoft-Copilot-User-Guide-Efficiency/dp/B0DHH37VK2",
+     "title": "Microsoft Copilot User Guide: Manual for Mastering the ..."
+    },
+    {
+     "pos": 15,
+     "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-copilot/",
+     "title": "AI Fluency: Get started with Microsoft Copilot - Training"
+    },
+    {
+     "pos": 16,
+     "url": "https://blog.udemy.com/complete-guide-microsoft-copilot-now/",
+     "title": "The Complete Guide To Using Microsoft Copilot in 2027"
+    },
+    {
+     "pos": 17,
+     "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1yj4gea/how_do_i_get_good_at_microsoft_365_copilot_before/",
+     "title": "How do I get good at Microsoft 365 Copilot before AI leaves ..."
+    }
+   ]
+  },
+  "essential digital skills": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:45:56.359Z",
+   "depth": 20,
+   "organic_results_found": 19,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://www.gov.uk/guidance/the-essential-digital-skills-framework-guidance-and-resources",
+     "title": "The Essential Digital Skills Framework: guidance and ..."
+    },
+    {
+     "pos": 2,
+     "url": "https://futuredotnow.uk/about-us/the-essential-digital-skills-framework/",
+     "title": "Introducing the Essential Digital Skills Framework"
+    },
+    {
+     "pos": 3,
+     "url": "https://www.skillsforcareers.education.gov.uk/pages/skills-for-life/digital-skills/essential-digital-skills-for-work",
+     "title": "Essential digital skills for work"
+    },
+    {
+     "pos": 4,
+     "url": "https://www.ncfe.org.uk/sector-specialisms/essential-digital-skills/",
+     "title": "Essential Digital Skills"
+    },
+    {
+     "pos": 5,
+     "url": "https://www.gatewayqualifications.org.uk/qualification-area/digital-qualifications/essential-digital-skills/",
+     "title": "Essential Digital Skills Qualifications (EDSQ)"
+    },
+    {
+     "pos": 6,
+     "url": "https://www.gov.uk/government/publications/essential-digital-skills-standards-2026",
+     "title": "Essential digital skills standards: 2026"
+    },
+    {
+     "pos": 7,
+     "url": "https://qualifications.pearson.com/en/qualifications/edsq.html",
+     "title": "EDSQ (Essential Digital Skills qualifications)"
+    },
+    {
+     "pos": 8,
+     "url": "https://www.lloydsbankinggroup.com/assets/pdfs/who-we-are/what-we-do/financial-wellbeing/lloyd-essential-digital-skills-2025.pdf",
+     "title": "Essential Digital Skills 2025"
+    },
+    {
+     "pos": 9,
+     "url": "https://www.edsq.co.uk/",
+     "title": "Essential Digital Skills"
+    },
+    {
+     "pos": 10,
+     "url": "https://assets.publishing.service.gov.uk/media/5b9246d4e5274a4236952309/Essential_digital_skills_framework.pdf",
+     "title": "Essential Digital Skills Framework"
+    },
+    {
+     "pos": 11,
+     "url": "https://www.kcl.ac.uk/digied/for-students/essentialdigitalskills",
+     "title": "Essential Digital Skills"
+    },
+    {
+     "pos": 12,
+     "url": "https://www.goodthingsfoundation.org/policy-and-research/what-works-colab/basic-digital-skills-briefing",
+     "title": "Basic Digital Skills: Expert Overview"
+    },
+    {
+     "pos": 13,
+     "url": "https://capublic.worcestershire.gov.uk/LearnLearningServices/CourseBooking.aspx",
+     "title": "Essential Digital Skills for Life"
+    },
+    {
+     "pos": 14,
+     "url": "https://www.digitalskillsassessment.co.uk/blog/essential-digital-skills-guide",
+     "title": "Essential Digital Skills Guide 2026: Framework, Levels ..."
+    },
+    {
+     "pos": 15,
+     "url": "https://www.gov.uk/government/publications/the-essential-digital-skills-framework",
+     "title": "The Essential Digital Skills Framework"
+    },
+    {
+     "pos": 16,
+     "url": "https://www.wjec.co.uk/qualifications/essential-digital-literacy-skills-edls/",
+     "title": "Essential Digital Literacy Skills (EDLS)"
+    },
+    {
+     "pos": 17,
+     "url": "https://scvo.scot/support/digital/inclusion/doing-digital-inclusion/approach/digital-champions/essential-digital-skills",
+     "title": "Essential digital skills - SCVO"
+    },
+    {
+     "pos": 18,
+     "url": "https://assets.publishing.service.gov.uk/media/6a574e829e631544544136b8/Essential_digital_skills_standards_2026.pdf",
+     "title": "Essential digital skills standards"
+    },
+    {
+     "pos": 19,
+     "url": "https://essentialdigitalskills.com/",
+     "title": "Essential Digital Skills: Home"
+    }
+   ]
+  },
+  "AI governance": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:46:11.347Z",
+   "depth": 20,
+   "organic_results_found": 18,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://www.salesforce.com/uk/artificial-intelligence/ai-governance/",
+     "title": "What is AI Governance? A guide to trust & ethics"
+    },
+    {
+     "pos": 2,
+     "url": "https://www.ibm.com/think/topics/ai-governance",
+     "title": "What is AI Governance? | IBM"
+    },
+    {
+     "pos": 3,
+     "url": "https://ai.gov.uk/knowledge-hub/how-to/governance",
+     "title": "AI governance - AI Knowledge Hub"
+    },
+    {
+     "pos": 4,
+     "url": "https://www.unesco.org/en/query-list/a/ai-governance",
+     "title": "What is AI governance? Meaning, Definition."
+    },
+    {
+     "pos": 5,
+     "url": "https://www.servicenow.com/uk/ai/what-is-ai-governance.html",
+     "title": "What is AI Governance?"
+    },
+    {
+     "pos": 6,
+     "url": "https://aigovernance.co.uk/",
+     "title": "AI Training & Governance Consultancy | Expert AI Services UK"
+    },
+    {
+     "pos": 7,
+     "url": "https://committees.parliament.uk/work/6986/governance-of-artificial-intelligence-ai/publications/",
+     "title": "Governance of artificial intelligence (AI)"
+    },
+    {
+     "pos": 8,
+     "url": "https://aws.amazon.com/what-is/ai-governance/",
+     "title": "What Is AI Governance? - AWS"
+    },
+    {
+     "pos": 9,
+     "url": "https://www.cgi.org.uk/qualifications-training/training-courses/ai-governance/",
+     "title": "AI Governance"
+    },
+    {
+     "pos": 10,
+     "url": "https://www.databricks.com/blog/what-is-ai-governance",
+     "title": "What is AI Governance?"
+    },
+    {
+     "pos": 11,
+     "url": "https://www.paloaltonetworks.co.uk/cyberpedia/ai-governance",
+     "title": "What Is AI Governance?"
+    },
+    {
+     "pos": 12,
+     "url": "https://www.onetrust.com/solutions/ai-governance/",
+     "title": "AI Governance Software | Solutions"
+    },
+    {
+     "pos": 13,
+     "url": "https://www.turing.ac.uk/research/research-programmes/public-policy/public-policy-themes/ai-regulation-and-standards",
+     "title": "AI Governance and Regulatory Innovation"
+    },
+    {
+     "pos": 14,
+     "url": "https://www.vanta.com/collection/grc/ai-governance",
+     "title": "What is AI Governance and how do you build a program?"
+    },
+    {
+     "pos": 15,
+     "url": "https://www.governance.ai/",
+     "title": "GovAI | Home"
+    },
+    {
+     "pos": 16,
+     "url": "https://ico.org.uk/for-organisations/advice-and-services/audits/data-protection-audit-framework/toolkits/artificial-intelligence/governance-and-accountability-in-ai/",
+     "title": "Governance and accountability in AI"
+    },
+    {
+     "pos": 17,
+     "url": "https://www.coursera.org/learn/ai-governance",
+     "title": "AI Governance: Evaluate AI Risks and Oversight"
+    },
+    {
+     "pos": 18,
+     "url": "https://www.truefoundry.com/blog/what-is-ai-governance",
+     "title": "What Is AI Governance? Definition, Meaning & Key Principles"
+    }
+   ]
+  },
+  "agentic AI": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:46:25.774Z",
+   "depth": 20,
+   "organic_results_found": 14,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://www.ibm.com/think/topics/agentic-ai",
+     "title": "What is Agentic AI?"
+    },
+    {
+     "pos": 2,
+     "url": "https://mitsloan.mit.edu/ideas-made-to-matter/agentic-ai-explained",
+     "title": "Agentic AI, explained"
+    },
+    {
+     "pos": 3,
+     "url": "https://en.wikipedia.org/wiki/AI_agent",
+     "title": "AI agent"
+    },
+    {
+     "pos": 4,
+     "url": "https://agentic.ai/",
+     "title": "Agentic.ai - Find AI That Actually Does Things"
+    },
+    {
+     "pos": 5,
+     "url": "https://www.gov.uk/government/publications/ai-insights/ai-insights-agentic-ai-html",
+     "title": "AI Insights: Agentic AI (HTML)"
+    },
+    {
+     "pos": 6,
+     "url": "https://aws.amazon.com/what-is/agentic-ai/",
+     "title": "What is Agentic AI? - AWS - Amazon.com"
+    },
+    {
+     "pos": 7,
+     "url": "https://hai.stanford.edu/ai-definitions/what-is-agentic-ai",
+     "title": "What is Agentic AI? - Stanford HAI"
+    },
+    {
+     "pos": 8,
+     "url": "https://www.salesforce.com/uk/agentforce/what-is-agentic-ai/",
+     "title": "What is Agentic AI? How it works, benefits & risks"
+    },
+    {
+     "pos": 9,
+     "url": "https://www.servicenow.com/ai/what-is-agentic-ai.html",
+     "title": "What is Agentic AI? - ServiceNow"
+    },
+    {
+     "pos": 10,
+     "url": "https://www.deeplearning.ai/courses/agentic-ai",
+     "title": "Agentic AI"
+    },
+    {
+     "pos": 11,
+     "url": "https://www.redhat.com/en/topics/ai/what-is-agentic-ai",
+     "title": "What is agentic AI?"
+    },
+    {
+     "pos": 12,
+     "url": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai",
+     "title": "Our approach to agentic AI"
+    },
+    {
+     "pos": 13,
+     "url": "https://www.oracle.com/uk/artificial-intelligence/agentic-ai/",
+     "title": "What Is Agentic AI?"
+    },
+    {
+     "pos": 14,
+     "url": "https://www.knime.com/blog/what-is-agentic-ai",
+     "title": "What Is Agentic AI? Definition, Examples, and How It ..."
+    }
+   ]
+  },
+  "post-quantum cryptography": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:46:40.351Z",
+   "depth": 20,
+   "organic_results_found": 18,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography",
+     "title": "Post-quantum cryptography"
+    },
+    {
+     "pos": 2,
+     "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+     "title": "NCSC statement on recent post-quantum cryptography ..."
+    },
+    {
+     "pos": 3,
+     "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+     "title": "Post-Quantum Cryptography | CSRC"
+    },
+    {
+     "pos": 4,
+     "url": "https://www.cloudflare.com/learning/ssl/quantum/what-is-post-quantum-cryptography/",
+     "title": "What is post-quantum cryptography (PQC)?"
+    },
+    {
+     "pos": 5,
+     "url": "https://www.cisco.com/site/us/en/about/why-cisco/secure-networking/post-quantum-cryptography.html",
+     "title": "Post-quantum cryptography (PQC)"
+    },
+    {
+     "pos": 6,
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "title": "Joint statement on transition to post-quantum cryptography"
+    },
+    {
+     "pos": 7,
+     "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
+     "title": "Supporting the UK through the migration to post-quantum ..."
+    },
+    {
+     "pos": 8,
+     "url": "https://www.microsoft.com/en-us/research/project/post-quantum-cryptography/",
+     "title": "Post-quantum Cryptography - Microsoft Research"
+    },
+    {
+     "pos": 9,
+     "url": "https://go.dev/blog/go-256ecc-pqc",
+     "title": "Go, 256-bit ECC, and Post-Quantum Cryptography"
+    },
+    {
+     "pos": 10,
+     "url": "https://www.redhat.com/en/topics/security/post-quantum-cryptography",
+     "title": "What is post-quantum cryptography (PQC)?"
+    },
+    {
+     "pos": 11,
+     "url": "https://www.cisa.gov/topics/risk-management/quantum",
+     "title": "Post-Quantum Cryptography Initiative"
+    },
+    {
+     "pos": 12,
+     "url": "https://aws.amazon.com/security/post-quantum-cryptography/",
+     "title": "Post-Quantum Cryptography - Amazon Web Services"
+    },
+    {
+     "pos": 13,
+     "url": "https://www.csiro.au/en/research/technology-space/quantum-technology/post-quantum-cryptography",
+     "title": "Post quantum cryptography"
+    },
+    {
+     "pos": 14,
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+     "title": "Joint statement on transition to post-quantum cryptography"
+    },
+    {
+     "pos": 15,
+     "url": "https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/",
+     "title": "Defender's Guide to Frontier AI: How to Accelerate Your ..."
+    },
+    {
+     "pos": 16,
+     "url": "https://tailscale.com/docs/concepts/post-quantum-cryptography",
+     "title": "Post-quantum cryptography"
+    },
+    {
+     "pos": 17,
+     "url": "https://www.nist.gov/cybersecurity-and-privacy/what-post-quantum-cryptography",
+     "title": "What Is Post-Quantum Cryptography?"
+    },
+    {
+     "pos": 18,
+     "url": "https://www.youtube.com/watch",
+     "title": "Post Quantum Cryptography - Computerphile"
+    }
+   ]
+  },
+  "SEO for AI search": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:46:54.351Z",
+   "depth": 20,
+   "organic_results_found": 16,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://about.ads.microsoft.com/en/blog/post/october-2025/optimizing-your-content-for-inclusion-in-ai-search-answers",
+     "title": "Optimizing Your Content for Inclusion in AI Search Answers"
+    },
+    {
+     "pos": 2,
+     "url": "https://support.squarespace.com/hc/en-us/articles/38299115788813-Optimize-your-site-for-AI-powered-search-engines",
+     "title": "Optimize your site for AI-powered search engines"
+    },
+    {
+     "pos": 3,
+     "url": "https://www.salesforce.com/uk/marketing/ai/seo-guide/",
+     "title": "AI for SEO: Your Guide for 2024"
+    },
+    {
+     "pos": 4,
+     "url": "https://searchengineland.com/guide/what-is-ai-seo",
+     "title": "What Is AI SEO? How Artificial Intelligence Is Changing ..."
+    },
+    {
+     "pos": 5,
+     "url": "https://www.brainlabsdigital.com/how-to-rank-in-ai-search-seo-strategy/",
+     "title": "The New Organic: What SEO looks like when AI answers first"
+    },
+    {
+     "pos": 6,
+     "url": "https://www.marketingoptimist.co.uk/blog/seo-for-ai-search-guide/",
+     "title": "A Guide to SEO for AI Search"
+    },
+    {
+     "pos": 7,
+     "url": "https://arxiv.org/abs/2509.08919",
+     "title": "Generative Engine Optimization: How to Dominate AI Search"
+    },
+    {
+     "pos": 8,
+     "url": "https://www.coursera.org/learn/seo-mastering-generative-engine-optimization-geo",
+     "title": "AI SEO: Mastering Generative Engine Optimization (GEO)"
+    },
+    {
+     "pos": 9,
+     "url": "https://www.semrush.com/blog/ai-seo/",
+     "title": "11 ways to use AI for SEO (+best practices & challenges)"
+    },
+    {
+     "pos": 10,
+     "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/new-front-door-to-the-internet-winning-in-the-age-of-ai-search",
+     "title": "New front door to the internet: Winning in the age of AI search"
+    },
+    {
+     "pos": 11,
+     "url": "https://www.hubspot.com/ai-search-grader",
+     "title": "AI Search Grader: Free One-Time AEO Brand Check, ..."
+    },
+    {
+     "pos": 12,
+     "url": "https://en.wikipedia.org/wiki/Generative_engine_optimization",
+     "title": "Generative engine optimization"
+    },
+    {
+     "pos": 13,
+     "url": "https://www.geoboom.io/blog/ai-seo",
+     "title": "AI SEO: How AI Search Engine Optimization Works in 2027"
+    },
+    {
+     "pos": 14,
+     "url": "https://neilpatel.com/blog/ai-seo/",
+     "title": "AI SEO: How Artificial Intelligence Is Changing Search"
+    },
+    {
+     "pos": 15,
+     "url": "https://www.reddit.com/r/DigitalMarketing/comments/1ym16co/is_seo_changing_so_much_that_beginners_now_need/",
+     "title": "Is SEO changing so much that beginners now need to ..."
+    },
+    {
+     "pos": 16,
+     "url": "https://docs.lovable.dev/features/seo-aeo",
+     "title": "Optimize your app for SEO and AI search"
+    }
+   ]
+  },
+  "open source AI models": {
+   "checked_on": "2026-12-18",
+   "checked_at": "2026-12-18T09:47:09.346Z",
+   "depth": 20,
+   "organic_results_found": 18,
+   "results": [
+    {
+     "pos": 1,
+     "url": "https://artificialanalysis.ai/models/open-source",
+     "title": "Comparison of Open Source Models"
+    },
+    {
+     "pos": 2,
+     "url": "https://www.runtm.com/open-source-models/",
+     "title": "Best open source AI models (2026): ranked and compared"
+    },
+    {
+     "pos": 3,
+     "url": "https://hai.stanford.edu/ai-definitions/what-is-an-open-source-model",
+     "title": "What is an Open-Source Model? - Stanford HAI"
+    },
+    {
+     "pos": 4,
+     "url": "https://www.gumloop.com/blog/open-weight-ai-models",
+     "title": "8 best open weight AI models you have to try in 2027"
+    },
+    {
+     "pos": 5,
+     "url": "https://openai.com/open-models/",
+     "title": "Open models by OpenAI"
+    },
+    {
+     "pos": 6,
+     "url": "https://huggingface.co/collections/viralsuite/best-open-source-ai-models",
+     "title": "Best Open Source AI Models - a viralsuite Collection"
+    },
+    {
+     "pos": 7,
+     "url": "https://www.baseten.co/blog/the-best-open-source-large-language-models-llms/",
+     "title": "The best open-source large language models (LLMs)"
+    },
+    {
+     "pos": 8,
+     "url": "https://www.reddit.com/r/LocalLLM/comments/1in8iso/best_opensource_ai_models/",
+     "title": "Best Open-source AI models? : r/LocalLLM"
+    },
+    {
+     "pos": 9,
+     "url": "https://github.com/microsoft/generative-ai-for-beginners/tree/main/16-open-source-models",
+     "title": "16-open-source-models"
+    },
+    {
+     "pos": 10,
+     "url": "https://www.ibm.com/think/topics/open-source-ai",
+     "title": "What Is Open Source AI?"
+    },
+    {
+     "pos": 11,
+     "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence",
+     "title": "Open-source artificial intelligence"
+    },
+    {
+     "pos": 12,
+     "url": "https://kilo.ai/open-source-models",
+     "title": "Best Open-Weight AI Models for Coding (2026)"
+    },
+    {
+     "pos": 13,
+     "url": "https://onyx.app/open-llm-leaderboard",
+     "title": "Best Open Source LLM Leaderboard 2026"
+    },
+    {
+     "pos": 14,
+     "url": "https://northflank.com/blog/an-engineers-guide-to-open-source-ai-models",
+     "title": "An engineer's guide to open source AI models | Blog"
+    },
+    {
+     "pos": 15,
+     "url": "https://voxdev.org/topic/technology-innovation/what-are-open-source-ai-models-and-why-do-they-matter-development",
+     "title": "What are open source AI models and why do they matter ..."
+    },
+    {
+     "pos": 16,
+     "url": "https://www.opencurious.com/open-source-ai-models",
+     "title": "Top 33 Open-Source AI Models (2026) - OpenCurious"
+    },
+    {
+     "pos": 17,
+     "url": "https://www.youtube.com/watch",
+     "title": "Complete Open Source AI Explained in 18 Mins"
+    },
+    {
+     "pos": 18,
+     "url": "https://ai.meta.com/resources/models-and-libraries/",
+     "title": "Models and libraries - Meta AI"
+    }
+   ]
+  }
+ }
+}
