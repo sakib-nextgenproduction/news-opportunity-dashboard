@@ -1,4 +1,4 @@
-BRAND	coursegate.co.uk	index:200	courses:1860	posts:145
+BRAND	coursegate.co.uk	index:200	courses:1860	posts:148
 H	course-sitemap.xml	200	201
 H	course-sitemap10.xml	200	61
 H	course-sitemap2.xml	200	200
@@ -9,7 +9,7 @@ H	course-sitemap6.xml	200	200
 H	course-sitemap7.xml	200	200
 H	course-sitemap8.xml	200	199
 H	course-sitemap9.xml	200	200
-H	post-sitemap.xml	200	146
+H	post-sitemap.xml	200	149
 N	cyber-awareness:c	2
 N	cyber-awareness:b	1
 N	gdpr-staff:c	5

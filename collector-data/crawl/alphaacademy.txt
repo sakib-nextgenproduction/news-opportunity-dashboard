@@ -1,4 +1,4 @@
-BRAND	www.alphaacademy.org	index:200	courses:2516	posts:444
+BRAND	www.alphaacademy.org	index:200	courses:2515	posts:444
 H	course-sitemap.xml	200	997
 H	course-sitemap2.xml	200	998
 H	course-sitemap3.xml	200	528
@@ -66,7 +66,7 @@ Q	ai-search-seo:c	/course/diploma-in-search-engine-optimisation-seo/	21.70	200	1
 Q	ai-search-seo:c	/course/search-engine-optimisation-seo-diploma-level-3/	21.65	200	1	1	course	0		Search Engine Optimisation (SEO) Diploma Level 3	
 Q	ai-search-seo:c	/course/level-3-diploma-in-search-engine-optimisation-seo-training/	21.55	200	1	1	course	0		Level 3 Diploma in Search Engine Optimisation (SEO) Training	
 Q	ai-search-seo:s4	/10-skills-every-seo-professional-needs-to-succeed/	15.60	200	1	1	post	0	2024-08-23	10 Skills Every SEO Professional Needs to Succeed | Alpha Academy	
-Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing - DaVinci Resolve | Alpha Academy	
+Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		DaVinci Resolve Course: Video Editing with DaVinci Resolve | Alpha Academy	og-differs
 Q	ai-video-tools:c	/course/camtasia-9-video-editing-tool/	5.75	200	1	1	course	0		Camtasia 9 : Video Editing Tool	
 Q	ai-video-tools:c	/course/complete-content-creation-and-content-marketing-certificate/	5.70	200	1	1	course	0		Complete Content Creation and Content Marketing Certificate	
 Q	ai-video-tools:b	/how-to-use-pollo-ais-ai-hug-generator-to-create-hugging-videos/	11.45	200	1	1	post	0	2024-11-13	How to Use Pollo ai's AI Hug Generator to Create Hugging Videos | Alpha Academy	

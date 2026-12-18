@@ -84,7 +84,7 @@ Q	regulated-qualifications:c	/course/hlta-training-ofqual-regulated/	21.80	200	1
 Q	regulated-qualifications:c	/course/copywriting-diploma-level-3/	6.80	200	1	1	course	0		Copywriting Diploma - Level 3 | Apex Learning	
 Q	regulated-qualifications:c	/course/phonics-teaching-level-3-diploma/	6.75	200	1	1	course	0		Phonics Teaching Level 3 Diploma | Apex Learning	
 Q	regulated-qualifications:b	/cpd-accredited-health-and-social-care-courses-from-home/	12.55	200	1	1	post	0	2025-09-24	CPD-Accredited Health and Social Care Courses You Can Study from Home	og-differs
-Q	regulated-qualifications:b	/the-best-ofqual-hlta-courses-in-the-uk/	9.65	200	1	1	post	0	2023-08-09	The Best OFQUAL HLTA Courses in the UK | Apex Learning	
+Q	regulated-qualifications:b	/the-best-ofqual-hlta-courses-in-the-uk/	9.65	200	1	1	post	0	2026-10-21	The Best OFQUAL HLTA Courses in the UK | Apex Learning	
 Q	regulated-qualifications:s2	/cpd-accredited-health-and-social-care-courses-from-home/	19.55	200	1	1	post	0	2025-09-24	CPD-Accredited Health and Social Care Courses You Can Study from Home	og-differs
 Q	regulated-qualifications:s3	/cpd-rqf-qls-what-do-these-accreditations-really-mean-in-health-social-care/	11.35	200	1	1	post	0	2025-09-01	What Do These Accreditations Really Mean in Health & Social Care?	og-differs
 Q	regulated-qualifications:s3	/level-3-vs-level-5-what-employers-expect-at-each-qualification-level/	9.50	200	1	1	post	0	2025-09-01	Level 3 vs Level 5: What Employers Expect at Each Qualification Level	og-differs
