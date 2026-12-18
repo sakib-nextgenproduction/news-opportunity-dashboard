@@ -18,6 +18,25 @@ N	ai-search-seo:c	1
 N	ai-video-tools:c	1
 N	ai-video-tools:s1	1
 N	open-source-ai:c	1
+N	idea-adhd-autism-support:c	17
+N	idea-employability-young-people:c	1
+N	idea-ai-for-ld-teams:c	3
+N	news-04c5efca72:c	16
+N	news-0d8a13b42e:c	1
+N	news-0edb062205:c	8
+N	news-1599e4f879:c	3
+N	news-2c19ee1a83:c	3
+N	news-32b613c360:c	23
+N	news-349cb54798:c	35
+N	news-506c038daa:c	5
+N	news-66e13ccebd:c	32
+N	news-6f050d677f:c	2
+N	news-73562f1d93:c	1
+N	news-807f1edcf6:c	5
+N	news-81b4bc3eb6:c	3
+N	news-98a890d2ed:c	3
+N	news-c6dacd8825:c	1
+N	news-e158046cd0:c	1
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training • The Teachers Training	
 Q	gdpr-staff:c	/course/gdpr-training-for-teachers/	21.80	200	1	1	course	0		GDPR Training for Teachers • The Teachers Training	
@@ -46,3 +65,22 @@ Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation-in-2021/	21.65	2
 Q	ai-video-tools:c	/course/content-creation-strategies/	5.85	200	1	1	course	0		Content Creation Strategies • The Teachers Training	
 Q	ai-video-tools:s1	/ai-in-the-classroom-supercharging-teachers-with-powerful-tools/	9.55	200	1	1	post	0	2024-04-18	AI in the Classroom: Supercharging Teachers with Powerful Tools • The Teachers Training	
 Q	open-source-ai:c	/course/machine-learning-with-python/	10.80	200	1	1	course	0		Machine Learning with Python • The Teachers Training	
+Q	idea-adhd-autism-support:c	/course/send-awareness-dyslexia-adhd-autism/	19.75	200	1	1	course	0		SEND Awareness Course – Dyslexia, ADHD & Autism	
+Q	idea-employability-young-people:c	/course/cv-writing-training/	7.85	200	1	1	course	0		CV Writing Training • The Teachers Training	
+Q	idea-ai-for-ld-teams:c	/course/instructional-design-pro-part-3/	11.75	200	1	1	course	0		Instructional Design Pro (Part 3) • The Teachers Training	
+Q	news-04c5efca72:c	/course/change-management/	14.90	200	1	1	course	0		Change Management • The Teachers Training	
+Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
+Q	news-0edb062205:c	/course/healthcare-gdpr/	11.90	200	1	1	course	0		Healthcare GDPR • The Teachers Training	
+Q	news-1599e4f879:c	/course/school-administration/	9.90	200	1	1	course	0		School Administration • The Teachers Training	
+Q	news-2c19ee1a83:c	/course/cv-writing-training/	7.85	200	1	1	course	0		CV Writing Training • The Teachers Training	
+Q	news-32b613c360:c	/course/send-awareness-dyslexia-adhd-autism/	19.75	200	1	1	course	0		SEND Awareness Course – Dyslexia, ADHD & Autism	
+Q	news-349cb54798:c	/course/teaching-skills-bundle/	7.85	200	1	1	course	0		Teaching Skills Bundle • The Teachers Training	
+Q	news-506c038daa:c	/course/child-psychology-child-care-essentials-certificate/	9.75	200	1	1	course	0		Child Psychology & Child Care Essentials Certificate • The Teachers Training	
+Q	news-66e13ccebd:c	/course/early-years-foundation-stage-eyfs-training/	31.70	200	1	1	course	0		Early Years Foundation Stage Training | EYFS Course	
+Q	news-6f050d677f:c	/course/customer-service-training/	11.85	200	1	1	course	0		Customer Service Training • The Teachers Training	
+Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
+Q	news-807f1edcf6:c	/course/recruitment-consultant/	21.90	200	1	1	course	0		Recruitment Consultant • The Teachers Training	
+Q	news-81b4bc3eb6:c	/course/instructional-design-pro-part-3/	9.75	200	1	1	course	0		Instructional Design Pro (Part 3) • The Teachers Training	
+Q	news-98a890d2ed:c	/course/health-and-social-care/	7.80	200	1	1	course	0		Health and Social Care • The Teachers Training	
+Q	news-c6dacd8825:c	/course/machine-learning-with-python/	7.80	200	1	1	course	0		Machine Learning with Python • The Teachers Training	
+Q	news-e158046cd0:c	/course/sql-training/	5.90	200	1	1	course	0		SQL Training • The Teachers Training	

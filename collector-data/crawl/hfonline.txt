@@ -41,6 +41,29 @@ N	ai-search-seo:c	9
 N	ai-video-tools:c	8
 N	ai-literacy:c	3
 N	open-source-ai:c	23
+N	idea-adhd-autism-support:c	25
+N	idea-ai-for-health-professionals:c	1
+N	idea-employability-young-people:c	1
+N	idea-postgresql-skills:c	1
+N	idea-ai-for-ld-teams:c	3
+N	news-04c5efca72:c	35
+N	news-0d8a13b42e:c	2
+N	news-0edb062205:c	14
+N	news-1599e4f879:c	2
+N	news-2c19ee1a83:c	2
+N	news-32b613c360:c	45
+N	news-349cb54798:c	10
+N	news-3ddfa12122:c	1
+N	news-506c038daa:c	69
+N	news-66e13ccebd:c	19
+N	news-6f050d677f:c	29
+N	news-6fcaad83a4:c	1
+N	news-73562f1d93:c	2
+N	news-807f1edcf6:c	17
+N	news-81b4bc3eb6:c	3
+N	news-98a890d2ed:c	35
+N	news-c6dacd8825:c	16
+N	news-e158046cd0:c	17
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training - Academy for Health & Fitness	
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-course/	34.75	200	1	1	course	0		Cyber Security Awareness Training	
 Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-uk-training/	41.65	200	1	1	course	0		GDPR UK Training Online	og-differs
@@ -85,3 +108,26 @@ Q	ai-literacy:c	/course/artificial-intelligence-job-ready-programme-with-career-
 Q	open-source-ai:c	/course/machine-learning-with-python-course/	10.75	200	1	1	course	0		Machine Learning with Python Course	
 Q	open-source-ai:c	/course/machine-learning-with-python-course-2/	10.70	200	1	1	course	0		Machine Learning with Python Course - Academy for Health & Fitness	
 Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python - Academy for Health & Fitness	
+Q	idea-adhd-autism-support:c	/course/understanding-autism-adhd-awareness/	19.80	200	1	1	course	0		Understanding Autism & ADHD Awareness	
+Q	idea-ai-for-health-professionals:c	/course/ai-in-healthcare-course-online/	21.75	200	1	1	course	0		AI in Healthcare Course Online	og-differs
+Q	idea-employability-young-people:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing	
+Q	idea-postgresql-skills:c	/course/building-web-applications-with-django-and-postgresql/	11.65	200	1	1	course	0		Level 2 Adult Social Care Certificate	og-differs
+Q	idea-ai-for-ld-teams:c	/course/instructional-design-pro-part-3/	11.75	200	1	1	course	0		Instructional Design Pro (Part 3) - Academy for Health & Fitness	
+Q	news-04c5efca72:c	/course/change-management/	14.90	200	1	1	course	0		Change Management	
+Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training - Academy for Health & Fitness	
+Q	news-0edb062205:c	/course/gdpr-data-protection-level-5/	21.75	200	1	1	course	0		GDPR UK Training Online	og-differs
+Q	news-1599e4f879:c	/course/school-administration-management/	9.85	200	1	1	course	0		School Administration & Management - Academy for Health & Fitness	
+Q	news-2c19ee1a83:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing	
+Q	news-32b613c360:c	/course/understanding-autism-adhd-awareness/	19.80	200	1	1	course	0		Understanding Autism & ADHD Awareness	
+Q	news-349cb54798:c	/course/teacher-training-course/	7.85	200	1	1	course	0		Data Protection Training for Postal Mail Processor	og-differs
+Q	news-3ddfa12122:c	/course/cyber-security-incident-handling-and-incident-response/	21.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response - Academy for Health & Fitness	
+Q	news-506c038daa:c	/course/dignity-safeguarding-in-adult-health-and-social-care/	25.60	200	1	1	course	0		Dignity & Safeguarding In Adult Health And Social Care - Academy for Health & Fitness	
+Q	news-66e13ccebd:c	/course/early-years-foundation-stage-eyfs/	31.75	200	1	1	course	0		Early Years Foundation Stage (EYFS) - Academy for Health & Fitness	
+Q	news-6f050d677f:c	/course/customer-service-training/	11.85	200	1	1	course	0		Customer Service Training - Academy for Health & Fitness	
+Q	news-6fcaad83a4:c	/course/ai-in-healthcare-course-online/	21.75	200	1	1	course	0		AI in Healthcare Course Online	og-differs
+Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training - Academy for Health & Fitness	
+Q	news-807f1edcf6:c	/course/hr-and-recruitment-consultant-training/	26.75	200	1	1	course	0		HR and Recruitment Consultant Training - Academy for Health & Fitness	
+Q	news-81b4bc3eb6:c	/course/instructional-design-pro-part-3/	9.75	200	1	1	course	0		Instructional Design Pro (Part 3) - Academy for Health & Fitness	
+Q	news-98a890d2ed:c	/course/dignity-safeguarding-in-adult-health-and-social-care/	17.60	200	1	1	course	0		Dignity & Safeguarding In Adult Health And Social Care - Academy for Health & Fitness	
+Q	news-c6dacd8825:c	/course/artificial-intelligence/	9.90	200	1	1	course	0		Artificial Intelligence - Academy for Health & Fitness	
+Q	news-e158046cd0:c	/course/building-web-applications-with-django-and-postgresql/	11.65	200	1	1	course	0		Level 2 Adult Social Care Certificate	og-differs

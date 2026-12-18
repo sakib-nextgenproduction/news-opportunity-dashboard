@@ -16,6 +16,21 @@ N	ai-search-seo:c	4
 N	ai-video-tools:c	3
 N	ai-literacy:c	3
 N	open-source-ai:c	6
+N	idea-adhd-autism-support:c	10
+N	idea-employability-young-people:c	1
+N	idea-ai-agent-oversight:c	1
+N	news-04c5efca72:c	11
+N	news-0edb062205:c	1
+N	news-1599e4f879:c	1
+N	news-2c19ee1a83:c	1
+N	news-32b613c360:c	12
+N	news-3ddfa12122:c	1
+N	news-506c038daa:c	18
+N	news-66e13ccebd:c	4
+N	news-6f050d677f:c	8
+N	news-807f1edcf6:c	4
+N	news-98a890d2ed:c	11
+N	news-c6dacd8825:c	6
 Q	gdpr-staff:c	/course/kyc-aml-gdpr-training/	21.80	200	1	1	course	0		KYC, AML and GDPR Training Course Online | LIBM	og-differs
 Q	agentic-ai:c	/course/chatgpt-ai-agents-and-smart-ai-tools-for-marketing-business-productivity/	14.50	200	1	1	course	0		AI Agents and Tools for Marketing, Business & Productivity ~ London Institute of Business 	
 Q	agentic-ai:c	/course/artificial-intelligence-in-digital-marketing/	5.75	200	1	1	course	0		Ai - Artificial Intelligence In Digital Marketing ~ London Institute of Business and Manag	
@@ -51,3 +66,18 @@ Q	ai-literacy:c	/course/artificial-intelligence-ai-foundations-for-everyone/	5.7
 Q	open-source-ai:c	/course/machine-learning-and-deep-learning-certification/	13.75	200	1	1	course	0		Machine Learning and Deep Learning Certification ~ London Institute of Business and Manage	
 Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python ~ London Institute of Business and Management	
 Q	open-source-ai:c	/course/machine-learning-for-beginners/	7.80	200	1	1	course	0		Machine Learning for Beginners ~ London Institute of Business and Management	
+Q	idea-adhd-autism-support:c	/course/neurodiversity-support-awareness-autism-adhd-dyslexia/	27.70	200	1	1	course	0		Neurodiversity Support & Awareness: Autism, ADHD & Dyslexia ~ London Institute of Business	
+Q	idea-employability-young-people:c	/course/certificate-in-cv-writing-and-interview-skills/	7.65	200	1	1	course	0		Certificate in CV Writing and Interview Skills ~ London Institute of Business and Manageme	
+Q	idea-ai-agent-oversight:c	/course/chatgpt-ai-agents-and-smart-ai-tools-for-marketing-business-productivity/	9.50	200	1	1	course	0		AI Agents and Tools for Marketing, Business & Productivity ~ London Institute of Business 	
+Q	news-04c5efca72:c	/course/lean-leadership-and-change-management-diploma-level-3/	20.60	200	1	1	course	0		Lean Leadership and Change Management Diploma Level 3 ~ London Institute of Business and M	
+Q	news-0edb062205:c	/course/kyc-aml-gdpr-training/	11.80	200	1	1	course	0		KYC, AML and GDPR Training Course Online | LIBM	og-differs
+Q	news-1599e4f879:c	/course/school-administration-and-educational-management/	9.75	200	1	1	course	0		School Administration and Educational Management ~ London Institute of Business and Manage	
+Q	news-2c19ee1a83:c	/course/certificate-in-cv-writing-and-interview-skills/	15.65	200	1	1	course	0		Certificate in CV Writing and Interview Skills ~ London Institute of Business and Manageme	
+Q	news-32b613c360:c	/course/neurodiversity-support-awareness-autism-adhd-dyslexia/	27.70	200	1	1	course	0		Neurodiversity Support & Awareness: Autism, ADHD & Dyslexia ~ London Institute of Business	
+Q	news-3ddfa12122:c	/course/cyber-security-incident-handling-response-training/	21.70	200	1	1	course	0		Cyber Security Incident Handling & Response Training ~ London Institute of Business and Ma	
+Q	news-506c038daa:c	/course/health-and-social-care-certificate-level-3/	17.65	200	1	1	course	0		Health and Social Care Certificate Level 3 ~ London Institute of Business and Management	
+Q	news-66e13ccebd:c	/course/early-years-foundation-stage-teacher/	19.75	200	1	1	course	0		Early Years Foundation Stage Teacher ~ London Institute of Business and Management	
+Q	news-6f050d677f:c	/course/customer-service-training/	11.85	200	1	1	course	0		Customer Service Training ~ London Institute of Business and Management	
+Q	news-807f1edcf6:c	/course/hr-recruitment-consultant-diploma-level-3/	26.70	200	1	1	course	0		HR & Recruitment Consultant Diploma Level 3 ~ London Institute of Business and Management	
+Q	news-98a890d2ed:c	/course/adult-nursing-and-social-care-diploma/	9.70	200	1	1	course	0		Adult Nursing and Social Care Diploma ~ London Institute of Business and Management	
+Q	news-c6dacd8825:c	/course/artificial-intelligence-in-digital-marketing/	9.75	200	1	1	course	0		Ai - Artificial Intelligence In Digital Marketing ~ London Institute of Business and Manag	

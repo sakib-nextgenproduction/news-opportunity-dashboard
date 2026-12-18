@@ -16,6 +16,18 @@ N	ai-cyber-defence:c	3
 N	ai-search-seo:c	1
 N	ai-literacy:c	1
 N	open-source-ai:c	9
+N	idea-adhd-autism-support:c	3
+N	news-04c5efca72:c	2
+N	news-0d8a13b42e:c	2
+N	news-32b613c360:c	3
+N	news-349cb54798:c	1
+N	news-506c038daa:c	2
+N	news-6f050d677f:c	1
+N	news-73562f1d93:c	2
+N	news-807f1edcf6:c	1
+N	news-98a890d2ed:c	2
+N	news-c6dacd8825:c	3
+N	news-e158046cd0:c	3
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-intermediate/	34.75	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	
 Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT	
@@ -41,3 +53,15 @@ Q	ai-literacy:c	/course/foundations-of-artificial-intelligence-course-online/	5.
 Q	open-source-ai:c	/course/python-for-data-science-machine-learning-course/	10.65	200	1	1	course	0		Python for Data Science & Machine Learning Course	
 Q	open-source-ai:c	/course/python-for-machine-learning-the-complete-beginners-course/	10.60	200	1	1	course	0		Python for Machine Learning: The Complete Beginner's Course – Cambridge Open Academy	
 Q	open-source-ai:c	/course/deep-learning-neural-networks-python-keras/	8.70	200	1	1	course	0		Deep Learning & Neural Networks Python - Keras	
+Q	idea-adhd-autism-support:c	/course/autism-training-2/	9.85	200	1	1	course	0		Autism Training Online | Cambridge Open Academy	
+Q	news-04c5efca72:c	/course/leadership-management-training-course-2/	10.75	200	1	1	course	0		Leadership & Management Training Course Online	
+Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	
+Q	news-32b613c360:c	/course/autism-training-2/	9.85	200	1	1	course	0		Autism Training Online | Cambridge Open Academy	
+Q	news-349cb54798:c	/course/primary-teacher-training-2/	7.80	200	1	1	course	0		Primary Teacher Training – Cambridge Open Academy	
+Q	news-506c038daa:c	/course/health-and-social-care-level-3-course/	7.65	200	1	1	course	0		Health and Social Care Level 3 Course Online	
+Q	news-6f050d677f:c	/course/customer-service-training-course/	11.80	200	1	1	course	0		Customer Service Training Course | Innovative Techniques	
+Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	
+Q	news-807f1edcf6:c	/course/recruitment-consultant-diploma-2/	21.80	200	1	1	course	0		Recruitment Consultant Diploma | Recruitment Training	
+Q	news-98a890d2ed:c	/course/health-and-social-care-level-3-course/	7.65	200	1	1	course	0		Health and Social Care Level 3 Course Online	
+Q	news-c6dacd8825:c	/course/foundations-of-artificial-intelligence-course-online/	9.70	200	1	1	course	0		Foundations of Artificial Intelligence Course Online	
+Q	news-e158046cd0:c	/course/sql-training/	5.90	200	1	1	course	0		SQL Training Course – Cambridge Open Academy	

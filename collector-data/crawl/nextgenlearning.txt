@@ -43,6 +43,25 @@ N	ai-literacy:c	3
 N	ai-literacy:b	1
 N	ai-literacy:s3	1
 N	open-source-ai:c	12
+N	idea-adhd-autism-support:c	5
+N	idea-ai-for-health-professionals:c	1
+N	idea-employability-young-people:c	2
+N	news-04c5efca72:c	21
+N	news-0d8a13b42e:c	2
+N	news-0edb062205:c	7
+N	news-2c19ee1a83:c	2
+N	news-32b613c360:c	7
+N	news-349cb54798:c	2
+N	news-3ddfa12122:c	1
+N	news-506c038daa:c	8
+N	news-66e13ccebd:c	2
+N	news-6f050d677f:c	8
+N	news-6fcaad83a4:c	1
+N	news-73562f1d93:c	2
+N	news-807f1edcf6:c	6
+N	news-98a890d2ed:c	6
+N	news-c6dacd8825:c	11
+N	news-e158046cd0:c	8
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Course: Cyber Security Awareness Training	
 Q	cyber-awareness:c	/course/cyber-essentials-awareness-training/	9.80	200	1	1	course	0		Cyber Security Training – Cyber Essentials Awareness Course UK	og-differs
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training – UK GDPR Compliance Course UK	
@@ -102,3 +121,22 @@ Q	ai-literacy:s3	/prompt-engineering-course/	17.85	200	1	1	post	0	2026-12-08	Pro
 Q	open-source-ai:c	/course/machine-learning-with-python-course/	10.75	200	1	1	course	0		Machine Learning with Python Course	
 Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python – Online Course	
 Q	open-source-ai:c	/course/spatial-data-visualization-and-machine-learning-in-python/	10.60	200	1	1	course	0		Spatial Data Visualization and Machine Learning in Python – Next Generation Learning	
+Q	idea-adhd-autism-support:c	/course/sen-teaching-autism-course-adhd-training/	19.70	200	1	1	course	0		ADHD, SEN, Autism & Child Care Course Bundle | CPD Accredited	
+Q	idea-ai-for-health-professionals:c	/course/ai-in-healthcare/	21.85	200	1	1	course	0		AI in Healthcare Course Online | CPD Accredited Training UK	og-differs
+Q	idea-employability-young-people:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing Course | Resume Writing Skills UK	
+Q	news-04c5efca72:c	/course/change-management/	14.90	200	1	1	course	0		Change Management – Next Generation Learning	
+Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training-2/	21.75	200	1	1	course	0		Cyber Security Course: Cyber Security Awareness Training	
+Q	news-0edb062205:c	/course/healthcare-data-protection-gdpr-course/	21.75	200	1	1	course	0		Healthcare Data Protection and GDPR Course	
+Q	news-2c19ee1a83:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing Course | Resume Writing Skills UK	
+Q	news-32b613c360:c	/course/sen-teaching-autism-course-adhd-training/	19.70	200	1	1	course	0		ADHD, SEN, Autism & Child Care Course Bundle | CPD Accredited	
+Q	news-349cb54798:c	/course/primary-teacher-training/	7.85	200	1	1	course	0		Primary Teacher Training Course Online | Education Training	
+Q	news-3ddfa12122:c	/course/cyber-security-incident-handling-and-incident-response/	21.70	200	1	1	course	0		Cyber Security Incident Response Course Online	
+Q	news-506c038daa:c	/course/care-certificate-online-training-course/	9.75	200	1	1	course	0		Care Certificate Online Course UK | 16 Standards | CPD	og-differs
+Q	news-66e13ccebd:c	/course/introduction-to-early-years-foundation-stage/	19.70	200	1	1	course	0		Early Years Foundation Stage Course UK | CPDQS Accredited	og-differs
+Q	news-6f050d677f:c	/course/customer-service-representative/	11.85	200	1	1	course	0		Customer Service Representative Course	og-differs
+Q	news-6fcaad83a4:c	/course/ai-in-healthcare/	21.85	200	1	1	course	0		AI in Healthcare Course Online | CPD Accredited Training UK	og-differs
+Q	news-73562f1d93:c	/course/cyber-security-awareness-training-2/	21.75	200	1	1	course	0		Cyber Security Course: Cyber Security Awareness Training	
+Q	news-807f1edcf6:c	/course/recruitment-consultant-diploma-level-5/	21.75	200	1	1	course	0		Recruitment Consultant Diploma Level 5	
+Q	news-98a890d2ed:c	/course/communication-skills-in-health-and-social-care/	7.65	200	1	1	course	0		Communication Skills in Health & Social Care Course	og-differs
+Q	news-c6dacd8825:c	/course/artificial-intelligence-basics/	9.85	200	1	1	course	0		Artificial Intelligence Basics: Enhance Customer Support	
+Q	news-e158046cd0:c	/course/sql-database-basics-for-everyone/	11.75	200	1	1	course	0		SQL Database Basics for Everyone | CPD Accredited Course UK	

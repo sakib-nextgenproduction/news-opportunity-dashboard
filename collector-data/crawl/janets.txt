@@ -43,6 +43,26 @@ N	ai-literacy:c	3
 N	ai-literacy:b	1
 N	ai-literacy:s4	1
 N	open-source-ai:c	25
+N	idea-adhd-autism-support:c	15
+N	idea-employability-young-people:c	2
+N	idea-ai-for-ld-teams:c	1
+N	news-04c5efca72:c	46
+N	news-0d8a13b42e:c	1
+N	news-0edb062205:c	15
+N	news-1599e4f879:c	2
+N	news-2c19ee1a83:c	2
+N	news-32b613c360:c	18
+N	news-349cb54798:c	2
+N	news-3ddfa12122:c	1
+N	news-506c038daa:c	23
+N	news-66e13ccebd:c	18
+N	news-6f050d677f:c	12
+N	news-73562f1d93:c	1
+N	news-807f1edcf6:c	11
+N	news-81b4bc3eb6:c	5
+N	news-98a890d2ed:c	15
+N	news-c6dacd8825:c	19
+N	news-e158046cd0:c	9
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	?	0		Cyber Security Awareness Training | Janets	
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	0	?	0		GDPR UK Training | Janets	
 Q	gdpr-staff:c	/course/gdpr-data-protection-training-course/	30.75	200	1	1	?	0		GDPR Data Protection Training Course | Janets	
@@ -94,3 +114,23 @@ Q	ai-literacy:s4	/difference-between-ai-and-data-science/	9.70	200	1	1	?	0	2021-
 Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning-ai/	16.60	200	1	1	?	0		Python & TensorFlow: Deep Dive into Machine Learning & AI | Janets	
 Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	?	0		Data Science & Machine Learning with Python | Janets	
 Q	open-source-ai:c	/course/spatial-data-visualization-and-machine-learning-in-python/	10.60	200	1	1	?	0		Spatial Data Visualization and Machine Learning in Python | Janets	
+Q	idea-adhd-autism-support:c	/course/ta-sen-autism-adhd-dyslexia/	19.75	200	1	1	?	0		TA, SEN, Autism, ADHD & Dyslexia | Janets	
+Q	idea-employability-young-people:c	/course/cv-writing/	7.90	200	1	1	?	0		CV Writing Certification: Learn From Expert Instructors | Janets	
+Q	idea-ai-for-ld-teams:c	/course/design-with-autocad-elearning-bundle/	9.75	200	1	0	?	0		Design with AutoCAD E Learning Bundle | Janets	
+Q	news-04c5efca72:c	/course/advanced-diploma-in-lean-leadership-and-change-management/	20.60	200	1	0	?	0		Lean Leadership and Change Management | Janets	
+Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	?	0		Cyber Security Awareness Training | Janets	
+Q	news-0edb062205:c	/course/gdpr-data-protection-training-course/	21.75	200	1	1	?	0		GDPR Data Protection Training Course | Janets	
+Q	news-1599e4f879:c	/course/certificate-training-in-school-administration/	9.75	200	1	0	?	0		Certificate Training in School Administration Skills Needed | Janets	
+Q	news-2c19ee1a83:c	/course/certificate-in-cv-writing-and-interview-skills/	15.65	200	1	0	?	0		Certificate in CV Writing and Interview Skills | Janets	
+Q	news-32b613c360:c	/course/ta-sen-autism-adhd-dyslexia/	19.75	200	1	1	?	0		TA, SEN, Autism, ADHD & Dyslexia | Janets	
+Q	news-349cb54798:c	/course/teacher-training-diploma/	7.85	200	1	1	?	0		Teacher Training Diploma: Boost Your Career Today | Janets	
+Q	news-3ddfa12122:c	/course/cyber-security-incident-handling-and-incident-response/	21.70	200	1	1	?	0		Cyber Security Incident Handling and Incident Response | Janets	
+Q	news-506c038daa:c	/course/health-and-social-care-certificate-course/	17.70	200	1	1	?	0		Diploma in Health And Social Care at QLS Level 5 | Janets	
+Q	news-66e13ccebd:c	/course/early-years-eyfs-teaching-techniques/	21.75	200	1	1	?	0		Early Years - EYFS Teaching Techniques | Janets	
+Q	news-6f050d677f:c	/course/customer-services-supervisor/	11.85	200	1	0	?	0		Customer Services Supervisor | Janets	
+Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	?	0		Cyber Security Awareness Training | Janets	
+Q	news-807f1edcf6:c	/course/recruitment-consultant-diploma-2/	21.80	200	1	0	?	0		Recruitment Consultant Diploma | Janets	
+Q	news-81b4bc3eb6:c	/course/design-with-autocad-elearning-bundle/	5.75	200	1	0	?	0		Design with AutoCAD E Learning Bundle | Janets	
+Q	news-98a890d2ed:c	/course/adult-nursing-for-health-and-social-care-workers/	17.60	200	1	0	?	0		Adult Nursing for Health and Social Care Workers Insights | Janets	
+Q	news-c6dacd8825:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	0	?	0		Foundations of Artificial Intelligence for Professional Growth | Janets	
+Q	news-e158046cd0:c	/course/database-basics/	5.90	200	1	0	?	0		Database Basics: Comprehensive Course Overview | Janets	

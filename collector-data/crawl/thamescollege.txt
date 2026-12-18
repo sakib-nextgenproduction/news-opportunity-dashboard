@@ -1,11 +1,11 @@
-BRAND	thamescollege.org	index:200	courses:5583	posts:610
+BRAND	thamescollege.org	index:200	courses:5583	posts:611
 H	course-sitemap.xml	200	998
 H	course-sitemap2.xml	200	989
 H	course-sitemap3.xml	200	998
 H	course-sitemap4.xml	200	998
 H	course-sitemap5.xml	200	1000
 H	course-sitemap6.xml	200	604
-H	post-sitemap.xml	200	611
+H	post-sitemap.xml	200	612
 N	cyber-awareness:c	1
 N	gdpr-staff:c	18
 N	agentic-ai:s4	1
@@ -30,6 +30,26 @@ N	ai-video-tools:s1	1
 N	ai-literacy:b	1
 N	ai-literacy:s4	3
 N	open-source-ai:c	18
+N	idea-adhd-autism-support:c	19
+N	idea-employability-young-people:c	6
+N	idea-ai-for-ld-teams:c	3
+N	news-04c5efca72:c	49
+N	news-0d8a13b42e:c	1
+N	news-0edb062205:c	18
+N	news-1599e4f879:c	4
+N	news-2c19ee1a83:c	10
+N	news-32b613c360:c	24
+N	news-349cb54798:c	16
+N	news-3ddfa12122:c	1
+N	news-506c038daa:c	28
+N	news-66e13ccebd:c	34
+N	news-6f050d677f:c	24
+N	news-73562f1d93:c	1
+N	news-807f1edcf6:c	30
+N	news-81b4bc3eb6:c	3
+N	news-98a890d2ed:c	11
+N	news-c6dacd8825:c	18
+N	news-e158046cd0:c	20
 Q	cyber-awareness:c	/course/cyber-security-awareness-video-training-course/	34.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course	
 Q	gdpr-staff:c	/course/gdpr-training/	21.90	200	1	1	course	0		GDPR Training | Thames College	
 Q	gdpr-staff:c	/course/gdpr-gdpr-training/	21.90	200	1	1	course	0		GDPR (GDPR Training) | Thames College	
@@ -81,3 +101,23 @@ Q	ai-literacy:s4	/how-technology-ai-big-data-machine-learning-and-blockchain-are
 Q	open-source-ai:c	/course/python-machine-learning/	10.85	200	1	1	course	0		Python & Machine Learning | Thames College	
 Q	open-source-ai:c	/course/machine-learning-with-python/	10.80	200	1	1	course	0		Machine Learning with Python | Thames College	
 Q	open-source-ai:c	/course/machine-learning-with-python-2/	10.75	200	1	1	course	0		Machine Learning with Python | Thames College	
+Q	idea-adhd-autism-support:c	/course/autism/	9.95	200	1	1	course	0		Autism Awareness Course Online	
+Q	idea-employability-young-people:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing | Thames College	
+Q	idea-ai-for-ld-teams:c	/course/instructional-design-pro-part-3/	11.75	200	1	1	course	0		Instructional Design Pro (Part 3) | Thames College	
+Q	news-04c5efca72:c	/course/change-management-2/	14.85	200	1	1	course	0		Change Management | Thames College	
+Q	news-0d8a13b42e:c	/course/cyber-security-awareness-video-training-course/	21.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course	
+Q	news-0edb062205:c	/course/gdpr-data-protection-course/	21.80	200	1	1	course	0		GDPR Data Protection Course | Thames College	
+Q	news-1599e4f879:c	/course/school-administration/	9.90	200	1	1	course	0		School Administration | Thames College	
+Q	news-2c19ee1a83:c	/course/certificate-in-cv-writing-and-interview-skills/	15.65	200	1	1	course	0		Certificate in CV Writing and Interview Skills Online	
+Q	news-32b613c360:c	/course/autism/	9.95	200	1	1	course	0		Autism Awareness Course Online	
+Q	news-349cb54798:c	/course/teacher-training/	7.90	200	1	1	course	0		Teacher Training | Thames College	
+Q	news-3ddfa12122:c	/course/cyber-security-incident-handling-and-incident-response/	21.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response | Thames College	
+Q	news-506c038daa:c	/course/diploma-in-health-and-social-care-5-premium-courses-in-1-bundle-with-free-qls-endorsed-certificate/	17.20	200	1	1	course	0		Diploma in Health and Social Care: 5 Premium Courses in 1 Bundle with FREE QLS-Endorsed Ce	
+Q	news-66e13ccebd:c	/course/early-years-foundation-stage-eyfs/	31.75	200	1	1	course	0		Early Years Foundation Stage (EYFS) | Thames College	
+Q	news-6f050d677f:c	/course/customer-service-representative/	11.85	200	1	1	course	0		Customer Service - Representative | Thames College	
+Q	news-73562f1d93:c	/course/cyber-security-awareness-video-training-course/	21.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course	
+Q	news-807f1edcf6:c	/course/hr-management-recruitment-consultant/	26.80	200	1	1	course	0		HR Management & Recruitment Consultant | Thames College	
+Q	news-81b4bc3eb6:c	/course/instructional-design-pro-part-3/	9.75	200	1	1	course	0		Instructional Design Pro (Part 3) | Thames College	
+Q	news-98a890d2ed:c	/course/adult-nursing-health-social-care-training/	9.70	200	1	1	course	0		Adult Nursing Training Course Online UK	og-differs
+Q	news-c6dacd8825:c	/course/machine-learning/	7.90	200	1	1	course	0		Machine Learning | Thames College	
+Q	news-e158046cd0:c	/course/sql/	5.95	200	1	1	course	0		SQL | Thames College	

@@ -29,6 +29,26 @@ N	ai-video-tools:c	11
 N	ai-literacy:c	1
 N	ai-literacy:b	1
 N	open-source-ai:c	28
+N	idea-adhd-autism-support:c	19
+N	idea-employability-young-people:c	5
+N	idea-ai-for-ld-teams:c	3
+N	news-04c5efca72:c	36
+N	news-0d8a13b42e:c	1
+N	news-0edb062205:c	15
+N	news-1599e4f879:c	3
+N	news-2c19ee1a83:c	9
+N	news-32b613c360:c	24
+N	news-349cb54798:c	6
+N	news-3ddfa12122:c	1
+N	news-506c038daa:c	42
+N	news-66e13ccebd:c	12
+N	news-6f050d677f:c	20
+N	news-73562f1d93:c	1
+N	news-807f1edcf6:c	23
+N	news-81b4bc3eb6:c	3
+N	news-98a890d2ed:c	21
+N	news-c6dacd8825:c	22
+N	news-e158046cd0:c	24
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Best Online Course 2024 ~ Skill Up	
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training ~ Skill Up	
 Q	gdpr-staff:c	/course/gdpr-training-data-protection-compliance-risk-manager/	30.65	200	1	1	course	0		GDPR Training, Data Protection & Compliance Risk Manager ~ Skill Up	
@@ -78,3 +98,23 @@ Q	ai-literacy:b	/essential-ai-skills-for-beginners-a-guide-to-launching-your-tec
 Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning/	16.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning ~ Skill Up	
 Q	open-source-ai:c	/course/machine-learning-course-using-python/	10.75	200	1	1	course	0		Machine Learning Course Using Python ~ Skill Up	
 Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python | QLS Level 7 ~ Skill Up	
+Q	idea-adhd-autism-support:c	/course/learning-disabilities-awareness-autism-adhd-dyslexia/	19.70	200	1	1	course	0		Level 2 Learning Disabilities Awareness (Autism, ADHD, Dyslexia) ~ Skill Up	
+Q	idea-employability-young-people:c	/course/certification-in-employability-skills-cpd-accredited/	23.70	200	1	1	course	0		Certification in Employability Skills - CPD Accredited ~ Skill Up	
+Q	idea-ai-for-ld-teams:c	/course/instructional-design-pro-level-4/	11.75	200	1	1	course	0		Instructional Design Pro Level 4 ~ Skill Up	
+Q	news-04c5efca72:c	/course/lean-leadership-and-change-management-diploma/	20.70	200	1	1	course	0		Lean Leadership and Change Management Diploma ~ Skill Up	
+Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Best Online Course 2024 ~ Skill Up	
+Q	news-0edb062205:c	/course/data-protection-gdpr-officer-job/	21.75	200	1	1	course	0		Data Protection (GDPR) Officer Job Ready Programme with Money Back Guarantee ~ Skill Up	
+Q	news-1599e4f879:c	/course/school-administration-safety/	9.85	200	1	1	course	0		School Administration & Safety ~ Skill Up	
+Q	news-2c19ee1a83:c	/course/certification-in-employability-skills-cpd-accredited/	23.70	200	1	1	course	0		Certification in Employability Skills - CPD Accredited ~ Skill Up	
+Q	news-32b613c360:c	/course/learning-disabilities-awareness-autism-adhd-dyslexia/	19.70	200	1	1	course	0		Level 2 Learning Disabilities Awareness (Autism, ADHD, Dyslexia) ~ Skill Up	
+Q	news-349cb54798:c	/course/teaching-good-decision-making-skills/	7.75	200	1	1	course	0		Teaching Good Decision Making Skills ~ Skill Up	
+Q	news-3ddfa12122:c	/course/cyber-security-training-incident-handling-response/	21.70	200	1	1	course	0		Cyber Security Training: Incident Handling & Response ~ Skill Up	
+Q	news-506c038daa:c	/course/health-and-social-care-risk-assessment-with-free-certificate/	17.55	200	1	1	course	0		Health and Social Care Risk Assessment with Free Certificate ~ Skill Up	
+Q	news-66e13ccebd:c	/course/level-5-diploma-in-early-years-education-and-care-eyfs-educator/	21.45	200	1	1	course	0		Level 5 Diploma in Early Years Education and Care (EYFS Educator) ~ Skill Up	
+Q	news-6f050d677f:c	/course/customer-service-training/	11.85	200	1	1	course	0		Customer Service Training ~ Skill Up	
+Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Best Online Course 2024 ~ Skill Up	
+Q	news-807f1edcf6:c	/course/recruitment-consultant-diploma/	21.85	200	1	1	course	0		Recruitment Consultant Diploma ~ Skill Up	
+Q	news-81b4bc3eb6:c	/course/instructional-design-pro-level-4/	9.75	200	1	1	course	0		Instructional Design Pro Level 4 ~ Skill Up	
+Q	news-98a890d2ed:c	/course/health-and-social-care-uk/	7.75	200	1	1	course	0		Health and Social Care UK ~ Skill Up	
+Q	news-c6dacd8825:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence ~ Skill Up	
+Q	news-e158046cd0:c	/course/sql-database-basics/	11.85	200	1	1	course	0		SQL Database Basics ~ Skill Up	

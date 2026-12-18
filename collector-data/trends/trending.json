@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T14:51:13+00:00",
+ "collected_at": "2026-12-18T15:02:11+00:00",
  "runs": [
   {
    "geo": "GB",
@@ -30,8 +30,80 @@
  "items": [
   {
    "geo": "GB",
-   "query": "xbox free play days",
+   "query": "ruth langsford",
+   "traffic": "2000+",
+   "published": "2026-12-18T14:50:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Watch: Eamonn Holmes funeral takes place in Belfast",
+     "url": "https://www.bbc.co.uk/news/videos/c3qj5kp8754ro",
+     "source": "BBC"
+    },
+    {
+     "title": "Mourners at Eamonn Holmes' funeral gather to remember 'titan of broadcasting'",
+     "url": "https://news.sky.com/story/mourners-at-eamonn-holmes-funeral-gather-to-remember-titan-of-broadcasting-13623729",
+     "source": "Sky News"
+    },
+    {
+     "title": "Ruth Langsford was always going to be there for Eamonn Holmes at the end",
+     "url": "https://www.telegraph.co.uk/news/2026/12/14/eamonn-holmes-ruth-langsford-wife-not-girlfriend/",
+     "source": "The Telegraph"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "dunesday",
    "traffic": "200+",
+   "published": "2026-12-18T14:50:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "'Avengers: Doomsday' Conquers All-Time Preview Record With $72M+; 'Dune 3' At $19M+",
+     "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+     "source": "Deadline"
+    },
+    {
+     "title": "New movies to watch this weekend: See 'Avengers: Doomsday' and 'Dune: Part 3' in theaters, rent or buy 'I Play Rocky,' stream 'Coyote vs. Acme' on Paramount+",
+     "url": "https://www.yahoo.com/entertainment/movies/article/new-movies-to-watch-this-weekend-see-avengers-doomsday-and-dune-part-3-in-theaters-rent-or-buy-i-play-rocky-stream-coyote-vs-acme-on-paramount-122211499.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "'Avengers: Doomsday' could drive a record box office weekend",
+     "url": "https://www.wcvb.com/article/dunesday-box-office-records-weekend/74709422",
+     "source": "WCVB"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "f-35b",
+   "traffic": "200+",
+   "published": "2026-12-18T14:50:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Royal Navy Talon Drone Trial Excludes F-35B Control",
+     "url": "https://www.defenceeye.co.uk/2026/12/18/royal-navy-talon-drone-trial-f35b/",
+     "source": "Defence Eye"
+    },
+    {
+     "title": "Britain eyed Rafale and naval Typhoon if F-35B was axed",
+     "url": "https://ukdefencejournal.org.uk/britain-eyed-rafale-and-naval-typhoon-if-f-35b-was-axed/",
+     "source": "UK Defence Journal"
+    },
+    {
+     "title": "Japan’s JS Izumo Shows Redesigned Bow for F-35B Operations",
+     "url": "https://www.navalnews.com/naval-news/2026/12/japan-js-izumo-redesigned-bow-f-35b-operations/",
+     "source": "Naval News"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "xbox free play days",
+   "traffic": "500+",
    "published": "2026-12-18T14:40:00Z",
    "topic": "other",
    "news": [
@@ -55,7 +127,7 @@
   {
    "geo": "GB",
    "query": "sex pistols",
-   "traffic": "100+",
+   "traffic": "200+",
    "published": "2026-12-18T14:40:00Z",
    "topic": "other",
    "news": [
@@ -73,6 +145,20 @@
      "title": "Sex Pistols cancel London homecoming shows due to Steve Jones illness",
      "url": "https://www.independent.co.uk/arts-entertainment/music/news/sex-pistols-cancelled-live-tour-london-steve-jones-b3105233.html",
      "source": "The Independent"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "query": "nico de boinville",
+   "traffic": "100+",
+   "published": "2026-12-18T14:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "‘Without him, I wouldn’t be anywhere’ - Nico de Boinville explains debt to Nicky Henderson and says legendary trainer is still ‘absolutely buzzing’",
+     "url": "https://www.racingpost.com/news/people/jockeys/without-him-i-wouldnt-be-anywhere-nico-de-boinville-explains-debt-to-nicky-henderson-and-says-legendary-trainer-is-still-absolutely-buzzing-akRsC8b6YoZd/",
+     "source": "Racing Post"
     }
    ]
   },
@@ -97,20 +183,6 @@
      "title": "Celtic midfield target Benjamin Tahirovic reveals he opted against Parkhead move to join Genk",
      "url": "https://www.67hailhail.com/transfers/celtic-midfield-target-benjamin-tahirovic-reveals-he-opted-against-parkhead-move-to-join-genk/",
      "source": "67 Hail Hail"
-    }
-   ]
-  },
-  {
-   "geo": "GB",
-   "query": "nico de boinville",
-   "traffic": "100+",
-   "published": "2026-12-18T14:40:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "‘Without him, I wouldn’t be anywhere’ - Nico de Boinville explains debt to Nicky Henderson and says legendary trainer is still ‘absolutely buzzing’",
-     "url": "https://www.racingpost.com/news/people/jockeys/without-him-i-wouldnt-be-anywhere-nico-de-boinville-explains-debt-to-nicky-henderson-and-says-legendary-trainer-is-still-absolutely-buzzing-akRsC8b6YoZd/",
-     "source": "Racing Post"
     }
    ]
   },
@@ -187,81 +259,81 @@
    ]
   },
   {
-   "geo": "GB",
-   "query": "nocturne episode 9",
-   "traffic": "100+",
-   "published": "2026-12-18T14:20:00Z",
+   "geo": "US",
+   "query": "sydney sweeney",
+   "traffic": "1000+",
+   "published": "2026-12-18T14:50:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Nocturne can’t even make twin killers and a mine escape fun",
-     "url": "https://www.avclub.com/nocturne-recap-season-1-episode-9-reunion",
-     "source": "A.V. Club"
+     "title": "Sydney Sweeney's 8-Episode HBO Thriller Deserves Its Masterpiece Status",
+     "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/sydney-sweeneys-8-episode-hbo-041518952.html",
+     "source": "Yahoo"
     },
     {
-     "title": "Nocturne season 1 episode 9 recap: Escaping the Walters",
-     "url": "https://showsnob.com/nocturne-season-1-episode-9-recap",
-     "source": "Show Snob"
+     "title": "All 8 Episodes of HBO’s Gritty Thriller Miniseries Are Perfect From Start to Finish",
+     "url": "https://movieweb.com/sharp-objects-perfect-hbo-thriller/",
+     "source": "MovieWeb"
     },
     {
-     "title": "Walter Escaped Prison?! The Manhunt Just Went Full Survival Mode",
-     "url": "https://www.mcgoo.com.au/walter-escaped-prison-the-manhunt-just-went-full-survival-mode/",
-     "source": "www.mcgoo.com.au"
+     "title": "Sydney Sweeney's 8-Episode HBO Thriller Deserves Its Masterpiece Status",
+     "url": "https://screenrant.com/sharp-objects-hbo-deserves-masterpiece-status/",
+     "source": "ScreenRant"
     }
    ]
   },
   {
-   "geo": "GB",
-   "query": "tom shaw",
+   "geo": "US",
+   "query": "pltr",
    "traffic": "200+",
-   "published": "2026-12-18T14:00:00Z",
-   "topic": "other",
+   "published": "2026-12-18T14:50:00Z",
+   "topic": "ai_it",
    "news": [
     {
-     "title": "Tom Shaw joins as First-Team Assistant Coach",
-     "url": "https://www.wwfc.com/news/2026/december/18/tom-shaw-joins/",
-     "source": "Wycombe Wanderers Football Club"
+     "title": "PLTR Stock Rises Overnight: Alex Karp Says Products Of Companies Copying Palantir’s Sovereign AI ‘Will Not Work’",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/pltr-stock-rises-overnight-alex-083745314.html",
+     "source": "Yahoo Finance"
     },
     {
-     "title": "Former Lincoln City Head Coach Bags League One Role",
-     "url": "https://staceywest.net/2026/12/18/former-lincoln-city-head-coach-bags-league-one-role/",
-     "source": "The Stacey West"
+     "title": "Inside Palantir’s sovereign AI ‘revolution’",
+     "url": "https://www.cnbc.com/video/2026/12/14/palantir-ceo-alex-karp-on-the-sovereign-ai-revolution-and-enterprise-adoption.html",
+     "source": "CNBC"
     },
     {
-     "title": "Wycombe Wanderers appoint former Lincoln City boss as assistant coach",
-     "url": "https://www.bucksfreepress.co.uk/highwycombe/26829358.ex-lincoln-city-boss-tom-shaw-joins-wycombe-wanderers/",
-     "source": "Bucks Free Press"
+     "title": "Michael Burry Says Anthropic Is ‘Eating Palantir’s Lunch.’ Alex Karp Just Made the Case Against Anthropic. What It Means for PLTR Stock.",
+     "url": "https://www.barchart.com/story/news/9314870/michael-burry-says-anthropic-is-eating-palantirs-lunch-alex-karp-just-made-the-case-against-anthropic-what-it-means-for-pltr-stock",
+     "source": "Barchart.com"
     }
    ]
   },
   {
-   "geo": "GB",
-   "query": "explosive",
+   "geo": "US",
+   "query": "30th celebration etb deal",
    "traffic": "200+",
-   "published": "2026-12-18T13:50:00Z",
-   "topic": "other",
+   "published": "2026-12-18T14:40:00Z",
+   "topic": "ai_it",
    "news": [
     {
-     "title": "2 children injured in explosion in rural Hama",
-     "url": "https://hawarnews.com/en/2-children-injured-in-explosion-in-rural-hama",
-     "source": "ANHA"
+     "title": "Best Pokémon TCG deal: 30th Celebration ETB is almost $60 off at Walmart",
+     "url": "https://mashable.com/life/dec-18-pokemon-tcg-30th-celebration-elite-trainer-box-deal",
+     "source": "Mashable"
     },
     {
-     "title": "Grenade thrown at home of Arab family in northern Israel; Shin Bet, police suspect nationalist crime",
-     "url": "https://www.timesofisrael.com/liveblog_entry/grenade-thrown-at-home-of-arab-family-in-northern-israel-shin-bet-police-suspect-nationalist-crime/",
-     "source": "The Times of Israel"
+     "title": "Pokémon 30th Celebration Mewtwo Figure Collection Hits Amazon Before Christmas",
+     "url": "https://www.josephwriteranderson.com/blog/get-the-30th-celebration-mewtwo-figure-collection-from-amazon-by-christmas",
+     "source": "Joseph Writer Anderson"
     },
     {
-     "title": "Explosive Device Thrown in Hadera: Blast Recorded Near Arab Family Homes, Suspects Fled",
-     "url": "https://www.ynetnews.com/article/csi9ynzpt",
-     "source": "Ynetnews"
+     "title": "Last-minute Pokémon deals: Shop 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more",
+     "url": "https://m.dailyhunt.in/news/india/english/mashable-epaper-mashable/lastminute+pokmon+deals+shop+30th+celebration+mega+forces+tins+ascended+heroes+lego+and+more-newsid-n737043318",
+     "source": "Dailyhunt"
     }
    ]
   },
   {
    "geo": "US",
    "query": "richard allen",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "published": "2026-12-18T14:30:00Z",
    "topic": "other",
    "news": [
@@ -285,7 +357,7 @@
   {
    "geo": "US",
    "query": "nick cannon",
-   "traffic": "500+",
+   "traffic": "1000+",
    "published": "2026-12-18T14:30:00Z",
    "topic": "other",
    "news": [
@@ -309,7 +381,7 @@
   {
    "geo": "US",
    "query": "marlo thomas moves after phil donahue",
-   "traffic": "500+",
+   "traffic": "1000+",
    "published": "2026-12-18T14:20:00Z",
    "topic": "other",
    "news": [
@@ -351,6 +423,30 @@
   },
   {
    "geo": "US",
+   "query": "marvel avengers doomsday",
+   "traffic": "20000+",
+   "published": "2026-12-18T14:00:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "‘Avengers: Doomsday’ Review: The Gang’s All Here",
+     "url": "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "20 Marvel Movies and Shows You Should Watch Before Seeing ‘Avengers: Doomsday’",
+     "url": "https://people.com/marvel-movies-shows-to-watch-before-avengers-doomsday-12154902",
+     "source": "People.com"
+    },
+    {
+     "title": "“Avengers: Doomsday” Is an Apocalyptic Slog",
+     "url": "https://www.newyorker.com/avengers-doomsday-is-an-apocalyptic-slog",
+     "source": "The New Yorker"
+    }
+   ]
+  },
+  {
+   "geo": "US",
    "query": "today show",
    "traffic": "200+",
    "published": "2026-12-18T14:00:00Z",
@@ -381,9 +477,9 @@
    "topic": "other",
    "news": [
     {
-     "title": "Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued",
-     "url": "https://www.usatoday.com/story/news/world/2026/12/18/earthquake-japan-russa-at-magnitude-tsunami-threat/93292557007/",
-     "source": "USA Today"
+     "title": "Magnitude 7.1 earthquake strikes Russia's Shikotan region, USGS says",
+     "url": "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/",
+     "source": "Reuters"
     },
     {
      "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
@@ -391,112 +487,64 @@
      "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-     "title": "Magnitude 7.1 earthquake strikes Russia's Shikotan region, USGS says",
-     "url": "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/",
-     "source": "Reuters"
+     "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
+     "url": "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68",
+     "source": "AP News"
     }
    ]
   },
   {
-   "geo": "US",
-   "query": "the handmaid's tale",
-   "traffic": "500+",
-   "published": "2026-12-18T13:50:00Z",
+   "geo": "IN",
+   "query": "किसान",
+   "traffic": "2000+",
+   "published": "2026-12-18T14:50:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Yvonne Strahovski unpacks surprise ‘Handmaid’s Tale’ reunion in ‘Bad Monkey’ Season 2",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/yvonne-strahovski-unpacks-surprise-handmaid-204500243.html",
-     "source": "Yahoo"
+     "title": "Potato Crisis: बंपर पैदावार बनी आफत, कानपुर चकरपुर मंडी में 100-150 रुपये क्विंटल लुढ़का पुराना आलू",
+     "url": "https://www.jagran.com/uttar-pradesh/kanpur-city-kanpur-potato-crisis-bumper-crop-hits-prices-hard-old-potato-drops-to-rs-150-per-quintal-at-chakarpur-mandi-40473203.html",
+     "source": "Jagran"
     },
     {
-     "title": "Hulu Thriller Draws Handmaids Tale Comparisons as Bad Monkey Reunites Cast",
-     "url": "https://beritajejaring.co.id/en/handmaids-tale-thriller-cast-reunion",
-     "source": "BeritaJejaring.co.id"
+     "title": "मैनपुरी में आलू 100 से 150 रुपए क्विंटल बिका: कम दाम के चलते कोल्ड स्टोरेज संचालक सड़क किनारे फेंक रहे आलू,...",
+     "url": "https://www.bhaskar.com/local/uttar-pradesh/mainpuri/alipurpatti/news/mainpuri-potato-price-crash-cold-storage-dumping-farmers-loss-140015214.html",
+     "source": "Dainik Bhaskar"
     },
     {
-     "title": "'Mare of Easttown' Meets 'The Handmaid's Tale' in Hulu's 7-Part Thriller Miniseries",
-     "url": "https://collider.com/under-the-banner-of-heaven-mare-of-easttown-meets-handmaids-tale-hulu-thriller/",
-     "source": "Collider"
+     "title": "सुर्ख नहीं हो पा रहा अगैती आलू का भाव",
+     "url": "https://www.livehindustan.com/uttar-pradesh/farrukhabad-kannauj/potato-prices-are-not-gaining-traction-ahead-of-the-day-201797438441942.html",
+     "source": "Hindustan"
     }
    ]
   },
   {
-   "geo": "US",
-   "query": "cbc kids",
+   "geo": "IN",
+   "query": "नेपाल क्रिकेट टीम",
    "traffic": "200+",
-   "published": "2026-12-18T13:50:00Z",
+   "published": "2026-12-18T14:50:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Your answers: Are you a firework fan or critic? | story | Kids News",
-     "url": "https://www.cbc.ca/kidsnews/post/your-answers-are-you-a-firework-fan-or-critic",
-     "source": "CBC"
+     "title": "धड़कनें रोक देने वाले मुकाबले में नेपाल की जीत, 2027 वर्ल्ड कप क्वालीफायर में एंट्री",
+     "url": "https://www.abplive.com/sports/cricket/nepal-officially-qualify-for-the-icc-mens-cricket-world-cup-qualifier-2027-after-defeat-namibia-3228873",
+     "source": "ABP News"
     },
     {
-     "title": "WATCH — Where is winter? Here’s why it’s been so mild across Canada | videoclip | Kids News",
-     "url": "https://www.cbc.ca/kidsnews/post/watch-where-is-winter-heres-why-its-been-so-mild-across-canada",
-     "source": "CBC"
+     "title": "आईसीसी क्रिकेट विश्व कप क्वालीफायर प्लेऑफ में नामीबिया का जलवा, नेपाल भी दे रहा बराबरी की टक्कर",
+     "url": "https://www.indiatv.in/sports/cricket/icc-cricket-world-cup-qualifier-playoff-ank-talika-namibia-shines-nepal-also-strong-fight-2026-12-15-1259790",
+     "source": "India TV Hindi"
     },
     {
-     "title": "Nice weather, eh!",
-     "url": "https://thehighlander.ca/2026/12/16/nice-weather-eh/",
-     "source": "thehighlander.ca"
-    }
-   ]
-  },
-  {
-   "geo": "US",
-   "query": "world chess",
-   "traffic": "500+",
-   "published": "2026-12-18T13:40:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "World Chess signs exclusive chess betting memorandum with BETBY",
-     "url": "https://uk.finance.yahoo.com/news/world-chess-signs-exclusive-chess-073300665.html",
-     "source": "Yahoo Finance UK"
-    },
-    {
-     "title": "World Chess Signs Exclusive Three Year Partnership Agreement",
-     "url": "https://www.limapagi.id/en/world-chess-exclusive-partnership",
-     "source": "Limapagi"
-    },
-    {
-     "title": "Betby signs MoU to bring more chess events to sportsbooks",
-     "url": "https://www.intergameonline.com/sports-betting/news/betby-signs-mou-to-bring-more-chess-events-to-sportsbooks",
-     "source": "InterGame Online"
-    }
-   ]
-  },
-  {
-   "geo": "US",
-   "query": "netflix",
-   "traffic": "10000+",
-   "published": "2026-12-18T13:30:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "U.S. Congressional reps question FIFA over Netflix World Cup deal",
-     "url": "https://www.nytimes.com/athletic/7871644/2026/12/18/netflix-fifa-world-cup-congress-moments-caucus/",
-     "source": "The New York Times"
-    },
-    {
-     "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
-     "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
-     "source": "ESPN"
-    },
-    {
-     "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-     "url": "https://www.bbc.com/sport/football/articles/cmy9771elvwjo",
-     "source": "BBC"
+     "title": "Uganda Vs United Arab Emirates, Play In Progress",
+     "url": "https://navbharattimes.indiatimes.com/sports/cricket/live-score/uga-vs-uae/12-18-2026/scoreboard/matchid-ugua12182026276110.cms",
+     "source": "Navbharat Times"
     }
    ]
   },
   {
    "geo": "IN",
    "query": "gulf giants vs dubai capitals match scorecard",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "published": "2026-12-18T14:40:00Z",
    "topic": "other",
    "news": [
@@ -520,39 +568,31 @@
   {
    "geo": "IN",
    "query": "एचएएल तेजस",
-   "traffic": "200+",
+   "traffic": "2000+",
    "published": "2026-12-18T14:40:00Z",
-   "topic": "other",
-   "news": []
-  },
-  {
-   "geo": "IN",
-   "query": "rahmanullah gurbaz",
-   "traffic": "200+",
-   "published": "2026-12-18T14:30:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "IPL 2027 Player auction analysis Bowlers rule the roost as IPL franchises spend big in Goa",
-     "url": "https://www.cricbuzz.com/cricket-news/141321/ipl-2027-player-auction-analysis-bowlers-rule-the-roost-as-ipl-franchises-spend-big-in-goa-cricbuzzcom",
-     "source": "Cricbuzz"
+     "title": "Tejas Mk1A को वायुसेना में शामिल करने की तैयारी तेज, इसी महीने 5 लड़ाकू विमान बन सकते हैं IAF का हिस्सा | Tap to know more | Inshorts",
+     "url": "https://inshorts.com/hi/news/iaf-%E0%A4%A8--tejas-mk1a-%E0%A4%87-%E0%A4%A1%E0%A4%95-%E0%A4%B6%E0%A4%A8-%E0%A4%95--%E0%A4%AE-%E0%A4%9C-%E0%A4%B0--%E0%A4%A6---%E0%A4%A6-%E0%A4%B8-%E0%A4%AC%E0%A4%B0-%E0%A4%AE---5-%E0%A4%B5-%E0%A4%AE-%E0%A4%A8-%E0%A4%B6-%E0%A4%AE-%E0%A4%B2-%E0%A4%B9--%E0%A4%97--1797591236921",
+     "source": "Inshorts"
     },
     {
-     "title": "MI’s slingshot of hope for slinger: Matheesha Pathirana comes with record Rs 28 crore bid",
-     "url": "https://www.telegraphindia.com/sports/mumbai-indians-back-matheesha-pathiranas-recovery-with-rs-28-crore-bid-at-ipl-mini-auction-prnt/cid/2194756",
-     "source": "Telegraph India"
+     "title": "अस्त्र, रुद्रम और इजरायली रडार से लेस 5 तेजस Mk1A उड़ान भरने को तैयार, वायुसेना को HAL ने दिया न्‍यू ईयर गि...",
+     "url": "https://hindi.news18.com/news/defence/hal-new-year-gift-to-iaf-five-tejas-mk1a-jets-armed-with-astra-rudram-missiles-and-israeli-aesa-radar-ready-for-induction-11067684.html",
+     "source": "News18 Hindi"
     },
     {
-     "title": "We have rated Matheesha Pathirana highly for a long time: Akash Ambani",
-     "url": "https://www.iplt20.com/videos/s-we-have-rated-matheesha-pathirana-highly-for-a-long-time-akash-ambani-49pgkj",
-     "source": "IPL"
+     "title": "एयरफोर्स को 2 साल देरी से मिलेगा तेजस मार्क-1A: फिर भी इनमें टेक्निकल काम बाकी; कुल 180 मिलने हैं, अभी 25 व...",
+     "url": "https://www.bhaskar.com/g/national/news/iaf-approves-tejas-mark-1a-fighter-jets-hal-delivery-update-140026727.html",
+     "source": "Dainik Bhaskar"
     }
    ]
   },
   {
    "geo": "IN",
    "query": "nagarjuna",
-   "traffic": "500+",
+   "traffic": "200+",
    "published": "2026-12-18T14:30:00Z",
    "topic": "other",
    "news": [
@@ -575,25 +615,49 @@
   },
   {
    "geo": "IN",
+   "query": "chiranjeevi",
+   "traffic": "200+",
+   "published": "2026-12-18T14:30:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Anil Ravipudi: చిరంజీవి గారు రాంచరణ్ తో సమానంగా నన్ను చూశారు..ఆ ఆలోచనే నాకు లేదు, కాకా మూవీపై అనిల్ రావిపూడి",
+     "url": "https://telugu.asianetnews.com/gallery/entertainment/anil-ravipudi-interesting-comments-on-competition-with-chiranjeevi-kaaka-x3o1hx1",
+     "source": "Asianet News Telugu"
+    },
+    {
+     "title": "కాకా vs జనవరి 12 విడుదల.. చిరంజీవితో పోటీపై అనిల్ రావిపూడి సెన్సేషనల్ కామెంట్స్!",
+     "url": "https://telugu.filmibeat.com/whats-new/anil-ravipudi-on-chiranjeevi-clash-no-competition-between-kaka-and-january-12-vidudala-180169.html",
+     "source": "Filmibeat Telugu"
+    },
+    {
+     "title": "చిరంజీవితో పోటీగా అనిల్ రావిపూడి: సీక్రెట్ చెప్పిన ఆ దర్శకుడు..మరి కొడుకులా చూసుకున్నాడు కదా!",
+     "url": "https://www.teluguone.com/tmdb/news/news-tl-239647c1.html",
+     "source": "TeluguOne"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
    "query": "earthquake",
    "traffic": "2000+",
    "published": "2026-12-18T14:20:00Z",
    "topic": "other",
    "news": [
     {
+     "title": "Japan’s Eastern Hokkaido Hit by M7.2 Earthquake; No Tsunami Warnings",
+     "url": "https://japannews.yomiuri.co.jp/society/general-news/20261218-364733/",
+     "source": "The Japan News"
+    },
+    {
      "title": "Powerful earthquake of magnitude 7.2 strikes Japan; tsunami warning issued",
      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/powerful-earthquake-of-magnitude-7-2-strikes-japan-tsunami-warning-issued/articleshow/136853549.cms",
      "source": "The Times of India"
     },
     {
-     "title": "Earthquake of magnitude 7.2 strikes Japan's Hokkaido, no danger of tsunami",
-     "url": "https://www.ndtv.com/world-news/earthquake-of-magnitude-7-2-strikes-japans-hokkaido-no-danger-of-tsunami-12483655",
-     "source": "NDTV"
-    },
-    {
-     "title": "Earthquake: Powerful 7.2 magnitude quake jolts region, no Tsunami warning issued",
-     "url": "https://www.india.com/news/world/earthquake-powerful-7-2-magnitude-quake-jolts-region-no-tsunami-warning-issued-8554679/",
-     "source": "India.com"
+     "title": "Magnitude 7.1 earthquake strikes Russia’s Shikotan region, USGS says",
+     "url": "https://www.deccanherald.com/world/russia/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-4259691",
+     "source": "Deccan Herald"
     }
    ]
   },
@@ -629,19 +693,19 @@
    "topic": "other",
    "news": [
     {
-     "title": "मध्य प्रदेश: सिंगरौली में PM आवास योजना में फर्जीवाड़ा! अपात्र लोगों को मिल गए 3.90 लाख, 11 पर FIR",
-     "url": "https://www.aajtak.in/madhya-pradesh/story/pm-awas-yojana-scam-singrauli-mp-fir-against-ceo-investigation-ntc-vdot-rptc-2724982-2026-12-18",
-     "source": "AajTak"
+     "title": "एमपी: जबलपुर में 20 हजार करोड़ का निवेश, 10 हजार युवाओं को रोजगार देने वाला डेटा सेंटर भी बनेगा",
+     "url": "https://www.amarujala.com/madhya-pradesh/bhopal/mp-rs-20-000-crore-investment-in-jabalpur-data-centre-to-create-10-000-jobs-for-youth-2026-12-18",
+     "source": "Amar Ujala"
     },
     {
-     "title": "रीवा न्यूज: पीएम आवास योजना में फर्जीवाड़ा पर ईओडब्ल्यू ने की एफआईआर",
-     "url": "https://www.bhaskarhindi.com/city/rewa/eow-registers-fir-over-fraud-in-pm-awas-yojana-1408173",
-     "source": "दैनिक भास्कर हिन्दी"
+     "title": "Video | CM Mohan Yadav in Jabalpur: उद्योगपतियों-व्यापारियों के 'अभिनंदन कार्यक्रम' में शामिल हुए CM मोहन",
+     "url": "https://mpcg.ndtv.in/videos/cm-mohan-yadav-attends-entrepreneurs-and-traders-felicitation-program-in-jabalpur-1211279",
+     "source": "NDTV MP Chhattisgarh"
     },
     {
-     "title": "Damoh News: ५१ करोड़ लोन पर ३५ करोड़ ब्याज चुका चुकी नगरपालिका, चुंगी राशि ब्याज में जा रही",
-     "url": "https://www.patrika.com/damoh-news/damoh-municipality-loan-interest-payment-issue-prt-21188645",
-     "source": "Patrika News"
+     "title": "एआई से 10 करोड़ रोजगार पैदा करने की चुनौती, भारत के पास दुनिया को देने के लिए डेटा और प्रतिभा की ताकत",
+     "url": "https://www.yugwarta.com/Encyc/2026/12/14/MP-CHALLENGE-CREATING-100-MILLION-JOBS-AI-INDIA-PO.html",
+     "source": "युगवार्ता"
     }
    ]
   },
@@ -666,54 +730,6 @@
      "title": "गोरखपुर की सड़कों पर उतरेंगे सीएम योगी, रैन बसेरा का करेंगे निरीक्षण",
      "url": "https://www.jagran.com/uttar-pradesh/gorakhpur-city-cm-yogi-adityanath-inspects-gorakhpur-night-shelters-distributes-blankets-40472634.html",
      "source": "Jagran"
-    }
-   ]
-  },
-  {
-   "geo": "IN",
-   "query": "ఆసియా కప్",
-   "traffic": "200+",
-   "published": "2026-12-18T14:20:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "India Women: ఫైనల్లోకి భారత మహిళల యువ జట్టు.. బంగ్లాపై ఘన విజయం",
-     "url": "https://www.eenadu.net/telugu-news/sports/india-women-u19-defeated-bangladesh-by-55-runs-in-the-semi-final/0401/126230598",
-     "source": "Eenadu"
-    },
-    {
-     "title": "బంగ్లాదేశ్‌ను చిత్తు చేసి.. ఆసియా కప్‌ ఫైనల్లో భారత్‌",
-     "url": "https://www.sakshi.com/telugu-news/sports/acc-womens-u19-asia-cup-2026-india-beat-bangladesh-enters-final-2991241",
-     "source": "Sakshi"
-    },
-    {
-     "title": "రాణించిన భారత ఓపెనర్, కెప్టెన్.. సెమీ ఫైనల్‌లో ఘన విజయం",
-     "url": "https://www.manatelangana.news/telangana-breaking-news/ind-u19-w-beat-ban-u19-w-in-asia-cup-semis-1662054",
-     "source": "మన తెలంగాణ"
-    }
-   ]
-  },
-  {
-   "geo": "IN",
-   "query": "নরেন্দ্র মোদী",
-   "traffic": "200+",
-   "published": "2026-12-18T14:20:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "‘বাছুরের চামড়ার জুতো, দাম ১.৬৫ লাখ’! দশ লাখি স্যুটের পরে ফের ‘বৈভব বিতর্কে’ মোদী, খোঁচা দিয়ে ভাগবতকে প্রশ্ন রাহুলের",
-     "url": "https://www.anandabazar.com/india/rahul-gandhi-alleges-pm-narendra-modi-wore-calfskin-shoes-worth-1-65-lakhs-seeks-rss-chief-mohan-bhagwats-reaction-dgtl/cid/1733886",
-     "source": "Anandabazar Patrika"
-    },
-    {
-     "title": "‘১.৬৩ লক্ষের বাছুরের চামড়ার জুতো মোদীর পায়ে?’ ভাগবতকে প্রশ্ন রাহুলের, কেন এত দাম জেগনার?",
-     "url": "https://www.thewall.in/India/rahul-gandhi-pm-modi-zegna-triple-stitch-sneakers-price-calfskin-row/tid/212181",
-     "source": "TheWall"
-    },
-    {
-     "title": "মোদির পায়ে ‘গোমাতার চামড়া’ দিয়ে তৈরি ১ লাখ ৬৫ হাজার রুপির জুতা! তোপ রাহুল গান্ধীর",
-     "url": "https://dailyinqilab.com/international/news/976197",
-     "source": "দৈনিক ইনকিলাব"
     }
    ]
   },
@@ -826,14 +842,14 @@
      "source": "Parade Magazine"
     },
     {
+     "title": "Chris Evans Reveals Why He’d Trust Pedro Pascal to Babysit His Daughter Over His Other Marvel Costars: ‘He Probably Has the Most Battery’",
+     "url": "https://www.newsbreak.com/ok-magazine-561398/5077493896594-chris-evans-reveals-why-he-d-trust-pedro-pascal-to-babysit-his-daughter-over-his-other-marvel-costars-he-probably-has-the-most-battery",
+     "source": "NewsBreak: Local News & Alerts"
+    },
+    {
      "title": "Pedro Pascal Puts His Own Spin on Babysitting Chris Evans’ Daughter",
      "url": "https://littlethings.com/entertainment/pedro-pascal-babysit-chris-evans-daughter",
      "source": "LittleThings.com"
-    },
-    {
-     "title": "Chris Evans Reveals How Welcoming Baby Affected How He Approached His ‘Avengers’ Role",
-     "url": "https://people.com/chris-evans-reveals-how-welcoming-baby-affected-how-he-approached-his-avengers-role-12383032",
-     "source": "People.com"
     }
    ]
   },
@@ -898,9 +914,9 @@
      "source": "ONE Championship"
     },
     {
-     "title": "Nico Carrillo ready for first \"massive\" ONE World Title defense against Nabil Anane",
-     "url": "https://www.bjpenn.com/mma-news/one-championship/nico-carrillo-ready-for-first-massive-one-world-title-defense-against-nabil-anane/",
-     "source": "BJPenn.com"
+     "title": "The Inner Circle 43 Main Event Result: Nabil Anane Bulldozes Nico Carrillo To Seize ONE Featherweight Muay Thai World Title",
+     "url": "https://www.onefc.com/news/the-inner-circle-43-main-event-result-nabil-anane-bulldozes-nico-carrillo-to-seize-one-featherweight-muay-thai-world-title/",
+     "source": "ONE Championship"
     },
     {
      "title": "17-Year-Old Fighter Sandro Bosi Looks To Close 2026 With A Statement At ONE Friday Fights 183",
@@ -959,6 +975,54 @@
   },
   {
    "geo": "CA",
+   "query": "famille groulx",
+   "traffic": "200+",
+   "published": "2026-12-18T14:50:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Pour la première fois, Tara et Pascal de La famille Groulx s’ouvrent sur leur rencontre",
+     "url": "https://www.noovomoi.ca/en-vedette/dans-vos-ecrans/article/pour-la-premiere-fois-tara-et-pascal-de-la-famille-groulx-souvrent-sur-leur-rencontre/",
+     "source": "Noovo Moi"
+    },
+    {
+     "title": "La famille Groulx annonce la fin de son émission après 10 ans à la télé",
+     "url": "https://www.noovomoi.ca/en-vedette/dans-vos-ecrans/article/la-famille-groulx-annonce-la-fin-de-son-emission-apres-10-ans-a-la-tele/",
+     "source": "Noovo Moi"
+    },
+    {
+     "title": "Les fans réagissent avec émotions à la fin de La famille Groulx",
+     "url": "https://www.noovomoi.ca/en-vedette/article/les-fans-reagissent-avec-emotions-a-la-fin-de-la-famille-groulx/",
+     "source": "Noovo Moi"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "query": "blackberry stock",
+   "traffic": "200+",
+   "published": "2026-12-18T14:50:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "BlackBerry blows past earnings forecast in third quarter, ups full-year forecast for third time",
+     "url": "https://www.theglobeandmail.com/business/technology/article-blackberry-third-quarter-earnings-john-giamatteo/",
+     "source": "The Globe and Mail"
+    },
+    {
+     "title": "BlackBerry reports US$19M third-quarter profit, up from US$13.7M last year",
+     "url": "https://www.ctvnews.ca/business/article/blackberry-reports-us19m-third-quarter-profit-up-from-us137m-last-year/",
+     "source": "CTV News"
+    },
+    {
+     "title": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue",
+     "url": "https://www.wsj.com/business/earnings/blackberry-lifts-outlook-as-demand-fuels-jump-in-profit-revenue-cc03ab15",
+     "source": "WSJ"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
    "query": "games",
    "traffic": "1000+",
    "published": "2026-12-18T14:40:00Z",
@@ -970,8 +1034,8 @@
      "source": "NHL.com"
     },
     {
-     "title": "Video - 2026 NHL Global Series: Senators Present Difficult Matchup For Blackhawks",
-     "url": "https://thehockeynews.com/nhl/chicago-blackhawks/video/2026-nhl-global-series-senators-present-difficult-matchup-for-blackhawks",
+     "title": "Blackhawks Vs Senators: Projected Lineup, How To Watch, & More Ahead Of Game 35",
+     "url": "https://thehockeynews.com/nhl/chicago-blackhawks/game-day/blackhawks-vs-senators-projected-lineup-how-to-watch-more-ahead-of-game-35-1",
      "source": "The Hockey News"
     },
     {
@@ -1007,30 +1071,6 @@
   },
   {
    "geo": "CA",
-   "query": "russie otan",
-   "traffic": "100+",
-   "published": "2026-12-18T14:40:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Guerre en Ukraine : le président biélorusse affirme être «prêt à faire tout son possible» pour la fin de la guerre",
-     "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-le-president-bielorusse-affirme-etre-pret-a-faire-tout-son-possible-pour-la-fin-de-la-guerre-20261217",
-     "source": "Le Figaro"
-    },
-    {
-     "title": "Le président biélorusse appelle à une normalisation des relations avec l'UE et met en garde contre une escalade",
-     "url": "https://francais.cgtn.com/2026/12/18/ARTI1797561767011432",
-     "source": "CGTN Français"
-    },
-    {
-     "title": "Le Bélarus pourrait autoriser le transit de céréales ukrainiennes si cela ne nuit pas à la Russie, affirme Loukachenko",
-     "url": "https://www.zonebourse.com/actualite-bourse/le-belarus-pourrait-autoriser-le-transit-de-cereales-ukrainiennes-si-cela-ne-nuit-pas-a-la-russie-a-ce7850d8d18cf22d",
-     "source": "Zonebourse"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
    "query": "vpn",
    "traffic": "100+",
    "published": "2026-12-18T14:40:00Z",
@@ -1055,6 +1095,30 @@
   },
   {
    "geo": "CA",
+   "query": "russie otan",
+   "traffic": "100+",
+   "published": "2026-12-18T14:40:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Guerre en Ukraine : le président biélorusse affirme être «prêt à faire tout son possible» pour la fin de la guerre",
+     "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-le-president-bielorusse-affirme-etre-pret-a-faire-tout-son-possible-pour-la-fin-de-la-guerre-20261217",
+     "source": "Le Figaro"
+    },
+    {
+     "title": "Le président biélorusse appelle à une normalisation des relations avec l'UE et met en garde contre une escalade",
+     "url": "https://francais.cgtn.com/2026/12/18/ARTI1797561767011432",
+     "source": "CGTN Français"
+    },
+    {
+     "title": "Le Bélarus pourrait autoriser le transit de céréales ukrainiennes si cela ne nuit pas à la Russie, affirme Loukachenko",
+     "url": "https://www.zonebourse.com/actualite-bourse/le-belarus-pourrait-autoriser-le-transit-de-cereales-ukrainiennes-si-cela-ne-nuit-pas-a-la-russie-a-ce7850d8d18cf22d",
+     "source": "Zonebourse"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
    "query": "nick cannon",
    "traffic": "200+",
    "published": "2026-12-18T14:30:00Z",
@@ -1066,14 +1130,14 @@
      "source": "People.com"
     },
     {
-     "title": "Nick Cannon's Kids Moroccan and Monroe Reveal Mom Mariah Carey's Approach to His Other Kids' Moms",
-     "url": "https://www.eonline.com/ca/news/1438763/mariah-carey-nick-cannons-kids-share-her-reaction-to-his-other-kids-moms",
-     "source": "E! News"
-    },
-    {
      "title": "Nick Cannon has shared 12 children with 6 women. Meet the mothers of his kids.",
      "url": "https://www.yahoo.com/entertainment/tv/article/nick-cannon-has-shared-12-children-with-6-women-meet-the-mothers-of-his-kids-105839734.html",
      "source": "Yahoo"
+    },
+    {
+     "title": "Nick Cannon's Kids Moroccan and Monroe Reveal Mom Mariah Carey's Approach to His Other Kids' Moms",
+     "url": "https://www.eonline.com/ca/news/1438763/mariah-carey-nick-cannons-kids-share-her-reaction-to-his-other-kids-moms",
+     "source": "E! News"
     }
    ]
   },
@@ -1090,14 +1154,14 @@
      "source": "VnExpress"
     },
     {
-     "title": "Ước nguyện còn dang dở của Hậu Hoàng",
-     "url": "https://kenh14.vn/uoc-nguyen-con-dang-do-cua-hau-hoang-215261218175029182.chn",
-     "source": "Kenh14.vn"
-    },
-    {
      "title": "'Chị đẹp' Hậu Hoàng qua đời ở tuổi 31",
      "url": "https://vietnamnet.vn/hau-hoang-qua-doi-o-tuoi-31-2585945.html",
      "source": "Báo VietNamNet"
+    },
+    {
+     "title": "Hậu Hoàng qua đời ở tuổi 32",
+     "url": "https://dantri.com.vn/giai-tri/hau-hoang-qua-doi-o-tuoi-32-20261216194311313.htm",
+     "source": "Báo Dân trí"
     }
    ]
   },
@@ -1109,9 +1173,9 @@
    "topic": "other",
    "news": [
     {
-     "title": "Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued",
-     "url": "https://www.usatoday.com/story/news/world/2026/12/18/earthquake-japan-russa-at-magnitude-tsunami-threat/93292557007/",
-     "source": "USA Today"
+     "title": "Magnitude 7.1 earthquake strikes Russia's Shikotan region, USGS says",
+     "url": "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/",
+     "source": "Reuters"
     },
     {
      "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
@@ -1119,9 +1183,9 @@
      "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-     "title": "Magnitude 7.1 earthquake strikes Russia's Shikotan region, USGS says",
-     "url": "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/",
-     "source": "Reuters"
+     "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
+     "url": "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68",
+     "source": "AP News"
     }
    ]
   },
@@ -1138,62 +1202,14 @@
      "source": "Le Journal de Montréal"
     },
     {
-     "title": "Les élèves surprotégés, prise 8",
-     "url": "https://www.journaldemontreal.com/2026/12/18/les-eleves-surproteges-prise-8",
+     "title": "Un avion qui décolle comme un hélicoptère: Horizon Aircraft s'implante à Montréal",
+     "url": "https://www.journaldemontreal.com/2026/12/18/un-avion-qui-decolle-comme-un-helicoptere-horizon-aircraft-simplante-a-montreal",
      "source": "Le Journal de Montréal"
     },
     {
-     "title": "Sorties scolaires | Des élèves « pitchés » dans le bois sans (trop de) risques",
-     "url": "https://www.lapresse.ca/actualites/education/2026-12-14/sorties-scolaires/des-eleves-pitches-dans-le-bois-sans-trop-de-risques.php",
-     "source": "La Presse"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
-   "query": "new hampshire",
-   "traffic": "1000+",
-   "published": "2026-12-18T13:50:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Manhunt underway after American fugitive’s plane lands at Quebec airport",
-     "url": "https://www.ctvnews.ca/montreal/article/manhunt-underway-after-american-fugitives-plane-lands-at-quebec-airport/",
-     "source": "CTV News"
-    },
-    {
-     "title": "Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada",
-     "url": "https://www.wmur.com/article/andrew-mahn-search-plane/74742814",
-     "source": "WMUR"
-    },
-    {
-     "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
-     "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
-     "source": "WIRED"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
-   "query": "marlo thomas",
-   "traffic": "200+",
-   "published": "2026-12-18T13:50:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Marlo Thomas Moved Out of Apartment She Shared with Phil Donahue (Exclusive)",
-     "url": "https://people.com/marlo-thomas-moved-out-apartment-phil-donahue-exclusive-12389871",
-     "source": "People.com"
-    },
-    {
-     "title": "Marlo Thomas Reveals the Emotional Decision That Helped Her Start a New Chapter After Phil Donahue's Death",
-     "url": "https://parade.com/celebrities/marlo-thomas-reveals-the-emotional-decision-that-helped-her-start-a-new-chapter-after-phil-donahues-death",
-     "source": "Parade Magazine"
-    },
-    {
-     "title": "Marlo Thomas Reflects on Father Danny Thomas’ St. Jude Legacy (Exclusive)",
-     "url": "https://people.com/marlo-thomas-reflects-on-carrying-on-her-father-st-jude-legacy-exclusive-12388946",
-     "source": "People.com"
+     "title": "Horizon Aircraft maintient l’objectif d’un premier vol du Cavorite X7 en 2027, tandis que la certification glisse à 2030",
+     "url": "https://avi-go.com/news/articles/8e13cdb8a01af27da9fad9f3bbc90b52",
+     "source": "Avi-Go"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T14:51:13+00:00",
+ "collected_at": "2026-12-18T15:02:11+00:00",
  "source_runs": [
   {
    "source": "bbc-tech",
@@ -117,24 +117,24 @@
    "items_in_window": 20
   },
   {
-   "source": "care-home-professional",
-   "status": "failed",
-   "error": "HTTP 403"
-  },
-  {
-   "source": "schools-week",
-   "status": "failed",
-   "error": "HTTP 403"
-  },
-  {
-   "source": "personnel-today",
-   "status": "failed",
-   "error": "HTTP 403"
-  },
-  {
    "source": "hr-dive",
    "status": "ok",
    "items_in_window": 10
+  },
+  {
+   "source": "gov-cqc",
+   "status": "ok",
+   "items_in_window": 1
+  },
+  {
+   "source": "gov-nhse",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "gov-dbt",
+   "status": "ok",
+   "items_in_window": 20
   }
  ],
  "items": [
@@ -2726,8 +2726,8 @@
    "src": "gov-dhsc",
    "title": "2027 rate published as government saves from off-patent medicines",
    "url": "https://www.gov.uk/government/news/2027-rate-published-as-government-saves-from-off-patent-medicines",
-   "published": "2026-12-17T17:59:53Z",
-   "desc": "Government publishes the 2027 VPAG payment rate for branded medicines",
+   "published": "2026-12-17T17:59:00Z",
+   "desc": "Government publishes the 2027 VPAG payment rate for branded medicines.",
    "id": "61994e52a9"
   },
   {
@@ -3097,6 +3097,334 @@
    "published": "2026-12-15T21:40:00Z",
    "desc": "The most overlooked pool in retail hiring is the people who have already raised their hand, writes Holly DeMarco of URBN.",
    "id": "70b8487d7f"
+  },
+  {
+   "src": "gov-cqc",
+   "title": "Corporate report: CQC annual report and accounts 2025 to 2026",
+   "url": "https://www.gov.uk/government/publications/cqc-annual-report-and-accounts-2025-to-2026",
+   "published": "2026-12-15T12:57:12Z",
+   "desc": "Care Quality Commission (CQC) annual report and accounts for the 2025 to 2026 financial year.",
+   "id": "d10b485e88"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Guidance: Requirements for training cytology screeners working in the NHS Cervical Screening Programme (NHS CSP)",
+   "url": "https://www.gov.uk/government/publications/requirements-for-training-cytology-screeners-working-in-the-nhs-cervical-screening-programme-nhs-csp",
+   "published": "2026-12-17T16:51:34Z",
+   "desc": "Clinical professional leads who advise the NHS CSP helped to update this guidance. It sets out a clear and consistent approach to training, assessment, and quality assurance.",
+   "id": "1f1b83b2e3"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: General Practice Workforce, 30 November 2026",
+   "url": "https://www.gov.uk/government/statistics/general-practice-workforce-30-november-2026",
+   "published": "2026-12-17T09:30:03Z",
+   "desc": "Information about the GP workforce in General Practices, including by type, gender, and age. Includes information on the numbers and details of the GP workforce for England, Sustainability and Transfo",
+   "id": "3ff98fe4bd"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Diagnostic imaging dataset for August 2026",
+   "url": "https://www.gov.uk/government/statistics/diagnostic-imaging-dataset-for-august-2026",
+   "published": "2026-12-17T09:30:03Z",
+   "desc": "A central collection of detailed information about diagnostic imaging tests carried out on NHS patients in England.",
+   "id": "3c7ac1730a"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Statistics on people with a learning disability and autistic people in mental health hospitals, AT: November 2026, MHSDS: October 2026",
+   "url": "https://www.gov.uk/government/statistics/statistics-on-people-with-a-learning-disability-and-autistic-people-in-mental-health-hospitals-at-november-2026-mhsds-october-2026",
+   "published": "2026-12-17T09:30:02Z",
+   "desc": "Latest Monthly statistics from the Assuring Transformation collection and MHSDS collection.",
+   "id": "ed6e63faba"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Primary Care Network Workforce, 30 November 2026",
+   "url": "https://www.gov.uk/government/statistics/primary-care-network-workforce-30-november-2026",
+   "published": "2026-12-17T09:30:02Z",
+   "desc": "This data shows numbers and details of staff working in Primary Care Networks (PCNs).",
+   "id": "547966974b"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Maternity Services Monthly Statistics, Final September 2026, Provisional October 2026, official statistics",
+   "url": "https://www.gov.uk/government/statistics/maternity-services-monthly-statistics-final-september-2026-provisional-october-2026-official-statistics",
+   "published": "2026-12-17T09:30:02Z",
+   "desc": "Monthly publication of statistics from the Maternity Services Data Set.",
+   "id": "d34e5f10da"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Female Genital Mutilation - Quarterly Report: July to September 2026",
+   "url": "https://www.gov.uk/government/statistics/female-genital-mutilation-quarterly-report-july-to-september-2026",
+   "published": "2026-12-17T09:30:02Z",
+   "desc": "The Female Genital Mutilation (FGM) Enhanced Dataset (SCCI 2026) is a repository for individual level data collected by healthcare providers in England, including acute hospital providers, mental heal",
+   "id": "94cd4af16c"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Guidance: Newborn blood spot screening: data collection and reports",
+   "url": "https://www.gov.uk/government/publications/newborn-blood-spot-screening-data-collection-and-performance-analysis-report",
+   "published": "2026-12-14T10:06:14Z",
+   "desc": "Annual reports on data collected by the NHS Newborn Blood Spot (NBS) Screening Programme.",
+   "id": "da41fd9396"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Guidance: Screening tests for you and your baby: babies in special care units",
+   "url": "https://www.gov.uk/government/publications/screening-tests-for-you-and-your-baby-babies-in-special-care-units",
+   "published": "2026-12-10T17:00:39Z",
+   "desc": "Information about newborn screening tests for parents of babies in special care units.",
+   "id": "336bc2e0c2"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Transparency data: Baseline data: cardiovascular disease modern service framework",
+   "url": "https://www.gov.uk/government/publications/baseline-data-cardiovascular-disease-modern-service-framework",
+   "published": "2026-12-10T11:00:04Z",
+   "desc": "Baseline data for measuring progress against the 12 priority data standards.",
+   "id": "93494a55e2"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Timeliness of Acute Hospital Discharges (Discharge Ready Date) for October 2026",
+   "url": "https://www.gov.uk/government/statistics/timeliness-of-acute-hospital-discharges-discharge-ready-date-for-october-2026",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "The Discharge Ready Date (DRD) publication reports on patients that were discharged in a given month and if they were timely.",
+   "id": "5547fb69b9"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Accredited official statistics: Referral to treatment waiting times statistics for consultant-led elective care for October 2026",
+   "url": "https://www.gov.uk/government/statistics/referral-to-treatment-waiting-times-statistics-for-consultant-led-elective-care-for-october-2026",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "Information on Consultant-led Referral to Treatment waiting times, monitoring length of time from referral through to elective treatment.",
+   "id": "cae77f3722"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Accredited official statistics: A&E attendances and emergency admissions for November 2026",
+   "url": "https://www.gov.uk/government/statistics/ae-attendances-and-emergency-admissions-for-november-2026",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "Monthly A&E performance and emergency admissions for all A&E types, including Minor Injury Units and Walk-in Centres.",
+   "id": "6c96a9d506"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: NHS 111 Patient Experience Survey for April 2026 to September 2026 inclusive",
+   "url": "https://www.gov.uk/government/statistics/nhs-111-patient-experience-survey-for-april-2026-to-september-2026-inclusive",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "Follow-up surveys for users of the NHS 111 / Integrated Urgent Care service.",
+   "id": "2e6670468f"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Mixed Sex Accommodation breaches for October 2026",
+   "url": "https://www.gov.uk/government/statistics/mixed-sex-accommodation-breaches-for-october-2026",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "Number of breaches of the policy on mixed sex accommodation in relation to sleeping accommodation for the month.",
+   "id": "245dc3c5df"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Patient Safety Event Data Quarterly Publication Q2 2026/26",
+   "url": "https://www.gov.uk/government/statistics/patient-safety-event-data-quarterly-publication-q2-202626",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "We publish quarterly official statistics in development on events recorded to the Learn from Patient Safety Events (LFPSE) service. This quarterly publication is based on patient safety event records.",
+   "id": "2d9cffb617"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Accredited official statistics: Ambulance Quality Indicators Systems Indicators for November 2026",
+   "url": "https://www.gov.uk/government/statistics/ambulance-quality-indicators-systems-indicators-for-november-2026",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "Monthly information for each Ambulance Service in England on ambulance incidents including call answer, handover, and response times.",
+   "id": "7f2b61c7ef"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Venous Thromboembolism (VTE) Risk Assessment Quarterly Publication Q2 2026/27",
+   "url": "https://www.gov.uk/government/statistics/venous-thromboembolism-vte-risk-assessment-quarterly-publication-q2-202627",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "Provider level information on the number and proportion of acute hospital patient admissions (aged 16 and over) who have been risk assessed for Venous thromboembolism (VTE).",
+   "id": "d05c17c462"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Integrated Urgent Care Aggregate Data Collection (IUC ADC) for October 2026 (Official statistics)",
+   "url": "https://www.gov.uk/government/statistics/integrated-urgent-care-aggregate-data-collection-iuc-adc-for-october-2026-official-statistics",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "Monthly data supporting IUC KPIs for the NHS 111 contract areas in England, summarising clinical assessment, advice and treatment.",
+   "id": "70a856ec76"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Accredited official statistics: Smoking, Drinking and Drug Use among Young People in England, 2025",
+   "url": "https://www.gov.uk/government/statistics/smoking-drinking-and-drug-use-among-young-people-in-england-2025",
+   "published": "2026-12-10T09:30:05Z",
+   "desc": "The survey report presents information on the percentage of pupils who have ever smoked, tried alcohol or taken drugs and on their regular use.",
+   "id": "e2d879d8b7"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Policy paper: Implementing the Plan to Make Work Pay and Employment Rights Act",
+   "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act",
+   "published": "2026-12-18T14:00:00Z",
+   "desc": "The updated implementation timeline for the government’s Plan to Make Work Pay and the Employment Rights Act 2025.",
+   "id": "dce337885e"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general licence (global combat air programme)",
+   "url": "https://www.gov.uk/government/publications/open-general-licence-global-combat-air-programme",
+   "published": "2026-12-18T10:52:22Z",
+   "desc": "Licence allowing use of the Global Combat Air Programme (GCAP), subject to certain conditions.",
+   "id": "8e928c1fd1"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (exports in support of Turkish Aerospace Industries TF-X programme)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-exports-in-support-of-turkish-aerospace-industries-tf-x-programme",
+   "published": "2026-12-18T10:52:04Z",
+   "desc": "Licence allowing the export or transfer of goods, software or technology for the Turkish Aerospace Industries TF-X Programme.",
+   "id": "972c4ad2af"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Transparency data: Horizon redress schemes: progress report for 2026",
+   "url": "https://www.gov.uk/government/publications/horizon-redress-schemes-progress-report-for-2026",
+   "published": "2026-12-18T10:07:17Z",
+   "desc": "Observations on progress and data in the Group Litigation Order (GLO) Scheme, the Horizon Convictions Redress Scheme (HCRS) and the Horizon Shortfall Scheme Appeals (HSSA).",
+   "id": "da09eb4211"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (certified companies)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-certified-companies",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence for the export of military goods to certified companies in the EU.",
+   "id": "173910739f"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (export after repair/replacement under warranty: military goods)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-after-repair-replacement-under-warranty-military-goods",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence for the export of military goods which have been imported into the UK for repair or replacement under warranty.",
+   "id": "44cb7e2cb0"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence software and source code for military goods",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-software-and-source-code-for-military-goods",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence allowing the export of a wide range of software and source codes for military goods.",
+   "id": "eac5b47c3e"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence: exports under the US-UK defence trade co-operation treaty",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-under-the-us-uk-defence-trade-co-operation-treaty",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence for the export or transfer of military goods or technology under the US-UK Defence Trade Co-operation Treaty from the UK to the US.",
+   "id": "116b838a18"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (military goods: collaborative project Typhoon)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-goods-collaborative-project-typhoon",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence for the export of military goods for the production, development or maintenance of Typhoon aircraft.",
+   "id": "65d1ff81d8"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (export for repair/replacement under warranty: dual-use items)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-for-repair-replacement-under-warranty-dual-use-items",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence allowing the export of dual-use items returned to the original country of import for repair or replacement under warranty.",
+   "id": "d1a407ef85"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (oil and gas exploration: dual-use items)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-oil-and-gas-exploration-dual-use-items",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence allowing the export of a range of dual-use items in support of contracts within the oil and gas industry.",
+   "id": "f61ce8b5b5"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (export for repair/replacement under warranty: military goods)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-for-repair-replacement-under-warranty-military-goods--7",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence for the export of military goods which have been imported into the UK to be returned to the original country for repair or replacement.",
+   "id": "4f1743e6d5"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence military goods: for demonstration",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-goods-for-demonstration--9",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence for the export of military goods for demonstration.",
+   "id": "55522982a5"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (exports in support of Joint Strike Fighter: F-35 Lightning II)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-exports-in-support-of-joint-strike-fighter-f-35-lightning-ii",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence allowing the export or transfer of goods, software or technology for the Joint Strike Fighter (F-35 Lightning II) (JSF) programme.",
+   "id": "5fc5f1af6c"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (military goods: A400M collaborative programme)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-goods-a400m-collaborative-programme",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence allowing the export or transfer of goods, software or technology for the A400M collaborative programme.",
+   "id": "016eefbaac"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (information security items)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-information-security-items",
+   "published": "2026-12-18T10:00:10Z",
+   "desc": "Licence allowing the export of information security items.",
+   "id": "ea38096197"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (export of dual-use items to EU member states)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-of-dual-use-items-to-eu-member-states",
+   "published": "2026-12-18T10:00:10Z",
+   "desc": "Licence for the export of of dual-use items to EU member states.",
+   "id": "3c8f8f4bcf"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (PCBs and components for dual-use items)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-pcbs-and-components-for-dual-use-items",
+   "published": "2026-12-18T10:00:10Z",
+   "desc": "Licence allowing the export or transfer of printed circuit boards (PCBs) and components for dual-use goods.",
+   "id": "d200e4ad64"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence PCBs and components for military goods",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-pcbs-and-components-for-military-goods",
+   "published": "2026-12-18T10:00:10Z",
+   "desc": "Licence allowing the export or transfer of printed circuit boards (PCBs) and components for military goods.",
+   "id": "f85cf501b5"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (military components)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-components",
+   "published": "2026-12-18T10:00:10Z",
+   "desc": "Licence for the export of military components intended for use as parts of equipment previously supplied under licence.",
+   "id": "47cff9387d"
   }
  ]
 }

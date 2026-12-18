@@ -23,6 +23,20 @@ N	ai-search-seo:c	13
 N	ai-video-tools:c	3
 N	ai-literacy:c	2
 N	open-source-ai:c	18
+N	idea-adhd-autism-support:c	11
+N	idea-employability-young-people:c	3
+N	news-04c5efca72:c	23
+N	news-0edb062205:c	8
+N	news-2c19ee1a83:c	4
+N	news-32b613c360:c	15
+N	news-349cb54798:c	4
+N	news-506c038daa:c	13
+N	news-66e13ccebd:c	6
+N	news-6f050d677f:c	10
+N	news-807f1edcf6:c	7
+N	news-98a890d2ed:c	8
+N	news-c6dacd8825:c	15
+N	news-e158046cd0:c	12
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training | Online Course & Certification	
 Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-training-course/	30.65	200	1	1	course	0		General Data Protection Regulation (GDPR) training course | Online Course & Certification	
 Q	gdpr-staff:c	/course/data-protection-level-3-and-data-security-gdpr-training-certification/	30.55	200	1	1	course	0		Data Protection Level 3 and Data Security (GDPR) Training Certification | Online Course & 	
@@ -68,3 +82,17 @@ Q	ai-literacy:c	/course/foundations-of-artificial-intelligence-building-intellig
 Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning/	16.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning | Online Course & Certification	
 Q	open-source-ai:c	/course/machine-learning-course-with-python/	10.75	200	1	1	course	0		Machine Learning Course with Python | Online Course & Certification	
 Q	open-source-ai:c	/course/complete-python-machine-learning-data-science-fundamentals/	10.65	200	1	1	course	0		Complete Python Machine Learning & Data Science Fundamentals | Online Course & Certificati	
+Q	idea-adhd-autism-support:c	/course/teaching-sen-teaching-autism-adhd/	19.80	200	1	1	course	0		Teaching (SEN Teaching, Autism, ADHD) | Online Course & Certification	
+Q	idea-employability-young-people:c	/course/cv-writing-and-job-searching/	7.75	200	1	1	course	0		CV Writing and Job Searching | Studyhub	
+Q	news-04c5efca72:c	/course/diploma-in-change-management/	14.80	200	1	1	course	0		Change Manager Training - Studyhub	og-differs
+Q	news-0edb062205:c	/course/data-protection-gdpr-practitioner/	21.80	200	1	1	course	0		Data Protection (GDPR) Practitioner at QLS Level 3 | Online Course & Certification	
+Q	news-2c19ee1a83:c	/course/cv-writing-proofreading-and-interview-skills/	15.70	200	1	1	course	0		CV Writing, Proofreading and Interview Skills | Online Course & Certification	
+Q	news-32b613c360:c	/course/teaching-sen-teaching-autism-adhd/	19.80	200	1	1	course	0		Teaching (SEN Teaching, Autism, ADHD) | Online Course & Certification	
+Q	news-349cb54798:c	/course/primary-school-teacher-training/	7.80	200	1	1	course	0		Primary School Teacher Training | Online Course & Certification	
+Q	news-506c038daa:c	/course/health-mental-health-and-social-adult-care/	17.70	200	1	1	course	0		Health, Mental Health and Social (Adult) Care | Online Course & Certification	
+Q	news-66e13ccebd:c	/course/early-years-foundation-stage-eyfs-2/	31.70	200	1	1	course	0		Early Years Foundation Stage (EYFS Practitioner) - Level 2 & 3 Diploma | Online Course & C	
+Q	news-6f050d677f:c	/course/customer-service-environment/	11.85	200	1	1	course	0		Customer Service & Environment | Online Course & Certification	
+Q	news-807f1edcf6:c	/course/recruitment-consultant-level-5/	21.80	200	1	1	course	0		Recruitment Consultant Level 5 | Online Course & Certification	
+Q	news-98a890d2ed:c	/course/health-mental-health-and-social-adult-care/	17.70	200	1	1	course	0		Health, Mental Health and Social (Adult) Care | Online Course & Certification	
+Q	news-c6dacd8825:c	/course/artificial-intelligence-basics/	9.85	200	1	1	course	0		Artificial Intelligence Basics | Online Course & Certification	
+Q	news-e158046cd0:c	/course/sql-for-data-analytics-database-development/	11.70	200	1	1	course	0		SQL For Data Analytics & Database Development | Online Course	
