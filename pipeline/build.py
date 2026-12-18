@@ -785,6 +785,7 @@ def main():
     img_stats = insights.attach_images(NEWS, SITE)
     FEATURED = insights.featured_news(NEWS, OUT_OPPS, NOW)
     COMP = insights.competitor_opportunities(OUT_OPPS, BRANDS, DEMAND)
+    insights.attach_competitor_images(COMP, SITE)
     TSER = insights.trend_series(OUT_OPPS)
     sources = []
     for sid_, s in SRC.items():

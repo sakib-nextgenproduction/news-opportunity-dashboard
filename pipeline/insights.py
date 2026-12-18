@@ -280,3 +280,21 @@ def trend_series(opps):
 def collector_sources():
     d = _load(CD / 'news' / 'latest.json', {})
     return {r['source']: dict(r, at=d.get('collected_at')) for r in d.get('source_runs', [])}
+
+
+def attach_competitor_images(comp, site_dir):
+    """Add the collector's saved featured image to each competitor blog, and copy the files."""
+    idx = _load(CD / 'competitors' / 'images.json', {})
+    out = Path(site_dir) / 'media' / 'competitors'
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True, exist_ok=True)
+    n = 0
+    for r in comp.get('rows', []):
+        for c in r.get('competitors', []):
+            rec = idx.get(c.get('url'))
+            if rec and rec.get('file') and (ROOT / rec['file']).exists():
+                c['img'] = rec['file']
+                shutil.copy(ROOT / rec['file'], out / Path(rec['file']).name)
+                n += 1
+    comp['images'] = {'with_image': n, 'checked': len(idx)}
