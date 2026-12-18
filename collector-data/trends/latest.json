@@ -3808,7 +3808,7 @@
    "trend_kw": "cyber incident response plan",
    "weeks": 52,
    "avg12m": 1,
-   "last4w": 8,
+   "last4w": 10,
    "prior": 0,
    "zero_weeks": 50,
    "series": {
@@ -4341,7 +4341,7 @@
      0,
      0,
      13,
-     19
+     29
     ]
    }
   },
@@ -4349,7 +4349,7 @@
    "trend_kw": "end point assessment",
    "weeks": 52,
    "avg12m": 35,
-   "last4w": 29,
+   "last4w": 28,
    "prior": 36,
    "zero_weeks": 8,
    "series": {
@@ -4882,7 +4882,7 @@
      39,
      6,
      36,
-     36
+     33
     ]
    }
   },
@@ -5964,7 +5964,7 @@
      0,
      0,
      30,
-     27
+     26
     ]
    }
   },
@@ -6505,7 +6505,7 @@
      52,
      46,
      47,
-     40
+     39
     ]
    }
   },
@@ -7046,7 +7046,7 @@
      41,
      6,
      32,
-     31
+     32
     ]
    }
   },
@@ -7595,7 +7595,7 @@
    "trend_kw": "SEO for AI search",
    "weeks": 52,
    "avg12m": 16,
-   "last4w": 21,
+   "last4w": 20,
    "prior": 16,
    "zero_weeks": 35,
    "series": {
@@ -8128,7 +8128,7 @@
      0,
      6,
      40,
-     38
+     32
     ]
    }
   },

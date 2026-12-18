@@ -19,17 +19,17 @@ news ok aws-news 1
 news ok edsurge 13
 news ok elearning-industry 25
 news ok class-central 2
-news images 30 saved, 10 without image
+news images 46 saved, 14 without image
 crawl ok Janets {'index': 200, 'files': 21, 'failed_files': [], 'courses': 3581, 'posts': 227, 'verified_pages': 43}
-crawl ok One Education {'index': 200, 'files': 36, 'failed_files': [], 'courses': 5971, 'posts': 958, 'verified_pages': 59}
+crawl ok One Education {'index': 200, 'files': 36, 'failed_files': [], 'courses': 5913, 'posts': 958, 'verified_pages': 59}
 crawl ok Apex Learning {'index': 200, 'files': 18, 'failed_files': [], 'courses': 3191, 'posts': 299, 'verified_pages': 45}
 crawl ok HF Online {'index': 200, 'files': 24, 'failed_files': [], 'courses': 4153, 'posts': 360, 'verified_pages': 44}
-crawl ok Alpha Academy {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2518, 'posts': 444, 'verified_pages': 45}
-crawl ok Teachers Training {'index': 200, 'files': 3, 'failed_files': [], 'courses': 1217, 'posts': 87, 'verified_pages': 28}
+crawl ok Alpha Academy {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2517, 'posts': 444, 'verified_pages': 45}
+crawl ok Teachers Training {'index': 200, 'files': 3, 'failed_files': [], 'courses': 1218, 'posts': 87, 'verified_pages': 28}
 crawl ok John Academy {'index': 200, 'files': 5, 'failed_files': [], 'courses': 3177, 'posts': 483, 'verified_pages': 43}
 crawl ok NextGen Learning {'index': 200, 'files': 12, 'failed_files': [], 'courses': 1957, 'posts': 387, 'verified_pages': 56}
 crawl ok StudyHub {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2927, 'posts': 258, 'verified_pages': 40}
-crawl ok IOMH {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2366, 'posts': 182, 'verified_pages': 36}
+crawl ok IOMH {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2366, 'posts': 181, 'verified_pages': 36}
 crawl ok Thames College {'index': 200, 'files': 7, 'failed_files': [], 'courses': 5583, 'posts': 609, 'verified_pages': 45}
 crawl ok Coursegate {'index': 200, 'files': 11, 'failed_files': [], 'courses': 1860, 'posts': 145, 'verified_pages': 33}
 crawl ok Skill Up {'index': 200, 'files': 5, 'failed_files': [], 'courses': 3746, 'posts': 200, 'verified_pages': 39}

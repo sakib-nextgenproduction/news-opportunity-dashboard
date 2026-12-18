@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T09:45:08+00:00",
+ "collected_at": "2026-12-18T09:54:25+00:00",
  "runs": [
   {
    "geo": "GB",
@@ -30,6 +30,38 @@
  "items": [
   {
    "geo": "GB",
+   "query": "aiden markram",
+   "traffic": "200+",
+   "published": "2026-12-18T09:40:00Z",
+   "topic": "other",
+   "news": []
+  },
+  {
+   "geo": "GB",
+   "query": "kerch bridge attack",
+   "traffic": "1000+",
+   "published": "2026-12-18T09:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+     "source": "BBC"
+    },
+    {
+     "title": "Railway traffic suspended on Crimean Bridge as Ukraine targets key crossing again",
+     "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
+     "source": "The Kyiv Independent"
+    },
+    {
+     "title": "Missiles and drones attack Crimean Bridge again: explosions heard – video",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068294/",
+     "source": "Українська правда"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
    "query": "lhuan-dre pretorius",
    "traffic": "5000+",
    "published": "2026-12-18T09:20:00Z",
@@ -41,7 +73,7 @@
      "source": "BBC"
     },
     {
-     "title": "South Africa v England: first men’s cricket Test, day two – live",
+     "title": "(1) South Africa v England: first men’s cricket Test, day two – live",
      "url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
      "source": "The Guardian"
     },
@@ -127,7 +159,7 @@
   {
    "geo": "GB",
    "query": "cbbc",
-   "traffic": "100+",
+   "traffic": "200+",
    "published": "2026-12-18T09:20:00Z",
    "topic": "other",
    "news": [
@@ -221,50 +253,26 @@
    ]
   },
   {
-   "geo": "GB",
-   "query": "cancer",
-   "traffic": "2000+",
-   "published": "2026-12-18T09:00:00Z",
+   "geo": "US",
+   "query": "dolton mayor tiffany henyard",
+   "traffic": "200+",
+   "published": "2026-12-18T09:40:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-     "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-     "source": "CNBC"
+     "title": "Former Dolton Mayor Tiffany Henyard out on bond as federal indictments reveal new details of alleged corruption",
+     "url": "https://abc7chicago.com/post/former-dolton-mayor-tiffany-henyard-bond-federal-indictments-reveal-new-details-alleged-corruption/20173388/",
+     "source": "ABC7 Chicago"
     },
     {
-     "title": "An mRNA Vaccine Shows Promise for Bladder Cancer",
-     "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html",
-     "source": "The New York Times"
+     "title": "Former 'Super Mayor' indicted in embezzlement, 'glam squad' case",
+     "url": "https://www.usatoday.com/story/news/crime/2026/12/16/former-super-mayor-tiffany-henyard-indicted/93261709007/",
+     "source": "USA Today"
     },
     {
-     "title": "Moderna stock soars on early bladder cancer shot results",
-     "url": "https://finance.yahoo.com/healthcare/article/moderna-stock-soars-on-early-bladder-cancer-shot-results-131418080.html",
-     "source": "Yahoo Finance"
-    }
-   ]
-  },
-  {
-   "geo": "GB",
-   "query": "volodymyr zelenskyy",
-   "traffic": "10000+",
-   "published": "2026-12-18T08:50:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Ukraine's Zelenskiy says European response this week was like first day of the war",
-     "url": "https://www.reuters.com/world/ukraines-zelenskiy-says-european-response-this-week-was-like-first-day-war-2026-12-17/",
-     "source": "Reuters"
-    },
-    {
-     "title": "EU urges Ukraine to 'keep up pace' of reforms as new financing awaits",
-     "url": "https://www.euronews.com/2026/12/17/eu-urges-ukraine-to-keep-up-the-pace-of-reforms-as-fresh-financing-awaits",
-     "source": "Euronews.com"
-    },
-    {
-     "title": "Ukraine: President Zelenskyy says he wants peace and that US President is Trump taking 'Russia's side'",
-     "url": "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russias-side/live-80254829",
-     "source": "DW.com"
+     "title": "1 More Question: What took so long to indict Tiffany Henyard?",
+     "url": "https://wgntv.com/news/wgn-investigates/1-more-question/1-more-question-what-took-so-long-to-indict-tiffany-henyard/",
+     "source": "WGN-TV"
     }
    ]
   },
@@ -485,33 +493,9 @@
    ]
   },
   {
-   "geo": "US",
-   "query": "11",
-   "traffic": "100+",
-   "published": "2026-12-18T07:50:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "AirBaltic wins more time to secure rescue funding under Chapter 11",
-     "url": "https://www.reuters.com/legal/litigation/airbaltic-wins-more-time-secure-rescue-funding-under-chapter-11-2026-12-18/",
-     "source": "Reuters"
-    },
-    {
-     "title": "Latvian parliament speaker urges Lithuania to invest in airBaltic amid €175mn rescue",
-     "url": "https://www.intellinews.com/latvian-parliament-speaker-urges-lithuania-to-invest-in-airbaltic-amid-e175mn-rescue/",
-     "source": "IntelliNews"
-    },
-    {
-     "title": "Latvian prime minister floats rebranding of Air Baltic after restructuring",
-     "url": "https://www.flightglobal.com/airlines/2026/12/latvian-prime-minister-floats-rebranding-of-air-baltic-after-restructuring/",
-     "source": "FlightGlobal"
-    }
-   ]
-  },
-  {
    "geo": "IN",
    "query": "clat result 2027",
-   "traffic": "1000+",
+   "traffic": "5000+",
    "published": "2026-12-18T09:30:00Z",
    "topic": "other",
    "news": [
@@ -521,7 +505,7 @@
      "source": "Shiksha.com"
     },
     {
-     "title": "CLAT Result 2027 LIVE: NLUs Released Final Answer Key at consortiumofnlus.ac.in; Result & Scorecard Out Shortly",
+     "title": "CLAT Result 2027 (OUT) LIVE: NLUs Result and Final Answer Key Released at consortiumofnlus.ac.in; Result & Scorecard Out Shortly",
      "url": "https://www.jagranjosh.com/news/clat-result-2027-live-download-nlus-scorecard-final-answer-key-at-consortiumofnlus-ac-in-check-topper-name-cut-off-latest-updates-here-lb-206908",
      "source": "Jagran Josh"
     },
@@ -558,30 +542,6 @@
   },
   {
    "geo": "IN",
-   "query": "indw vs banw",
-   "traffic": "200+",
-   "published": "2026-12-18T09:30:00Z",
-   "topic": "other",
-   "news": [
-    {
-     "title": "Womens U19 Asia Cup 2026 Points Table: लीग स्टेज के मुकाबलों के बाद अंकतालिका, पाकिस्तान से आगे रहा भारत",
-     "url": "https://www.jansatta.com/khel/womens-u19-asia-cup-2026-points-table-indian-u19-women-cricket-team-ahead-of-pakistan-team-sri-lanka-cricket-team-bangladesh-cricket-team/4823404/",
-     "source": "Jansatta"
-    },
-    {
-     "title": "अंडर-19 विमेंस एशिया कप श्रीलंका ने बांग्लादेश को 3 विकेट से हराया, उमयांगना प्लेयर ऑफ द मैच रहीं",
-     "url": "https://www.bhaskarhindi.com/other/ander-19-womens-asia-kap-srilanka-ne-bangladesh-ko-3-wicket-se-haraya-umayangna-player-off-the-match-rahin-1405630",
-     "source": "दैनिक भास्कर हिन्दी"
-    },
-    {
-     "title": "INDW U19 vs BANW U19: एशिया कप सेमीफाइनल में टक्कर",
-     "url": "https://www.prabhatkhabar.com/live/indw-vs-banw-u19-asia-cup-semifinal-live-score-updates-dubai-hindi",
-     "source": "Prabhat Khabar"
-    }
-   ]
-  },
-  {
-   "geo": "IN",
    "query": "মহুয়া মৈত্র",
    "traffic": "200+",
    "published": "2026-12-18T09:30:00Z",
@@ -606,8 +566,32 @@
   },
   {
    "geo": "IN",
+   "query": "kerala jackpot",
+   "traffic": "2000+",
+   "published": "2026-12-18T09:20:00Z",
+   "topic": "other",
+   "news": [
+    {
+     "title": "Kerala lottery Dhanalekshmi DL-82 result today 16/12/2026: ₹1 cr first prize for DN 814011 | Check complete list",
+     "url": "https://www.onmanorama.com/news/kerala/2026/12/16/dhanalekshmi-dl-82-lottery-results-kerala-1-crore-first-prize-list-winners-live.html",
+     "source": "Onmanorama"
+    },
+    {
+     "title": "Kerala lottery result today, December 18: Suvarna Keralam SK-82 winning numbers, Rs 1 crore jackpot",
+     "url": "https://english.mathrubhumi.com/news/kerala/kerala-lottery-suvarna-keralam-sk-82-result-today-december-18-2026-winning-numbers-o3orx2y2",
+     "source": "Mathrubhumi English"
+    },
+    {
+     "title": "Kerala Lottery results Samrudhi SM-85 weekly lottery Sunday (December 13, 2026) winner list and how to claim prizes",
+     "url": "https://www.theweek.in/kerala-lottery-results/lucky-draw/2026/12/13/kerala-lottery-result-samrudhi-sm-weekly-list-of-winners-claim-prizes-every-sunday-draw-rs-1-crore-first-prize-30-lakh-second-prize-5-lakh-third-prize.html",
+     "source": "The Week"
+    }
+   ]
+  },
+  {
+   "geo": "IN",
    "query": "പത്മജ വേണുഗോപാല്",
-   "traffic": "200+",
+   "traffic": "500+",
    "published": "2026-12-18T09:20:00Z",
    "topic": "other",
    "news": [
@@ -686,25 +670,25 @@
   },
   {
    "geo": "IN",
-   "query": "golmaal",
+   "query": "സൗദി അറേബ്യ",
    "traffic": "200+",
-   "published": "2026-12-18T09:10:00Z",
+   "published": "2026-12-18T09:00:00Z",
    "topic": "other",
    "news": [
     {
-     "title": "गोलमाल 5 का ट्रेलर रिलीज, देखकर हंसी से हो जाएंगे लोट-पोट, अजय देवगन के साथ हुआ 'गोलमाल'",
-     "url": "https://www.indiatv.in/entertainment/bollywood/golmaal-5-trailer-released-it-will-leave-you-rolling-with-laughter-ajay-devgn-gets-caught-up-in-some-golmaal-2026-12-18-1260359",
-     "source": "India TV Hindi"
+     "title": "യമനിലെ താഇസ് ഗവർണറേറ്റിലേക്ക് അടിയന്തര സഹായവുമായി സൗദി അറേബ്യ; കുടിവെള്ളവും ഇന്ധനവും എത്തിക്കും",
+     "url": "https://marunadanmalayalee.com/saudi-arabia/news-saudi-arabia/news-874367",
+     "source": "Marunadan Malayali"
     },
     {
-     "title": "Golmaal 5 Trailer Review: कॉमेडी के नाम पर पकाई बीरबल की खिचड़ी, गंजे विलेन बनकर छाए अक्षय, फीकी पड़ी 'गोलमाल' मंडली",
-     "url": "https://www.aajtak.in/entertainment/bollywood-news/story/golmaal-5-trailer-review-akshay-kumar-surprises-horror-drama-ajay-devgn-villain-rohit-shetty-repeat-comedy-tmovh-dskc-2724755-2026-12-18",
-     "source": "AajTak"
+     "title": "കൈവിടില്ലെന്ന് സൗദി! യമൻ ജനതയ്ക്ക് കരുത്തായി അടിയന്തര പാക്കേജ്; കുടിവെള്ളവും ഡീസലും എത്തിച്ച് സൗദി അറേബ്യ",
+     "url": "https://www.expresskerala.com/news/saudi-arabia-pledges-not-to-abandon-the-people-of-yemen-an-emergency-aid-package-provides-vital-support-saudi-arabia-delivers-drinking-water-and-diesel.html",
+     "source": "Express Kerala"
     },
     {
-     "title": "सलमान खान की 'भांजी' बनी अजय देवगन की हिरोइन! जानिए 27 साल 'गायब' रहने के बाद कैसे मारी Golmaal 5 में एंट्री",
-     "url": "https://www.zeenews.com/entertainment/article-salman-khan-movie-kid-zoya-afroz-set-to-pair-opposite-ajay-devgn-in-rohit-shetty-golmaal-5-3428367",
-     "source": "Zee News"
+     "title": "ദിവസവും മൂന്ന് ലക്ഷം ലിറ്റർ വെള്ളം; യമനിലേക്ക് സൗദിയുടെ അടിയന്തര സഹായം",
+     "url": "https://www.mediaoneonline.com/gulf/saudi-arabia/300000-liters-of-water-daily-saudi-arabias-emergency-aid-to-yemen-347926",
+     "source": "Media One"
     }
    ]
   },
@@ -865,11 +849,6 @@
      "source": "The Hollywood Reporter India"
     },
     {
-     "title": "EXCLUSIVE: Sharad Kelkar discusses the challenge of making thrillers for an audience familiar with global content ahead of Chor Nikal Ke Bhaga 2 release",
-     "url": "https://www.bollywoodhungama.com/news/features/exclusive-sharad-kelkar-discusses-the-challenge-of-making-thrillers-for-an-audience-familiar-with-global-content-ahead-of-chor-nikal-ke-bhaga-2-release/",
-     "source": "Bollywood Hungama"
-    },
-    {
      "title": "Chor Nikal Ke Bhaga 2 (2026) Recap & Ending Explained - Does Neha escape arrest again?",
      "url": "https://www.thereviewgeek.com/chornikalkebhaga2-endingexplained/",
      "source": "The Review Geek"
@@ -903,7 +882,7 @@
   {
    "geo": "AU",
    "query": "armaguard",
-   "traffic": "500+",
+   "traffic": "1000+",
    "published": "2026-12-18T08:40:00Z",
    "topic": "other",
    "news": [
@@ -937,14 +916,14 @@
      "source": "People.com"
     },
     {
+     "title": "Melissa McCarthy's emotional reaction to Golden Globes honor",
+     "url": "https://www.yahoo.com/entertainment/videos/melissa-mccarthys-emotional-reaction-golden-092302918.html",
+     "source": "Yahoo"
+    },
+    {
      "title": "‘Golden Eve’ Red Carpet: Sylvester Stallone, Melissa McCarthy, Anthony Ippolito & More",
      "url": "https://deadline.com/gallery/golden-eve-red-carpet-sylvester-stallone-melissa-mccarthy-kathryn-hahn-more/",
      "source": "Deadline"
-    },
-    {
-     "title": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More",
-     "url": "https://wwd.com/fashion-news/fashion-scoops/gallery/golden-globes-2027-golden-eve-red-carpet-style-photos-1239504101/",
-     "source": "WWD"
     }
    ]
   },
@@ -980,11 +959,6 @@
    "topic": "ai_it",
    "news": [
     {
-     "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-     "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-     "source": "The Hacker News"
-    },
-    {
      "title": "iCloud Private Relay is leaky again in iOS 27.3",
      "url": "https://appleinsider.com/articles/26/12/15/icloud-private-relay-is-leaky-again-in-ios-273",
      "source": "AppleInsider"
@@ -993,6 +967,11 @@
      "title": "iOS 27.3 Springs a Familiar Leak: iCloud Private Relay Not Private Again",
      "url": "https://www.cnet.com/tech/mobile/ios-27-3-icloud-private-relay-leak/",
      "source": "CNET"
+    },
+    {
+     "title": "Paying for iCloud+ privacy? Your iPhone may be giving you away",
+     "url": "https://www.pcquest.com/security-products/paying-for-icloud-privacy-your-iphone-may-be-giving-you-away-12913713",
+     "source": "PCQuest"
     }
    ]
   },
@@ -1038,9 +1017,9 @@
      "source": "cwibc.co.id"
     },
     {
-     "title": "Marvel's Black Widow: A Post-Avengers: Endgame Prequel?",
-     "url": "https://www.yahoo.com/entertainment/videos/marvels-black-widow-post-avengers-180000204.html",
-     "source": "Yahoo"
+     "title": "Black Widow Establishes Florence Pughs Role in Marvels Future",
+     "url": "https://bsinews.id/en/black-widow-florence-pugh-marvel",
+     "source": "bsinews.id"
     }
    ]
   },
@@ -1105,14 +1084,14 @@
      "source": "Business in Vancouver"
     },
     {
-     "title": "B.C. government reverses legal policy on First Nations lawsuits",
-     "url": "https://globalnews.ca/news/12193714/bc-government-legal-policy-first-nations-lawsuits/",
-     "source": "Global News"
-    },
-    {
      "title": "Rescinding of Civil Litigation Directives is Political Theatre that Signals a Return to Adversarial Approaches",
      "url": "https://www.newswire.ca/fr/news-releases/rescinding-of-civil-litigation-directives-is-political-theatre-that-signals-a-return-to-adversarial-approaches-895099567.html",
      "source": "PR Newswire Canada"
+    },
+    {
+     "title": "B.C. Conservatives to let government lawyers argue Indigenous title is ‘extinguished’",
+     "url": "https://vancouversun.com/news/bc-conservatives-move-to-allow-government-lawyers-to-argue-extinguishment-of-indigenous-title/",
+     "source": "Vancouver Sun"
     }
    ]
   },

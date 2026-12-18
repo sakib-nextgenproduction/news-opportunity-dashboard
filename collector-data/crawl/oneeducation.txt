@@ -1,4 +1,4 @@
-BRAND	www.oneeducation.org.uk	index:200	courses:5971	posts:958
+BRAND	www.oneeducation.org.uk	index:200	courses:5913	posts:958
 H	course-sitemap.xml	200	199
 H	course-sitemap10.xml	200	200
 H	course-sitemap11.xml	200	200
@@ -40,9 +40,9 @@ N	gdpr-staff:c	16
 N	copilot-work:c	2
 N	agentic-ai:c	5
 N	ai-teachers:b	2
-N	ect-induction:c	47
+N	ect-induction:c	46
 N	ect-induction:b	1
-N	essential-digital-skills:c	8
+N	essential-digital-skills:c	7
 N	essential-digital-skills:b	2
 N	essential-digital-skills:s1	1
 N	essential-digital-skills:s4	1
@@ -57,9 +57,9 @@ N	eyfs-framework:b	18
 N	ai-cyber-defence:c	11
 N	ai-cyber-defence:s1	1
 N	ai-cyber-defence:s3	2
-N	ai-search-seo:c	29
+N	ai-search-seo:c	22
 N	ai-search-seo:b	1
-N	ai-video-tools:c	10
+N	ai-video-tools:c	9
 N	ai-video-tools:s1	2
 N	ai-video-tools:s2	2
 N	ai-literacy:c	2
@@ -85,8 +85,8 @@ Q	ect-induction:c	/course/teacher-training/	5.90	200	1	1	course	0		Teacher Train
 Q	ect-induction:c	/course/teaching-assistant-2/	5.85	200	1	1	course	0		Teaching Assistant Training Course – One Education	
 Q	ect-induction:b	/reasons-to-become-a-nursery-teacher/	17.70	200	1	1	post	0	2026-02-03	Top 10 Reasons To Become A Nursery Teacher In 2025	
 Q	essential-digital-skills:c	/course/digital-skills-for-teachers/	8.80	200	1	1	course	0		Digital Skills for Teachers – One Education	
-Q	essential-digital-skills:c	/course/digital-marketing-advanced-skills/	8.80	200	1	1	course	0		Digital Marketing Advanced Skills – One Education	
 Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills ICT | CPD Accredited – One Education	og-differs
+Q	essential-digital-skills:c	/course/essential-it-skills/	5.85	200	1	1	course	0		Essential IT Skills – One Education	
 Q	essential-digital-skills:b	/digital-skills/	9.90	200	1	1	post	0	2026-02-17	Digital Skills: The Ultimate Guide to Grow Your Career – One Education	
 Q	essential-digital-skills:b	/basic-computer-skills/	9.85	200	1	1	post	0	2026-02-02	21 Basic Computer Skills Everyone Should Learn (For Work & Daily Use) – One Education	og-differs
 Q	essential-digital-skills:s1	/basic-computer-skills/	23.85	200	1	1	post	0	2026-02-02	21 Basic Computer Skills Everyone Should Learn (For Work & Daily Use) – One Education	og-differs
@@ -116,9 +116,9 @@ Q	ai-cyber-defence:c	/course/cyber-security-fundamentals/	5.85	200	1	1	course	0	
 Q	ai-cyber-defence:s1	/big-data-security-management-best-practices-for-threat-detection-and-mitigation/	11.45	200	1	1	post	0	2026-06-13	Big Data Security Management: Threat Detection and Mitigation – One Education	
 Q	ai-cyber-defence:s3	/tips-for-starting-your-cyber-security-analyst-career/	21.60	200	1	1	post	0	2024-06-26	5 Tips for Starting Your Cyber Security Analyst Career – One Education	
 Q	ai-cyber-defence:s3	/cyber-security-career-with-no-experience-a-straightforward-guide/	21.55	200	1	1	post	0	2025-07-26	Cyber Security Career with No Experience: A Straightforward Guide – One Education	
-Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0		Search Engine Optimisation - SEO | Online Course	
 Q	ai-search-seo:c	/course/seo-search-engine-optimization-specialist/	21.75	200	1	1	course	0		SEO (Search Engine Optimization) Specialist – One Education	
 Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation/	21.75	200	1	1	course	0		SEO – Master Search Engine Optimisation – One Education	
+Q	ai-search-seo:c	/course/seo-and-digital-media-marketing-diploma/	14.70	200	1	1	course	0		Digital Media Marketing and SEO course-One Education	og-differs
 Q	ai-search-seo:b	/can-ai-generated-content-hurt-your-search-ranking/	11.60	200	1	1	post	0	2023-12-17	Can AI-Generated Content Hurt Your Search Ranking? – One Education	
 Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing – One Education	
 Q	ai-video-tools:c	/course/video-editing-strategy/	5.85	200	1	1	course	0		Video Editing Strategy – One Education	

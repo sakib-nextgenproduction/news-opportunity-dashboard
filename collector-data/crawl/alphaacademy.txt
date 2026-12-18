@@ -1,4 +1,4 @@
-BRAND	www.alphaacademy.org	index:200	courses:2518	posts:444
+BRAND	www.alphaacademy.org	index:200	courses:2517	posts:444
 H	course-sitemap.xml	200	997
 H	course-sitemap2.xml	200	998
 H	course-sitemap3.xml	200	528
@@ -9,7 +9,7 @@ N	copilot-work:c	3
 N	agentic-ai:c	4
 N	agentic-ai:s4	1
 N	ai-teachers:b	2
-N	ect-induction:c	17
+N	ect-induction:c	18
 N	ect-induction:b	1
 N	essential-digital-skills:c	6
 N	post-quantum:c	1
@@ -18,13 +18,13 @@ N	ai-course:c	18
 N	data-centre-technician:c	17
 N	eyfs-framework:c	5
 N	ai-cyber-defence:c	11
-N	ai-search-seo:c	21
+N	ai-search-seo:c	20
 N	ai-search-seo:s4	1
 N	ai-video-tools:c	6
 N	ai-video-tools:b	1
 N	ai-video-tools:s1	1
 N	ai-literacy:b	1
-N	regulated-qualifications:c	175
+N	regulated-qualifications:c	174
 N	open-source-ai:c	16
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Alpha Academy	
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-diploma/	34.75	200	1	1	course	0		Cyber Security Awareness Training Diploma | Alpha Academy	

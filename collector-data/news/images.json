@@ -288,5 +288,443 @@
   "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
   "w": 640,
   "h": 336
+ },
+ "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266": {
+  "page": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week": {
+  "page": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/0d8a13b42e0e.webp",
+  "source_image": "https://i.guim.co.uk/img/media/c3fef15132c15b17ff0a61aae290e8b029d26e71/142_0_3331_2666/master/3331.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=19e71419a681d35539dcdf9576b2eb03",
+  "w": 640,
+  "h": 336
+ },
+ "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592": {
+  "page": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/": {
+  "page": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/1fd9096066a5.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
+  "w": 640,
+  "h": 427
+ },
+ "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o": {
+  "page": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/e223a2c59c34.webp",
+  "source_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": {
+  "page": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/7557cda06207.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800",
+  "w": 640,
+  "h": 427
+ },
+ "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/": {
+  "page": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/b5db69034a8d.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
+  "w": 640,
+  "h": 405
+ },
+ "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494": {
+  "page": "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://elearningindustry.com/the-state-of-ld-maturity-report-ebook-launch": {
+  "page": "https://elearningindustry.com/the-state-of-ld-maturity-report-ebook-launch",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/d3695db6fa6d.webp",
+  "source_image": "https://cdn.elearningindustry.com/wp-content/uploads/2026/12/The-State-Of-LD-Maturity-Report-eBook-Launch.jpg",
+  "w": 640,
+  "h": 426
+ },
+ "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/": {
+  "page": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/25955f319181.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
+  "w": 640,
+  "h": 407
+ },
+ "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/": {
+  "page": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/c8730a398a65.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+  "w": 640,
+  "h": 336
+ },
+ "https://elearningindustry.com/lms-reports-the-key-reporting-features-analytics-enterprise-organizations-need": {
+  "page": "https://elearningindustry.com/lms-reports-the-key-reporting-features-analytics-enterprise-organizations-need",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/918dc5c0bed9.webp",
+  "source_image": "https://cdn.elearningindustry.com/wp-content/uploads/2026/12/d49ad70992a44dfad79779cccffec8a6.jpeg",
+  "w": 640,
+  "h": 359
+ },
+ "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/": {
+  "page": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/20d7738e2d90.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+  "w": 640,
+  "h": 427
+ },
+ "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": {
+  "page": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/68b223ca4c39.webp",
+  "source_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__EmbeddingGemma-Biome.width-1300.png",
+  "w": 640,
+  "h": 360
+ },
+ "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/": {
+  "page": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/fbd471c91c49.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
+  "w": 640,
+  "h": 360
+ },
+ "https://openai.com/index/global-post-election-report": {
+  "page": "https://openai.com/index/global-post-election-report",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/7379159793ef.webp",
+  "source_image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+  "w": 640,
+  "h": 360
+ },
+ "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/": {
+  "page": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/679925a0c295.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft.jpeg",
+  "w": 640,
+  "h": 360
+ },
+ "https://elearningindustry.com/how-businesses-can-implement-an-effective-customer-education-strategy": {
+  "page": "https://elearningindustry.com/how-businesses-can-implement-an-effective-customer-education-strategy",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/391d2438bce0.webp",
+  "source_image": "https://cdn.elearningindustry.com/wp-content/uploads/2026/12/shutterstock_2613914597-1024x598.jpg",
+  "w": 640,
+  "h": 374
+ },
+ "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290": {
+  "page": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam": {
+  "page": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/dd59bb9586aa.webp",
+  "source_image": "https://i.guim.co.uk/img/media/434aa4aecd14c13dcc5542b4e7e0cede2117273c/0_0_1130_904/master/1130.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2868965fcc3ea6138c5821aa873113ff",
+  "w": 640,
+  "h": 336
+ },
+ "https://elearningindustry.com/lms-for-customer-training-use-cases-features-and-how-to-choose-the-right-platform": {
+  "page": "https://elearningindustry.com/lms-for-customer-training-use-cases-features-and-how-to-choose-the-right-platform",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/c8ff02b361d0.webp",
+  "source_image": "https://cdn.elearningindustry.com/wp-content/uploads/2026/12/LMS-For-Customer-Training-Use-Cases-Features-And-How-To-Choose-The-Right-Platform.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission": {
+  "page": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/6a383742a38d.webp",
+  "source_image": "https://i.guim.co.uk/img/media/bf83f57cae3fc83bbc4f6febd796355ec3038e10/312_0_2502_2001/master/2502.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dfc97435d52234f7b75b7350f16f0597",
+  "w": 640,
+  "h": 336
+ },
+ "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/": {
+  "page": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/70c82f599921.webp",
+  "source_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+  "w": 640,
+  "h": 320
+ },
+ "https://www.gov.uk/government/publications/recruitment-resources-for-initial-teacher-training-providers": {
+  "page": "https://www.gov.uk/government/publications/recruitment-resources-for-initial-teacher-training-providers",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/b51eb74b7835.webp",
+  "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+  "w": 640,
+  "h": 336
+ },
+ "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049": {
+  "page": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.classcentral.com/report/codesignal-coding-tests/": {
+  "page": "https://www.classcentral.com/report/codesignal-coding-tests/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/1e02aca777f5.webp",
+  "source_image": "https://www.classcentral.com/report/wp-content/uploads/2026/12/codesignal-coding-tests-banner.png",
+  "w": 640,
+  "h": 320
+ },
+ "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs": {
+  "page": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/e36e1dc61921.webp",
+  "source_image": "https://i.guim.co.uk/img/media/f271984770f0267a43bddb14081b0c2984924a64/50_15_2854_2283/master/2854.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=38b1e5bba1c2ce3e7eac4dd226127a36",
+  "w": 640,
+  "h": 336
+ },
+ "https://www.computerweekly.com/news/366655999/Commvault-AI-driven-enterprises-must-rethink-cyber-recovery-as-continuous-process": {
+  "page": "https://www.computerweekly.com/news/366655999/Commvault-AI-driven-enterprises-must-rethink-cyber-recovery-as-continuous-process",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/faf06c8ff243.webp",
+  "source_image": "https://www.computerweekly.com/visuals/ComputerWeekly/HeroImages/Dubai-skyline-day-UAE-IRStone-adobe.jpg",
+  "w": 640,
+  "h": 213
+ },
+ "https://www.computerweekly.com/news/366655909/Political-pressure-used-again-to-force-legislation-to-overturn-more-subpostmaster-convictions": {
+  "page": "https://www.computerweekly.com/news/366655909/Political-pressure-used-again-to-force-legislation-to-overturn-more-subpostmaster-convictions",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/e141a530c296.webp",
+  "source_image": "https://www.computerweekly.com/visuals/ComputerWeekly/HeroImages/Post-Office-sign-on-post-box-Sinan-adobe.jpg",
+  "w": 640,
+  "h": 213
+ },
+ "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186": {
+  "page": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o": {
+  "page": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/b7862217bd52.webp",
+  "source_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.bbc.co.uk/news/articles/c3pw4glkp202o": {
+  "page": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/c15cad6f2dd8.webp",
+  "source_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else": {
+  "page": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/0ca2da74204f.webp",
+  "source_image": "https://images.ctfassets.net/eflsecw4kznd/1BXS15mqvwHzSS4ORcRA2W/12c405ab3f8fc802cb53a3d864a6e09f/shutterstock_2577465591.jpg?w=1200",
+  "w": 640,
+  "h": 427
+ },
+ "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165": {
+  "page": "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.bbc.co.uk/news/articles/cr782p8756ggo": {
+  "page": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/cefe6658d205.webp",
+  "source_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146": {
+  "page": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://elearningindustry.com/thought-leader-qa-discussing-why-ai-makes-strategic-ld-non-negotiable-with-david-james": {
+  "page": "https://elearningindustry.com/thought-leader-qa-discussing-why-ai-makes-strategic-ld-non-negotiable-with-david-james",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/8416e789c510.webp",
+  "source_image": "https://cdn.elearningindustry.com/wp-content/uploads/2026/12/eLearning-Trailblazer_David-James.png",
+  "w": 640,
+  "h": 359
+ },
+ "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools": {
+  "page": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/0f0c0fb8ebca.webp",
+  "source_image": "https://i.guim.co.uk/img/media/a2822da8cc25563517dfe9429eba3429a8fd42f8/554_0_4990_3993/master/4990.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0c8e603a6b16e215dea5b58ccd72c507",
+  "w": 640,
+  "h": 336
+ },
+ "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california": {
+  "page": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/3292557a0d55.webp",
+  "source_image": "https://i.guim.co.uk/img/media/4d2f46cb73e869174dbbe9bb140d67ea4497db23/646_0_6829_5464/master/6829.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=57aa36862a8fd0136c6d4be439200e9d",
+  "w": 640,
+  "h": 336
+ },
+ "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/": {
+  "page": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/29f276b729dc.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show": {
+  "page": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/89e5c34f5b2b.webp",
+  "source_image": "https://i.guim.co.uk/img/media/f08bc69f7c287bc38d47c342528b604b2f0d869b/178_0_1875_1500/master/1875.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=73b74d57cc5546ba4e3e9e83de517d4e",
+  "w": 640,
+  "h": 336
+ },
+ "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115": {
+  "page": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105": {
+  "page": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": {
+  "page": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/0b0d32334bf4.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers": {
+  "page": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/46bea58caf21.webp",
+  "source_image": "https://i.guim.co.uk/img/media/a91116248ad92cefa51ff5c66284c810ca203ccd/336_0_3329_2663/master/3329.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d3130ce48c0abce2f6086176f3e312b6",
+  "w": 640,
+  "h": 336
+ },
+ "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077": {
+  "page": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/": {
+  "page": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/49d14c1f92e5.webp",
+  "source_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety": {
+  "page": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/dba64e12b8b4.webp",
+  "source_image": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4bcad3d2f770b5e37ae4005aa1720c47",
+  "w": 640,
+  "h": 336
+ },
+ "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/": {
+  "page": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/a37920c92225.webp",
+  "source_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
+  "w": 640,
+  "h": 320
+ },
+ "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008": {
+  "page": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/": {
+  "page": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/c2431685fe9b.webp",
+  "source_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
+  "w": 640,
+  "h": 320
+ },
+ "https://www.gov.uk/government/publications/epa-qualification-level-conditions-and-requirements": {
+  "page": "https://www.gov.uk/government/publications/epa-qualification-level-conditions-and-requirements",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/ef44ce5afb45.webp",
+  "source_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+  "w": 640,
+  "h": 336
+ },
+ "https://www.computerweekly.com/news/366655907/Liverpool-fans-caught-up-in-third-party-breach": {
+  "page": "https://www.computerweekly.com/news/366655907/Liverpool-fans-caught-up-in-third-party-breach",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/3055f4567f1d.webp",
+  "source_image": "https://www.computerweekly.com/visuals/ComputerWeekly/HeroImages/Liverpool-FC-Anfield-stadium-1-Have-a-nice-day-adobe.jpg",
+  "w": 640,
+  "h": 213
+ },
+ "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/": {
+  "page": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/e5d3209b7348.webp",
+  "source_image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/HitachiSocialCard-1200-2.png?resize=1200,600",
+  "w": 640,
+  "h": 320
+ },
+ "https://www.computerweekly.com/news/366655941/UK-must-plan-better-to-combat-evolving-ransomware-threat": {
+  "page": "https://www.computerweekly.com/news/366655941/UK-must-plan-better-to-combat-evolving-ransomware-threat",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/fdc72479919f.webp",
+  "source_image": "https://www.computerweekly.com/visuals/ComputerWeekly/HeroImages/security-ransomware-conceptw-adobe.jpg",
+  "w": 640,
+  "h": 213
+ },
+ "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017": {
+  "page": "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/": {
+  "page": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/466db88afb32.webp",
+  "source_image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
+  "w": 640,
+  "h": 320
+ },
+ "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/": {
+  "page": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/cae0bbd1e356.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://elearningindustry.com/keep-ai-assisted-course-updates-reviewable": {
+  "page": "https://elearningindustry.com/keep-ai-assisted-course-updates-reviewable",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "file": "media/news/9ff0989cd7bb.webp",
+  "source_image": "https://cdn.elearningindustry.com/wp-content/uploads/2026/12/shutterstock_4233111525.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969": {
+  "page": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
+  "checked": "2026-12-18T09:54:25+00:00",
+  "error": "robots.txt disallows the article page"
  }
 }
