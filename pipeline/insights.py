@@ -80,14 +80,14 @@ def featured_news(news, opps, now):
         members = [n for n in pool if (n.get('event') or n['id']) == ev]
         group = by_event.get(ev, members)
         pubs = sorted({g['publisher'] for g in group})
-        rep = sorted(members, key=lambda n: (1 if n.get('img') else 0, 1 if n['region'] == 'global' else 0, n['published']), reverse=True)[0]
-        age_h = (now - _ts(rep['published'])).total_seconds() / 3600
+        recent = [g for g in group if (now - (_ts(g['published']) or now)).total_seconds() <= 72 * 3600] or members
+        rep = sorted(recent, key=lambda n: (1 if n.get('img') else 0, 1 if n['region'] == 'global' else 0, n['published']), reverse=True)[0]
+        age_h = min((now - _ts(g['published'])).total_seconds() for g in members) / 3600
         score = (3 * min(len(pubs), 4)
                  + (2 if any(g['region'] == 'global' for g in group) else 0)
                  + (3 if age_h <= 24 else 2 if age_h <= 48 else 1 if age_h <= 72 else 0)
                  + (2 if ev in linked else 0)
-                 + {'high': 1, 'medium': 0.5}.get(rep.get('uk'), 0)
-                 + (1 if rep.get('img') else 0))
+                 + {'high': 1, 'medium': 0.5}.get(rep.get('uk'), 0))
         why = []
         if len(pubs) > 1:
             why.append(f'{len(pubs)} publishers covered it')
