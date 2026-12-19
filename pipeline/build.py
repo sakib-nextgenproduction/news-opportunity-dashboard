@@ -178,8 +178,13 @@ REVIEW_REJECT = {
     '/course/python-tensorflow-deep-dive-into-machine-learning-ai/': 'Programming-heavy; wrong level for career changers',
     '/course/python-tensorflow-deep-dive-into-machine-learning/': 'Programming-heavy; wrong level for career changers',
     '/essential-digital-tools-international-students-uk/': 'International-student tools, different intent',
-    '/online-safety-for-kids/': "Children's online safety, different audience",
-    '/online-safety-for-children/': "Children's online safety, different audience",
+    'essential-digital-skills:s2|/online-safety-for-kids/': "Children's online safety, different audience",
+    'essential-digital-skills:s2|/online-safety-for-children/': "Children's online safety, different audience",
+    'stroke-signs:c|/course/emergency-paediatric-first-aid/': 'Paediatric first aid, wrong audience for adult stroke',
+    'stroke-signs:c|/course/sports-emergency-first-aid/': 'Sports first aid, narrower audience',
+    'stroke-signs:b|/heat-exhaustion-vs-heat-stroke-symptoms-treatment-and-prevention/': 'Heat stroke, a different condition from a stroke',
+    'ai-chatbots-children:c|/course/e-safety-for-it-support-admins-digital-infrastructure-roles/': 'E-safety for IT support staff, wrong audience',
+    'ai-marketing:c|/course/sales-marketing-business-development-mastery-bundle-with-digital-strategies-and-ai-tools/': 'Broad sales bundle, weaker fit than a digital marketing with AI course',
     '/health-safety-online-training-to-reduce-workplace-accidents/': 'Health and safety, unrelated',
     '/the-essentials-of-digital-marketing-strategies-channels-and-core-principles/': 'Digital marketing, different intent',
     'essential-digital-skills:s1|/the-basics-of-computer-networking-understanding-how-networks-communicate/': 'Networking, not basic computer skills',
@@ -202,6 +207,8 @@ import re as _re
 def _review(qid, path):
     if qid.startswith('ai-governance:c') and 'project-management' in path:
         return 'Project management course, not AI governance'
+    if qid.startswith('stroke-signs:c') and ('paediatric' in path or 'pediatric' in path):
+        return 'Paediatric first aid, wrong audience for adult stroke'
     return None
 
 DISCONTINUED = [re.compile(x['pattern'], re.I) for x in json.load(open(DATA / 'catalogue_exclusions.json')).get('discontinued', [])] \
