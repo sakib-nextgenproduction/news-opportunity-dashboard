@@ -29,6 +29,7 @@ N	data-analyst-career:b	1
 N	stroke-signs:c	18
 N	ai-chatbots-children:c	8
 N	ai-marketing:c	14
+N	ai-in-healthcare:s2	1
 N	idea-adhd-autism-support:c	11
 N	idea-employability-young-people:c	3
 N	idea-employment-rights-managers:c	7
@@ -133,6 +134,7 @@ Q	ai-chatbots-children:c	/course/diploma-in-online-aviation-management-safety/	1
 Q	ai-marketing:c	/course/digital-marketing-5/	11.85	200	1	1	course	0		Digital Marketing Online Course & Certification - Studyhub	
 Q	ai-marketing:c	/course/professional-digital-marketing-diploma/	11.80	200	1	1	course	0		Professional Digital Marketing Diploma | Studyhub	
 Q	ai-marketing:c	/course/digital-marketing-business-tips/	11.80	200	1	1	course	0		Digital Marketing Business Tips | Online Course & Certification	
+Q	ai-in-healthcare:s2	/caldicott-principles-ethical-considerations-in-patient-data-handling/	11.60	200	1	1	post	0	2024-07-15	Caldicott Principles: Ethical Considerations in Patient Data Handling | Studyhub	
 Q	idea-adhd-autism-support:c	/course/teaching-sen-teaching-autism-adhd/	19.80	200	1	1	course	0		Teaching (SEN Teaching, Autism, ADHD) | Online Course & Certification	
 Q	idea-employability-young-people:c	/course/cv-writing-and-job-searching/	7.75	200	1	1	course	0		CV Writing and Job Searching | Studyhub	
 Q	idea-employment-rights-managers:c	/course/uk-employment-law-practitioner/	11.80	200	1	1	course	0		UK Employment Law Practitioner | Online Course & Certification	

@@ -38,6 +38,7 @@ N	stroke-signs:c	58
 N	stroke-signs:b	1
 N	ai-chatbots-children:c	17
 N	ai-marketing:c	49
+N	ai-in-healthcare:b	2
 N	idea-adhd-autism-support:c	19
 N	idea-employability-young-people:c	6
 N	idea-ai-for-ld-teams:c	3
@@ -157,6 +158,8 @@ Q	ai-chatbots-children:c	/course/care-planning-and-record-keeping-health-safety-
 Q	ai-marketing:c	/course/sales-marketing-business-development-mastery-bundle-with-digital-strategies-and-ai-tools/	23.40	200	1	1	course	0		Sales, Marketing & Business Development Mastery Bundle - Digital Strategies & AI Tools	
 Q	ai-marketing:c	/course/social-media-digital-marketing-training/	17.75	200	1	1	course	0		Social Media & Digital Marketing Training | Thames College	
 Q	ai-marketing:c	/course/social-media-marketing-and-digital-marketing-masterclass/	17.70	200	1	1	course	0		Social Media Marketing and Digital Marketing Masterclass | Thames College	
+Q	ai-in-healthcare:b	/what-healthcare-professionals-say-about-ai-in-medicine/	21.60	200	1	1	post	0	2026-03-04	What Healthcare Professionals Say About AI in Medicine | Thames College	
+Q	ai-in-healthcare:b	/expert-views-the-role-of-ai-in-healthcare-innovation/	21.55	200	1	1	post	0	2026-03-27	Expert Views: The Role of AI in Healthcare Innovation | Thames College	
 Q	idea-adhd-autism-support:c	/course/autism/	9.95	200	1	1	course	0		Autism Awareness Course Online	
 Q	idea-employability-young-people:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing | Thames College	
 Q	idea-ai-for-ld-teams:c	/course/instructional-design-pro-part-3/	11.75	200	1	1	course	0		Instructional Design Pro (Part 3) | Thames College	

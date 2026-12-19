@@ -1,6 +1,6 @@
-BRAND	theteacherstraining.com	index:200	courses:1228	posts:90
+BRAND	theteacherstraining.com	index:200	courses:1229	posts:90
 H	course-sitemap.xml	200	1001
-H	course-sitemap2.xml	200	228
+H	course-sitemap2.xml	200	229
 H	post-sitemap.xml	200	91
 N	cyber-awareness:c	1
 N	gdpr-staff:c	8

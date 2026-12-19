@@ -56,6 +56,8 @@ N	ai-chatbots-children:c	2
 N	ai-chatbots-children:b	1
 N	ai-chatbots-children:s1	1
 N	ai-marketing:c	18
+N	ai-in-healthcare:c	1
+N	ai-in-healthcare:b	2
 N	idea-adhd-autism-support:c	5
 N	idea-ai-for-health-professionals:c	1
 N	idea-employability-young-people:c	2
@@ -191,6 +193,9 @@ Q	ai-chatbots-children:s1	/online-safety-for-children/	11.80	200	1	1	post	0	2026
 Q	ai-marketing:c	/course/social-media-marketing-and-digital-marketing-masterclass/	17.70	200	1	1	course	0		Social Media Marketing Masterclass Online	og-differs
 Q	ai-marketing:c	/course/ai-tools-for-hospitality-marketing-social-media/	17.65	200	1	1	course	0		AI Tools for Hospitality Marketing Innovations Explained	og-differs
 Q	ai-marketing:c	/course/digital-marketing-course/	11.85	200	1	1	course	0		Digital Marketing Course Online | Start From Beginner	
+Q	ai-in-healthcare:c	/course/ai-in-healthcare/	21.85	200	1	1	course	0		AI in Healthcare Course Online | CPD Accredited Training UK	og-differs
+Q	ai-in-healthcare:b	/ai-in-healthcare/	21.85	200	1	1	post	0	2025-12-11	AI in Healthcare: Transforming Care in the UK	
+Q	ai-in-healthcare:b	/best-ai-tools-in-healthcare/	21.75	200	1	1	post	0	2026-08-04	15 Best AI Tools in Healthcare for Better Patient Care – Next Generation Learning	
 Q	idea-adhd-autism-support:c	/course/sen-teaching-autism-course-adhd-training/	19.70	200	1	1	course	0		ADHD, SEN, Autism & Child Care Course Bundle | CPD Accredited	
 Q	idea-ai-for-health-professionals:c	/course/ai-in-healthcare/	21.85	200	1	1	course	0		AI in Healthcare Course Online | CPD Accredited Training UK	og-differs
 Q	idea-employability-young-people:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing Course | Resume Writing Skills UK	
