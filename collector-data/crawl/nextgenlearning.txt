@@ -20,10 +20,6 @@ N	ai-teachers:b	1
 N	ect-induction:c	11
 N	ect-induction:b	1
 N	ect-induction:s2	1
-N	essential-digital-skills:c	1
-N	essential-digital-skills:b	3
-N	essential-digital-skills:s1	2
-N	essential-digital-skills:s2	1
 N	post-quantum:c	3
 N	incident-response:c	1
 N	ai-course:c	11
@@ -43,25 +39,70 @@ N	ai-literacy:c	3
 N	ai-literacy:b	1
 N	ai-literacy:s3	1
 N	open-source-ai:c	12
+N	employment-rights-act:c	11
+N	safeguarding-info-sharing:c	12
+N	safeguarding-info-sharing:b	1
+N	safeguarding-info-sharing:s2	4
+N	safeguarding-info-sharing:s4	4
+N	excel-skills:c	28
+N	excel-skills:b	6
+N	excel-skills:s4	2
+N	data-analyst-career:c	21
+N	data-analyst-career:b	4
+N	data-analyst-career:s2	1
+N	data-analyst-career:s4	1
+N	stroke-signs:c	19
+N	ai-chatbots-children:c	2
+N	ai-chatbots-children:b	1
+N	ai-chatbots-children:s1	1
+N	ai-marketing:c	18
 N	idea-adhd-autism-support:c	5
 N	idea-ai-for-health-professionals:c	1
 N	idea-employability-young-people:c	2
+N	idea-employment-rights-managers:c	8
+N	idea-safeguarding-information-sharing:c	2
+N	idea-children-ai-safety:c	2
+N	idea-data-protection-reform:c	7
 N	news-04c5efca72:c	21
+N	news-0c9d9d2aa4:c	18
 N	news-0d8a13b42e:c	2
 N	news-0edb062205:c	7
+N	news-153fb1ae79:c	2
 N	news-2c19ee1a83:c	2
+N	news-2eef5e54d0:c	5
+N	news-2fe628f83e:c	3
 N	news-32b613c360:c	7
 N	news-349cb54798:c	2
+N	news-3aeade938f:c	3
 N	news-3ddfa12122:c	1
+N	news-4be900d8df:c	21
+N	news-4c4ae514ee:c	7
 N	news-506c038daa:c	8
+N	news-5b4199d2b2:c	1
+N	news-5c0b14703c:c	3
 N	news-66e13ccebd:c	2
+N	news-6912d196e7:c	23
 N	news-6f050d677f:c	8
 N	news-6fcaad83a4:c	1
+N	news-7339cecba0:c	2
 N	news-73562f1d93:c	2
+N	news-73dd2a7b88:c	14
+N	news-76701aad98:c	14
 N	news-807f1edcf6:c	6
+N	news-8622a7ad59:c	2
+N	news-89e6da27de:c	21
 N	news-98a890d2ed:c	6
+N	news-990768bdc4:c	1
+N	news-b9857856f7:c	12
+N	news-c4eafe5620:c	1
 N	news-c6dacd8825:c	11
+N	news-d10b485e88:c	8
+N	news-dce337885e:c	11
 N	news-e158046cd0:c	8
+N	news-e390ab9a34:c	7
+N	news-e54c613aa5:c	2
+N	news-e9ee0c86ad:c	10
+N	news-eb4d4ec072:c	9
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Course: Cyber Security Awareness Training	
 Q	cyber-awareness:c	/course/cyber-essentials-awareness-training/	9.80	200	1	1	course	0		Cyber Security Training – Cyber Essentials Awareness Course UK	og-differs
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training – UK GDPR Compliance Course UK	
@@ -78,12 +119,6 @@ Q	ect-induction:c	/course/primary-teacher-training/	5.85	200	1	1	course	0		Prima
 Q	ect-induction:c	/course/level-3-teaching-assistant-course/	5.75	200	1	1	course	0		Level 3 Teaching Assistant Course - CPD Certified Training 2025	
 Q	ect-induction:b	/work-jobs-training-and-advice-training-to-become-a-teacher-training-to-become-a-teaching-assistant-ta/	17.40	200	1	1	post	0	2026-07-14	Become a Teaching Assistant in Manchester | Career Guide	og-differs
 Q	ect-induction:s2	/work-jobs-training-and-advice-training-to-become-a-teacher-training-to-become-a-teaching-assistant-ta/	23.40	200	1	1	post	0	2026-07-14	Become a Teaching Assistant in Manchester | Career Guide	og-differs
-Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills IT Course Online UK	og-differs
-Q	essential-digital-skills:b	/essential-digital-tools-international-students-uk/	11.70	200	1	1	post	0	2026-09-17	Essential Digital Tools for International Students in the UK	
-Q	essential-digital-skills:b	/computer-literacy-skills-for-resume/	9.75	200	1	1	post	0	2026-02-19	25 Computer Literacy Skills for Resume	
-Q	essential-digital-skills:s1	/computer-literacy-skills-for-resume/	11.75	200	1	1	post	0	2026-02-19	25 Computer Literacy Skills for Resume	
-Q	essential-digital-skills:s1	/essential-computer-skills-for-cv-top-15-with-examples/	11.55	200	1	1	post	0	2024-05-22	Computer Skills For CV: Top 15 Mandatory Skills for Job Interviews	og-differs
-Q	essential-digital-skills:s2	/online-safety-for-children/	9.80	200	1	1	post	0	2026-11-05	Online Safety for Children: A Guide for Parents and Staff	og-differs
 Q	post-quantum:c	/course/cryptography/	9.95	200	1	1	course	0		Cryptography – Next Generation Learning	
 Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Cryptography Course: Certification & Security Training	og-differs
 Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption – Next Generation Learning	
@@ -121,22 +156,85 @@ Q	ai-literacy:s3	/prompt-engineering-course/	17.85	200	1	1	post	0	2026-12-08	Pro
 Q	open-source-ai:c	/course/machine-learning-with-python-course/	10.75	200	1	1	course	0		Machine Learning with Python Course	
 Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python – Online Course	
 Q	open-source-ai:c	/course/spatial-data-visualization-and-machine-learning-in-python/	10.60	200	1	1	course	0		Spatial Data Visualization and Machine Learning in Python – Next Generation Learning	
+Q	employment-rights-act:c	/course/hr-ai-integration-for-human-resources-management/	13.65	200	1	1	course	0		HR & AI Integration: Boosting Organizational Productivity	og-differs
+Q	employment-rights-act:c	/course/employment-law-uk-2/	11.80	200	1	1	course	0		Employment Law Course Online | CPD Certified Training	og-differs
+Q	employment-rights-act:c	/course/hr-management-training/	7.85	200	1	1	course	0		HR Management Training Online | HR Course	
+Q	safeguarding-info-sharing:c	/course/level-3-safeguarding-training-children/	19.75	200	1	1	course	0		Level 3 Safeguarding Training Children | CPD & QLS Online	og-differs
+Q	safeguarding-info-sharing:c	/course/designated-safeguarding-lead-dsl-2/	17.75	200	1	1	course	0		Designated Safeguarding Lead (DSL) Training	
+Q	safeguarding-info-sharing:c	/course/child-protection-safeguarding/	15.85	200	1	1	course	0		Child Protection & Safeguarding Course UK	
+Q	safeguarding-info-sharing:b	/choosing-a-safeguarding-children-course-online/	15.70	200	1	1	post	0	2026-11-05	Safeguarding Children Course Online: How to Choose the Right One	
+Q	safeguarding-info-sharing:s2	/roles-and-responsibilities-of-a-designated-safeguarding-lead/	11.60	200	1	1	post	0	2026-10-10	Designated Safeguarding Lead: Roles and Responsibilities	og-differs
+Q	safeguarding-info-sharing:s2	/why-every-school-and-organisation-needs-a-trained-designated-safeguarding-lead/	11.45	200	1	1	post	0	2026-01-02	Designated Safeguarding Lead: Why Schools Need One	og-differs
+Q	safeguarding-info-sharing:s4	/what-is-safeguarding-level-4/	11.75	200	1	1	post	0	2026-10-22	What Is Safeguarding Level 4? A UK Guide	
+Q	safeguarding-info-sharing:s4	/safeguarding-training-childminders/	9.85	200	1	1	post	0	2026-11-05	Safeguarding Training for Childminders: Ofsted Requirements	
+Q	excel-skills:c	/course/microsoft-excel-2016-beginner-intermediate-and-advanced/	29.65	200	1	1	course	0		Microsoft Excel 2016 Course - CPD Accredited	og-differs
+Q	excel-skills:c	/course/microsoft-excel-course/	21.85	200	1	1	course	0		Microsoft Excel Course Online | Excel Training	
+Q	excel-skills:c	/course/microsoft-excel-complete-course/	21.80	200	1	1	course	0		Microsoft Excel Course - CPD Accredited	og-differs
+Q	excel-skills:b	/microsoft-excel-skills-career-growth/	21.75	200	1	1	post	0	2026-03-12	How Microsoft Excel Course Skills Can Boost Your Career	og-differs
+Q	excel-skills:b	/microsoft-excel-skills-online-career-boost/	21.70	200	1	1	post	0	2026-03-23	Master Microsoft Excel Skills Online	og-differs
+Q	excel-skills:s4	/computer-literacy-skills-for-resume/	11.75	200	1	1	post	0	2026-02-19	25 Computer Literacy Skills for Resume	
+Q	excel-skills:s4	/essential-computer-skills-for-cv-top-15-with-examples/	11.55	200	1	1	post	0	2024-05-22	Computer Skills For CV: Top 15 Mandatory Skills for Job Interviews	og-differs
+Q	data-analyst-career:c	/course/big-data-analytics-with-pyspark-power-bi-and-mongodb/	17.55	200	1	1	course	0		Big Data Analytics with PySpark Power BI and MongoDB	
+Q	data-analyst-career:c	/course/data-analyst-job-ready-programme-with-interview-career-support/	11.55	200	1	1	course	0		Data Analyst - Job Ready with Interview & Career Support	og-differs
+Q	data-analyst-career:c	/course/excel-data-analysis/	9.85	200	1	1	course	0		Excel Data Analysis Course - CPD Accredited	
+Q	data-analyst-career:b	/how-to-become-a-data-analyst/	23.70	200	1	1	post	0	2026-12-08	How to Become a Data Analyst With No Work Experience	og-differs
+Q	data-analyst-career:b	/data-analyst-salary-uk/	11.80	200	1	1	post	0	2026-12-08	Data Analyst Salary UK 2027: Entry Level to Senior	og-differs
+Q	data-analyst-career:s2	/power-bi-vs-excel/	11.80	200	1	1	post	0	2026-12-08	Power BI vs Excel: Which Should You Learn First?	
+Q	data-analyst-career:s4	/data-analyst-salary-uk/	11.80	200	1	1	post	0	2026-12-08	Data Analyst Salary UK 2027: Entry Level to Senior	og-differs
+Q	stroke-signs:c	/course/emergency-care-assistant-first-aid/	17.75	200	1	1	course	0		Emergency Care Assistant Course (First Aid) - CPD Certified	og-differs
+Q	stroke-signs:c	/course/emergency-first-aid-at-work-course/	17.70	200	1	1	course	0		Emergency First Aid at Work (EFAW) - CPD & QLS Endorsed	og-differs
+Q	stroke-signs:c	/course/first-aid/	9.90	200	1	1	course	0		First Aid Course Online | CPDQS Accredited First Aid Training	og-differs
+Q	ai-chatbots-children:c	/course/e-safety-for-it-support-admins-digital-infrastructure-roles/	9.55	200	1	1	course	0		E-Safety for IT Support in Construction Environments	og-differs
+Q	ai-chatbots-children:c	/course/level-3-safeguarding-training-children/	7.75	200	1	1	course	0		Level 3 Safeguarding Training Children | CPD & QLS Online	og-differs
+Q	ai-chatbots-children:b	/online-safety-for-children/	9.80	200	1	1	post	0	2026-11-05	Online Safety for Children: A Guide for Parents and Staff	og-differs
+Q	ai-chatbots-children:s1	/online-safety-for-children/	11.80	200	1	1	post	0	2026-11-05	Online Safety for Children: A Guide for Parents and Staff	og-differs
+Q	ai-marketing:c	/course/social-media-marketing-and-digital-marketing-masterclass/	17.70	200	1	1	course	0		Social Media Marketing Masterclass Online	og-differs
+Q	ai-marketing:c	/course/ai-tools-for-hospitality-marketing-social-media/	17.65	200	1	1	course	0		AI Tools for Hospitality Marketing Innovations Explained	og-differs
+Q	ai-marketing:c	/course/digital-marketing-course/	11.85	200	1	1	course	0		Digital Marketing Course Online | Start From Beginner	
 Q	idea-adhd-autism-support:c	/course/sen-teaching-autism-course-adhd-training/	19.70	200	1	1	course	0		ADHD, SEN, Autism & Child Care Course Bundle | CPD Accredited	
 Q	idea-ai-for-health-professionals:c	/course/ai-in-healthcare/	21.85	200	1	1	course	0		AI in Healthcare Course Online | CPD Accredited Training UK	og-differs
 Q	idea-employability-young-people:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing Course | Resume Writing Skills UK	
+Q	idea-employment-rights-managers:c	/course/employment-law-uk-2/	11.80	200	1	1	course	0		Employment Law Course Online | CPD Certified Training	og-differs
+Q	idea-safeguarding-information-sharing:c	/course/level-3-safeguarding-training-children/	11.75	200	1	1	course	0		Level 3 Safeguarding Training Children | CPD & QLS Online	og-differs
+Q	idea-children-ai-safety:c	/course/e-safety-for-it-support-admins-digital-infrastructure-roles/	9.55	200	1	1	course	0		E-Safety for IT Support in Construction Environments	og-differs
+Q	idea-data-protection-reform:c	/course/healthcare-data-protection-gdpr-course/	21.75	200	1	1	course	0		Healthcare Data Protection and GDPR Course	
 Q	news-04c5efca72:c	/course/change-management/	14.90	200	1	1	course	0		Change Management – Next Generation Learning	
+Q	news-0c9d9d2aa4:c	/course/seo-search-engine-optimisation/	19.80	200	1	1	course	0		Search Engine Optimisation Training Course - CPD Accredited	og-differs
 Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training-2/	21.75	200	1	1	course	0		Cyber Security Course: Cyber Security Awareness Training	
 Q	news-0edb062205:c	/course/healthcare-data-protection-gdpr-course/	21.75	200	1	1	course	0		Healthcare Data Protection and GDPR Course	
+Q	news-153fb1ae79:c	/course/level-3-safeguarding-training-children/	9.75	200	1	1	course	0		Level 3 Safeguarding Training Children | CPD & QLS Online	og-differs
 Q	news-2c19ee1a83:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing Course | Resume Writing Skills UK	
+Q	news-2eef5e54d0:c	/course/prompt-engineering-with-chatgpt-grok-deepseek/	9.70	200	1	1	course	0		Prompt Engineering Course with ChatGPT, Grok & DeepSeek	og-differs
+Q	news-2fe628f83e:c	/course/prompt-engineering-with-chatgpt-grok-deepseek/	5.70	200	1	1	course	0		Prompt Engineering Course with ChatGPT, Grok & DeepSeek	og-differs
 Q	news-32b613c360:c	/course/sen-teaching-autism-course-adhd-training/	19.70	200	1	1	course	0		ADHD, SEN, Autism & Child Care Course Bundle | CPD Accredited	
 Q	news-349cb54798:c	/course/primary-teacher-training/	7.85	200	1	1	course	0		Primary Teacher Training Course Online | Education Training	
+Q	news-3aeade938f:c	/course/prompt-engineering-with-chatgpt-grok-deepseek/	9.70	200	1	1	course	0		Prompt Engineering Course with ChatGPT, Grok & DeepSeek	og-differs
 Q	news-3ddfa12122:c	/course/cyber-security-incident-handling-and-incident-response/	21.70	200	1	1	course	0		Cyber Security Incident Response Course Online	
+Q	news-4be900d8df:c	/course/cyber-security-awareness-training-2/	19.75	200	1	1	course	0		Cyber Security Course: Cyber Security Awareness Training	
+Q	news-4c4ae514ee:c	/course/healthcare-data-protection-gdpr-course/	23.75	200	1	1	course	0		Healthcare Data Protection and GDPR Course	
 Q	news-506c038daa:c	/course/care-certificate-online-training-course/	9.75	200	1	1	course	0		Care Certificate Online Course UK | 16 Standards | CPD	og-differs
+Q	news-5b4199d2b2:c	/course/level-3-safeguarding-training-children/	9.75	200	1	1	course	0		Level 3 Safeguarding Training Children | CPD & QLS Online	og-differs
+Q	news-5c0b14703c:c	/course/gdpr-training-data-security-cyber-law-course/	7.65	200	1	1	course	0		GDPR Training & Data Security | Cyber Law Course	og-differs
 Q	news-66e13ccebd:c	/course/introduction-to-early-years-foundation-stage/	19.70	200	1	1	course	0		Early Years Foundation Stage Course UK | CPDQS Accredited	og-differs
+Q	news-6912d196e7:c	/course/cryptography/	11.95	200	1	1	course	0		Cryptography – Next Generation Learning	
 Q	news-6f050d677f:c	/course/customer-service-representative/	11.85	200	1	1	course	0		Customer Service Representative Course	og-differs
 Q	news-6fcaad83a4:c	/course/ai-in-healthcare/	21.85	200	1	1	course	0		AI in Healthcare Course Online | CPD Accredited Training UK	og-differs
+Q	news-7339cecba0:c	/course/equality-diversity-and-discrimination-2/	19.75	200	1	1	course	0		Equality, Diversity and Discrimination Course	
 Q	news-73562f1d93:c	/course/cyber-security-awareness-training-2/	21.75	200	1	1	course	0		Cyber Security Course: Cyber Security Awareness Training	
+Q	news-73dd2a7b88:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	19.60	200	1	1	course	0		ChatGPT for Marketing Course Online	og-differs
+Q	news-76701aad98:c	/course/retail-merchandiser/	5.90	200	1	1	course	0		Retail Merchandiser – Next Generation Learning	
 Q	news-807f1edcf6:c	/course/recruitment-consultant-diploma-level-5/	21.75	200	1	1	course	0		Recruitment Consultant Diploma Level 5	
+Q	news-8622a7ad59:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing Course | Resume Writing Skills UK	
+Q	news-89e6da27de:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Response Course Online	
 Q	news-98a890d2ed:c	/course/communication-skills-in-health-and-social-care/	7.65	200	1	1	course	0		Communication Skills in Health & Social Care Course	og-differs
+Q	news-990768bdc4:c	/course/level-3-safeguarding-training-children/	11.75	200	1	1	course	0		Level 3 Safeguarding Training Children | CPD & QLS Online	og-differs
+Q	news-b9857856f7:c	/course/azure-machine-learning/	7.85	200	1	1	course	0		Azure Machine Learning Course | Microsoft Azure AI Training	
+Q	news-c4eafe5620:c	/course/cloud-computing-comptia-cloud-cv0-002/	7.75	200	1	1	course	0		Cloud Computing / CompTIA Cloud+ (CV0-002) – Next Generation Learning	
 Q	news-c6dacd8825:c	/course/artificial-intelligence-basics/	9.85	200	1	1	course	0		Artificial Intelligence Basics: Enhance Customer Support	
+Q	news-d10b485e88:c	/course/care-certificate-online-training-course/	9.75	200	1	1	course	0		Care Certificate Online Course UK | 16 Standards | CPD	og-differs
+Q	news-dce337885e:c	/course/hr-ai-integration-for-human-resources-management/	17.65	200	1	1	course	0		HR & AI Integration: Boosting Organizational Productivity	og-differs
 Q	news-e158046cd0:c	/course/sql-database-basics-for-everyone/	11.75	200	1	1	course	0		SQL Database Basics for Everyone | CPD Accredited Course UK	
+Q	news-e390ab9a34:c	/course/healthcare-data-protection-gdpr-course/	15.75	200	1	1	course	0		Healthcare Data Protection and GDPR Course	
+Q	news-e54c613aa5:c	/course/e-commerce-complete-guide-to-income-mastery/	5.65	200	1	1	course	0		Ecommerce Course Online	og-differs
+Q	news-e9ee0c86ad:c	/course/level-3-safeguarding-training-children/	19.75	200	1	1	course	0		Level 3 Safeguarding Training Children | CPD & QLS Online	og-differs
+Q	news-eb4d4ec072:c	/course/keyword-research-seo/	9.85	200	1	1	course	0		Keyword Research for SEO – SEO Keyword Research Course UK	og-differs

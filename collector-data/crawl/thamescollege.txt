@@ -11,9 +11,6 @@ N	gdpr-staff:c	18
 N	agentic-ai:s4	1
 N	ai-teachers:b	1
 N	ect-induction:c	39
-N	essential-digital-skills:c	10
-N	essential-digital-skills:b	1
-N	essential-digital-skills:s1	1
 N	post-quantum:c	2
 N	incident-response:c	9
 N	ai-course:c	18
@@ -30,26 +27,65 @@ N	ai-video-tools:s1	1
 N	ai-literacy:b	1
 N	ai-literacy:s4	3
 N	open-source-ai:c	18
+N	employment-rights-act:c	46
+N	safeguarding-info-sharing:c	71
+N	safeguarding-info-sharing:s1	1
+N	excel-skills:c	83
+N	excel-skills:b	1
+N	excel-skills:s4	1
+N	data-analyst-career:c	18
+N	stroke-signs:c	58
+N	stroke-signs:b	1
+N	ai-chatbots-children:c	17
+N	ai-marketing:c	49
 N	idea-adhd-autism-support:c	19
 N	idea-employability-young-people:c	6
 N	idea-ai-for-ld-teams:c	3
+N	idea-employment-rights-managers:c	38
+N	idea-safeguarding-information-sharing:c	20
+N	idea-children-ai-safety:c	17
+N	idea-data-protection-reform:c	18
 N	news-04c5efca72:c	49
+N	news-0c9d9d2aa4:c	69
 N	news-0d8a13b42e:c	1
 N	news-0edb062205:c	18
+N	news-153fb1ae79:c	17
 N	news-1599e4f879:c	4
 N	news-2c19ee1a83:c	10
+N	news-2eef5e54d0:c	2
+N	news-2fe628f83e:c	2
 N	news-32b613c360:c	24
 N	news-349cb54798:c	16
+N	news-3aeade938f:c	2
 N	news-3ddfa12122:c	1
+N	news-4be900d8df:c	16
+N	news-4c4ae514ee:c	18
 N	news-506c038daa:c	28
+N	news-5b4199d2b2:c	14
+N	news-5c0b14703c:c	2
 N	news-66e13ccebd:c	34
+N	news-6912d196e7:c	17
 N	news-6f050d677f:c	24
+N	news-7339cecba0:c	2
 N	news-73562f1d93:c	1
+N	news-73dd2a7b88:c	37
+N	news-76701aad98:c	49
 N	news-807f1edcf6:c	30
 N	news-81b4bc3eb6:c	3
+N	news-8622a7ad59:c	6
+N	news-89e6da27de:c	16
 N	news-98a890d2ed:c	11
+N	news-990768bdc4:c	14
+N	news-b9857856f7:c	38
+N	news-c4eafe5620:c	5
 N	news-c6dacd8825:c	18
+N	news-d10b485e88:c	27
+N	news-dce337885e:c	46
 N	news-e158046cd0:c	20
+N	news-e390ab9a34:c	18
+N	news-e54c613aa5:c	6
+N	news-e9ee0c86ad:c	64
+N	news-eb4d4ec072:c	41
 Q	cyber-awareness:c	/course/cyber-security-awareness-video-training-course/	34.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course	
 Q	gdpr-staff:c	/course/gdpr-training/	21.90	200	1	1	course	0		GDPR Training | Thames College	
 Q	gdpr-staff:c	/course/gdpr-gdpr-training/	21.90	200	1	1	course	0		GDPR (GDPR Training) | Thames College	
@@ -59,11 +95,6 @@ Q	ai-teachers:b	/ai-in-education-how-artificial-intelligence-could-transform-hum
 Q	ect-induction:c	/course/teaching-assistant/	5.90	200	1	1	course	0		Teaching Assistant | Thames College	
 Q	ect-induction:c	/course/teacher-training/	5.90	200	1	1	course	0		Teacher Training | Thames College	
 Q	ect-induction:c	/course/teaching-teacher-training/	5.85	200	1	1	course	0		Teaching: Teacher Training | Thames College	
-Q	essential-digital-skills:c	/course/digital-skills-for-teachers/	8.80	200	1	1	course	0		Digital Skills for Teachers | Thames College	
-Q	essential-digital-skills:c	/course/digital-marketing-advanced-skills/	8.80	200	1	1	course	0		Digital Marketing Advanced Skills | Thames College	
-Q	essential-digital-skills:c	/course/advanced-digital-marketing-seo-skills/	8.75	200	1	1	course	0		Advanced Digital Marketing & SEO Skills Mastery	
-Q	essential-digital-skills:b	/the-essentials-of-digital-marketing-strategies-channels-and-core-principles/	11.50	200	1	1	post	0	2026-03-02	The Essentials of Digital Marketing: Strategies, Channels, and Core Principles | Thames Co	
-Q	essential-digital-skills:s1	/the-basics-of-computer-networking-understanding-how-networks-communicate/	11.55	200	1	1	post	0	2026-03-05	The Basics of Computer Networking: Understanding How Networks Communicate | Thames College	
 Q	post-quantum:c	/course/java-certification-cryptography-architecture/	9.80	200	1	1	course	0		Java Certification Cryptography Architecture | Thames College	
 Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption | Thames College	
 Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response | Thames College	
@@ -101,23 +132,76 @@ Q	ai-literacy:s4	/how-technology-ai-big-data-machine-learning-and-blockchain-are
 Q	open-source-ai:c	/course/python-machine-learning/	10.85	200	1	1	course	0		Python & Machine Learning | Thames College	
 Q	open-source-ai:c	/course/machine-learning-with-python/	10.80	200	1	1	course	0		Machine Learning with Python | Thames College	
 Q	open-source-ai:c	/course/machine-learning-with-python-2/	10.75	200	1	1	course	0		Machine Learning with Python | Thames College	
+Q	employment-rights-act:c	/course/hr-management-and-employment-law-level-2/	19.65	200	1	1	course	0		HR Management and Employment Law Level 2	
+Q	employment-rights-act:c	/course/comprehensive-hr-employment-law-facilities-management-skills/	19.65	200	1	1	course	0		Comprehensive HR, Employment Law & Facilities Management Skills | Thames College	
+Q	employment-rights-act:c	/course/hr-compliance-mastery-hr-management-employment-law-and-virtual-interviewing-skills/	19.50	200	1	1	course	0		HR & Compliance Training: Employment Law & HR Skills	og-differs
+Q	safeguarding-info-sharing:c	/course/safeguarding-children/	19.90	200	1	1	course	0		Safeguarding Children | Thames College	
+Q	safeguarding-info-sharing:c	/course/safeguarding-children-cyberbullying/	19.85	200	1	1	course	0		Safeguarding Children : Cyberbullying | Thames College	
+Q	safeguarding-info-sharing:c	/course/safeguarding-children-2/	19.85	200	1	1	course	0		Safeguarding Children | Thames College	
+Q	safeguarding-info-sharing:s1	/the-10-golden-rules-of-ethical-selling-how-to-build-trust-close-deals-and-create-lifelong-customers/	11.15	200	1	1	post	0	2026-03-02	The 10 Golden Rules of Ethical Selling: How to Build Trust, Close Deals, and Create Lifelo	
+Q	excel-skills:c	/course/microsoft-excel-2016-advanced/	29.80	200	1	1	course	0		Microsoft Excel 2016 Advanced	
+Q	excel-skills:c	/course/advanced-microsoft-excel-diploma/	29.80	200	1	1	course	0		Advanced Diploma in Microsoft Excel	
+Q	excel-skills:c	/course/microsoft-excel-2016-beginner-intermediate-and-advanced/	29.65	200	1	1	course	0		Microsoft Excel 2016 Beginner, Intermediate and Advanced | Thames College	
+Q	excel-skills:b	/mastering-microsoft-excel-a-complete-guide-for-beginners/	9.60	200	1	1	post	0	2026-03-30	Mastering Microsoft Excel: A Complete Guide for Beginners | Thames College	
+Q	excel-skills:s4	/the-basics-of-computer-networking-understanding-how-networks-communicate/	11.55	200	1	1	post	0	2026-03-05	The Basics of Computer Networking: Understanding How Networks Communicate | Thames College	
+Q	data-analyst-career:c	/course/data-analyst-data-analyst-data-analytics/	19.85	200	1	1	course	0		Data Analyst : Data Analyst (Data Analytics) | Thames College	
+Q	data-analyst-career:c	/course/data-analysis-analytics-mastery-sql-tableau-big-data-data-centre-skills/	17.55	200	1	1	course	0		Data Analysis & Analytics Mastery: SQL, Tableau & Big Data	
+Q	data-analyst-career:c	/course/data-analyst-job-ready-programme-with-career-support-money-back-guarantee/	11.45	200	1	1	course	0		Data Analyst - Job Ready Programme with Career Support & Money Back Guarantee | Thames Col	
+Q	stroke-signs:c	/course/emergency-paediatric-first-aid/	17.80	200	1	1	course	0		Emergency Paediatric First Aid | Thames College	
+Q	stroke-signs:c	/course/emergency-paediatric-first-aid-3/	17.75	200	1	1	course	0		Emergency Paediatric First Aid | Thames College	
+Q	stroke-signs:c	/course/emergency-care-assistant-first-aid/	17.75	200	1	1	course	0		Emergency Care Assistant - (First Aid) | Thames College	
+Q	stroke-signs:b	/2-stroke-vs-4-stroke-engine/	11.75	200	1	1	post	0	2026-12-09	2 Stroke vs 4 Stroke Engine: Which Is Easier to Maintain?	
+Q	ai-chatbots-children:c	/course/online-fire-safety-course/	11.80	200	1	1	course	0		Online Fire Safety Course | Thames College	
+Q	ai-chatbots-children:c	/course/care-planning-and-record-keeping-health-safety-online-course/	11.55	200	1	1	course	0		Care Planning and Record Keeping Course Online	og-differs
+Q	ai-chatbots-children:c	/course/care-planning-and-record-keeping-health-safety-online-course-2/	11.50	200	1	1	course	0		Care Planning and Record Keeping | Health & Safety Online Course | Thames College	
+Q	ai-marketing:c	/course/sales-marketing-business-development-mastery-bundle-with-digital-strategies-and-ai-tools/	23.40	200	1	1	course	0		Sales, Marketing & Business Development Mastery Bundle - Digital Strategies & AI Tools	
+Q	ai-marketing:c	/course/social-media-digital-marketing-training/	17.75	200	1	1	course	0		Social Media & Digital Marketing Training | Thames College	
+Q	ai-marketing:c	/course/social-media-marketing-and-digital-marketing-masterclass/	17.70	200	1	1	course	0		Social Media Marketing and Digital Marketing Masterclass | Thames College	
 Q	idea-adhd-autism-support:c	/course/autism/	9.95	200	1	1	course	0		Autism Awareness Course Online	
 Q	idea-employability-young-people:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing | Thames College	
 Q	idea-ai-for-ld-teams:c	/course/instructional-design-pro-part-3/	11.75	200	1	1	course	0		Instructional Design Pro (Part 3) | Thames College	
+Q	idea-employment-rights-managers:c	/course/hr-management-and-employment-law-level-2/	19.65	200	1	1	course	0		HR Management and Employment Law Level 2	
+Q	idea-safeguarding-information-sharing:c	/course/safeguarding-children/	11.90	200	1	1	course	0		Safeguarding Children | Thames College	
+Q	idea-children-ai-safety:c	/course/online-fire-safety-course/	11.80	200	1	1	course	0		Online Fire Safety Course | Thames College	
+Q	idea-data-protection-reform:c	/course/gdpr-data-protection-course/	21.80	200	1	1	course	0		GDPR Data Protection Course | Thames College	
 Q	news-04c5efca72:c	/course/change-management-2/	14.85	200	1	1	course	0		Change Management | Thames College	
+Q	news-0c9d9d2aa4:c	/course/seo-search-engine-optimisation/	19.80	200	1	1	course	0		SEO - Search Engine Optimisation | Thames College	
 Q	news-0d8a13b42e:c	/course/cyber-security-awareness-video-training-course/	21.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course	
 Q	news-0edb062205:c	/course/gdpr-data-protection-course/	21.80	200	1	1	course	0		GDPR Data Protection Course | Thames College	
+Q	news-153fb1ae79:c	/course/online-fire-safety-course/	11.80	200	1	1	course	0		Online Fire Safety Course | Thames College	
 Q	news-1599e4f879:c	/course/school-administration/	9.90	200	1	1	course	0		School Administration | Thames College	
 Q	news-2c19ee1a83:c	/course/certificate-in-cv-writing-and-interview-skills/	15.65	200	1	1	course	0		Certificate in CV Writing and Interview Skills Online	
+Q	news-2eef5e54d0:c	/course/chatgpt-marketing-productivity-ai-course/	9.75	200	1	1	course	0		ChatGPT for Marketing & Productivity with AI Tools	og-differs
+Q	news-2fe628f83e:c	/course/chatgpt-marketing-productivity-ai-course/	5.75	200	1	1	course	0		ChatGPT for Marketing & Productivity with AI Tools	og-differs
 Q	news-32b613c360:c	/course/autism/	9.95	200	1	1	course	0		Autism Awareness Course Online	
 Q	news-349cb54798:c	/course/teacher-training/	7.90	200	1	1	course	0		Teacher Training | Thames College	
+Q	news-3aeade938f:c	/course/chatgpt-marketing-productivity-ai-course/	9.75	200	1	1	course	0		ChatGPT for Marketing & Productivity with AI Tools	og-differs
 Q	news-3ddfa12122:c	/course/cyber-security-incident-handling-and-incident-response/	21.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response | Thames College	
+Q	news-4be900d8df:c	/course/cyber-security-awareness-video-training-course/	19.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course	
+Q	news-4c4ae514ee:c	/course/gdpr-data-protection-course/	23.80	200	1	1	course	0		GDPR Data Protection Course | Thames College	
 Q	news-506c038daa:c	/course/diploma-in-health-and-social-care-5-premium-courses-in-1-bundle-with-free-qls-endorsed-certificate/	17.20	200	1	1	course	0		Diploma in Health and Social Care: 5 Premium Courses in 1 Bundle with FREE QLS-Endorsed Ce	
+Q	news-5b4199d2b2:c	/course/safeguarding-children/	9.90	200	1	1	course	0		Safeguarding Children | Thames College	
+Q	news-5c0b14703c:c	/course/cyber-security-information-management-mastery-data-protection-risk-ethical-hacking/	7.50	200	1	1	course	0		Cyber Security & Information Management Mastery	
 Q	news-66e13ccebd:c	/course/early-years-foundation-stage-eyfs/	31.75	200	1	1	course	0		Early Years Foundation Stage (EYFS) | Thames College	
+Q	news-6912d196e7:c	/course/java-certification-cryptography-architecture/	11.80	200	1	1	course	0		Java Certification Cryptography Architecture | Thames College	
 Q	news-6f050d677f:c	/course/customer-service-representative/	11.85	200	1	1	course	0		Customer Service - Representative | Thames College	
+Q	news-7339cecba0:c	/course/equality-diversity-and-discrimination/	19.80	200	1	1	course	0		Equality, Diversity and Discrimination | Thames College	
 Q	news-73562f1d93:c	/course/cyber-security-awareness-video-training-course/	21.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course	
+Q	news-73dd2a7b88:c	/course/sales-marketing-business-development-mastery-bundle-with-digital-strategies-and-ai-tools/	23.40	200	1	1	course	0		Sales, Marketing & Business Development Mastery Bundle - Digital Strategies & AI Tools	
+Q	news-76701aad98:c	/course/level-2-food-hygiene-and-safety-for-retail/	11.60	200	1	1	course	0		Level 2 Food Hygiene and Safety for Retail | Thames College	
 Q	news-807f1edcf6:c	/course/hr-management-recruitment-consultant/	26.80	200	1	1	course	0		HR Management & Recruitment Consultant | Thames College	
 Q	news-81b4bc3eb6:c	/course/instructional-design-pro-part-3/	9.75	200	1	1	course	0		Instructional Design Pro (Part 3) | Thames College	
+Q	news-8622a7ad59:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing | Thames College	
+Q	news-89e6da27de:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response | Thames College	
 Q	news-98a890d2ed:c	/course/adult-nursing-health-social-care-training/	9.70	200	1	1	course	0		Adult Nursing Training Course Online UK	og-differs
+Q	news-990768bdc4:c	/course/safeguarding-children/	11.90	200	1	1	course	0		Safeguarding Children | Thames College	
+Q	news-b9857856f7:c	/course/linux-for-cloud-and-devops-engineers/	13.70	200	1	1	course	0		Linux for Cloud and DevOps Engineers | Thames College	
+Q	news-c4eafe5620:c	/course/business-continuity-management/	9.85	200	1	1	course	0		Business Continuity Management Course Online	
 Q	news-c6dacd8825:c	/course/machine-learning/	7.90	200	1	1	course	0		Machine Learning | Thames College	
+Q	news-d10b485e88:c	/course/diploma-in-health-and-social-care-5-premium-courses-in-1-bundle-with-free-qls-endorsed-certificate/	17.20	200	1	1	course	0		Diploma in Health and Social Care: 5 Premium Courses in 1 Bundle with FREE QLS-Endorsed Ce	
+Q	news-dce337885e:c	/course/hr-management-and-employment-law-level-2/	21.65	200	1	1	course	0		HR Management and Employment Law Level 2	
 Q	news-e158046cd0:c	/course/sql/	5.95	200	1	1	course	0		SQL | Thames College	
+Q	news-e390ab9a34:c	/course/gdpr-data-protection-course/	15.80	200	1	1	course	0		GDPR Data Protection Course | Thames College	
+Q	news-e54c613aa5:c	/course/building-e-commerce-applications-with-express/	5.70	200	1	1	course	0		Building E-Commerce Applications with Express – Full Guide	
+Q	news-e9ee0c86ad:c	/course/safeguarding-children/	19.90	200	1	1	course	0		Safeguarding Children | Thames College	
+Q	news-eb4d4ec072:c	/course/seo/	9.95	200	1	1	course	0		SEO | Thames College	

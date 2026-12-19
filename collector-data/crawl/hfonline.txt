@@ -28,9 +28,6 @@ N	gdpr-staff:c	14
 N	agentic-ai:c	3
 N	ai-teachers:b	1
 N	ect-induction:c	35
-N	essential-digital-skills:c	5
-N	essential-digital-skills:b	1
-N	essential-digital-skills:s3	1
 N	post-quantum:c	2
 N	incident-response:c	1
 N	ai-course:c	16
@@ -41,29 +38,66 @@ N	ai-search-seo:c	9
 N	ai-video-tools:c	8
 N	ai-literacy:c	3
 N	open-source-ai:c	23
+N	employment-rights-act:c	21
+N	safeguarding-info-sharing:c	83
+N	safeguarding-info-sharing:b	2
+N	safeguarding-info-sharing:s4	4
+N	excel-skills:c	41
+N	data-analyst-career:c	29
+N	stroke-signs:c	75
+N	ai-chatbots-children:c	23
+N	ai-marketing:c	30
 N	idea-adhd-autism-support:c	25
 N	idea-ai-for-health-professionals:c	1
 N	idea-employability-young-people:c	1
 N	idea-postgresql-skills:c	1
 N	idea-ai-for-ld-teams:c	3
+N	idea-employment-rights-managers:c	14
+N	idea-safeguarding-information-sharing:c	26
+N	idea-children-ai-safety:c	23
+N	idea-data-protection-reform:c	14
 N	news-04c5efca72:c	35
+N	news-0c9d9d2aa4:c	30
 N	news-0d8a13b42e:c	2
 N	news-0edb062205:c	14
+N	news-153fb1ae79:c	23
 N	news-1599e4f879:c	2
 N	news-2c19ee1a83:c	2
+N	news-2eef5e54d0:c	8
+N	news-2fe628f83e:c	5
 N	news-32b613c360:c	45
 N	news-349cb54798:c	10
+N	news-3aeade938f:c	5
 N	news-3ddfa12122:c	1
+N	news-4be900d8df:c	23
+N	news-4c4ae514ee:c	14
 N	news-506c038daa:c	69
+N	news-5b4199d2b2:c	21
+N	news-5c0b14703c:c	3
 N	news-66e13ccebd:c	19
+N	news-6912d196e7:c	24
 N	news-6f050d677f:c	29
 N	news-6fcaad83a4:c	1
+N	news-7339cecba0:c	10
 N	news-73562f1d93:c	2
+N	news-73dd2a7b88:c	29
+N	news-76701aad98:c	36
 N	news-807f1edcf6:c	17
 N	news-81b4bc3eb6:c	3
+N	news-8622a7ad59:c	1
+N	news-89e6da27de:c	23
 N	news-98a890d2ed:c	35
+N	news-990768bdc4:c	21
+N	news-b9857856f7:c	21
+N	news-c4eafe5620:c	3
 N	news-c6dacd8825:c	16
+N	news-d10b485e88:c	64
+N	news-dce337885e:c	21
 N	news-e158046cd0:c	17
+N	news-e390ab9a34:c	14
+N	news-e54c613aa5:c	5
+N	news-e9ee0c86ad:c	80
+N	news-eb4d4ec072:c	9
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training - Academy for Health & Fitness	
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-course/	34.75	200	1	1	course	0		Cyber Security Awareness Training	
 Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-uk-training/	41.65	200	1	1	course	0		GDPR UK Training Online	og-differs
@@ -76,11 +110,6 @@ Q	ai-teachers:b	/how-ai-and-technology-are-reshaping-health-and-social-care-educ
 Q	ect-induction:c	/course/early-years-practitioner-job-ready-programme-with-career-guidance/	11.55	200	1	1	course	0		Early Years Practitioner Job Ready Programme with Complete Career Guide 2026 - Academy for	
 Q	ect-induction:c	/course/teaching-assistant-certificate/	5.85	200	1	1	course	0		Teaching Assistant Certificate - Academy for Health & Fitness	
 Q	ect-induction:c	/course/teaching-assistant-2/	5.85	200	1	1	course	0		Teaching Assistant - Academy for Health & Fitness	
-Q	essential-digital-skills:c	/course/digital-skills-digital-marketing/	8.85	200	1	1	course	0		Digital Skills: Digital Marketing - Academy for Health & Fitness	
-Q	essential-digital-skills:c	/course/computer-skills-job-ready-programme-with-career-guidance/	7.60	200	1	1	course	0		Computer Skills Job Ready Programme with Complete Career Guide 2026 - Academy for Health &	
-Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Functional Skills IT	
-Q	essential-digital-skills:b	/digital-skills-assistive-technology-how-the-updated-care-certificate-prepares-you-for-future-care/	9.35	200	1	1	post	0	2025-12-01	Digital Skills & Assistive Technology: How the Updated Care Certificate Prepares You for F	
-Q	essential-digital-skills:s3	/digital-skills-assistive-technology-how-the-updated-care-certificate-prepares-you-for-future-care/	9.35	200	1	1	post	0	2025-12-01	Digital Skills & Assistive Technology: How the Updated Care Certificate Prepares You for F	
 Q	post-quantum:c	/course/cryptography/	9.95	200	1	1	course	0		Cryptography - Academy for Health & Fitness	
 Q	post-quantum:c	/course/encryption/	5.95	200	1	1	course	0		Encryption - Academy for Health & Fitness	
 Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response - Academy for Health & Fitness	
@@ -108,26 +137,79 @@ Q	ai-literacy:c	/course/artificial-intelligence-job-ready-programme-with-career-
 Q	open-source-ai:c	/course/machine-learning-with-python-course/	10.75	200	1	1	course	0		Machine Learning with Python Course	
 Q	open-source-ai:c	/course/machine-learning-with-python-course-2/	10.70	200	1	1	course	0		Machine Learning with Python Course - Academy for Health & Fitness	
 Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python - Academy for Health & Fitness	
+Q	employment-rights-act:c	/course/hr-human-resources-management-employment-law-payroll-recruitment/	25.60	200	1	1	course	0		HR: Human Resources Management (Employment Law, Payroll & Recruitment)	
+Q	employment-rights-act:c	/course/human-resources-management-hr-manager-job-ready-programme-with-career-guidance/	13.45	200	1	1	course	0		Human Resources Management (HR Manager) Job Ready Programme with Complete Career Guide 202	
+Q	employment-rights-act:c	/course/employment-law/	11.90	200	1	1	course	0		Employment Law - Academy for Health & Fitness	
+Q	safeguarding-info-sharing:c	/course/safeguarding-children-level-3-designated-lead-dsl/	29.65	200	1	1	course	0		Safeguarding Children Level 3 Designated Lead DSL	
+Q	safeguarding-info-sharing:c	/course/dsl-safeguarding-children/	19.85	200	1	1	course	0		DSL - Safeguarding Children - Academy for Health & Fitness	
+Q	safeguarding-info-sharing:c	/course/safeguarding-children-level-3/	19.80	200	1	1	course	0		Safeguarding Children Level 3 - Academy for Health & Fitness	
+Q	safeguarding-info-sharing:b	/care-certificate-standard-11-safeguarding-children/	15.70	200	1	1	post	0	2026-01-20	Care Certificate Standard 11: Safeguarding Children	
+Q	safeguarding-info-sharing:b	/what-are-the-6-principles-of-safeguarding-children-adults/	15.55	200	1	1	post	0	2025-09-17	What are the 6 Principles of Safeguarding (Children & Adults)	
+Q	safeguarding-info-sharing:s4	/mandatory-safeguarding-training/	9.85	200	1	1	post	0	2026-11-19	Mandatory Safeguarding Training: UK Rules by Sector	
+Q	safeguarding-info-sharing:s4	/safeguarding-training-nursery-staff/	9.80	200	1	1	post	0	2026-11-12	Safeguarding Training for Nursery Staff: 2027 UK Requirements	
+Q	excel-skills:c	/course/microsoft-excel-beginner-intermediate-advanced/	29.75	200	1	1	course	0		Microsoft Excel - Beginner, Intermediate & Advanced	
+Q	excel-skills:c	/course/microsoft-excel-complete-course-beginner-intermediate-advanced-cpd/	29.60	200	1	1	course	0		Microsoft Excel Complete Course - Beginner, Intermediate & Advanced- CPD - Academy for Hea	
+Q	excel-skills:c	/course/microsoft-excel-automated-dashboard-using-advanced-formula-vba-power-query/	29.50	200	1	1	course	0		Microsoft Excel: Automated Dashboard Using Advanced Formula, VBA, Power Query - Academy fo	
+Q	data-analyst-career:c	/course/big-data-analytics-with-pyspark-power-bi-and-mongodb/	17.55	200	1	1	course	0		Big Data Analytics with PySpark Power BI and MongoDB - Academy for Health & Fitness	
+Q	data-analyst-career:c	/course/power-bi-data-analytics-job-ready-programme-with-career-guidance/	17.50	200	1	1	course	0		Power BI & Data Analytics Job Ready Programme with Complete Career Guide 2026 - Academy fo	
+Q	data-analyst-career:c	/course/data-analyst-job-ready-program-with-career-support-money-back-guarantee/	11.45	200	1	1	course	0		Data Analyst Job Ready Program with Career Support with Complete Career Guide 2026 - Acade	
+Q	stroke-signs:c	/course/paediatric-first-aid-emergency-response/	17.75	200	1	1	course	0		PAEDIATRIC FIRST AID & EMERGENCY RESPONSE	
+Q	stroke-signs:c	/course/paediatric-first-aid-emergency-care/	17.75	200	1	1	course	0		Paediatric First Aid (Emergency Care) - Academy for Health & Fitness	
+Q	stroke-signs:c	/course/emergency-first-aid-at-work/	17.75	200	1	1	course	0		Emergency First Aid at Work	
+Q	ai-chatbots-children:c	/course/online-safety-and-harms-protection/	11.75	200	1	1	course	0		Online Safety and Harms Protection - Academy for Health & Fitness	
+Q	ai-chatbots-children:c	/course/care-planning-and-record-keeping-health-safety-online-course/	11.55	200	1	1	course	0		Care Planning and Record Keeping | Health & Safety Online Course - Academy for Health & Fi	
+Q	ai-chatbots-children:c	/course/dsl-safeguarding-children/	7.85	200	1	1	course	0		DSL - Safeguarding Children - Academy for Health & Fitness	
+Q	ai-marketing:c	/course/digital-skills-digital-marketing/	11.85	200	1	1	course	0		Digital Skills: Digital Marketing - Academy for Health & Fitness	
+Q	ai-marketing:c	/course/digital-marketing-6/	11.85	200	1	1	course	0		Digital Marketing	
+Q	ai-marketing:c	/course/digital-marketing-5/	11.85	200	1	1	course	0		Digital Marketing - Academy for Health & Fitness	
 Q	idea-adhd-autism-support:c	/course/understanding-autism-adhd-awareness/	19.80	200	1	1	course	0		Understanding Autism & ADHD Awareness	
 Q	idea-ai-for-health-professionals:c	/course/ai-in-healthcare-course-online/	21.75	200	1	1	course	0		AI in Healthcare Course Online	og-differs
 Q	idea-employability-young-people:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing	
 Q	idea-postgresql-skills:c	/course/building-web-applications-with-django-and-postgresql/	11.65	200	1	1	course	0		Level 2 Adult Social Care Certificate	og-differs
 Q	idea-ai-for-ld-teams:c	/course/instructional-design-pro-part-3/	11.75	200	1	1	course	0		Instructional Design Pro (Part 3) - Academy for Health & Fitness	
+Q	idea-employment-rights-managers:c	/course/hr-human-resources-management-employment-law-payroll-recruitment/	19.60	200	1	1	course	0		HR: Human Resources Management (Employment Law, Payroll & Recruitment)	
+Q	idea-safeguarding-information-sharing:c	/course/safeguarding-children-level-3-designated-lead-dsl/	21.65	200	1	1	course	0		Safeguarding Children Level 3 Designated Lead DSL	
+Q	idea-children-ai-safety:c	/course/online-safety-and-harms-protection/	11.75	200	1	1	course	0		Online Safety and Harms Protection - Academy for Health & Fitness	
+Q	idea-data-protection-reform:c	/course/gdpr-data-protection-level-5/	21.75	200	1	1	course	0		GDPR UK Training Online	og-differs
 Q	news-04c5efca72:c	/course/change-management/	14.90	200	1	1	course	0		Change Management	
+Q	news-0c9d9d2aa4:c	/course/advanced-certificate-in-seo-search-engine-optimisation-at-qls-level-4/	19.45	200	1	1	course	0		Advanced Certificate in SEO - Search Engine Optimisation at QLS Level 4 - Academy for Heal	
 Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training - Academy for Health & Fitness	
 Q	news-0edb062205:c	/course/gdpr-data-protection-level-5/	21.75	200	1	1	course	0		GDPR UK Training Online	og-differs
+Q	news-153fb1ae79:c	/course/online-safety-and-harms-protection/	11.75	200	1	1	course	0		Online Safety and Harms Protection - Academy for Health & Fitness	
 Q	news-1599e4f879:c	/course/school-administration-management/	9.85	200	1	1	course	0		School Administration & Management - Academy for Health & Fitness	
 Q	news-2c19ee1a83:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing	
+Q	news-2eef5e54d0:c	/course/chatgpt-complete-guide-with-expertise/	9.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise - Academy for Health & Fitness	
+Q	news-2fe628f83e:c	/course/chatgpt-complete-guide-with-expertise/	5.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise - Academy for Health & Fitness	
 Q	news-32b613c360:c	/course/understanding-autism-adhd-awareness/	19.80	200	1	1	course	0		Understanding Autism & ADHD Awareness	
 Q	news-349cb54798:c	/course/teacher-training-course/	7.85	200	1	1	course	0		Data Protection Training for Postal Mail Processor	og-differs
+Q	news-3aeade938f:c	/course/chatgpt-complete-guide-with-expertise/	9.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise - Academy for Health & Fitness	
 Q	news-3ddfa12122:c	/course/cyber-security-incident-handling-and-incident-response/	21.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response - Academy for Health & Fitness	
+Q	news-4be900d8df:c	/course/cyber-security-awareness-training/	19.80	200	1	1	course	0		Cyber Security Awareness Training - Academy for Health & Fitness	
+Q	news-4c4ae514ee:c	/course/general-data-protection-regulation-gdpr-uk-training/	33.65	200	1	1	course	0		GDPR UK Training Online	og-differs
 Q	news-506c038daa:c	/course/dignity-safeguarding-in-adult-health-and-social-care/	25.60	200	1	1	course	0		Dignity & Safeguarding In Adult Health And Social Care - Academy for Health & Fitness	
+Q	news-5b4199d2b2:c	/course/dsl-safeguarding-children/	9.85	200	1	1	course	0		DSL - Safeguarding Children - Academy for Health & Fitness	
+Q	news-5c0b14703c:c	/course/understanding-data-protection-and-data-security/	7.75	200	1	1	course	0		Understanding Data Protection and Data Security - Academy for Health & Fitness	
 Q	news-66e13ccebd:c	/course/early-years-foundation-stage-eyfs/	31.75	200	1	1	course	0		Early Years Foundation Stage (EYFS) - Academy for Health & Fitness	
+Q	news-6912d196e7:c	/course/cryptography/	11.95	200	1	1	course	0		Cryptography - Academy for Health & Fitness	
 Q	news-6f050d677f:c	/course/customer-service-training/	11.85	200	1	1	course	0		Customer Service Training - Academy for Health & Fitness	
 Q	news-6fcaad83a4:c	/course/ai-in-healthcare-course-online/	21.75	200	1	1	course	0		AI in Healthcare Course Online	og-differs
+Q	news-7339cecba0:c	/course/equality-diversity-and-inclusion-edi/	19.75	200	1	1	course	0		Equality, Diversity and Inclusion (EDI)	
 Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training - Academy for Health & Fitness	
+Q	news-73dd2a7b88:c	/course/master-chatgpt-boost-marketing-productivity-with-ai/	19.65	200	1	1	course	0		Master ChatGPT: Boost Marketing & Productivity with AI	
+Q	news-76701aad98:c	/course/level-3-food-hygiene-and-safety-in-retail/	11.60	200	1	1	course	0		Level 3 Food Hygiene and Safety in Retail	
 Q	news-807f1edcf6:c	/course/hr-and-recruitment-consultant-training/	26.75	200	1	1	course	0		HR and Recruitment Consultant Training - Academy for Health & Fitness	
 Q	news-81b4bc3eb6:c	/course/instructional-design-pro-part-3/	9.75	200	1	1	course	0		Instructional Design Pro (Part 3) - Academy for Health & Fitness	
+Q	news-8622a7ad59:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing	
+Q	news-89e6da27de:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response - Academy for Health & Fitness	
 Q	news-98a890d2ed:c	/course/dignity-safeguarding-in-adult-health-and-social-care/	17.60	200	1	1	course	0		Dignity & Safeguarding In Adult Health And Social Care - Academy for Health & Fitness	
+Q	news-990768bdc4:c	/course/dsl-safeguarding-children/	11.85	200	1	1	course	0		DSL - Safeguarding Children - Academy for Health & Fitness	
+Q	news-b9857856f7:c	/course/machine-learning-tools/	7.85	200	1	1	course	0		Machine Learning Tools - Academy for Health & Fitness	
+Q	news-c4eafe5620:c	/course/cloud-computing-essentials/	7.85	200	1	1	course	0		Cloud Computing Essentials - Academy for Health & Fitness	
 Q	news-c6dacd8825:c	/course/artificial-intelligence/	9.90	200	1	1	course	0		Artificial Intelligence - Academy for Health & Fitness	
+Q	news-d10b485e88:c	/course/health-and-social-care-certificate/	17.75	200	1	1	course	0		Health and Social Care Certificate - Academy for Health & Fitness	
+Q	news-dce337885e:c	/course/hr-human-resources-management-employment-law-payroll-recruitment/	29.60	200	1	1	course	0		HR: Human Resources Management (Employment Law, Payroll & Recruitment)	
 Q	news-e158046cd0:c	/course/building-web-applications-with-django-and-postgresql/	11.65	200	1	1	course	0		Level 2 Adult Social Care Certificate	og-differs
+Q	news-e390ab9a34:c	/course/gdpr-data-protection-level-5/	15.75	200	1	1	course	0		GDPR UK Training Online	og-differs
+Q	news-e54c613aa5:c	/course/lubrications-basics-for-e-commerce/	5.75	200	1	1	course	0		Data Protection Training for Postal Mail Processor	og-differs
+Q	news-e9ee0c86ad:c	/course/safeguarding-children-level-3-designated-lead-dsl/	29.65	200	1	1	course	0		Safeguarding Children Level 3 Designated Lead DSL	
+Q	news-eb4d4ec072:c	/course/seo-training-kit/	9.85	200	1	1	course	0		SEO Training Kit - Academy for Health & Fitness	

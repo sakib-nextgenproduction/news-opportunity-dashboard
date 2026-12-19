@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-18",
+ "checked_on": "2026-12-19",
  "method": {
   "trends": "Google Trends via the Trends site's own data feed in Chrome. UK (geo=GB), web search, past 12 months, weekly relative interest 0-100 for the suggestion keyword alone. Relative interest is not search volume and cannot pass the BLOG-CLUSTERS.md volume gate.",
   "serp": "google.co.uk, gl=uk, hl=en-GB, signed-in personal Chrome profile (results may be lightly personalised). Top organic results, People Also Ask and AI Overview presence captured for the pillar keyword."
@@ -8,11 +8,11 @@
   "cyber-awareness": {
    "trend_kw": "cyber security awareness",
    "weeks": 52,
-   "avg12m": 20,
-   "last4w": 12,
-   "prior": 21,
-   "zero_weeks": 29,
-   "trends_checked_on": "2026-12-18",
+   "avg12m": 13,
+   "last4w": 10,
+   "prior": 13,
+   "zero_weeks": 38,
+   "trends_checked_on": "2026-12-19",
    "serp_kw": "cyber security awareness",
    "aio": true,
    "top": [
@@ -37,11 +37,11 @@
   "gdpr-staff": {
    "trend_kw": "GDPR training for staff",
    "weeks": 52,
-   "avg12m": 4,
-   "last4w": 46,
+   "avg12m": 3,
+   "last4w": 42,
    "prior": 0,
    "zero_weeks": 50,
-   "trends_checked_on": "2026-12-18",
+   "trends_checked_on": "2026-12-19",
    "serp_kw": "UK GDPR explained",
    "aio": true,
    "top": [
@@ -66,11 +66,11 @@
   "copilot-work": {
    "trend_kw": "Microsoft Copilot training",
    "weeks": 52,
-   "avg12m": 40,
-   "last4w": 12,
+   "avg12m": 39,
+   "last4w": 8,
    "prior": 42,
-   "zero_weeks": 21,
-   "trends_checked_on": "2026-12-18",
+   "zero_weeks": 20,
+   "trends_checked_on": "2026-12-19",
    "serp_kw": "Microsoft Copilot guide",
    "aio": true,
    "top": [
@@ -94,11 +94,11 @@
   "agentic-ai": {
    "trend_kw": "what is agentic AI",
    "weeks": 52,
-   "avg12m": 46,
-   "last4w": 33,
-   "prior": 47,
+   "avg12m": 47,
+   "last4w": 30,
+   "prior": 49,
    "zero_weeks": 0,
-   "trends_checked_on": "2026-12-18",
+   "trends_checked_on": "2026-12-19",
    "serp_kw": "agentic AI",
    "aio": true,
    "top": [
@@ -123,11 +123,11 @@
   "ai-teachers": {
    "trend_kw": "AI for teachers",
    "weeks": 52,
-   "avg12m": 43,
-   "last4w": 22,
-   "prior": 45,
-   "zero_weeks": 1,
-   "trends_checked_on": "2026-12-18",
+   "avg12m": 51,
+   "last4w": 32,
+   "prior": 53,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-19",
    "serp_kw": "AI for teachers",
    "aio": true,
    "top": [
@@ -163,7 +163,7 @@
    "last4w": null,
    "prior": null,
    "zero_weeks": 0,
-   "trends_checked_on": "2026-12-18",
+   "trends_checked_on": "2026-12-19",
    "serp_kw": "ECT induction",
    "aio": false,
    "top": [
@@ -185,42 +185,14 @@
    "note": "Google Trends returned no UK data for the long phrase. The SERP is dominated by official and sector bodies; win the practical questions (PGCE vs QTS, induction length) rather than the head term.",
    "serp_checked_on": "2026-12-17"
   },
-  "essential-digital-skills": {
-   "trend_kw": "essential digital skills",
-   "weeks": 52,
-   "avg12m": 4,
-   "last4w": 14,
-   "prior": 3,
-   "zero_weeks": 47,
-   "trends_checked_on": "2026-12-18",
-   "serp_kw": "essential digital skills",
-   "aio": false,
-   "top": [
-    "futuredotnow.uk",
-    "gov.uk",
-    "qualifications.pearson.com",
-    "skillsforcareers.education.gov.uk",
-    "ncfe.org.uk",
-    "lloydsbankinggroup.com",
-    "edsq.co.uk",
-    "goodthingsfoundation.org"
-   ],
-   "paa": [
-    "What are the 5 essential digital skills?",
-    "What are the essential digital skills?",
-    "What are the essential digital skills for teachers?"
-   ],
-   "note": "Framework owners, awarding bodies and government dominate. Low and sparse UK interest. Fold into the existing One Education digital skills article rather than a new standalone push.",
-   "serp_checked_on": "2026-12-17"
-  },
   "post-quantum": {
    "trend_kw": "post quantum cryptography",
    "weeks": 52,
    "avg12m": 6,
-   "last4w": 38,
-   "prior": 4,
-   "zero_weeks": 30,
-   "trends_checked_on": "2026-12-18",
+   "last4w": 40,
+   "prior": 3,
+   "zero_weeks": 31,
+   "trends_checked_on": "2026-12-19",
    "serp_kw": "post-quantum cryptography",
    "aio": true,
    "top": [
@@ -245,11 +217,11 @@
   "incident-response": {
    "trend_kw": "cyber incident response plan",
    "weeks": 52,
-   "avg12m": 1,
-   "last4w": 7,
+   "avg12m": 4,
+   "last4w": 48,
    "prior": 0,
    "zero_weeks": 50,
-   "trends_checked_on": "2026-12-18",
+   "trends_checked_on": "2026-12-19",
    "serp_kw": "incident response plan",
    "aio": true,
    "top": [
@@ -270,43 +242,14 @@
    "note": "Vendor and government pages lead; several mention templates. A UK SME-specific angle is the opening.",
    "serp_checked_on": "2026-12-17"
   },
-  "end-point-assessment": {
-   "trend_kw": "end point assessment",
-   "weeks": 52,
-   "avg12m": 35,
-   "last4w": 29,
-   "prior": 36,
-   "zero_weeks": 8,
-   "trends_checked_on": "2026-12-18",
-   "serp_kw": "end-point assessment",
-   "aio": true,
-   "top": [
-    "apprenticeships.gov.uk",
-    "gov.uk",
-    "theiet.org",
-    "students.leeds.ac.uk",
-    "apprenticeships.blog.gov.uk",
-    "gatewayqualifications.org.uk",
-    "1stforawarding.co.uk",
-    "professionalassessment.co.uk"
-   ],
-   "paa": [
-    "What is an end point assessment?",
-    "How to prepare for an end point assessment?",
-    "What does EPA stand for in education?",
-    "What does an end point assessment look like?"
-   ],
-   "note": "Steady UK interest. Government and end-point assessment organisations dominate; with no matching course in the portfolio, this is low priority.",
-   "serp_checked_on": "2026-12-17"
-  },
   "ai-course": {
    "trend_kw": "artificial intelligence course",
    "weeks": 52,
-   "avg12m": 46,
+   "avg12m": 48,
    "last4w": 7,
-   "prior": 49,
+   "prior": 52,
    "zero_weeks": 9,
-   "trends_checked_on": "2026-12-18",
+   "trends_checked_on": "2026-12-19",
    "serp_kw": "AI career change",
    "aio": true,
    "top": [
@@ -331,11 +274,11 @@
   "data-centre-technician": {
    "trend_kw": "data centre technician",
    "weeks": 52,
-   "avg12m": 3,
-   "last4w": 14,
-   "prior": 2,
-   "zero_weeks": 48,
-   "trends_checked_on": "2026-12-18",
+   "avg12m": 4,
+   "last4w": 47,
+   "prior": 0,
+   "zero_weeks": 50,
+   "trends_checked_on": "2026-12-19",
    "serp_kw": "data centre technician",
    "aio": true,
    "top": [
@@ -358,11 +301,11 @@
   "eyfs-framework": {
    "trend_kw": "EYFS framework",
    "weeks": 52,
-   "avg12m": 51,
+   "avg12m": 52,
    "last4w": 46,
-   "prior": 51,
+   "prior": 52,
    "zero_weeks": 0,
-   "trends_checked_on": "2026-12-18",
+   "trends_checked_on": "2026-12-19",
    "serp_kw": "eyfs framework",
    "aio": true,
    "top": [
@@ -394,11 +337,11 @@
   "ai-cyber-defence": {
    "trend_kw": "AI in cyber security",
    "weeks": 52,
-   "avg12m": 34,
-   "last4w": 27,
-   "prior": 34,
-   "zero_weeks": 9,
-   "trends_checked_on": "2026-12-18"
+   "avg12m": 36,
+   "last4w": 28,
+   "prior": 37,
+   "zero_weeks": 11,
+   "trends_checked_on": "2026-12-19"
   },
   "ai-governance": {
    "trend_kw": "AI governance",
@@ -407,43 +350,106 @@
    "last4w": 22,
    "prior": 57,
    "zero_weeks": 0,
-   "trends_checked_on": "2026-12-18"
+   "trends_checked_on": "2026-12-19"
   },
   "ai-search-seo": {
    "trend_kw": "SEO for AI search",
    "weeks": 52,
-   "avg12m": 16,
-   "last4w": 21,
-   "prior": 16,
-   "zero_weeks": 35,
-   "trends_checked_on": "2026-12-18"
+   "avg12m": 18,
+   "last4w": 24,
+   "prior": 18,
+   "zero_weeks": 37,
+   "trends_checked_on": "2026-12-19"
   },
   "ai-video-tools": {
    "trend_kw": "AI video creation",
    "weeks": 52,
-   "avg12m": 41,
+   "avg12m": 38,
    "last4w": 15,
-   "prior": 43,
-   "zero_weeks": 3,
-   "trends_checked_on": "2026-12-18"
+   "prior": 40,
+   "zero_weeks": 4,
+   "trends_checked_on": "2026-12-19"
   },
   "ai-literacy": {
    "trend_kw": "AI literacy",
    "weeks": 52,
-   "avg12m": 49,
+   "avg12m": 50,
    "last4w": 16,
    "prior": 52,
    "zero_weeks": 0,
-   "trends_checked_on": "2026-12-18"
+   "trends_checked_on": "2026-12-19"
   },
   "open-source-ai": {
    "trend_kw": "open source AI models",
    "weeks": 52,
-   "avg12m": 34,
+   "avg12m": 38,
    "last4w": 16,
+   "prior": 40,
+   "zero_weeks": 6,
+   "trends_checked_on": "2026-12-19"
+  },
+  "employment-rights-act": {
+   "trend_kw": "Employment Rights Act",
+   "weeks": 52,
+   "avg12m": 29,
+   "last4w": 22,
+   "prior": 29,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-19"
+  },
+  "safeguarding-info-sharing": {
+   "trend_kw": "information sharing safeguarding",
+   "weeks": 52,
+   "avg12m": 34,
+   "last4w": 38,
+   "prior": 34,
+   "zero_weeks": 18,
+   "trends_checked_on": "2026-12-19"
+  },
+  "excel-skills": {
+   "trend_kw": "Excel course",
+   "weeks": 52,
+   "avg12m": 69,
+   "last4w": 38,
+   "prior": 71,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-19"
+  },
+  "data-analyst-career": {
+   "trend_kw": "how to become a data analyst",
+   "weeks": 52,
+   "avg12m": 7,
+   "last4w": 5,
+   "prior": 7,
+   "zero_weeks": 46,
+   "trends_checked_on": "2026-12-19"
+  },
+  "stroke-signs": {
+   "trend_kw": "signs of a stroke",
+   "weeks": 52,
+   "avg12m": 50,
+   "last4w": 47,
+   "prior": 51,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-19"
+  },
+  "ai-chatbots-children": {
+   "trend_kw": "AI chatbots and children",
+   "weeks": 0,
+   "avg12m": null,
+   "last4w": null,
+   "prior": null,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-19"
+  },
+  "ai-marketing": {
+   "trend_kw": "AI for marketing",
+   "weeks": 52,
+   "avg12m": 36,
+   "last4w": 34,
    "prior": 36,
-   "zero_weeks": 11,
-   "trends_checked_on": "2026-12-18"
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-19"
   }
  }
 }

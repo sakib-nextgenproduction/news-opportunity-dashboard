@@ -8,7 +8,6 @@ N	gdpr-staff:c	7
 N	copilot-work:c	2
 N	agentic-ai:c	5
 N	ect-induction:c	26
-N	essential-digital-skills:c	3
 N	incident-response:c	1
 N	ai-course:c	10
 N	ai-course:b	1
@@ -20,26 +19,65 @@ N	ai-search-seo:c	3
 N	ai-video-tools:c	5
 N	ai-literacy:c	2
 N	open-source-ai:c	8
+N	employment-rights-act:c	8
+N	safeguarding-info-sharing:c	20
+N	safeguarding-info-sharing:b	1
+N	safeguarding-info-sharing:s2	2
+N	safeguarding-info-sharing:s4	8
+N	excel-skills:c	25
+N	data-analyst-career:c	18
+N	stroke-signs:c	29
+N	ai-chatbots-children:c	4
+N	ai-marketing:c	12
 N	idea-adhd-autism-support:c	12
 N	idea-employability-young-people:c	1
 N	idea-ai-for-ld-teams:c	3
+N	idea-employment-rights-managers:c	7
+N	idea-safeguarding-information-sharing:c	3
+N	idea-children-ai-safety:c	4
+N	idea-data-protection-reform:c	7
 N	news-04c5efca72:c	20
+N	news-0c9d9d2aa4:c	9
 N	news-0d8a13b42e:c	1
 N	news-0edb062205:c	7
+N	news-153fb1ae79:c	4
 N	news-1599e4f879:c	1
 N	news-2c19ee1a83:c	3
+N	news-2eef5e54d0:c	7
+N	news-2fe628f83e:c	5
 N	news-32b613c360:c	16
 N	news-349cb54798:c	4
+N	news-3aeade938f:c	5
 N	news-3ddfa12122:c	1
+N	news-4be900d8df:c	8
+N	news-4c4ae514ee:c	7
 N	news-506c038daa:c	19
+N	news-5b4199d2b2:c	4
+N	news-5c0b14703c:c	3
 N	news-66e13ccebd:c	15
+N	news-6912d196e7:c	8
 N	news-6f050d677f:c	11
+N	news-7339cecba0:c	3
 N	news-73562f1d93:c	1
+N	news-73dd2a7b88:c	12
+N	news-76701aad98:c	15
 N	news-807f1edcf6:c	7
 N	news-81b4bc3eb6:c	3
+N	news-8622a7ad59:c	1
+N	news-89e6da27de:c	8
 N	news-98a890d2ed:c	12
+N	news-990768bdc4:c	3
+N	news-a733323c21:c	3
+N	news-b9857856f7:c	15
+N	news-c4eafe5620:c	2
 N	news-c6dacd8825:c	7
+N	news-d10b485e88:c	18
+N	news-dce337885e:c	8
 N	news-e158046cd0:c	13
+N	news-e390ab9a34:c	7
+N	news-e54c613aa5:c	2
+N	news-e9ee0c86ad:c	19
+N	news-eb4d4ec072:c	3
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Online Course	
 Q	gdpr-staff:c	/course/data-protection-gdpr-training/	30.80	200	1	1	course	0		Data Protection (GDPR Training) – IOMH	
 Q	gdpr-staff:c	/course/gdpr-compliance-data-protection-cyber-security-law/	18.65	200	1	1	course	0		GDPR Compliance, Data Protection & Cyber Security Law – Institute of Mental Health	
@@ -52,9 +90,6 @@ Q	agentic-ai:c	/course/foundations-of-artificial-intelligence/	5.80	200	1	1	cour
 Q	ect-induction:c	/course/teaching-assistant-level-3-early-years-teaching-child-care-with-complete-career-guide/	17.40	200	1	1	course	0		Teaching Assistant Level 3 + Early Years, Teaching, Child Care With Complete Career Guide 	
 Q	ect-induction:c	/course/teaching-assistant-level-3-early-years-and-child-care-with-complete-career-guide/	17.35	200	1	1	course	0		Teaching Assistant Level 3, Early Years and Child Care With Complete Career Guide – Instit	
 Q	ect-induction:c	/course/level-3-diploma-for-early-years-care-and-education-with-complete-career-guide/	11.35	200	1	1	course	0		Level 3 Diploma for Early Years Care and Education With Complete Career Guide – Institute 	
-Q	essential-digital-skills:c	/course/functional-skills-it/	5.85	200	1	1	course	0		Level 2 Functional Skills IT | Online Course	
-Q	essential-digital-skills:c	/course/functional-skills-maths-level-2-english-level-2-it-with-complete-career-guide/	5.45	200	1	1	course	0		Functional Skills Maths Level 2, English Level 2, & IT With Complete Career Guide – Instit	
-Q	essential-digital-skills:c	/course/functional-skills-maths-english-it-level-2-with-complete-career-guide/	5.45	200	1	1	course	0		Functional Skills: Maths , English & IT Level 2 With Complete Career Guide – Institute of 	
 Q	incident-response:c	/course/ransomware-uncovered/	7.90	200	1	1	course	0		RANSOMWARE UNCOVERED – Institute of Mental Health	
 Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence – Institute of Mental Health	
 Q	ai-course:c	/course/robotics-engineering-artificial-intelligence-diploma/	9.75	200	1	1	course	0		Robotics Engineering & Artificial Intelligence Diploma - CPD Accredited	
@@ -81,23 +116,78 @@ Q	ai-literacy:c	/course/robotics-engineering-artificial-intelligence-diploma/	5.
 Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science and Machine Learning with Python – IOMH	og-differs
 Q	open-source-ai:c	/course/python-for-data-science-machine-learning-zero-to-hero/	10.55	200	1	1	course	0		Python for Data Science & Machine Learning: Zero to Hero – Institute of Mental Health	
 Q	open-source-ai:c	/course/data-analyst-data-analytics-with-tableau-python-sql-excel-power-bi-machine-learning/	10.40	200	1	1	course	0		Data Analyst: Data Analytics with Tableau, Python, SQL, Excel, Power BI & Machine Learning	
+Q	employment-rights-act:c	/course/uk-employment-law-human-resources-management-and-payroll-with-complete-career-guide/	17.40	200	1	1	course	0		UK Employment Law, Human Resources Management and Payroll With Complete Career Guide – Ins	
+Q	employment-rights-act:c	/course/hr-human-resources-level-3-associate-diploma-in-people-management-with-complete-career-guide/	13.30	200	1	1	course	0		HR (Human Resources): Level 3 Associate Diploma in People Management With Complete Career 	
+Q	employment-rights-act:c	/course/employment-law/	11.90	200	1	1	course	0		Diploma in UK Employment Law | Level 5 | QLS Endorsed	
+Q	safeguarding-info-sharing:c	/course/safeguarding-children-level-3-new/	19.75	200	1	1	course	0		Safeguarding Children Level 3 – IOMH	
+Q	safeguarding-info-sharing:c	/course/level-3-diploma-in-safeguarding-children/	19.70	200	1	1	course	0		Level 3 Diploma in Safeguarding Children | CPD Accredited Course	
+Q	safeguarding-info-sharing:c	/course/safeguarding-vulnerable-adults-children-safeguarding-with-complete-career-guide/	19.60	200	1	1	course	0		Safeguarding Vulnerable Adults & Children Safeguarding With Complete Career Guide – Instit	
+Q	safeguarding-info-sharing:b	/safeguarding-children-from-abuse-course/	15.75	200	1	1	post	0	2026-12-08	Safeguarding Children from Abuse Course for Beginners	og-differs
+Q	safeguarding-info-sharing:s2	/designated-safeguarding-lead-training-requirements/	11.75	200	1	1	post	0	2026-12-14	Designated Safeguarding Lead Training Requirements (2026)	
+Q	safeguarding-info-sharing:s2	/dsl-roles-and-responsibilities/	9.80	200	1	1	post	0	2026-12-08	DSL Roles and Responsibilities in Schools (KCSIE 2026)	og-differs
+Q	safeguarding-info-sharing:s4	/safeguarding-training-levels-explained/	21.80	200	1	1	post	0	2026-11-06	Safeguarding Training Levels 1 to 5 Explained	
+Q	safeguarding-info-sharing:s4	/who-needs-level-2-safeguarding-training/	21.70	200	1	1	post	0	2026-11-11	Who Needs Level 2 Safeguarding Training? UK Jobs and Requirements	
+Q	excel-skills:c	/course/microsoft-excel-complete-course-for-beginner-to-advanced-with-complete-career-guide/	29.45	200	1	1	course	0		Microsoft Excel Complete Course - for Beginner to Advanced With Complete Career Guide – In	
+Q	excel-skills:c	/course/microsoft-excel-online-course/	21.80	200	1	1	course	0		Microsoft Excel Online Course – IOMH	
+Q	excel-skills:c	/course/microsoft-excel-accounting-training/	21.80	200	1	1	course	0		Microsoft Excel & Accounting Training – Institute of Mental Health	
+Q	data-analyst-career:c	/course/data-analyst-data-analytics-visualisation-with-python-power-bi-tableau-sql-vlookup/	29.45	200	1	1	course	0		Data Analyst: Data Analytics + Visualisation with Python, Power BI, Tableau, SQL & VLOOKUP	
+Q	data-analyst-career:c	/course/data-analytics-power-bi-tableau-cloud-computing-analyst-with-complete-career-guide/	29.40	200	1	1	course	0		Data Analytics, Power BI, Tableau, Cloud Computing Analyst, With Complete Career Guide – I	
+Q	data-analyst-career:c	/course/data-analyst-data-analytics-with-tableau-python-sql-excel-power-bi-machine-learning/	29.40	200	1	1	course	0		Data Analyst: Data Analytics with Tableau, Python, SQL, Excel, Power BI & Machine Learning	
+Q	stroke-signs:c	/course/emergency-paediatric-first-aid-training/	17.75	200	1	1	course	0		Online Emergency Paediatric First Aid (EPFA) Training	og-differs
+Q	stroke-signs:c	/course/level-3-emergency-first-aid-with-cpr-paramedicine/	17.60	200	1	1	course	0		Level 3 Emergency First Aid with CPR & Paramedicine – Institute of Mental Health	
+Q	stroke-signs:c	/course/level-3-emergency-first-aid-at-work-health-and-safety-cpr/	17.45	200	1	1	course	0		Level 3 Emergency First Aid at Work, Health and Safety & CPR – Institute of Mental Health	
+Q	ai-chatbots-children:c	/course/care-planning-and-record-keeping-health-safety-online/	11.60	200	1	1	course	0		Care Planning and Record Keeping | Health and Safety Online	
+Q	ai-chatbots-children:c	/course/safeguarding-children-level-3-new/	7.75	200	1	1	course	0		Safeguarding Children Level 3 – IOMH	
+Q	ai-chatbots-children:c	/course/level-3-diploma-in-safeguarding-children/	7.70	200	1	1	course	0		Level 3 Diploma in Safeguarding Children | CPD Accredited Course	
+Q	ai-marketing:c	/course/diploma-in-digital-marketing-social-media-ads-ppc-seo-with-complete-career-guide/	17.35	200	1	1	course	0		Diploma in Digital Marketing (Social Media, Ads, PPC, & SEO) With Complete Career Guide – 	
+Q	ai-marketing:c	/course/digital-marketing-4/	11.85	200	1	1	course	0		Digital Marketing – Institute of Mental Health	
+Q	ai-marketing:c	/course/diploma-in-digital-marketing/	11.80	200	1	1	course	0		Diploma in Digital Marketing	
 Q	idea-adhd-autism-support:c	/course/speech-language-therapy-sen-adhd-autism-dyslexia-career-bundle/	19.55	200	1	1	course	0		Speech & Language Therapy, SEN, ADHD, Autism, Dyslexia - Career Bundle – Institute of Ment	
 Q	idea-employability-young-people:c	/course/effective-cv-writing/	7.85	200	1	1	course	0		Effective CV Writing Training Course	
 Q	idea-ai-for-ld-teams:c	/course/instructional-design-pro-part-3/	11.75	200	1	1	course	0		Instructional Design Pro (Part 3) – Institute of Mental Health	
+Q	idea-employment-rights-managers:c	/course/employment-law/	11.90	200	1	1	course	0		Diploma in UK Employment Law | Level 5 | QLS Endorsed	
+Q	idea-safeguarding-information-sharing:c	/course/safeguarding-children-level-3-new/	11.75	200	1	1	course	0		Safeguarding Children Level 3 – IOMH	
+Q	idea-children-ai-safety:c	/course/care-planning-and-record-keeping-health-safety-online/	11.60	200	1	1	course	0		Care Planning and Record Keeping | Health and Safety Online	
+Q	idea-data-protection-reform:c	/course/data-protection-gdpr-training/	21.80	200	1	1	course	0		Data Protection (GDPR Training) – IOMH	
 Q	news-04c5efca72:c	/course/change-management-training/	14.85	200	1	1	course	0		Change Management Training – IOMH	
+Q	news-0c9d9d2aa4:c	/course/search-engine-optimisation-with-seo-expert/	19.70	200	1	1	course	0		Search Engine Optimisation with SEO Expert	
 Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Online Course	
 Q	news-0edb062205:c	/course/data-protection-gdpr-training/	21.80	200	1	1	course	0		Data Protection (GDPR Training) – IOMH	
+Q	news-153fb1ae79:c	/course/care-planning-and-record-keeping-health-safety-online/	11.60	200	1	1	course	0		Care Planning and Record Keeping | Health and Safety Online	
 Q	news-1599e4f879:c	/course/school-administration-management/	9.85	200	1	1	course	0		School Administration & Management - CPD Certified	og-differs
 Q	news-2c19ee1a83:c	/course/interview-skills/	7.90	200	1	1	course	0		Interview Skills Course - Online Training	
+Q	news-2eef5e54d0:c	/course/chatgpt-complete-guide-with-expertise/	9.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise	
+Q	news-2fe628f83e:c	/course/chatgpt-complete-guide-with-expertise/	5.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise	
 Q	news-32b613c360:c	/course/speech-language-therapy-sen-adhd-autism-dyslexia-career-bundle/	19.55	200	1	1	course	0		Speech & Language Therapy, SEN, ADHD, Autism, Dyslexia - Career Bundle – Institute of Ment	
 Q	news-349cb54798:c	/course/teacher-training/	7.90	200	1	1	course	0		Teacher Training	
+Q	news-3aeade938f:c	/course/chatgpt-complete-guide-with-expertise/	9.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise	
 Q	news-3ddfa12122:c	/course/cyber-security-incident-handling/	9.80	200	1	1	course	0		Cyber Security Incident Handling Course - CPD Certified	
+Q	news-4be900d8df:c	/course/cyber-security-awareness-training/	19.80	200	1	1	course	0		Cyber Security Awareness Training | Online Course	
+Q	news-4c4ae514ee:c	/course/data-protection-gdpr-training/	23.80	200	1	1	course	0		Data Protection (GDPR Training) – IOMH	
 Q	news-506c038daa:c	/course/health-and-social-care-certificate/	17.75	200	1	1	course	0		Health and Social Care Certificate – Institute of Mental Health	
+Q	news-5b4199d2b2:c	/course/safeguarding-children-level-3-new/	9.75	200	1	1	course	0		Safeguarding Children Level 3 – IOMH	
+Q	news-5c0b14703c:c	/course/information-governance/	9.90	200	1	1	course	0		Information Governance – Institute of Mental Health	
 Q	news-66e13ccebd:c	/course/level-3-early-years-foundation-stage-eyfs/	31.65	200	1	1	course	0		Level 3 EYFS Course Online | Early Years Foundation Stage	
+Q	news-6912d196e7:c	/course/cyber-security-law/	5.85	200	1	1	course	0		Cyber Security Law – IOMH	
 Q	news-6f050d677f:c	/course/customer-service-representative/	11.85	200	1	1	course	0		Online Customer Service Representative Training Course - IOMH	
+Q	news-7339cecba0:c	/course/equality-diversity-and-discrimination/	19.80	200	1	1	course	0		Equality, Diversity and Discrimination – Institute of Mental Health	og-differs
 Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Online Course	
+Q	news-73dd2a7b88:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	19.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools	
+Q	news-76701aad98:c	/course/retail-retail-assistant/	5.90	200	1	1	course	0		Retail: Retail Assistant – Institute of Mental Health	
 Q	news-807f1edcf6:c	/course/hr-and-recruitment-consultant-diploma-cpd-certified/	26.65	200	1	1	course	0		HR and Recruitment Consultant Diploma – CPD Certified – Institute of Mental Health	
 Q	news-81b4bc3eb6:c	/course/instructional-design-pro-part-3/	9.75	200	1	1	course	0		Instructional Design Pro (Part 3) – Institute of Mental Health	
+Q	news-8622a7ad59:c	/course/effective-cv-writing/	7.85	200	1	1	course	0		Effective CV Writing Training Course	
+Q	news-89e6da27de:c	/course/cyber-security-law/	5.85	200	1	1	course	0		Cyber Security Law – IOMH	
 Q	news-98a890d2ed:c	/course/level-3-in-adult-social-care-cpd-certified/	9.60	200	1	1	course	0		Level 2 Adult Social Care Certificate – CPD Accredited	
+Q	news-990768bdc4:c	/course/safeguarding-children-level-3-new/	11.75	200	1	1	course	0		Safeguarding Children Level 3 – IOMH	
+Q	news-a733323c21:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	7.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI – Institute of Mental Health	
+Q	news-b9857856f7:c	/course/azure-machine-learning/	7.85	200	1	1	course	0		Azure Machine Learning – Institute of Mental Health	
+Q	news-c4eafe5620:c	/course/cloud-computing-comptia-cloud-cv0-002/	7.75	200	1	1	course	0		Cloud Computing / CompTIA Cloud+ (CV0-002) - Online Course	
 Q	news-c6dacd8825:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence – Institute of Mental Health	
+Q	news-d10b485e88:c	/course/health-and-social-care-certificate/	17.75	200	1	1	course	0		Health and Social Care Certificate – Institute of Mental Health	
+Q	news-dce337885e:c	/course/uk-employment-law-human-resources-management-and-payroll-with-complete-career-guide/	19.40	200	1	1	course	0		UK Employment Law, Human Resources Management and Payroll With Complete Career Guide – Ins	
 Q	news-e158046cd0:c	/course/sql-database-basics-for-everyone/	11.75	200	1	1	course	0		SQL Database Basics for Everyone	
+Q	news-e390ab9a34:c	/course/data-protection-gdpr-training/	15.80	200	1	1	course	0		Data Protection (GDPR Training) – IOMH	
+Q	news-e54c613aa5:c	/course/building-e-commerce-applications-with-express/	5.70	200	1	1	course	0		Building E-Commerce Applications with Express – Institute of Mental Health	
+Q	news-e9ee0c86ad:c	/course/safeguarding-children-level-3-new/	19.75	200	1	1	course	0		Safeguarding Children Level 3 – IOMH	
+Q	news-eb4d4ec072:c	/course/seo/	9.95	200	1	1	course	0		SEO (Search Engine Optimisation)	

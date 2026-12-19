@@ -12,12 +12,8 @@ N	agentic-ai:s4	1
 N	ect-induction:c	32
 N	ect-induction:b	1
 N	ect-induction:s1	1
-N	essential-digital-skills:c	5
-N	essential-digital-skills:b	1
-N	essential-digital-skills:s1	1
 N	post-quantum:c	1
 N	incident-response:c	4
-N	end-point-assessment:c	1
 N	ai-course:c	24
 N	ai-course:b	1
 N	ai-course:s1	1
@@ -29,26 +25,66 @@ N	ai-video-tools:c	11
 N	ai-literacy:c	1
 N	ai-literacy:b	1
 N	open-source-ai:c	28
+N	employment-rights-act:c	27
+N	safeguarding-info-sharing:c	30
+N	excel-skills:c	40
+N	excel-skills:b	8
+N	excel-skills:s4	1
+N	data-analyst-career:c	26
+N	data-analyst-career:b	1
+N	stroke-signs:c	34
+N	ai-chatbots-children:c	9
+N	ai-marketing:c	46
+N	ai-marketing:s2	1
 N	idea-adhd-autism-support:c	19
 N	idea-employability-young-people:c	5
 N	idea-ai-for-ld-teams:c	3
+N	idea-employment-rights-managers:c	21
+N	idea-safeguarding-information-sharing:c	9
+N	idea-children-ai-safety:c	9
+N	idea-data-protection-reform:c	15
 N	news-04c5efca72:c	36
+N	news-0c9d9d2aa4:c	39
 N	news-0d8a13b42e:c	1
 N	news-0edb062205:c	15
+N	news-153fb1ae79:c	9
 N	news-1599e4f879:c	3
 N	news-2c19ee1a83:c	9
+N	news-2eef5e54d0:c	12
+N	news-2fe628f83e:c	11
 N	news-32b613c360:c	24
 N	news-349cb54798:c	6
+N	news-3aeade938f:c	11
 N	news-3ddfa12122:c	1
+N	news-4be900d8df:c	10
+N	news-4c4ae514ee:c	15
 N	news-506c038daa:c	42
+N	news-5b4199d2b2:c	7
+N	news-5c0b14703c:c	2
 N	news-66e13ccebd:c	12
+N	news-6912d196e7:c	11
 N	news-6f050d677f:c	20
+N	news-7339cecba0:c	2
 N	news-73562f1d93:c	1
+N	news-73dd2a7b88:c	39
+N	news-76701aad98:c	36
 N	news-807f1edcf6:c	23
 N	news-81b4bc3eb6:c	3
+N	news-8622a7ad59:c	5
+N	news-89e6da27de:c	10
 N	news-98a890d2ed:c	21
+N	news-990768bdc4:c	7
+N	news-a733323c21:c	2
+N	news-b9857856f7:c	39
+N	news-c4eafe5620:c	4
 N	news-c6dacd8825:c	22
+N	news-d10b485e88:c	42
+N	news-dce337885e:c	27
 N	news-e158046cd0:c	24
+N	news-e390ab9a34:c	15
+N	news-e54c613aa5:c	4
+N	news-e9ee0c86ad:c	26
+N	news-eb4d4ec072:c	14
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Best Online Course 2024 ~ Skill Up	
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training ~ Skill Up	
 Q	gdpr-staff:c	/course/gdpr-training-data-protection-compliance-risk-manager/	30.65	200	1	1	course	0		GDPR Training, Data Protection & Compliance Risk Manager ~ Skill Up	
@@ -63,16 +99,10 @@ Q	ect-induction:c	/course/teaching-assistant-job/	5.85	200	1	1	course	0		Teachin
 Q	ect-induction:c	/course/sen-teaching-assistant/	5.85	200	1	1	course	0		SEN Teaching Assistant Training | QLS Level 7 ~ Skill Up	
 Q	ect-induction:b	/how-to-achieve-qts-certification/	11.75	200	1	1	post	0	2024-09-23	How to Achieve QTS (Qualified Teacher Status) Certification ~ Skill Up	
 Q	ect-induction:s1	/how-to-achieve-qts-certification/	11.75	200	1	1	post	0	2024-09-23	How to Achieve QTS (Qualified Teacher Status) Certification ~ Skill Up	
-Q	essential-digital-skills:c	/course/digital-marketing-manager-job-ready-skills-with-career-guide/	8.55	200	1	1	course	0		Digital Marketing Manager Job Ready Skills with Career Guide ~ Skill Up	
-Q	essential-digital-skills:c	/course/functional-skills-it-level-2/	5.75	200	1	1	course	0		Functional Skills IT Level 2 Online Course & CPD Certification ~ Skill Up	
-Q	essential-digital-skills:c	/course/functional-skills-it-cpd-certified/	5.75	200	1	1	course	0		Functional Skills IT - CPD Certified ~ Skill Up	
-Q	essential-digital-skills:b	/20-essential-computer-literacy-skills-for-your-cv/	9.60	200	1	1	post	0	2025-03-25	20 Essential Computer Literacy Skills for Your CV ~ Skill Up	
-Q	essential-digital-skills:s1	/20-essential-computer-literacy-skills-for-your-cv/	11.60	200	1	1	post	0	2025-03-25	20 Essential Computer Literacy Skills for Your CV ~ Skill Up	
 Q	post-quantum:c	/course/java-cryptography-architecture-messagedigest-mac-pbkdf2/	9.70	200	1	1	course	0		Java Cryptography Architecture: MessageDigest, MAC & PBKDF2 ~ Skill Up	
 Q	incident-response:c	/course/cyber-security-training-incident-handling-response/	15.70	200	1	1	course	0		Cyber Security Training: Incident Handling & Response ~ Skill Up	
 Q	incident-response:c	/course/cyber-security-ethical-hacking-comptia/	6.75	200	1	1	course	0		Cyber Security, Ethical Hacking & CompTIA ~ Skill Up	
 Q	incident-response:c	/course/cyber-security-ethical-hacking-online-training-cpd-accredited/	6.60	200	1	1	course	0		Cyber Security & Ethical Hacking Online Training - CPD Accredited ~ Skill Up	
-Q	end-point-assessment:c	/course/retail-apprenticeship-program-for-sales-associates-cpd-certified/	7.60	200	1	1	course	0		Retail Apprenticeship Program for Sales Associates - CPD Certified ~ Skill Up	
 Q	ai-course:c	/course/python-tensorflow-deep-dive-into-machine-learning/	11.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning ~ Skill Up	
 Q	ai-course:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence ~ Skill Up	
 Q	ai-course:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	8.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT ~ Skill Up	
@@ -98,23 +128,78 @@ Q	ai-literacy:b	/essential-ai-skills-for-beginners-a-guide-to-launching-your-tec
 Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning/	16.65	200	1	1	course	0		Python & TensorFlow: Deep Dive into Machine Learning ~ Skill Up	
 Q	open-source-ai:c	/course/machine-learning-course-using-python/	10.75	200	1	1	course	0		Machine Learning Course Using Python ~ Skill Up	
 Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	course	0		Data Science & Machine Learning with Python | QLS Level 7 ~ Skill Up	
+Q	employment-rights-act:c	/course/hr-human-resources-management-employment-law-uk-payroll-recruitment-training/	25.50	200	1	1	course	0		HR: Human Resources Management (Employment Law, UK Payroll & Recruitment) Training ~ Skill	
+Q	employment-rights-act:c	/course/employment-law-and-hr-management-recruitment-selection-management/	19.65	200	1	1	course	0		Employment Law and HR Management	
+Q	employment-rights-act:c	/course/pension-uk-employment-law-hr-payroll-management-diploma/	19.60	200	1	1	course	0		Pension, UK Employment Law, HR & Payroll Management Diploma ~ Skill Up	
+Q	safeguarding-info-sharing:c	/course/advanced-safeguarding-children/	19.85	200	1	1	course	0		Advanced Safeguarding Children ~ Skill Up	
+Q	safeguarding-info-sharing:c	/course/safeguarding-children-level-3/	19.80	200	1	1	course	0		Safeguarding Children Level 3 Training | CPD Certified ~ Skill Up	
+Q	safeguarding-info-sharing:c	/course/safeguarding-children-and-vulnerable-adults-diploma/	19.70	200	1	1	course	0		Safeguarding Children and Vulnerable Adults Diploma ~ Skill Up	
+Q	excel-skills:c	/course/microsoft-office-2016-excel-advanced/	29.75	200	1	1	course	0		Microsoft Office 2016 Excel Advanced ~ Skill Up	
+Q	excel-skills:c	/course/microsoft-office-excel-beginner-to-advanced/	29.70	200	1	1	course	0		Microsoft Office Excel Beginner to Advanced ~ Skill Up	
+Q	excel-skills:c	/course/microsoft-excel-complete-course-beginner-to-advanced/	29.65	200	1	1	course	0		Microsoft Excel Complete Course: Beginner to Advanced ~ Skill Up	
+Q	excel-skills:b	/advanced-excel-skills/	21.85	200	1	1	post	0	2026-12-11	Advanced Excel Skills: What UK Employers Expect	
+Q	excel-skills:b	/power-pivot-excel/	9.85	200	1	1	post	0	2026-11-27	Power Pivot Excel Explained With Practical Examples	og-differs
+Q	excel-skills:s4	/20-essential-computer-literacy-skills-for-your-cv/	11.60	200	1	1	post	0	2025-03-25	20 Essential Computer Literacy Skills for Your CV ~ Skill Up	
+Q	data-analyst-career:c	/course/data-analytics-power-bi-tableau-python-cloud-computing-analyst-microsoft-excel-it-2/	29.35	200	1	1	course	0		Data Analytics, Power BI, Tableau, Python, Cloud Computing Analyst, Microsoft Excel & IT ~	
+Q	data-analyst-career:c	/course/data-analyst-data-analytics-with-python-tableau-sql/	19.65	200	1	1	course	0		Data Analyst: Data Analytics with Python, Tableau, SQL ~ Skill Up	
+Q	data-analyst-career:c	/course/data-analyst-job/	11.85	200	1	1	course	0		Data Analyst – Job Ready Programme with Money Back Guarantee ~ Skill Up	
+Q	data-analyst-career:b	/why-is-the-data-analyst-career-booming-in-the-uk/	11.55	200	1	1	post	0	2025-01-09	Why is the Data Analyst Career Booming in the UK? ~ Skill Up	
+Q	stroke-signs:c	/course/emergency-care-assistant-first-aid/	17.75	200	1	1	course	0		Emergency Care Assistant - (First Aid) ~ Skill Up	
+Q	stroke-signs:c	/course/sports-first-aid/	9.85	200	1	1	course	0		Sports First Aid ~ Skill Up	
+Q	stroke-signs:c	/course/rugby-first-aid/	9.85	200	1	1	course	0		Rugby First Aid ~ Skill Up	
+Q	ai-chatbots-children:c	/course/risk-assessment-health-and-safety-online-course/	11.65	200	1	1	course	0		Risk Assessment, Health and Safety Online Course 2024 ~ Skill Up	
+Q	ai-chatbots-children:c	/course/health-safety-in-care-online-course-with-free-certificate/	11.55	200	1	1	course	0		Health & Safety in Care Online Course with Free Certificate ~ Skill Up	
+Q	ai-chatbots-children:c	/course/advanced-safeguarding-children/	7.85	200	1	1	course	0		Advanced Safeguarding Children ~ Skill Up	
+Q	ai-marketing:c	/course/digital-social-media-marketing-diploma-bundle/	17.70	200	1	1	course	0		Digital & Social Media Marketing Diploma Bundle ~ Skill Up	
+Q	ai-marketing:c	/course/digital-marketing-social-media-cpd-accredited/	17.70	200	1	1	course	0		Digital Marketing & Social Media - CPD Accredited ~ Skill Up	
+Q	ai-marketing:c	/course/digital-marketing-advertising-content-linkedin-social-media/	17.65	200	1	1	course	0		Digital Marketing: Advertising, Content, LinkedIn & Social Media ~ Skill Up	
+Q	ai-marketing:s2	/email-marketing-best-practices/	11.80	200	1	1	post	0	2026-12-15	Email Marketing Best Practices: 9 Checks Before You Send	og-differs
 Q	idea-adhd-autism-support:c	/course/learning-disabilities-awareness-autism-adhd-dyslexia/	19.70	200	1	1	course	0		Level 2 Learning Disabilities Awareness (Autism, ADHD, Dyslexia) ~ Skill Up	
 Q	idea-employability-young-people:c	/course/certification-in-employability-skills-cpd-accredited/	23.70	200	1	1	course	0		Certification in Employability Skills - CPD Accredited ~ Skill Up	
 Q	idea-ai-for-ld-teams:c	/course/instructional-design-pro-level-4/	11.75	200	1	1	course	0		Instructional Design Pro Level 4 ~ Skill Up	
+Q	idea-employment-rights-managers:c	/course/employment-law-and-hr-management-recruitment-selection-management/	19.65	200	1	1	course	0		Employment Law and HR Management	
+Q	idea-safeguarding-information-sharing:c	/course/advanced-safeguarding-children/	11.85	200	1	1	course	0		Advanced Safeguarding Children ~ Skill Up	
+Q	idea-children-ai-safety:c	/course/risk-assessment-health-and-safety-online-course/	11.65	200	1	1	course	0		Risk Assessment, Health and Safety Online Course 2024 ~ Skill Up	
+Q	idea-data-protection-reform:c	/course/data-protection-gdpr-officer-job/	21.75	200	1	1	course	0		Data Protection (GDPR) Officer Job Ready Programme with Money Back Guarantee ~ Skill Up	
 Q	news-04c5efca72:c	/course/lean-leadership-and-change-management-diploma/	20.70	200	1	1	course	0		Lean Leadership and Change Management Diploma ~ Skill Up	
+Q	news-0c9d9d2aa4:c	/course/seo-search-engine-optimisation/	19.80	200	1	1	course	0		SEO - Search Engine Optimisation ~ Skill Up	
 Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Best Online Course 2024 ~ Skill Up	
 Q	news-0edb062205:c	/course/data-protection-gdpr-officer-job/	21.75	200	1	1	course	0		Data Protection (GDPR) Officer Job Ready Programme with Money Back Guarantee ~ Skill Up	
+Q	news-153fb1ae79:c	/course/risk-assessment-health-and-safety-online-course/	11.65	200	1	1	course	0		Risk Assessment, Health and Safety Online Course 2024 ~ Skill Up	
 Q	news-1599e4f879:c	/course/school-administration-safety/	9.85	200	1	1	course	0		School Administration & Safety ~ Skill Up	
 Q	news-2c19ee1a83:c	/course/certification-in-employability-skills-cpd-accredited/	23.70	200	1	1	course	0		Certification in Employability Skills - CPD Accredited ~ Skill Up	
+Q	news-2eef5e54d0:c	/course/chatgpt-beginner-crash-course/	9.80	200	1	1	course	0		ChatGPT: Beginner Crash Course | Best Online Course 2023 ~ Skill Up	
+Q	news-2fe628f83e:c	/course/chatgpt-beginner-crash-course/	5.80	200	1	1	course	0		ChatGPT: Beginner Crash Course | Best Online Course 2023 ~ Skill Up	
 Q	news-32b613c360:c	/course/learning-disabilities-awareness-autism-adhd-dyslexia/	19.70	200	1	1	course	0		Level 2 Learning Disabilities Awareness (Autism, ADHD, Dyslexia) ~ Skill Up	
 Q	news-349cb54798:c	/course/teaching-good-decision-making-skills/	7.75	200	1	1	course	0		Teaching Good Decision Making Skills ~ Skill Up	
+Q	news-3aeade938f:c	/course/chatgpt-beginner-crash-course/	9.80	200	1	1	course	0		ChatGPT: Beginner Crash Course | Best Online Course 2023 ~ Skill Up	
 Q	news-3ddfa12122:c	/course/cyber-security-training-incident-handling-response/	21.70	200	1	1	course	0		Cyber Security Training: Incident Handling & Response ~ Skill Up	
+Q	news-4be900d8df:c	/course/cyber-security-awareness-training/	19.80	200	1	1	course	0		Cyber Security Awareness Training | Best Online Course 2024 ~ Skill Up	
+Q	news-4c4ae514ee:c	/course/data-protection-gdpr-officer-job/	23.75	200	1	1	course	0		Data Protection (GDPR) Officer Job Ready Programme with Money Back Guarantee ~ Skill Up	
 Q	news-506c038daa:c	/course/health-and-social-care-risk-assessment-with-free-certificate/	17.55	200	1	1	course	0		Health and Social Care Risk Assessment with Free Certificate ~ Skill Up	
+Q	news-5b4199d2b2:c	/course/advanced-safeguarding-children/	9.85	200	1	1	course	0		Advanced Safeguarding Children ~ Skill Up	
+Q	news-5c0b14703c:c	/course/data-privacy-and-security-in-information-management/	7.65	200	1	1	course	0		Data Privacy and Security in Information Management ~ Skill Up	
 Q	news-66e13ccebd:c	/course/level-5-diploma-in-early-years-education-and-care-eyfs-educator/	21.45	200	1	1	course	0		Level 5 Diploma in Early Years Education and Care (EYFS Educator) ~ Skill Up	
+Q	news-6912d196e7:c	/course/java-cryptography-architecture-messagedigest-mac-pbkdf2/	11.70	200	1	1	course	0		Java Cryptography Architecture: MessageDigest, MAC & PBKDF2 ~ Skill Up	
 Q	news-6f050d677f:c	/course/customer-service-training/	11.85	200	1	1	course	0		Customer Service Training ~ Skill Up	
+Q	news-7339cecba0:c	/course/equality-diversity-and-discrimination/	19.80	200	1	1	course	0		Equality, Diversity and Discrimination ~ Skill Up	
 Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Best Online Course 2024 ~ Skill Up	
+Q	news-73dd2a7b88:c	/course/chatgpt-boost-your-marketing-and-productivity-with-ai-tools/	19.55	200	1	1	course	0		ChatGPT: Boost Your Marketing and Productivity with AI Tools ~ Skill Up	
+Q	news-76701aad98:c	/course/retail-operations/	5.90	200	1	1	course	0		Retail Operations | Best Selling Online Course 2024 ~ Skill Up	
 Q	news-807f1edcf6:c	/course/recruitment-consultant-diploma/	21.85	200	1	1	course	0		Recruitment Consultant Diploma ~ Skill Up	
 Q	news-81b4bc3eb6:c	/course/instructional-design-pro-level-4/	9.75	200	1	1	course	0		Instructional Design Pro Level 4 ~ Skill Up	
+Q	news-8622a7ad59:c	/course/certification-in-employability-skills-cpd-accredited/	11.70	200	1	1	course	0		Certification in Employability Skills - CPD Accredited ~ Skill Up	
+Q	news-89e6da27de:c	/course/cyber-security-training-incident-handling-response/	15.70	200	1	1	course	0		Cyber Security Training: Incident Handling & Response ~ Skill Up	
 Q	news-98a890d2ed:c	/course/health-and-social-care-uk/	7.75	200	1	1	course	0		Health and Social Care UK ~ Skill Up	
+Q	news-990768bdc4:c	/course/advanced-safeguarding-children/	11.85	200	1	1	course	0		Advanced Safeguarding Children ~ Skill Up	
+Q	news-a733323c21:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	7.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT ~ Skill Up	
+Q	news-b9857856f7:c	/course/linux-course-cloud-and-devops/	13.75	200	1	1	course	0		Linux Course: Cloud and DevOps ~ Skill Up	
+Q	news-c4eafe5620:c	/course/cloud-computing/	7.90	200	1	1	course	0		Cloud Computing ~ Skill Up	
 Q	news-c6dacd8825:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence ~ Skill Up	
+Q	news-d10b485e88:c	/course/health-and-social-care-risk-assessment-with-free-certificate/	17.55	200	1	1	course	0		Health and Social Care Risk Assessment with Free Certificate ~ Skill Up	
+Q	news-dce337885e:c	/course/hr-human-resources-management-employment-law-uk-payroll-recruitment-training/	29.50	200	1	1	course	0		HR: Human Resources Management (Employment Law, UK Payroll & Recruitment) Training ~ Skill	
 Q	news-e158046cd0:c	/course/sql-database-basics/	11.85	200	1	1	course	0		SQL Database Basics ~ Skill Up	
+Q	news-e390ab9a34:c	/course/data-protection-gdpr-officer-job/	15.75	200	1	1	course	0		Data Protection (GDPR) Officer Job Ready Programme with Money Back Guarantee ~ Skill Up	
+Q	news-e54c613aa5:c	/course/pinterest-promote-your-e-commerce-store/	5.70	200	1	1	course	0		Pinterest: Promote Your e-commerce Store ~ Skill Up	
+Q	news-e9ee0c86ad:c	/course/advanced-safeguarding-children/	19.85	200	1	1	course	0		Advanced Safeguarding Children ~ Skill Up	
+Q	news-eb4d4ec072:c	/course/seo-masterclass/	9.90	200	1	1	course	0		SEO Masterclass ~ Skill Up	

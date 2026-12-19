@@ -27,7 +27,6 @@ N	agentic-ai:c	7
 N	agentic-ai:s4	1
 N	ai-teachers:b	1
 N	ect-induction:c	27
-N	essential-digital-skills:c	2
 N	incident-response:c	4
 N	ai-course:c	23
 N	data-centre-technician:c	26
@@ -43,26 +42,64 @@ N	ai-literacy:c	3
 N	ai-literacy:b	1
 N	ai-literacy:s4	1
 N	open-source-ai:c	25
+N	employment-rights-act:c	30
+N	employment-rights-act:b	1
+N	safeguarding-info-sharing:c	27
+N	excel-skills:c	31
+N	excel-skills:b	1
+N	data-analyst-career:c	22
+N	stroke-signs:c	36
+N	ai-chatbots-children:c	4
+N	ai-marketing:c	26
 N	idea-adhd-autism-support:c	15
 N	idea-employability-young-people:c	2
 N	idea-ai-for-ld-teams:c	1
+N	idea-employment-rights-managers:c	22
+N	idea-safeguarding-information-sharing:c	5
+N	idea-children-ai-safety:c	4
+N	idea-data-protection-reform:c	15
 N	news-04c5efca72:c	46
+N	news-0c9d9d2aa4:c	27
 N	news-0d8a13b42e:c	1
 N	news-0edb062205:c	15
+N	news-153fb1ae79:c	4
 N	news-1599e4f879:c	2
 N	news-2c19ee1a83:c	2
+N	news-2eef5e54d0:c	11
+N	news-2fe628f83e:c	8
 N	news-32b613c360:c	18
 N	news-349cb54798:c	2
+N	news-3aeade938f:c	8
 N	news-3ddfa12122:c	1
+N	news-4be900d8df:c	11
+N	news-4c4ae514ee:c	15
 N	news-506c038daa:c	23
+N	news-5b4199d2b2:c	3
+N	news-5c0b14703c:c	1
 N	news-66e13ccebd:c	18
+N	news-6912d196e7:c	11
 N	news-6f050d677f:c	12
+N	news-7339cecba0:c	3
 N	news-73562f1d93:c	1
+N	news-73dd2a7b88:c	26
+N	news-76701aad98:c	22
 N	news-807f1edcf6:c	11
 N	news-81b4bc3eb6:c	5
+N	news-8622a7ad59:c	2
+N	news-89e6da27de:c	11
 N	news-98a890d2ed:c	15
+N	news-990768bdc4:c	3
+N	news-a733323c21:c	4
+N	news-b9857856f7:c	34
+N	news-c4eafe5620:c	6
 N	news-c6dacd8825:c	19
+N	news-d10b485e88:c	22
+N	news-dce337885e:c	30
 N	news-e158046cd0:c	9
+N	news-e390ab9a34:c	15
+N	news-e54c613aa5:c	5
+N	news-e9ee0c86ad:c	22
+N	news-eb4d4ec072:c	10
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	?	0		Cyber Security Awareness Training | Janets	
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	0	?	0		GDPR UK Training | Janets	
 Q	gdpr-staff:c	/course/gdpr-data-protection-training-course/	30.75	200	1	1	?	0		GDPR Data Protection Training Course | Janets	
@@ -77,8 +114,6 @@ Q	ai-teachers:b	/mastering-new-skills-with-ai-how-writing-tools-aid-online-educa
 Q	ect-induction:c	/course/teaching-assistant-2/	5.85	200	1	1	?	0		Teaching Assistant: Flexible Learning for Professionals | Janets	
 Q	ect-induction:c	/course/teacher-training-diploma/	5.85	200	1	1	?	0		Teacher Training Diploma: Boost Your Career Today | Janets	
 Q	ect-induction:c	/course/sen-teaching-assistant/	5.85	200	1	1	?	0		SEN Teaching Assistant | Janets	
-Q	essential-digital-skills:c	/course/computer-administrator-and-essential-it-skills/	13.70	200	1	0	?	0		Computer Administrator and Essential IT Skills | Janets	
-Q	essential-digital-skills:c	/course/essential-it-skills/	5.85	200	1	1	?	0		Essential IT Skills to Boost Your Knowledge | Janets	
 Q	incident-response:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	?	0		Cyber Security Incident Handling and Incident Response | Janets	
 Q	incident-response:c	/course/cyber-security-ethical-hacking/	6.80	200	1	1	?	0		Cyber Security & Ethical Hacking | Janets	
 Q	incident-response:c	/course/disaster-recovery/	5.90	200	1	0	?	0		Disaster Recovery | Janets	
@@ -114,23 +149,75 @@ Q	ai-literacy:s4	/difference-between-ai-and-data-science/	9.70	200	1	1	?	0	2021-
 Q	open-source-ai:c	/course/python-tensorflow-deep-dive-into-machine-learning-ai/	16.60	200	1	1	?	0		Python & TensorFlow: Deep Dive into Machine Learning & AI | Janets	
 Q	open-source-ai:c	/course/data-science-machine-learning-with-python/	10.70	200	1	1	?	0		Data Science & Machine Learning with Python | Janets	
 Q	open-source-ai:c	/course/spatial-data-visualization-and-machine-learning-in-python/	10.60	200	1	1	?	0		Spatial Data Visualization and Machine Learning in Python | Janets	
+Q	employment-rights-act:c	/course/human-resource-hr-management-diploma/	13.75	200	1	0	?	0		Human Resource (HR) Management Diploma Course Features | Janets	
+Q	employment-rights-act:c	/course/uk-employment-law-diploma/	11.80	200	1	1	?	0		UK Employment Law Diploma | Janets	
+Q	employment-rights-act:c	/course/uk-employment-law-3/	11.80	200	1	0	?	0		UK Employment Law | Janets	
+Q	employment-rights-act:b	/employment-law-for-employers/	9.80	200	1	1	?	0	2021-02-13	Employment Law for Employers: Every Employer Needs to Know | Janets %	
+Q	safeguarding-info-sharing:c	/course/safeguarding-children/	19.90	200	1	0	?	0		Safeguarding Children Level 3 | Janets	
+Q	safeguarding-info-sharing:c	/course/safeguarding-children-level-3/	19.80	200	1	1	?	0		Safeguarding children level 3 | Janets	
+Q	safeguarding-info-sharing:c	/course/safeguarding-children-from-abuse/	19.80	200	1	0	?	0		Safeguarding Children from Abuse | Janets	
+Q	excel-skills:c	/course/advanced-diploma-in-microsoft-excel/	29.75	200	1	1	?	0		Advanced Diploma in Microsoft Excel | Janets	
+Q	excel-skills:c	/course/microsoft-office-2016-excel-beginner-to-advanced/	29.65	200	1	1	?	0		Microsoft Office 2016 Excel Beginner to Advanced Course Outline 2023 | Janets	
+Q	excel-skills:c	/course/microsoft-excel-automated-dashboard-using-advanced-formula-vba-power-query/	29.50	200	1	0	?	0		Microsoft Excel: Automated Dashboard Using Advanced Formula, VBA, Power Query | Janets	
+Q	excel-skills:b	/advanced-excel-skills/	21.85	200	1	1	?	0	2021-08-07	Advanced Excel Skills: The Ultimate Guide to Mastering Microsoft Excel | Janets %	
+Q	data-analyst-career:c	/course/marketing-data-analyst/	11.85	200	1	0	?	0		Marketing Data Analyst | Janets	
+Q	data-analyst-career:c	/bundle_course/data-analyst-job-ready-programme-premium-edition/	11.65	200	1	1	?	0		Data Analyst Job Ready Programme - Premium Edition | Janets	
+Q	data-analyst-career:c	/bundle_course/data-analyst-job-ready-programme-exclusive-edition/	11.65	200	1	1	?	0		Data Analyst Job Ready Programme (Exclusive Edition) | Janets	
+Q	stroke-signs:c	/course/emergency-medicine-first-aid/	17.80	200	1	1	?	0		Emergency Medicine & First Aid | Janets	
+Q	stroke-signs:c	/course/emergency-care-assistant-first-aid/	17.75	200	1	0	?	0		Emergency Care Assistant - (First Aid) | Janets	
+Q	stroke-signs:c	/course/workplace-emergency-first-aid-online-training/	17.70	200	1	0	?	0		Workplace Emergency First Aid Online Training for Everyone | Janets	
+Q	ai-chatbots-children:c	/course/care-planning-and-record-keeping-health-safety-online-course/	11.55	200	1	0	?	0		Care Planning and Record Keeping | Health & Safety Online Course | Janets	
+Q	ai-chatbots-children:c	/course/safeguarding-children/	7.90	200	1	0	?	0		Safeguarding Children Level 3 | Janets	
+Q	ai-chatbots-children:c	/course/safeguarding-children-level-3/	7.80	200	1	1	?	0		Safeguarding children level 3 | Janets	
+Q	ai-marketing:c	/course/social-media-and-digital-marketing-bundle/	17.70	200	1	0	?	0		Social Media and Digital Marketing Bundle | Janets	
+Q	ai-marketing:c	/course/digital-marketing/	11.90	200	1	0	?	0		Digital Marketing | Janets	
+Q	ai-marketing:c	/course/digital-marketing-masterclass/	11.85	200	1	1	?	0		Digital Marketing Masterclass | Janets	
 Q	idea-adhd-autism-support:c	/course/ta-sen-autism-adhd-dyslexia/	19.75	200	1	1	?	0		TA, SEN, Autism, ADHD & Dyslexia | Janets	
 Q	idea-employability-young-people:c	/course/cv-writing/	7.90	200	1	1	?	0		CV Writing Certification: Learn From Expert Instructors | Janets	
 Q	idea-ai-for-ld-teams:c	/course/design-with-autocad-elearning-bundle/	9.75	200	1	0	?	0		Design with AutoCAD E Learning Bundle | Janets	
+Q	idea-employment-rights-managers:c	/course/uk-employment-law-diploma/	11.80	200	1	1	?	0		UK Employment Law Diploma | Janets	
+Q	idea-safeguarding-information-sharing:c	/course/safeguarding-children/	11.90	200	1	0	?	0		Safeguarding Children Level 3 | Janets	
+Q	idea-children-ai-safety:c	/course/care-planning-and-record-keeping-health-safety-online-course/	11.55	200	1	0	?	0		Care Planning and Record Keeping | Health & Safety Online Course | Janets	
+Q	idea-data-protection-reform:c	/course/gdpr-data-protection-training-course/	21.75	200	1	1	?	0		GDPR Data Protection Training Course | Janets	
 Q	news-04c5efca72:c	/course/advanced-diploma-in-lean-leadership-and-change-management/	20.60	200	1	0	?	0		Lean Leadership and Change Management | Janets	
+Q	news-0c9d9d2aa4:c	/course/search-engine-optimisation-seo-training/	19.75	200	1	0	?	0		Search Engine Optimisation (SEO) Training | Janets	
 Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	?	0		Cyber Security Awareness Training | Janets	
 Q	news-0edb062205:c	/course/gdpr-data-protection-training-course/	21.75	200	1	1	?	0		GDPR Data Protection Training Course | Janets	
+Q	news-153fb1ae79:c	/course/care-planning-and-record-keeping-health-safety-online-course/	11.55	200	1	0	?	0		Care Planning and Record Keeping | Health & Safety Online Course | Janets	
 Q	news-1599e4f879:c	/course/certificate-training-in-school-administration/	9.75	200	1	0	?	0		Certificate Training in School Administration Skills Needed | Janets	
 Q	news-2c19ee1a83:c	/course/certificate-in-cv-writing-and-interview-skills/	15.65	200	1	0	?	0		Certificate in CV Writing and Interview Skills | Janets	
+Q	news-2eef5e54d0:c	/course/using-excel-with-chatgpt/	9.80	200	1	1	?	0		Using Excel with ChatGPT: Your Learning Journey | Janets	
+Q	news-2fe628f83e:c	/course/using-excel-with-chatgpt/	5.80	200	1	1	?	0		Using Excel with ChatGPT: Your Learning Journey | Janets	
 Q	news-32b613c360:c	/course/ta-sen-autism-adhd-dyslexia/	19.75	200	1	1	?	0		TA, SEN, Autism, ADHD & Dyslexia | Janets	
 Q	news-349cb54798:c	/course/teacher-training-diploma/	7.85	200	1	1	?	0		Teacher Training Diploma: Boost Your Career Today | Janets	
+Q	news-3aeade938f:c	/course/using-excel-with-chatgpt/	9.80	200	1	1	?	0		Using Excel with ChatGPT: Your Learning Journey | Janets	
 Q	news-3ddfa12122:c	/course/cyber-security-incident-handling-and-incident-response/	21.70	200	1	1	?	0		Cyber Security Incident Handling and Incident Response | Janets	
+Q	news-4be900d8df:c	/course/cyber-security-awareness-training/	19.80	200	1	1	?	0		Cyber Security Awareness Training | Janets	
+Q	news-4c4ae514ee:c	/course/gdpr-data-protection-training-course/	23.75	200	1	1	?	0		GDPR Data Protection Training Course | Janets	
 Q	news-506c038daa:c	/course/health-and-social-care-certificate-course/	17.70	200	1	1	?	0		Diploma in Health And Social Care at QLS Level 5 | Janets	
+Q	news-5b4199d2b2:c	/course/safeguarding-children/	9.90	200	1	0	?	0		Safeguarding Children Level 3 | Janets	
+Q	news-5c0b14703c:c	/course/cyber-security-incident-handling-and-incident-response/	5.70	200	1	1	?	0		Cyber Security Incident Handling and Incident Response | Janets	
 Q	news-66e13ccebd:c	/course/early-years-eyfs-teaching-techniques/	21.75	200	1	1	?	0		Early Years - EYFS Teaching Techniques | Janets	
+Q	news-6912d196e7:c	/course/cyber-security/	5.90	200	1	1	?	0		Cyber Security Training for Future-Proof Careers | Janets	
 Q	news-6f050d677f:c	/course/customer-services-supervisor/	11.85	200	1	0	?	0		Customer Services Supervisor | Janets	
+Q	news-7339cecba0:c	/course/equality-diversity-and-discrimination/	19.80	200	1	1	?	0		Equality, Diversity and Discrimination | Janets	
 Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	?	0		Cyber Security Awareness Training | Janets	
+Q	news-73dd2a7b88:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	19.60	200	1	0	?	0		ChatGPT for Marketing and Productivity in Business Growth | Janets	og-differs
+Q	news-76701aad98:c	/course/retail-strategy/	5.90	200	1	1	?	0		Retail Strategy | Janets	
 Q	news-807f1edcf6:c	/course/recruitment-consultant-diploma-2/	21.80	200	1	0	?	0		Recruitment Consultant Diploma | Janets	
 Q	news-81b4bc3eb6:c	/course/design-with-autocad-elearning-bundle/	5.75	200	1	0	?	0		Design with AutoCAD E Learning Bundle | Janets	
+Q	news-8622a7ad59:c	/course/cv-writing/	7.90	200	1	1	?	0		CV Writing Certification: Learn From Expert Instructors | Janets	
+Q	news-89e6da27de:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	?	0		Cyber Security Incident Handling and Incident Response | Janets	
 Q	news-98a890d2ed:c	/course/adult-nursing-for-health-and-social-care-workers/	17.60	200	1	0	?	0		Adult Nursing for Health and Social Care Workers Insights | Janets	
+Q	news-990768bdc4:c	/course/safeguarding-children/	11.90	200	1	0	?	0		Safeguarding Children Level 3 | Janets	
+Q	news-a733323c21:c	/course/java-developer-beginner-to-advanced-generative-ai/	7.65	200	1	1	?	0		Java Developer: Beginner to Advanced + Generative AI | Janets	
+Q	news-b9857856f7:c	/course/linux-for-cloud-and-devops-engineers/	13.70	200	1	1	?	0		Linux for Cloud and DevOps Engineers | Janets	
+Q	news-c4eafe5620:c	/course/business-continuity-management/	9.85	200	1	0	?	0		Business Continuity Management | Janets	
 Q	news-c6dacd8825:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	0	?	0		Foundations of Artificial Intelligence for Professional Growth | Janets	
+Q	news-d10b485e88:c	/course/health-and-social-care-certificate-course/	17.70	200	1	1	?	0		Diploma in Health And Social Care at QLS Level 5 | Janets	
+Q	news-dce337885e:c	/course/human-resource-hr-management-diploma/	17.75	200	1	0	?	0		Human Resource (HR) Management Diploma Course Features | Janets	
 Q	news-e158046cd0:c	/course/database-basics/	5.90	200	1	0	?	0		Database Basics: Comprehensive Course Overview | Janets	
+Q	news-e390ab9a34:c	/course/gdpr-data-protection-training-course/	15.75	200	1	1	?	0		GDPR Data Protection Training Course | Janets	
+Q	news-e54c613aa5:c	/course/e-commerce-website-creating-course/	5.75	200	1	0	?	0		E-commerce Website Creating Course | Janets	
+Q	news-e9ee0c86ad:c	/course/safeguarding-children/	19.90	200	1	0	?	0		Safeguarding Children Level 3 | Janets	
+Q	news-eb4d4ec072:c	/course/seo/	9.95	200	1	0	?	0		SEO | Janets	

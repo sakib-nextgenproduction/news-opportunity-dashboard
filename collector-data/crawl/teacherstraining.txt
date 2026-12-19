@@ -9,7 +9,6 @@ N	ect-induction:c	70
 N	ect-induction:b	7
 N	ect-induction:s1	3
 N	ect-induction:s2	1
-N	essential-digital-skills:c	2
 N	ai-course:c	1
 N	data-centre-technician:c	1
 N	eyfs-framework:c	32
@@ -18,25 +17,59 @@ N	ai-search-seo:c	1
 N	ai-video-tools:c	1
 N	ai-video-tools:s1	1
 N	open-source-ai:c	1
+N	employment-rights-act:c	4
+N	safeguarding-info-sharing:c	17
+N	safeguarding-info-sharing:b	1
+N	excel-skills:c	16
+N	data-analyst-career:c	8
+N	stroke-signs:c	18
+N	ai-chatbots-children:c	8
+N	ai-marketing:c	5
 N	idea-adhd-autism-support:c	17
 N	idea-employability-young-people:c	1
 N	idea-ai-for-ld-teams:c	3
+N	idea-employment-rights-managers:c	4
+N	idea-safeguarding-information-sharing:c	8
+N	idea-children-ai-safety:c	8
+N	idea-data-protection-reform:c	8
 N	news-04c5efca72:c	16
+N	news-0c9d9d2aa4:c	3
 N	news-0d8a13b42e:c	1
 N	news-0edb062205:c	8
+N	news-153fb1ae79:c	8
 N	news-1599e4f879:c	3
 N	news-2c19ee1a83:c	3
+N	news-2eef5e54d0:c	2
+N	news-2fe628f83e:c	2
 N	news-32b613c360:c	23
 N	news-349cb54798:c	35
+N	news-3aeade938f:c	2
+N	news-4be900d8df:c	4
+N	news-4c4ae514ee:c	8
 N	news-506c038daa:c	5
+N	news-5b4199d2b2:c	8
 N	news-66e13ccebd:c	32
+N	news-6912d196e7:c	4
 N	news-6f050d677f:c	2
+N	news-7339cecba0:c	6
 N	news-73562f1d93:c	1
+N	news-73dd2a7b88:c	4
+N	news-76701aad98:c	8
 N	news-807f1edcf6:c	5
 N	news-81b4bc3eb6:c	3
+N	news-8622a7ad59:c	1
+N	news-89e6da27de:c	4
 N	news-98a890d2ed:c	3
+N	news-990768bdc4:c	8
+N	news-b9857856f7:c	1
+N	news-c4eafe5620:c	1
 N	news-c6dacd8825:c	1
+N	news-d10b485e88:c	5
+N	news-dce337885e:c	4
 N	news-e158046cd0:c	1
+N	news-e390ab9a34:c	8
+N	news-e9ee0c86ad:c	14
+N	news-eb4d4ec072:c	1
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training • The Teachers Training	
 Q	gdpr-staff:c	/course/gdpr-training-for-teachers/	21.80	200	1	1	course	0		GDPR Training for Teachers • The Teachers Training	
@@ -51,8 +84,6 @@ Q	ect-induction:b	/skills-to-become-a-primary-school-teacher/	17.65	200	1	1	post
 Q	ect-induction:s1	/how-to-get-qualified-teacher-status-qts-certification-in-the-uk/	23.45	200	1	1	post	0	2024-04-18	How to Get Qualified Teacher Status (QTS) Certification in the UK • The Teachers Training	og-differs
 Q	ect-induction:s1	/qts-or-qtls-a-guide-to-uk-teaching-qualifications-and-career-paths/	11.40	200	1	1	post	0	2026-06-24	QTS or QTLS? A Guide to UK Teaching Qualifications and Career Paths • The Teachers Trainin	
 Q	ect-induction:s2	/how-to-become-a-teacher-from-teaching-assistant/	23.60	200	1	1	post	0	2024-05-02	How to Become a Teacher from Teaching Assistant • The Teachers Training	
-Q	essential-digital-skills:c	/course/basic-computer-literacy-training/	15.80	200	1	1	course	0		Basic Computer Literacy Training • The Teachers Training	
-Q	essential-digital-skills:c	/course/it-skills-for-teachers/	5.80	200	1	1	course	0		IT Skills for Teachers • The Teachers Training	
 Q	ai-course:c	/course/machine-learning-with-python/	6.80	200	1	1	course	0		Machine Learning with Python • The Teachers Training	
 Q	data-centre-technician:c	/course/data-center-training-mechanical-cooling/	11.75	200	1	1	course	0		Data Center Training : Mechanical & Cooling • The Teachers Training	
 Q	eyfs-framework:c	/course/eyfs-training-nursery-childcare-staff/	21.75	200	1	1	course	0		EYFS Training for Nursery & Childcare Staff	
@@ -65,22 +96,70 @@ Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation-in-2021/	21.65	2
 Q	ai-video-tools:c	/course/content-creation-strategies/	5.85	200	1	1	course	0		Content Creation Strategies • The Teachers Training	
 Q	ai-video-tools:s1	/ai-in-the-classroom-supercharging-teachers-with-powerful-tools/	9.55	200	1	1	post	0	2024-04-18	AI in the Classroom: Supercharging Teachers with Powerful Tools • The Teachers Training	
 Q	open-source-ai:c	/course/machine-learning-with-python/	10.80	200	1	1	course	0		Machine Learning with Python • The Teachers Training	
+Q	employment-rights-act:c	/course/uk-employment-law/	11.85	200	1	1	course	0		UK Employment Law • The Teachers Training	
+Q	employment-rights-act:c	/course/employment-and-labour-law/	11.80	200	1	1	course	0		Employment and Labour Law • The Teachers Training	
+Q	employment-rights-act:c	/course/hr-management-training/	7.85	200	1	1	course	0		HR Management Training • The Teachers Training	
+Q	safeguarding-info-sharing:c	/course/safeguarding-children-training/	19.85	200	1	1	course	0		Safeguarding Children Training • The Teachers Training	
+Q	safeguarding-info-sharing:c	/course/advanced-safeguarding-children/	19.85	200	1	1	course	0		Advanced Safeguarding Children • The Teachers Training	
+Q	safeguarding-info-sharing:c	/course/safeguarding-children-level-3/	19.80	200	1	1	course	0		Safeguarding Children Level 3 @ £10.99 (Black Friday Sale)	
+Q	safeguarding-info-sharing:b	/the-safeguarding-blueprint-protecting-children-and-adults-across-all-sectors/	15.50	200	1	1	post	0	2024-09-02	The Safeguarding Blueprint: Protecting Children and Adults Across All Sectors • The Teache	
+Q	excel-skills:c	/course/advanced-diploma-in-microsoft-excel/	29.75	200	1	1	course	0		Advanced Diploma in Microsoft Excel • The Teachers Training	
+Q	excel-skills:c	/course/microsoft-excel-advanced-training-for-teachers/	29.70	200	1	1	course	0		Microsoft Excel Advanced Training for Teachers (Hide) • The Teachers Training	
+Q	excel-skills:c	/course/microsoft-excel/	21.90	200	1	1	course	0		Microsoft Excel • The Teachers Training	
+Q	data-analyst-career:c	/course/basic-data-analysis/	9.85	200	1	1	course	0		Basic Data Analysis • The Teachers Training	
+Q	data-analyst-career:c	/course/data-analysis-in-excel/	9.80	200	1	1	course	0		Data Analysis in Excel • The Teachers Training	
+Q	data-analyst-career:c	/course/microsoft-power-bi-90-minutes-training/	9.70	200	1	1	course	0		Microsoft Power BI 90 Minutes Training • The Teachers Training	
+Q	stroke-signs:c	/course/emergency-first-aid/	17.85	200	1	1	course	0		Emergency First Aid • The Teachers Training	
+Q	stroke-signs:c	/course/eyfs-diploma-paediatric-first-aid-emergency-care/	17.65	200	1	1	course	0		EYFS Paediatric First Aid & Emergency Care | Online CPD	
+Q	stroke-signs:c	/course/emergency-first-aid-at-work-for-teachers/	17.65	200	1	1	course	0		Emergency First Aid at Work for Teachers • The Teachers Training	
+Q	ai-chatbots-children:c	/course/safeguarding-children-training/	7.85	200	1	1	course	0		Safeguarding Children Training • The Teachers Training	
+Q	ai-chatbots-children:c	/course/advanced-safeguarding-children/	7.85	200	1	1	course	0		Advanced Safeguarding Children • The Teachers Training	
+Q	ai-chatbots-children:c	/course/safeguarding-children-level-3/	7.80	200	1	1	course	0		Safeguarding Children Level 3 @ £10.99 (Black Friday Sale)	
+Q	ai-marketing:c	/course/digital-marketing/	11.90	200	1	1	course	0		Digital Marketing • The Teachers Training	
+Q	ai-marketing:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	11.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools • The Teachers Training	
+Q	ai-marketing:c	/course/learn-to-drive-traffic-into-sales-through-digital-marketing/	11.55	200	1	1	course	0		Learn to Drive Traffic into Sales through Digital Marketing • The Teachers Training	
 Q	idea-adhd-autism-support:c	/course/send-awareness-dyslexia-adhd-autism/	19.75	200	1	1	course	0		SEND Awareness Course – Dyslexia, ADHD & Autism	
 Q	idea-employability-young-people:c	/course/cv-writing-training/	7.85	200	1	1	course	0		CV Writing Training • The Teachers Training	
 Q	idea-ai-for-ld-teams:c	/course/instructional-design-pro-part-3/	11.75	200	1	1	course	0		Instructional Design Pro (Part 3) • The Teachers Training	
+Q	idea-employment-rights-managers:c	/course/uk-employment-law/	11.85	200	1	1	course	0		UK Employment Law • The Teachers Training	
+Q	idea-safeguarding-information-sharing:c	/course/safeguarding-children-training/	11.85	200	1	1	course	0		Safeguarding Children Training • The Teachers Training	
+Q	idea-children-ai-safety:c	/course/safeguarding-children-training/	7.85	200	1	1	course	0		Safeguarding Children Training • The Teachers Training	
+Q	idea-data-protection-reform:c	/course/uk-data-protection-education/	11.80	200	1	1	course	0		A Guide to UK Data Protection: Education • The Teachers Training	
 Q	news-04c5efca72:c	/course/change-management/	14.90	200	1	1	course	0		Change Management • The Teachers Training	
+Q	news-0c9d9d2aa4:c	/course/seo-master-search-engine-optimisation-in-2021/	19.65	200	1	1	course	0		SEO - Master Search Engine Optimisation in 2021 • The Teachers Training	
 Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
 Q	news-0edb062205:c	/course/healthcare-gdpr/	11.90	200	1	1	course	0		Healthcare GDPR • The Teachers Training	
+Q	news-153fb1ae79:c	/course/safeguarding-children-training/	9.85	200	1	1	course	0		Safeguarding Children Training • The Teachers Training	
 Q	news-1599e4f879:c	/course/school-administration/	9.90	200	1	1	course	0		School Administration • The Teachers Training	
 Q	news-2c19ee1a83:c	/course/cv-writing-training/	7.85	200	1	1	course	0		CV Writing Training • The Teachers Training	
+Q	news-2eef5e54d0:c	/course/chatgpt-complete-guide-with-expertise/	9.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise • The Teachers Training	
+Q	news-2fe628f83e:c	/course/chatgpt-complete-guide-with-expertise/	5.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise • The Teachers Training	
 Q	news-32b613c360:c	/course/send-awareness-dyslexia-adhd-autism/	19.75	200	1	1	course	0		SEND Awareness Course – Dyslexia, ADHD & Autism	
 Q	news-349cb54798:c	/course/teaching-skills-bundle/	7.85	200	1	1	course	0		Teaching Skills Bundle • The Teachers Training	
+Q	news-3aeade938f:c	/course/chatgpt-complete-guide-with-expertise/	9.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise • The Teachers Training	
+Q	news-4be900d8df:c	/course/cyber-security-awareness-training/	19.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
+Q	news-4c4ae514ee:c	/course/gdpr-uk-training/	21.85	200	1	1	course	0		GDPR UK Training • The Teachers Training	
 Q	news-506c038daa:c	/course/child-psychology-child-care-essentials-certificate/	9.75	200	1	1	course	0		Child Psychology & Child Care Essentials Certificate • The Teachers Training	
+Q	news-5b4199d2b2:c	/course/safeguarding-children-training/	9.85	200	1	1	course	0		Safeguarding Children Training • The Teachers Training	
 Q	news-66e13ccebd:c	/course/early-years-foundation-stage-eyfs-training/	31.70	200	1	1	course	0		Early Years Foundation Stage Training | EYFS Course	
+Q	news-6912d196e7:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security • The Teachers Training	
 Q	news-6f050d677f:c	/course/customer-service-training/	11.85	200	1	1	course	0		Customer Service Training • The Teachers Training	
+Q	news-7339cecba0:c	/course/equality-diversity-and-inclusion-edi/	19.75	200	1	1	course	0		Equality, Diversity and Inclusion (EDI) • The Teachers Training	
 Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
+Q	news-73dd2a7b88:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	19.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools • The Teachers Training	
+Q	news-76701aad98:c	/course/retail-psychology/	5.90	200	1	1	course	0		Retail Psychology • The Teachers Training	
 Q	news-807f1edcf6:c	/course/recruitment-consultant/	21.90	200	1	1	course	0		Recruitment Consultant • The Teachers Training	
 Q	news-81b4bc3eb6:c	/course/instructional-design-pro-part-3/	9.75	200	1	1	course	0		Instructional Design Pro (Part 3) • The Teachers Training	
+Q	news-8622a7ad59:c	/course/cv-writing-training/	7.85	200	1	1	course	0		CV Writing Training • The Teachers Training	
+Q	news-89e6da27de:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security • The Teachers Training	
 Q	news-98a890d2ed:c	/course/health-and-social-care/	7.80	200	1	1	course	0		Health and Social Care • The Teachers Training	
+Q	news-990768bdc4:c	/course/safeguarding-children-training/	11.85	200	1	1	course	0		Safeguarding Children Training • The Teachers Training	
+Q	news-b9857856f7:c	/course/machine-learning-with-python/	7.80	200	1	1	course	0		Machine Learning with Python • The Teachers Training	
+Q	news-c4eafe5620:c	/course/cloud-computing/	7.90	200	1	1	course	0		Cloud Computing • The Teachers Training	
 Q	news-c6dacd8825:c	/course/machine-learning-with-python/	7.80	200	1	1	course	0		Machine Learning with Python • The Teachers Training	
+Q	news-d10b485e88:c	/course/child-psychology-child-care-essentials-certificate/	9.75	200	1	1	course	0		Child Psychology & Child Care Essentials Certificate • The Teachers Training	
+Q	news-dce337885e:c	/course/uk-employment-law/	11.85	200	1	1	course	0		UK Employment Law • The Teachers Training	
 Q	news-e158046cd0:c	/course/sql-training/	5.90	200	1	1	course	0		SQL Training • The Teachers Training	
+Q	news-e390ab9a34:c	/course/healthcare-gdpr/	7.90	200	1	1	course	0		Healthcare GDPR • The Teachers Training	
+Q	news-e9ee0c86ad:c	/course/safeguarding-children-training/	19.85	200	1	1	course	0		Safeguarding Children Training • The Teachers Training	
+Q	news-eb4d4ec072:c	/course/seo-master-search-engine-optimisation-in-2021/	9.65	200	1	1	course	0		SEO - Master Search Engine Optimisation in 2021 • The Teachers Training	
