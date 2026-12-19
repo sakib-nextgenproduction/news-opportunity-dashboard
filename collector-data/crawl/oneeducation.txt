@@ -1,4 +1,4 @@
-BRAND	www.oneeducation.org.uk	index:200	courses:6065	posts:962
+BRAND	www.oneeducation.org.uk	index:200	courses:6089	posts:962
 H	course-sitemap.xml	200	199
 H	course-sitemap10.xml	200	200
 H	course-sitemap11.xml	200	200
@@ -22,8 +22,8 @@ H	course-sitemap27.xml	200	200
 H	course-sitemap28.xml	200	199
 H	course-sitemap29.xml	200	200
 H	course-sitemap3.xml	200	193
-H	course-sitemap30.xml	200	194
-H	course-sitemap31.xml	200	133
+H	course-sitemap30.xml	200	181
+H	course-sitemap31.xml	200	136
 H	course-sitemap4.xml	200	200
 H	course-sitemap5.xml	200	200
 H	course-sitemap6.xml	200	200
@@ -40,7 +40,7 @@ N	gdpr-staff:c	17
 N	copilot-work:c	2
 N	agentic-ai:c	5
 N	ai-teachers:b	2
-N	ect-induction:c	46
+N	ect-induction:c	47
 N	ect-induction:b	1
 N	essential-digital-skills:c	8
 N	essential-digital-skills:b	2
@@ -69,7 +69,7 @@ N	idea-adhd-autism-support:c	21
 N	idea-employability-young-people:c	6
 N	idea-postgresql-skills:c	1
 N	idea-ai-for-ld-teams:c	4
-N	news-04c5efca72:c	39
+N	news-04c5efca72:c	41
 N	news-0d8a13b42e:c	3
 N	news-0edb062205:c	17
 N	news-1599e4f879:c	4
@@ -139,7 +139,7 @@ Q	ai-search-seo:c	/course/seo-search-engine-optimisation/	21.80	200	1	1	course	0
 Q	ai-search-seo:c	/course/seo-search-engine-optimization-specialist/	21.75	200	1	1	course	0		SEO (Search Engine Optimization) Specialist – One Education	
 Q	ai-search-seo:c	/course/seo-master-search-engine-optimisation/	21.75	200	1	1	course	0		SEO – Master Search Engine Optimisation – One Education	
 Q	ai-search-seo:b	/can-ai-generated-content-hurt-your-search-ranking/	11.60	200	1	1	post	0	2023-12-17	Can AI-Generated Content Hurt Your Search Ranking? – One Education	
-Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing – One Education	
+Q	ai-video-tools:c	/course/video-editing/	5.90	200	1	1	course	0		Video Editing Davinci Resolve Course – One Education	
 Q	ai-video-tools:c	/course/video-editing-strategy/	5.85	200	1	1	course	0		Video Editing Strategy – One Education	
 Q	ai-video-tools:c	/course/video-editing-davinci-resolve/	5.80	200	1	1	course	0		Video Editing - DaVinci Resolve – One Education	
 Q	ai-video-tools:s1	/is-ai-paraphrase-tool-helpful-for-students-while-writing-assignments/	9.50	200	1	1	post	0	2023-09-26	Is AI Paraphrase Tool Helpful For Students While Writing Assignments? – One Education	

@@ -1,9 +1,9 @@
-BRAND	www.skill-up.org	index:200	courses:3746	posts:202
+BRAND	www.skill-up.org	index:200	courses:3746	posts:203
 H	course-sitemap.xml	200	998
 H	course-sitemap2.xml	200	997
 H	course-sitemap3.xml	200	994
 H	course-sitemap4.xml	200	757
-H	post-sitemap.xml	200	203
+H	post-sitemap.xml	200	204
 N	cyber-awareness:c	1
 N	gdpr-staff:c	15
 N	copilot-work:c	1

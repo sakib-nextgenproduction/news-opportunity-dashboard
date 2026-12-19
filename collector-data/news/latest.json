@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-18T15:02:11+00:00",
+ "collected_at": "2026-12-19T06:16:12+00:00",
  "source_runs": [
   {
    "source": "bbc-tech",
    "status": "ok",
-   "items_in_window": 17
+   "items_in_window": 18
   },
   {
    "source": "guardian-tech",
@@ -34,7 +34,7 @@
   {
    "source": "gov-dsit",
    "status": "ok",
-   "items_in_window": 9
+   "items_in_window": 11
   },
   {
    "source": "gov-skills-england",
@@ -54,7 +54,7 @@
   {
    "source": "google-ai-blog",
    "status": "ok",
-   "items_in_window": 19
+   "items_in_window": 18
   },
   {
    "source": "techcrunch",
@@ -79,7 +79,7 @@
   {
    "source": "openai-news",
    "status": "ok",
-   "items_in_window": 30
+   "items_in_window": 36
   },
   {
    "source": "microsoft-blog",
@@ -142,25 +142,25 @@
    "src": "bbc-tech",
    "title": "007 will return - James Bond game sequel revealed to be in the works",
    "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
-   "published": "2026-12-18T14:00:56Z",
+   "published": "2026-12-18T18:08:57Z",
    "desc": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
    "id": "172f78a57e"
   },
   {
    "src": "bbc-tech",
-   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
-   "published": "2026-12-18T12:26:05Z",
-   "desc": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-   "id": "e2ef6912a0"
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+   "published": "2026-12-18T16:25:48Z",
+   "desc": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "id": "c913e4bdc4"
   },
   {
    "src": "bbc-tech",
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-   "published": "2026-12-18T11:56:13Z",
-   "desc": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "id": "c913e4bdc4"
+   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
+   "published": "2026-12-18T15:20:54Z",
+   "desc": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+   "id": "e2ef6912a0"
   },
   {
    "src": "bbc-tech",
@@ -261,6 +261,14 @@
   {
    "src": "bbc-tech",
    "title": "Tech Now",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5",
+   "published": "2026-12-19T01:00:00Z",
+   "desc": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+   "id": "e044262168"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "Tech Now",
    "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5",
    "published": "2026-12-12T01:00:00Z",
    "desc": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
@@ -334,8 +342,8 @@
    "src": "guardian-tech",
    "title": "Anthropic paid UK staff £1.2m on average last year",
    "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
-   "published": "2026-12-18T13:45:00Z",
-   "desc": "AI developer known for chatbot Claude spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in th",
+   "published": "2026-12-18T14:57:29Z",
+   "desc": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in ",
    "id": "c6dacd8825"
   },
   {
@@ -383,7 +391,7 @@
    "title": "Tech is booming. Its laid-off workers are scrambling",
    "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
    "published": "2026-12-16T17:00:49Z",
-   "desc": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce,",
+   "desc": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that the software giant Oracle would slash its workfo",
    "id": "46bea58caf"
   },
   {
@@ -476,6 +484,46 @@
   },
   {
    "src": "register",
+   "title": "Perplexity's new agent collaborates with a medley of models",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+   "published": "2026-12-18T21:24:17Z",
+   "desc": "Perplexity for Engineering adds to its namesake company's confusing product lineup",
+   "id": "8fd269a1bc"
+  },
+  {
+   "src": "register",
+   "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+   "published": "2026-12-18T20:47:01Z",
+   "desc": "Turns out LLMs are far better at pinning down problems when the clues are already in context",
+   "id": "b9857856f7"
+  },
+  {
+   "src": "register",
+   "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+   "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+   "published": "2026-12-18T18:06:04Z",
+   "desc": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+   "id": "f134227ad1"
+  },
+  {
+   "src": "register",
+   "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
+   "published": "2026-12-18T16:55:00Z",
+   "desc": "The EFF wants to know",
+   "id": "eb4d4ec072"
+  },
+  {
+   "src": "register",
+   "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
+   "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+   "published": "2026-12-18T16:23:46Z",
+   "desc": "AI biz enlists scientists to test hundreds of unproven theories about the natural world",
+   "id": "5f6db9d9d9"
+  },
+  {
+   "src": "register",
    "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
    "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
    "published": "2026-12-18T14:27:00Z",
@@ -543,7 +591,7 @@
    "title": "Three critical VMware vulns allow attackers to execute code on the host",
    "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
    "published": "2026-12-18T06:11:16Z",
-   "desc": "One’s a VM escape made possibly by a virtual SVGA device",
+   "desc": "One’s a VM escape made possible by a virtual SVGA device",
    "id": "00d2cc132d"
   },
   {
@@ -835,46 +883,6 @@
    "id": "a4033fb4e2"
   },
   {
-   "src": "register",
-   "title": "NHS board's 5-character password minimum earns it a £103k telling off",
-   "url": "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017",
-   "published": "2026-12-16T13:15:00Z",
-   "desc": "No MFA, poor monitoring, and 4.7TB of data gone proved too much for even the ICO, usually shy about fining public sector orgs",
-   "id": "7b440cea8c"
-  },
-  {
-   "src": "register",
-   "title": "UK government clears BT's TalkTalk takeover despite competition alarm bells",
-   "url": "https://www.theregister.com/networks/2026/12/16/uk-government-clears-bts-talktalk-takeover-despite-competition-alarm-bells/5316996",
-   "published": "2026-12-16T12:33:49Z",
-   "desc": "Ministers cite risks to vital services, while watchdog says other buyers offered a realistic alternative",
-   "id": "e2904cc88d"
-  },
-  {
-   "src": "register",
-   "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
-   "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
-   "published": "2026-12-16T11:45:00Z",
-   "desc": "Retail group urges password changes as breach exposes personal, order, and limited card details",
-   "id": "fe818681d9"
-  },
-  {
-   "src": "register",
-   "title": "UK awards Rolls-Royce £600M to design reactor factories for British and Australian subs",
-   "url": "https://www.theregister.com/offbeat/2026/12/16/uk-awards-rolls-royce-600m-to-design-reactor-factories-for-british-and-australian-subs/5316757",
-   "published": "2026-12-16T11:00:00Z",
-   "desc": "Three-year deal covers four new manufacturing facilities at Derby site as part of wider £6B program",
-   "id": "3b81ee5e78"
-  },
-  {
-   "src": "register",
-   "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
-   "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
-   "published": "2026-12-16T10:14:00Z",
-   "desc": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different",
-   "id": "733c287799"
-  },
-  {
    "src": "computer-weekly",
    "title": "Quantum computing puts UAE cyber security in focus",
    "url": "https://www.computerweekly.com/news/366655871/Quantum-computing-puts-UAE-cyber-security-in-focus",
@@ -1044,6 +1052,38 @@
   },
   {
    "src": "gov-dfe",
+   "title": "Transparency data: MenB vaccination programme: eligible residential further education settings",
+   "url": "https://www.gov.uk/government/publications/menb-vaccination-eligible-residential-further-education-settings",
+   "published": "2026-12-18T16:33:20Z",
+   "desc": "List of residential further education settings whose students may be eligible for the one-off MenB vaccination programme.",
+   "id": "014d79e0cf"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Statutory guidance: Information sharing to safeguard children and young people",
+   "url": "https://www.gov.uk/government/publications/information-sharing-to-safeguard-children-and-young-people",
+   "published": "2026-12-18T16:03:54Z",
+   "desc": "Statutory information sharing duty guidance for practitioners and organisations providing safeguarding and welfare services for children and young people.",
+   "id": "e9ee0c86ad"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Promotional material: Practitioner overview: information sharing to safeguard children",
+   "url": "https://www.gov.uk/government/publications/practitioner-overview-information-sharing-to-safeguard-children",
+   "published": "2026-12-18T16:03:00Z",
+   "desc": "For practitioners covered by the Information Sharing Duty, under section 16LA (s16LA) of the Children Act 2004.",
+   "id": "990768bdc4"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Guidance: Find, join or create a network for school business professionals",
+   "url": "https://www.gov.uk/government/publications/join-or-create-a-network-for-school-business-professionals",
+   "published": "2026-12-18T15:52:02Z",
+   "desc": "How business professionals working in schools can find, join or create a local network and benefit from the opportunities that networking offers.",
+   "id": "0552ecc4e4"
+  },
+  {
+   "src": "gov-dfe",
    "title": "Guidance: 14 to 19 technical and applied qualifications: technical guidance",
    "url": "https://www.gov.uk/government/publications/14-to-19-technical-and-applied-qualifications-technical-guidance",
    "published": "2026-12-18T12:12:21Z",
@@ -1171,36 +1211,20 @@
    "id": "2ec754520d"
   },
   {
-   "src": "gov-dfe",
-   "title": "Guidance: School uniforms: guidance for schools",
-   "url": "https://www.gov.uk/government/publications/school-uniform",
-   "published": "2026-12-17T15:41:28Z",
-   "desc": "How schools should develop their uniform policy and procure uniform supplies.",
-   "id": "a146c976b7"
+   "src": "gov-dsit",
+   "title": "Data Use and Access Act 2025: plans for commencement",
+   "url": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+   "published": "2026-12-18T17:15:17Z",
+   "desc": "A summary of the government’s plans for bringing into force provisions in the Data (Use and Access) Act 2025.",
+   "id": "4c4ae514ee"
   },
   {
-   "src": "gov-dfe",
-   "title": "Education for all: a national curriculum with ambition for every child",
-   "url": "https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child",
-   "published": "2026-12-17T15:24:51Z",
-   "desc": "Seeking views on the new national curriculum, first phase of GCSE content, digital national curriculum prototype, Progress 8 and the draft religious education curriculum.",
-   "id": "9e81e10b55"
-  },
-  {
-   "src": "gov-dfe",
-   "title": "Submit financial data for FE colleges – dry run 2026 to 2027",
-   "url": "https://www.gov.uk/guidance/prepare-for-the-fe-data-collection-dry-run-2026-to-2027",
-   "published": "2026-12-17T14:51:46Z",
-   "desc": "How further education (FE) colleges can meet DfE requirements to submit granular spend data during the 2026 to 2027 dry run collection.",
-   "id": "95d9e66c8b"
-  },
-  {
-   "src": "gov-dfe",
-   "title": "Transparency data: Rural primary schools designation",
-   "url": "https://www.gov.uk/government/publications/rural-primary-schools-designation",
-   "published": "2026-12-17T14:40:21Z",
-   "desc": "A list that confirms whether a school is rural under the Designation of Rural Primary Schools (England) Order 2026.",
-   "id": "01878912d6"
+   "src": "gov-dsit",
+   "title": "Transparency data: Premises contracted and built, Project Gigabit contracts",
+   "url": "https://www.gov.uk/government/publications/premises-contracted-and-built-project-gigabit-contracts",
+   "published": "2026-12-18T16:30:02Z",
+   "desc": "Building Digital UK (BDUK) reports on premises contracted and built under Project Gigabit contracts.",
+   "id": "17812fff14"
   },
   {
    "src": "gov-dsit",
@@ -1324,6 +1348,30 @@
   },
   {
    "src": "gov-ofqual",
+   "title": "Guidance: Alternative assessment: guide to the data submission process",
+   "url": "https://www.gov.uk/government/publications/alternative-assessment-guide-to-the-data-submission-process",
+   "published": "2026-12-18T17:56:11Z",
+   "desc": "Guide to the data submission process.",
+   "id": "91fdc2b72a"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Guidance: VTQ Malpractice: guide to the data submission process",
+   "url": "https://www.gov.uk/government/publications/vtq-malpractice-guide-to-the-data-submission-process",
+   "published": "2026-12-18T17:41:13Z",
+   "desc": "Guide to the submission process.",
+   "id": "7c9f9e3a76"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Regulation: EPA qualification-level conditions and requirements",
+   "url": "https://www.gov.uk/government/publications/epa-qualification-level-conditions-and-requirements",
+   "published": "2026-12-18T16:10:46Z",
+   "desc": "Rules and regulations for Ofqual-regulated apprenticeship end-point assessments",
+   "id": "ef44ce5afb"
+  },
+  {
+   "src": "gov-ofqual",
    "title": "Qualification reform hub",
    "url": "https://www.gov.uk/guidance/qualification-reform-hub",
    "published": "2026-12-18T09:30:03Z",
@@ -1337,14 +1385,6 @@
    "published": "2026-12-17T13:34:54Z",
    "desc": "Ofqual sets out strengthened measures to find and tackle qualification fraud, aiming to stop people gaining certificates without doing the work to demonstrate their skills and knowledge.",
    "id": "7bd167adc1"
-  },
-  {
-   "src": "gov-ofqual",
-   "title": "Regulation: EPA qualification-level conditions and requirements",
-   "url": "https://www.gov.uk/government/publications/epa-qualification-level-conditions-and-requirements",
-   "published": "2026-12-16T13:48:26Z",
-   "desc": "Rules and regulations for Ofqual-regulated apprenticeship end-point assessments",
-   "id": "ef44ce5afb"
   },
   {
    "src": "gov-ofqual",
@@ -1467,20 +1507,12 @@
    "id": "a789c2112b"
   },
   {
-   "src": "gov-ofqual",
-   "title": "Research: Apprenticeship end-point assessments statistical report: March 2025 to February 2026",
-   "url": "https://www.gov.uk/government/publications/apprenticeship-end-point-assessments-statistical-report-march-2025-to-february-2026",
-   "published": "2026-12-09T09:30:03Z",
-   "desc": "This report provides information on the volumes and outcomes of apprenticeship end-point assessments (EPAs) taken in England. The report covers only Ofqual regulated EPAs.",
-   "id": "b0a944c212"
-  },
-  {
-   "src": "gov-ofqual",
-   "title": "Ofqual fines Pearson £420,000 over a 14-year failure of automated moderation quality check",
-   "url": "https://www.gov.uk/government/news/ofqual-fines-pearson-420000-over-a-14-year-failure-of-automated-moderation-quality-check",
-   "published": "2026-12-09T00:01:00Z",
-   "desc": "Pearson has been fined £420,000 by Ofqual for failing to restore a quality control that had been removed temporarily in 2011.",
-   "id": "d3c856dde6"
+   "src": "google-ai-blog",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "published": "2026-12-18T16:00:00Z",
+   "desc": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+   "id": "2311d667b1"
   },
   {
    "src": "google-ai-blog",
@@ -1619,27 +1651,83 @@
    "id": "be4a6b22ba"
   },
   {
-   "src": "google-ai-blog",
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "published": "2026-12-03T18:00:00Z",
-   "desc": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-   "id": "cc1f9018dd"
+   "src": "techcrunch",
+   "title": "Cybersecurity leaders are not alright",
+   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+   "published": "2026-12-19T02:45:00Z",
+   "desc": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to ",
+   "id": "4be900d8df"
   },
   {
-   "src": "google-ai-blog",
-   "title": "The latest AI news we announced in November 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "published": "2026-12-03T17:00:00Z",
-   "desc": "Here are Google’s latest AI updates from November 2026",
-   "id": "37e2b0d2c2"
+   "src": "techcrunch",
+   "title": "What Colossal didn’t say about its dire wolves",
+   "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+   "published": "2026-12-19T01:10:18Z",
+   "desc": "The dire wolf story is coming apart.",
+   "id": "6471771f02"
+  },
+  {
+   "src": "techcrunch",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "published": "2026-12-18T23:43:27Z",
+   "desc": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "id": "2cdcfbd5f1"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+   "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+   "published": "2026-12-18T22:30:13Z",
+   "desc": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+   "id": "45481d8b15"
+  },
+  {
+   "src": "techcrunch",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "published": "2026-12-18T22:19:44Z",
+   "desc": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "id": "0c9d9d2aa4"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "published": "2026-12-18T20:48:26Z",
+   "desc": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode",
+   "id": "d62a01499d"
+  },
+  {
+   "src": "techcrunch",
+   "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+   "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+   "published": "2026-12-18T19:29:10Z",
+   "desc": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+   "id": "ff226f5578"
+  },
+  {
+   "src": "techcrunch",
+   "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+   "published": "2026-12-18T17:04:15Z",
+   "desc": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+   "id": "5c0b14703c"
+  },
+  {
+   "src": "techcrunch",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "published": "2026-12-18T16:00:00Z",
+   "desc": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+   "id": "2eef5e54d0"
   },
   {
    "src": "techcrunch",
    "title": "Thinking Machines launches its real-time AI model in limited preview",
    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
    "published": "2026-12-18T01:32:25Z",
-   "desc": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "desc": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
    "id": "1fd9096066"
   },
   {
@@ -1663,7 +1751,7 @@
    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
    "published": "2026-12-17T22:16:36Z",
-   "desc": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+   "desc": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
    "id": "7557cda062"
   },
   {
@@ -1687,7 +1775,7 @@
    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
    "published": "2026-12-17T20:52:29Z",
-   "desc": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+   "desc": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
    "id": "1671aa9739"
   },
   {
@@ -1695,15 +1783,15 @@
    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
    "published": "2026-12-17T19:55:41Z",
-   "desc": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+   "desc": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
    "id": "25955f3191"
   },
   {
    "src": "techcrunch",
-   "title": "Small pipes could be a big business—if Autofac can automate it",
+   "title": "Small pipes could be a big business — if Autofac can automate it",
    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
    "published": "2026-12-17T19:30:32Z",
-   "desc": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig int",
+   "desc": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig in",
    "id": "4dbfecb42e"
   },
   {
@@ -1716,83 +1804,59 @@
   },
   {
    "src": "techcrunch",
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
    "published": "2026-12-17T18:29:37Z",
    "desc": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
    "id": "76c0668f7f"
   },
   {
-   "src": "techcrunch",
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "published": "2026-12-17T18:09:35Z",
-   "desc": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-   "id": "c202a2d7ec"
+   "src": "the-verge",
+   "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+   "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+   "published": "2026-12-18T23:47:42Z",
+   "desc": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile brow",
+   "id": "92b78ba7f8"
   },
   {
-   "src": "techcrunch",
-   "title": "Meta’s Muse wants to be the voice of your app",
-   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "published": "2026-12-17T18:00:31Z",
-   "desc": "The same model powering Muse's voice interactions is now available to developers.",
-   "id": "c8730a398a"
+   "src": "the-verge",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "published": "2026-12-18T23:04:08Z",
+   "desc": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also",
+   "id": "2fe628f83e"
   },
   {
-   "src": "techcrunch",
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "published": "2026-12-17T18:00:08Z",
-   "desc": "Claude can also now live translate a conversation with another person",
-   "id": "c2548b031d"
+   "src": "the-verge",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "published": "2026-12-18T22:37:33Z",
+   "desc": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC",
+   "id": "d2f963af8d"
   },
   {
-   "src": "techcrunch",
-   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-   "published": "2026-12-17T17:42:57Z",
-   "desc": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-   "id": "20d7738e2d"
+   "src": "the-verge",
+   "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+   "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+   "published": "2026-12-18T19:01:12Z",
+   "desc": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until Dece",
+   "id": "b600dea643"
   },
   {
-   "src": "techcrunch",
-   "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-   "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-   "published": "2026-12-17T17:30:00Z",
-   "desc": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
-   "id": "130d159fbc"
+   "src": "the-verge",
+   "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+   "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+   "published": "2026-12-18T15:21:38Z",
+   "desc": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest ",
+   "id": "230d346136"
   },
   {
-   "src": "techcrunch",
-   "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-   "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-   "published": "2026-12-17T17:00:00Z",
-   "desc": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
-   "id": "bf1d22588e"
-  },
-  {
-   "src": "techcrunch",
-   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "published": "2026-12-17T17:00:00Z",
-   "desc": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-   "id": "fbd471c91c"
-  },
-  {
-   "src": "techcrunch",
-   "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-   "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-   "published": "2026-12-17T16:57:03Z",
-   "desc": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
-   "id": "9cbe956114"
-  },
-  {
-   "src": "techcrunch",
-   "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-   "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-   "published": "2026-12-17T16:00:00Z",
-   "desc": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
-   "id": "ac77a2305e"
+   "src": "the-verge",
+   "title": "007 First Light is getting a sequel",
+   "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+   "published": "2026-12-18T15:18:04Z",
+   "desc": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-u",
+   "id": "64d72d9932"
   },
   {
    "src": "the-verge",
@@ -1827,52 +1891,116 @@
    "id": "33d54d62b1"
   },
   {
-   "src": "the-verge",
-   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "published": "2026-12-18T13:00:03Z",
-   "desc": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real ",
-   "id": "2d01740fb7"
+   "src": "ars-technica",
+   "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+   "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+   "published": "2026-12-18T23:23:02Z",
+   "desc": "During recycling, the carbon dioxide gets captured into a mineral.",
+   "id": "6a4469b64a"
   },
   {
-   "src": "the-verge",
-   "title": "In 2026, we asked what TVs were really doing with our data",
-   "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-   "published": "2026-12-18T12:00:00Z",
-   "desc": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the ind",
-   "id": "110e45f446"
+   "src": "ars-technica",
+   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+   "published": "2026-12-18T22:55:08Z",
+   "desc": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+   "id": "c4eafe5620"
   },
   {
-   "src": "the-verge",
-   "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-   "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-   "published": "2026-12-18T12:00:00Z",
-   "desc": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its fu",
-   "id": "6691b520a2"
+   "src": "ars-technica",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "published": "2026-12-18T21:59:31Z",
+   "desc": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+   "id": "153fb1ae79"
   },
   {
-   "src": "the-verge",
-   "title": "TP-Link changed its name to Arqorem in the US",
-   "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-   "published": "2026-12-18T11:55:56Z",
-   "desc": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"l",
-   "id": "c6b4a138bb"
+   "src": "ars-technica",
+   "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+   "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+   "published": "2026-12-18T21:06:44Z",
+   "desc": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+   "id": "1292f17b6f"
   },
   {
-   "src": "the-verge",
-   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-   "published": "2026-12-18T02:01:55Z",
-   "desc": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby res",
-   "id": "51ece29d8d"
+   "src": "ars-technica",
+   "title": "State Department takes systems offline amid cybersecurity investigation",
+   "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+   "published": "2026-12-18T20:48:59Z",
+   "desc": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+   "id": "89e6da27de"
   },
   {
-   "src": "the-verge",
-   "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-   "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-   "published": "2026-12-17T23:52:44Z",
-   "desc": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other compa",
-   "id": "378c5fc4fe"
+   "src": "ars-technica",
+   "title": "Foxfire is the key to this wooden necklace's green glow",
+   "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+   "published": "2026-12-18T19:40:03Z",
+   "desc": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+   "id": "bd91b46a2a"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+   "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+   "published": "2026-12-18T18:41:54Z",
+   "desc": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+   "id": "9e2add8012"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+   "published": "2026-12-18T17:59:32Z",
+   "desc": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+   "id": "964c096dc9"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+   "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+   "published": "2026-12-18T17:45:32Z",
+   "desc": "Help raise a charity haul that's already near $9,000 in just a few days.",
+   "id": "e38a815c5b"
+  },
+  {
+   "src": "ars-technica",
+   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+   "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+   "published": "2026-12-18T17:23:52Z",
+   "desc": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+   "id": "e54c613aa5"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+   "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "published": "2026-12-18T17:00:22Z",
+   "desc": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+   "id": "4d8bcf20ed"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Edible \"battery noodles\" used to power implants",
+   "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+   "published": "2026-12-18T17:00:17Z",
+   "desc": "A biodegradable battery noodle can link up with devices in the digestive tract.",
+   "id": "894f0f650e"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "published": "2026-12-18T16:33:45Z",
+   "desc": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+   "id": "a733323c21"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+   "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+   "published": "2026-12-18T15:47:52Z",
+   "desc": "Is one-handed use obsolete?",
+   "id": "b2a5a9355f"
   },
   {
    "src": "ars-technica",
@@ -1923,118 +2051,6 @@
    "id": "31d6cf9652"
   },
   {
-   "src": "ars-technica",
-   "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-   "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
-   "published": "2026-12-17T17:57:09Z",
-   "desc": "Is it worth putting some extra power into a standard commuter bike package?",
-   "id": "1c140b4259"
-  },
-  {
-   "src": "ars-technica",
-   "title": "Caution: That typeface could be hazardous to your driving",
-   "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-   "published": "2026-12-17T17:03:13Z",
-   "desc": "One ISO15008 typeface increased errors by 18 percent compared to another.",
-   "id": "fb095e7777"
-  },
-  {
-   "src": "ars-technica",
-   "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-   "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-   "published": "2026-12-17T16:51:38Z",
-   "desc": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
-   "id": "679925a0c2"
-  },
-  {
-   "src": "ars-technica",
-   "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-   "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-   "published": "2026-12-17T14:10:45Z",
-   "desc": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-   "id": "5d5df38fbe"
-  },
-  {
-   "src": "ars-technica",
-   "title": "Science Corp. is making a \"living\" brain implant",
-   "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
-   "published": "2026-12-17T13:00:01Z",
-   "desc": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
-   "id": "c599312145"
-  },
-  {
-   "src": "ars-technica",
-   "title": "ESA member states approve 1% of funding required for human spaceflight program",
-   "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
-   "published": "2026-12-17T12:15:24Z",
-   "desc": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
-   "id": "6d3cf16aec"
-  },
-  {
-   "src": "ars-technica",
-   "title": "Open models had a moment this year: Here's what you need to know about them.",
-   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-   "published": "2026-12-17T12:00:05Z",
-   "desc": "Experts explain why open models don’t work quite like open source software.",
-   "id": "82b4cc9627"
-  },
-  {
-   "src": "ars-technica",
-   "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-   "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-   "published": "2026-12-16T19:46:55Z",
-   "desc": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-   "id": "97685013c5"
-  },
-  {
-   "src": "ars-technica",
-   "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-   "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-   "published": "2026-12-16T18:47:34Z",
-   "desc": "US tech firms found Russian recruiters using their AI and social media tools.",
-   "id": "29f276b729"
-  },
-  {
-   "src": "ars-technica",
-   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-   "published": "2026-12-16T17:49:10Z",
-   "desc": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-   "id": "0b0d32334b"
-  },
-  {
-   "src": "ars-technica",
-   "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-   "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-   "published": "2026-12-16T15:14:56Z",
-   "desc": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-   "id": "04eaf1bdfd"
-  },
-  {
-   "src": "ars-technica",
-   "title": "Everyone's pivoting to military space—except this deep space startup",
-   "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-   "published": "2026-12-16T14:43:16Z",
-   "desc": "Can one build a profitable space company whose primary purpose is space exploration?",
-   "id": "af7e9de724"
-  },
-  {
-   "src": "ars-technica",
-   "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-   "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-   "published": "2026-12-16T12:15:53Z",
-   "desc": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-   "id": "cae0bbd1e3"
-  },
-  {
-   "src": "ars-technica",
-   "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-   "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-   "published": "2026-12-15T23:33:33Z",
-   "desc": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
-   "id": "33bebbd34f"
-  },
-  {
    "src": "mit-tech-review",
    "title": "The Download: Changing Hollywood’s longevity narrative",
    "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
@@ -2044,7 +2060,7 @@
   },
   {
    "src": "mit-tech-review",
-   "title": "Why people aren’t always onboard with longevity research",
+   "title": "Why people aren’t always on board with longevity research",
    "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
    "published": "2026-12-18T10:00:00Z",
    "desc": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physi",
@@ -2055,7 +2071,7 @@
    "title": "The shocking methane math of the data center boom",
    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
    "published": "2026-12-18T10:00:00Z",
-   "desc": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers",
+   "desc": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Develo",
    "id": "687bc979a3"
   },
   {
@@ -2116,6 +2132,62 @@
   },
   {
    "src": "openai-news",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "published": "2026-12-18T11:30:00Z",
+   "desc": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "id": "7937d54a3b"
+  },
+  {
+   "src": "openai-news",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "published": "2026-12-18T08:00:00Z",
+   "desc": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "id": "d7e1ba763c"
+  },
+  {
+   "src": "openai-news",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published": "2026-12-18T08:00:00Z",
+   "desc": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "id": "3aeade938f"
+  },
+  {
+   "src": "openai-news",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "published": "2026-12-18T00:00:00Z",
+   "desc": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "id": "82e2ef08ec"
+  },
+  {
+   "src": "openai-news",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "published": "2026-12-18T00:00:00Z",
+   "desc": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "id": "d0c14dbf5a"
+  },
+  {
+   "src": "openai-news",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "published": "2026-12-18T00:00:00Z",
+   "desc": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "id": "73dd2a7b88"
+  },
+  {
+   "src": "openai-news",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "published": "2026-12-18T00:00:00Z",
+   "desc": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "id": "d89c0cd582"
+  },
+  {
+   "src": "openai-news",
    "title": "Global post-election report",
    "url": "https://openai.com/index/global-post-election-report",
    "published": "2026-12-17T17:00:00Z",
@@ -2148,19 +2220,19 @@
   },
   {
    "src": "openai-news",
-   "title": "The judgement bubble",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "published": "2026-12-15T18:00:00Z",
-   "desc": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "id": "3234257a61"
-  },
-  {
-   "src": "openai-news",
    "title": "Dynamic Weird Machine Programming",
    "url": "https://openai.com/index/dynamic-weird-machine-programming",
    "published": "2026-12-15T18:00:00Z",
    "desc": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
    "id": "4474ad40f1"
+  },
+  {
+   "src": "openai-news",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "published": "2026-12-15T18:00:00Z",
+   "desc": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "id": "3234257a61"
   },
   {
    "src": "openai-news",
@@ -2220,19 +2292,19 @@
   },
   {
    "src": "openai-news",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "published": "2026-12-14T00:00:00Z",
-   "desc": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-   "id": "9c6dcac455"
-  },
-  {
-   "src": "openai-news",
    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "published": "2026-12-14T00:00:00Z",
    "desc": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
    "id": "e7d1442e16"
+  },
+  {
+   "src": "openai-news",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published": "2026-12-14T00:00:00Z",
+   "desc": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "id": "9c6dcac455"
   },
   {
    "src": "openai-news",
@@ -2345,14 +2417,6 @@
    "published": "2026-12-04T16:00:00Z",
    "desc": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
    "id": "9d20888656"
-  },
-  {
-   "src": "openai-news",
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "published": "2026-12-04T00:00:00Z",
-   "desc": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-   "id": "6c7d117aaa"
   },
   {
    "src": "microsoft-blog",
@@ -2481,6 +2545,14 @@
    "published": "2026-12-07T00:00:00Z",
    "desc": "Sponsored by Intel. How modular OPS technology turns front-of-room displays into standardized, upgradable classroom hubs — simplifying IT management and extending hardware ...",
    "id": "e7d0bfdd6f"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Christmas Icebreaker Questions For Work: 75 Inclusive Prompts For Teams",
+   "url": "https://elearningindustry.com/christmas-icebreaker-questions",
+   "published": "2026-12-18T20:00:20Z",
+   "desc": "Find 75 Christmas icebreaker questions for work, including inclusive, reflective, virtual, and team-building prompts for December meetings. This post was first published on eLearning Industry .",
+   "id": "1322beb96b"
   },
   {
    "src": "elearning-industry",
@@ -2675,14 +2747,6 @@
    "id": "9be23a12dd"
   },
   {
-   "src": "elearning-industry",
-   "title": "Agentic AI In L&D: How To Move From Pilots To Trusted Workflows",
-   "url": "https://elearningindustry.com/agentic-ai-in-ld-how-to-move-from-pilots-to-trusted-workflows",
-   "published": "2026-12-10T14:00:55Z",
-   "desc": "Explore what agentic AI means for L&D today, and why trusted workflows, AI literacy, governance, and measurable impact matter most. This post was first published on eLearning Industry .",
-   "id": "f667e279ca"
-  },
-  {
    "src": "class-central",
    "title": "Inside the Coding Tests Google, Meta and Netflix Use: What Happens After You Hit Submit",
    "url": "https://www.classcentral.com/report/codesignal-coding-tests/",
@@ -2697,6 +2761,14 @@
    "published": "2026-12-15T17:46:54Z",
    "desc": "Google's AI course is this year's most popular new course, with about 2 million enrollments, more than five times last year's #1. Also on the list: the psychology of psychopaths. The post The 250 Most",
    "id": "9b2cc3feab"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Transparency data: MenB vaccination programme: eligible residential further education settings",
+   "url": "https://www.gov.uk/government/publications/menb-vaccination-eligible-residential-further-education-settings",
+   "published": "2026-12-18T16:33:20Z",
+   "desc": "List of residential further education settings whose students may be eligible for the one-off MenB vaccination programme.",
+   "id": "014d79e0cf"
   },
   {
    "src": "gov-dhsc",
@@ -2758,8 +2830,8 @@
    "src": "gov-dhsc",
    "title": "Young people urged to get free MenB jab as deadline extended",
    "url": "https://www.gov.uk/government/news/young-people-urged-to-get-free-menb-jab-as-deadline-extended",
-   "published": "2026-12-17T13:06:30Z",
-   "desc": "Ministers have agreed the extension in England to give eligible young people more time to get vaccinated over the holidays and when they return to university",
+   "published": "2026-12-17T13:06:00Z",
+   "desc": "Ministers have agreed the extension in England to give eligible young people more time to get vaccinated over the holidays and when they return to university.",
    "id": "397f1fada2"
   },
   {
@@ -2849,14 +2921,6 @@
    "published": "2026-12-16T11:43:00Z",
    "desc": "The government's response to the House of Commons' Health and Social Care Committee's (HSCC) 'Food and Weight Management: fixing the food environment' report.",
    "id": "f39917fefb"
-  },
-  {
-   "src": "gov-dhsc",
-   "title": "Research: Dentistry cost survey: report and findings",
-   "url": "https://www.gov.uk/government/publications/dentistry-cost-survey-report-and-findings",
-   "published": "2026-12-16T11:00:01Z",
-   "desc": "Findings from a national survey of dental practices conducted to improve understanding of the costs of providing dental care in England.",
-   "id": "740c8b22ae"
   },
   {
    "src": "gov-dwp",
@@ -3020,6 +3084,38 @@
   },
   {
    "src": "hr-dive",
+   "title": "Americans’ support for single-payer healthcare hits record high: Gallup",
+   "url": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/",
+   "published": "2026-12-18T19:58:00Z",
+   "desc": "For the first time in 16 years of Gallup’s surveys, most Americans want a public healthcare system. But support remains mostly among Democrats and independents, more of whom now favor single payer.",
+   "id": "357679df6a"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit",
+   "url": "https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/",
+   "published": "2026-12-18T19:58:00Z",
+   "desc": "We’re rounding up last week’s stories, including a new rule regarding foreign worker wage tiers.",
+   "id": "8350232959"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Employers’ mandatory union meetings are back on the table, NLRB says",
+   "url": "https://www.hrdive.com/news/employers-mandatory-union-meetings-back-on-the-table-nlrb/886340/",
+   "published": "2026-12-18T19:57:00Z",
+   "desc": "The decision represents one of the first major efforts to undo the Biden administration’s labor-friendly agenda at the board.",
+   "id": "327f0f67c3"
+  },
+  {
+   "src": "hr-dive",
+   "title": "4 in 10 US workers say they’re eyeing the door going into 2027",
+   "url": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/",
+   "published": "2026-12-18T19:57:00Z",
+   "desc": "More than half of people surveyed said they felt stuck in their current positions, while one-third cited burnout, according to a new study.",
+   "id": "87aa6ce568"
+  },
+  {
+   "src": "hr-dive",
    "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
    "url": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/",
    "published": "2026-12-17T20:55:00Z",
@@ -3065,38 +3161,6 @@
    "published": "2026-12-16T19:55:00Z",
    "desc": "“Economic uncertainty and the need to remain competitive will put compensation dollars to the test during year-end pay review,” a workforce rewards solutions leader said.",
    "id": "0c7f9ac5f0"
-  },
-  {
-   "src": "hr-dive",
-   "title": "Front-line workers say they’re not empowered to help customers",
-   "url": "https://www.hrdive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886044/",
-   "published": "2026-12-16T19:54:00Z",
-   "desc": "Companies focus on training and development but just under 1 in 5 said they felt prepared to effectively deliver on customer service goals, per a new study.",
-   "id": "6f050d677f"
-  },
-  {
-   "src": "hr-dive",
-   "title": "Most people say they want to work at companies that prioritize DEI",
-   "url": "https://www.hrdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886020/",
-   "published": "2026-12-16T15:48:00Z",
-   "desc": "When managers reinforce corporate diversity and inclusion efforts, workers are more likely to feel that the initiatives offer practical solutions, according to The Conference Board.",
-   "id": "154f8d69e2"
-  },
-  {
-   "src": "hr-dive",
-   "title": "Lawsuit against Trane for dispatching female technician can proceed, judge rules",
-   "url": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/",
-   "published": "2026-12-15T21:40:00Z",
-   "desc": "Trane can plausibly argue segregating technicians by gender creates an undue hardship, but the facts of the case need to be weighed, a U.S. district court judge says.",
-   "id": "ddad901758"
-  },
-  {
-   "src": "hr-dive",
-   "title": "How Urban Outfitters kept holiday hiring moving amid fewer applicants",
-   "url": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/",
-   "published": "2026-12-15T21:40:00Z",
-   "desc": "The most overlooked pool in retail hiring is the people who have already raised their hand, writes Holly DeMarco of URBN.",
-   "id": "70b8487d7f"
   },
   {
    "src": "gov-cqc",

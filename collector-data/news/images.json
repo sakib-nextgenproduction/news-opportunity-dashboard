@@ -2048,5 +2048,351 @@
   "page": "https://www.gov.uk/government/statistics/female-genital-mutilation-quarterly-report-july-to-september-2026",
   "checked": "2026-12-18T15:02:11+00:00",
   "error": "publisher default image, not article-specific"
+ },
+ "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/": {
+  "page": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/4be900d8dfa9.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
+  "w": 640,
+  "h": 437
+ },
+ "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/": {
+  "page": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.bbc.co.uk/iplayer/episode/m00362r5": {
+  "page": "https://www.bbc.co.uk/iplayer/episode/m00362r5",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/e044262168b5.webp",
+  "source_image": "https://ichef.bbci.co.uk/images/ic/1200x675/p0ptymkf.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab": {
+  "page": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/92b78ba7f8d5.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/": {
+  "page": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/": {
+  "page": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/6a4469b64a5f.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg",
+  "w": 640,
+  "h": 377
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": {
+  "page": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/2fe628f83eba.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/": {
+  "page": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/c4eafe5620a7.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+  "w": 640,
+  "h": 405
+ },
+ "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
+  "page": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/d2f963af8d6b.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/": {
+  "page": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": {
+  "page": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/0c9d9d2aa4c8.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+  "w": 640,
+  "h": 343
+ },
+ "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/": {
+  "page": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/153fb1ae792c.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816": {
+  "page": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/": {
+  "page": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/1292f17b6fc7.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/": {
+  "page": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/89e6da27de6d.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-2560x1440.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/": {
+  "page": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820": {
+  "page": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://elearningindustry.com/christmas-icebreaker-questions": {
+  "page": "https://elearningindustry.com/christmas-icebreaker-questions",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/": {
+  "page": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "article HTTP 403"
+ },
+ "https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/": {
+  "page": "https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "article HTTP 403"
+ },
+ "https://www.hrdive.com/news/employers-mandatory-union-meetings-back-on-the-table-nlrb/886340/": {
+  "page": "https://www.hrdive.com/news/employers-mandatory-union-meetings-back-on-the-table-nlrb/886340/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "article HTTP 403"
+ },
+ "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/": {
+  "page": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "article HTTP 403"
+ },
+ "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/": {
+  "page": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/": {
+  "page": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle": {
+  "page": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/": {
+  "page": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773": {
+  "page": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/": {
+  "page": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/964c096dc983.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.gov.uk/government/publications/alternative-assessment-guide-to-the-data-submission-process": {
+  "page": "https://www.gov.uk/government/publications/alternative-assessment-guide-to-the-data-submission-process",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/": {
+  "page": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/e38a815c5bdd.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg",
+  "w": 640,
+  "h": 302
+ },
+ "https://www.gov.uk/government/publications/vtq-malpractice-guide-to-the-data-submission-process": {
+  "page": "https://www.gov.uk/government/publications/vtq-malpractice-guide-to-the-data-submission-process",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/": {
+  "page": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/e54c613aa544.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement": {
+  "page": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/": {
+  "page": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/5c0b14703c28.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800",
+  "w": 640,
+  "h": 427
+ },
+ "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": {
+  "page": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/": {
+  "page": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/894f0f650e81.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788": {
+  "page": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/": {
+  "page": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.gov.uk/government/publications/menb-vaccination-eligible-residential-further-education-settings": {
+  "page": "https://www.gov.uk/government/publications/menb-vaccination-eligible-residential-further-education-settings",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.gov.uk/government/publications/premises-contracted-and-built-project-gigabit-contracts": {
+  "page": "https://www.gov.uk/government/publications/premises-contracted-and-built-project-gigabit-contracts",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779": {
+  "page": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.gov.uk/government/publications/information-sharing-to-safeguard-children-and-young-people": {
+  "page": "https://www.gov.uk/government/publications/information-sharing-to-safeguard-children-and-young-people",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.gov.uk/government/publications/practitioner-overview-information-sharing-to-safeguard-children": {
+  "page": "https://www.gov.uk/government/publications/practitioner-overview-information-sharing-to-safeguard-children",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": {
+  "page": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": {
+  "page": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.gov.uk/government/publications/join-or-create-a-network-for-school-business-professionals": {
+  "page": "https://www.gov.uk/government/publications/join-or-create-a-network-for-school-business-professionals",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/": {
+  "page": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale": {
+  "page": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/230d34613649.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/Amazon-Fire-TV-Stick-4K-Plus-Deal-Image.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://www.theverge.com/entertainment/1059072/007-first-light-sequel": {
+  "page": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://openai.com/index/human-oversight-of-ai-research": {
+  "page": "https://openai.com/index/human-oversight-of-ai-research",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/7937d54a3be5.webp",
+  "source_image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+  "w": 640,
+  "h": 360
+ },
+ "https://openai.com/index/how-we-built-intelligent-ui": {
+  "page": "https://openai.com/index/how-we-built-intelligent-ui",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://openai.com/index/introducing-gpt-live-1-2": {
+  "page": "https://openai.com/index/introducing-gpt-live-1-2",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+  "page": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/82e2ef08ecd1.webp",
+  "source_image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
+  "w": 640,
+  "h": 360
+ },
+ "https://openai.com/business/customer-stories/qodo": {
+  "page": "https://openai.com/business/customer-stories/qodo",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/d0c14dbf5a76.webp",
+  "source_image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
+  "w": 640,
+  "h": 360
+ },
+ "https://openai.com/index/market-beyond-your-means": {
+  "page": "https://openai.com/index/market-beyond-your-means",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/73dd2a7b8870.webp",
+  "source_image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+  "w": 640,
+  "h": 360
+ },
+ "https://openai.com/index/faster-inference-with-etched": {
+  "page": "https://openai.com/index/faster-inference-with-etched",
+  "checked": "2026-12-19T06:16:12+00:00",
+  "file": "media/news/d89c0cd582d7.webp",
+  "source_image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+  "w": 640,
+  "h": 360
  }
 }

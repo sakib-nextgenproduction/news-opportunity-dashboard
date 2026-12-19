@@ -1,4 +1,4 @@
-BRAND	uk.hfonline.org	index:200	courses:4153	posts:363
+BRAND	uk.hfonline.org	index:200	courses:4153	posts:367
 H	bundle_course-sitemap.xml	200	11
 H	course-sitemap.xml	200	201
 H	course-sitemap10.xml	200	199
@@ -22,7 +22,7 @@ H	course-sitemap7.xml	200	200
 H	course-sitemap8.xml	200	198
 H	course-sitemap9.xml	200	200
 H	post-sitemap.xml	200	201
-H	post-sitemap2.xml	200	163
+H	post-sitemap2.xml	200	167
 N	cyber-awareness:c	2
 N	gdpr-staff:c	14
 N	agentic-ai:c	3
