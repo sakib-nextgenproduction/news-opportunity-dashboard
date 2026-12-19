@@ -1453,10 +1453,8 @@
  "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification": {
   "page": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
   "checked": "2026-12-18T12:22:11+00:00",
-  "file": "media/news/e390ab9a344c.webp",
   "source_image": "https://i.guim.co.uk/img/media/39952824b3751d8fe2de000c9f6162a4e0db60ca/688_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a96031d038684327258a1d556657ce23",
-  "w": 640,
-  "h": 336
+  "error": "removed in daily review: shows identifiable people (asylum seekers, possibly minors)"
  },
  "https://www.computerweekly.com/news/366656004/UAE-AI-adoption-puts-specialist-skills-and-data-sovereignty-in-focus": {
   "page": "https://www.computerweekly.com/news/366656004/UAE-AI-adoption-puts-specialist-skills-and-data-sovereignty-in-focus",

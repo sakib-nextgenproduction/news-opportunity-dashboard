@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "lead_event": "uk-retail-breaches",
- "headline": "A wave of supplier breaches exposes UK customers' data, from Blue Badge holders to Liverpool fans",
+ "date": "2026-12-19",
+ "lead_event": "agentic-ai-trust",
+ "headline": "OpenAI sets out how it measures human oversight as its Codex agent designs AI research experiments",
  "note": "Written by the daily run about the lead featured story. Used only while it is dated today and lead_event matches the story leading the featured section; otherwise the build writes the headline from the lead story's summary."
 }

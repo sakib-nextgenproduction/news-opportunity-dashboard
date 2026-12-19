@@ -3151,5 +3151,108 @@
   },
   "origin": "worldwide",
   "uk_why": "The tools are launched in the US but available to UK small businesses straight away; UK marketers need to know how to use them well and within UK advertising and data rules."
+ },
+ {
+  "id": "ai-in-healthcare",
+  "keyword": "AI in healthcare",
+  "related": [
+   "AI in the NHS",
+   "AI for doctors and nurses",
+   "AI in medicine"
+  ],
+  "intent": "Informational",
+  "audience": "NHS and care staff, healthcare admin teams and students considering health careers in the UK",
+  "events": [
+   "ai-healthcare-training"
+  ],
+  "what_changed": "18 Dec 2026: the Guardian reported that doctors worry AI could harm patients yet are being recruited to help train it. This month UK Google Trends shows 'artificial intelligence in medicine' as a Breakout query and 'chatgpt detects stroke signs' rising about 3,050% (relative interest, not volume).",
+  "why_work": "Health and care staff want a plain, balanced view of where AI helps and where it can go wrong. An explainer can link to AI courses and, for care staff, to data protection and information governance courses.",
+  "preferred_action": "new",
+  "brand_pref": [
+   "Janets",
+   "HF Online",
+   "Training Express"
+  ],
+  "effort": "M",
+  "impact": "medium",
+  "topical_confidence": "medium",
+  "metric": "Blog-to-course click-through on AI and healthcare courses",
+  "course_terms": [
+   [
+    "ai-in-healthcare",
+    12
+   ],
+   [
+    "healthcare-ai",
+    10
+   ],
+   [
+    "artificial-intelligence",
+    5
+   ],
+   [
+    "health-informatics",
+    8
+   ]
+  ],
+  "blog_terms": [
+   [
+    "ai-in-healthcare",
+    12
+   ],
+   [
+    "ai-healthcare",
+    10
+   ],
+   [
+    "ai-nhs",
+    10
+   ]
+  ],
+  "cluster": {
+   "angle": "What AI means for everyday work in health and care",
+   "pillar": {
+    "title": "AI in healthcare: what doctors, nurses and care staff need to know",
+    "kw": "AI in healthcare",
+    "faqs": [
+     "How is AI used in the NHS?",
+     "Can AI diagnose illness?",
+     "What are the risks of AI in healthcare?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "How the NHS is using AI today",
+     "kw": "AI in the NHS",
+     "q": "Where does the NHS use AI?",
+     "terms": [
+      [
+       "ai-nhs",
+       12
+      ],
+      [
+       "nhs",
+       4
+      ]
+     ]
+    },
+    {
+     "title": "AI and patient data: what health staff must get right",
+     "kw": "AI and patient data",
+     "q": "Can I put patient information into an AI tool?",
+     "terms": [
+      [
+       "patient-data",
+       12
+      ],
+      [
+       "information-governance",
+       10
+      ]
+     ]
+    }
+   ]
+  },
+  "origin": "uk"
  }
 ]
