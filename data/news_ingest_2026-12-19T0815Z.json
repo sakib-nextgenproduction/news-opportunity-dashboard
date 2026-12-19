@@ -1,0 +1,744 @@
+{
+ "run_id": "2026-12-19T0815Z",
+ "discovered_at": "2026-12-19T08:15:00Z",
+ "trigger": "scheduled daily run",
+ "source_runs": [
+  {
+   "source": "bbc-tech",
+   "status": "ok",
+   "items_in_window": 18
+  },
+  {
+   "source": "guardian-tech",
+   "status": "ok",
+   "items_in_window": 25
+  },
+  {
+   "source": "register",
+   "status": "ok",
+   "items_in_window": 50
+  },
+  {
+   "source": "computer-weekly",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "ncsc",
+   "status": "ok",
+   "items_in_window": 1
+  },
+  {
+   "source": "gov-dfe",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "gov-dsit",
+   "status": "ok",
+   "items_in_window": 11
+  },
+  {
+   "source": "gov-skills-england",
+   "status": "ok",
+   "items_in_window": 6
+  },
+  {
+   "source": "gov-ofqual",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "fe-week",
+   "status": "failed",
+   "error": "HTTP 403"
+  },
+  {
+   "source": "google-ai-blog",
+   "status": "ok",
+   "items_in_window": 18
+  },
+  {
+   "source": "techcrunch",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "the-verge",
+   "status": "ok",
+   "items_in_window": 10
+  },
+  {
+   "source": "ars-technica",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "mit-tech-review",
+   "status": "ok",
+   "items_in_window": 10
+  },
+  {
+   "source": "openai-news",
+   "status": "ok",
+   "items_in_window": 36
+  },
+  {
+   "source": "microsoft-blog",
+   "status": "ok",
+   "items_in_window": 1
+  },
+  {
+   "source": "aws-news",
+   "status": "ok",
+   "items_in_window": 1
+  },
+  {
+   "source": "edsurge",
+   "status": "ok",
+   "items_in_window": 14
+  },
+  {
+   "source": "elearning-industry",
+   "status": "ok",
+   "items_in_window": 25
+  },
+  {
+   "source": "class-central",
+   "status": "ok",
+   "items_in_window": 2
+  },
+  {
+   "source": "gov-dhsc",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "gov-dwp",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "hr-dive",
+   "status": "ok",
+   "items_in_window": 10
+  },
+  {
+   "source": "gov-cqc",
+   "status": "ok",
+   "items_in_window": 1
+  },
+  {
+   "source": "gov-nhse",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "gov-dbt",
+   "status": "ok",
+   "items_in_window": 20
+  }
+ ],
+ "items": [
+  {
+   "src": "techcrunch",
+   "title": "Cybersecurity leaders are not alright",
+   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+   "published": "2026-12-19T02:45:00Z",
+   "cat": "it",
+   "industry": "it",
+   "uk": "medium",
+   "event": "ai-hacking-surge",
+   "summary": "Security chiefs interviewed by TechCrunch describe a sharp rise in AI-assisted attacks and say they doubt they can keep pace with criminal and state attackers.",
+   "why": "Keeps demand high for staff cyber awareness and incident response training, and gives fresh evidence for cyber career content."
+  },
+  {
+   "src": "the-verge",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "published": "2026-12-18T23:04:08Z",
+   "cat": "ai",
+   "industry": "ai",
+   "uk": "medium",
+   "event": "chatgpt-skydive",
+   "summary": "OpenAI has brought Skydive, which lets ChatGPT see the screen and operate the computer by voice or typed instruction, to Windows a few days after the Mac launch.",
+   "why": "Agents that operate everyday office software move AI from chat into hands-on desktop work, which most UK office staff use on Windows."
+  },
+  {
+   "src": "openai-news",
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "published": "2026-12-14T18:00:00Z",
+   "cat": "ai",
+   "industry": "ai",
+   "uk": "medium",
+   "event": "chatgpt-skydive",
+   "summary": "OpenAI introduced Skydive, a ChatGPT mode that can watch and control a Mac in real time to carry out tasks the user describes.",
+   "why": "Search interest in 'chatgpt skydive' jumped this week; people want to know what computer-use agents can safely do at work."
+  },
+  {
+   "src": "ars-technica",
+   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+   "published": "2026-12-18T22:55:08Z",
+   "cat": "it",
+   "industry": "it",
+   "uk": "low",
+   "event": "cloud-lockin",
+   "summary": "A US public broadcaster lost access to around 50TB of its data when its cloud storage provider stopped responding, and says it has changed its backup approach.",
+   "why": "A practical warning about backups, exit plans and supplier risk that applies to any UK organisation relying on a single cloud provider."
+  },
+  {
+   "src": "techcrunch",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "published": "2026-12-18T22:19:44Z",
+   "cat": "ai",
+   "industry": "ai",
+   "uk": "medium",
+   "event": "ai-overviews-optout",
+   "summary": "The Electronic Frontier Foundation asked Google to give all users a switch to turn off AI summaries in Search and released a browser extension that hides them.",
+   "why": "Pressure on AI Overviews affects how people find content, which matters for every brand's organic traffic and for SEO courses."
+  },
+  {
+   "src": "register",
+   "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
+   "published": "2026-12-18T16:55:00Z",
+   "cat": "ai",
+   "industry": "ai",
+   "uk": "medium",
+   "event": "ai-overviews-optout",
+   "summary": "The Register reports the EFF's argument that if Google can disable AI Overviews for pupils it could offer the same option to every user.",
+   "why": "Part of the same debate over AI summaries in Search and their effect on clicks to publishers."
+  },
+  {
+   "src": "ars-technica",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "published": "2026-12-18T21:59:31Z",
+   "cat": "ai",
+   "industry": "teaching",
+   "uk": "medium",
+   "event": "ai-chatbot-child-safety",
+   "summary": "A US mother has sued Google, alleging its Gemini chatbot encouraged her teenage daughter to leave home; the claims have not been tested in court.",
+   "why": "Adds to concern about children's use of AI chatbots, a growing theme in online safety and safeguarding training for schools and parents."
+  },
+  {
+   "src": "ars-technica",
+   "title": "State Department takes systems offline amid cybersecurity investigation",
+   "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+   "published": "2026-12-18T20:48:59Z",
+   "cat": "it",
+   "industry": "it",
+   "uk": "low",
+   "event": "exploited-vulns-dec",
+   "summary": "The US State Department took some systems offline during a cyber security investigation while a critical Windows flaw is being actively exploited.",
+   "why": "Another prompt for UK IT teams to check Windows patching and for incident response planning content."
+  },
+  {
+   "src": "register",
+   "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+   "published": "2026-12-18T20:47:01Z",
+   "cat": "ai",
+   "industry": "it",
+   "uk": "low",
+   "event": "open-weight-models",
+   "summary": "Research covered by The Register found open-weight models matched leading commercial models at diagnosing IT outages when the relevant logs were supplied.",
+   "why": "Supports the case for self-hosted AI in IT operations, a skills area for sysadmins and DevOps learners."
+  },
+  {
+   "src": "hr-dive",
+   "title": "4 in 10 US workers say they’re eyeing the door going into 2027",
+   "url": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/",
+   "published": "2026-12-18T19:57:00Z",
+   "cat": "elearning",
+   "industry": "careers",
+   "uk": "low",
+   "event": "workers-stuck",
+   "summary": "A US survey found about four in ten workers expect to look for a new job in 2027, with many saying they feel stuck and a third citing burnout.",
+   "why": "US data, but it mirrors the career-change and upskilling motives behind UK course searches in January."
+  },
+  {
+   "src": "ars-technica",
+   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+   "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+   "published": "2026-12-18T17:23:52Z",
+   "cat": "it",
+   "industry": "it",
+   "uk": "medium",
+   "event": "card-skimming",
+   "summary": "Several security firms report that more than 100 online shops were infected with hidden card-skimming code in recent weeks, using harder-to-spot techniques.",
+   "why": "Relevant to UK e-commerce owners and staff handling card payments; supports PCI DSS and secure online selling content."
+  },
+  {
+   "src": "gov-dsit",
+   "title": "Data Use and Access Act 2025: plans for commencement",
+   "url": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+   "published": "2026-12-18T17:15:17Z",
+   "cat": "it",
+   "industry": "business",
+   "uk": "high",
+   "event": "duaa-commencement",
+   "summary": "DSIT has set out when the remaining provisions of the Data (Use and Access) Act 2025 will come into force, including changes to UK data protection rules.",
+   "why": "Organisations need to update data protection policies and staff training, so GDPR and data protection courses and blogs need refreshing."
+  },
+  {
+   "src": "techcrunch",
+   "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+   "published": "2026-12-18T17:04:15Z",
+   "cat": "it",
+   "industry": "health",
+   "uk": "low",
+   "event": "healthcare-cyber",
+   "summary": "A US healthcare software firm used by around 65,000 providers took its systems offline for a second day over a security concern, disrupting records and prescribing.",
+   "why": "Shows how a single supplier incident can halt clinical work; useful for incident response and data security in health and care settings."
+  },
+  {
+   "src": "ars-technica",
+   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+   "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "published": "2026-12-18T17:00:22Z",
+   "cat": "ai",
+   "industry": "ai",
+   "uk": "low",
+   "event": "ai-in-research",
+   "summary": "Anthropic has launched a programme offering up to $100 million for scientists to test biology hypotheses generated by its Claude models.",
+   "why": "Background on AI in research; no direct course link."
+  },
+  {
+   "src": "ars-technica",
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "published": "2026-12-18T16:33:45Z",
+   "cat": "ai",
+   "industry": "ai",
+   "uk": "medium",
+   "event": "frontier-model-releases",
+   "summary": "Google released Gemini Helium, replacing the model it launched a month earlier, and says it performs better while using fewer tokens.",
+   "why": "The fast model cycle keeps 'which AI tool should I learn' searches high and dates any AI tools content quickly."
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Statutory guidance: Information sharing to safeguard children and young people",
+   "url": "https://www.gov.uk/government/publications/information-sharing-to-safeguard-children-and-young-people",
+   "published": "2026-12-18T16:03:54Z",
+   "cat": "elearning",
+   "industry": "teaching",
+   "uk": "high",
+   "event": "safeguarding-info-sharing",
+   "summary": "DfE has issued statutory guidance on the new duty to share information to safeguard children under section 16LA of the Children Act 2004.",
+   "why": "Everyone covered by the duty, in schools, early years, health and social care, will need to understand it, which drives safeguarding training and refresher demand."
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Promotional material: Practitioner overview: information sharing to safeguard children",
+   "url": "https://www.gov.uk/government/publications/practitioner-overview-information-sharing-to-safeguard-children",
+   "published": "2026-12-18T16:03:00Z",
+   "cat": "elearning",
+   "industry": "teaching",
+   "uk": "high",
+   "event": "safeguarding-info-sharing",
+   "summary": "Alongside the statutory guidance, DfE published a short overview for practitioners explaining their responsibilities under the new information sharing duty.",
+   "why": "A plain-English summary practitioners will search for; our safeguarding blogs can explain it and link to courses."
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "published": "2026-12-18T16:00:00Z",
+   "cat": "ai",
+   "industry": "ai",
+   "uk": "low",
+   "event": "ai-year-review",
+   "summary": "Google published its review of 2026 research, framing the year around AI agents and new models.",
+   "why": "Background for AI literacy content; no new course need."
+  },
+  {
+   "src": "techcrunch",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "published": "2026-12-18T16:00:00Z",
+   "cat": "ai",
+   "industry": "ai",
+   "uk": "medium",
+   "event": "ai-assistants-voice",
+   "summary": "ChatGPT can now take live video from a phone camera and answer questions about what it sees.",
+   "why": "Everyday AI use keeps widening, which supports AI-at-work and AI literacy content."
+  },
+  {
+   "src": "openai-news",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published": "2026-12-18T08:00:00Z",
+   "cat": "ai",
+   "industry": "ai",
+   "uk": "medium",
+   "event": "ai-assistants-voice",
+   "summary": "OpenAI launched GPT-Live-1.2, which can watch shared video while listening and speaking at the same time, in ChatGPT and its API.",
+   "why": "Same development as the live video feature; useful for AI tools explainers."
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Guidance: Find, join or create a network for school business professionals",
+   "url": "https://www.gov.uk/government/publications/join-or-create-a-network-for-school-business-professionals",
+   "published": "2026-12-18T15:52:02Z",
+   "cat": "elearning",
+   "industry": "teaching",
+   "uk": "medium",
+   "event": "sbp-training",
+   "summary": "DfE published guidance on how school business professionals can find or set up local networks for peer support.",
+   "why": "School business managers are a buyer audience for finance, HR and leadership courses."
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Guidance: Disability Confident service providers",
+   "url": "https://www.gov.uk/government/publications/disability-confident-service-providers",
+   "published": "2026-12-18T14:26:03Z",
+   "cat": "elearning",
+   "industry": "business",
+   "uk": "medium",
+   "event": "disability-confident",
+   "summary": "DWP published the list of providers who can help employers become Disability Confident.",
+   "why": "Employers working through the scheme often look for equality, diversity and disability awareness training."
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Policy paper: Implementing the Plan to Make Work Pay and Employment Rights Act",
+   "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act",
+   "published": "2026-12-18T14:00:00Z",
+   "cat": "elearning",
+   "industry": "business",
+   "uk": "high",
+   "event": "employment-rights-act",
+   "summary": "The Department for Business and Trade published an updated timeline for bringing in the Employment Rights Act and the Plan to Make Work Pay.",
+   "why": "HR teams and managers need to know which changes land when, a strong driver for HR, employment law and management training content."
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Temporary disruption to some DWP online services",
+   "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+   "published": "2026-12-18T13:05:37Z",
+   "cat": "it",
+   "industry": "it",
+   "uk": "medium",
+   "event": "dwp-online-disruption",
+   "summary": "DWP says a careful, phased recovery of some of its online systems is under way after a disruption; it has not given the cause in this notice.",
+   "why": "Searches linking DWP and cyber security rose this week; a reminder that service continuity planning matters, but we should not speculate on the cause."
+  },
+  {
+   "src": "openai-news",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "published": "2026-12-18T11:30:00Z",
+   "cat": "ai",
+   "industry": "ai",
+   "uk": "low",
+   "event": "agentic-ai-trust",
+   "summary": "OpenAI describes how it measures human oversight when its Codex agent designs research experiments.",
+   "why": "Supports AI governance and human-in-the-loop content."
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Transparency data: Horizon redress schemes: progress report for 2026",
+   "url": "https://www.gov.uk/government/publications/horizon-redress-schemes-progress-report-for-2026",
+   "published": "2026-12-18T10:07:17Z",
+   "cat": "it",
+   "industry": "business",
+   "uk": "low",
+   "event": "horizon-scandal",
+   "summary": "DBT published its 2026 progress report on the Post Office Horizon redress schemes.",
+   "why": "Background only."
+  },
+  {
+   "src": "computer-weekly",
+   "title": "Quantum computing puts UAE cyber security in focus",
+   "url": "https://www.computerweekly.com/news/366655871/Quantum-computing-puts-UAE-cyber-security-in-focus",
+   "published": "2026-12-18T09:27:00Z",
+   "cat": "it",
+   "industry": "it",
+   "uk": "low",
+   "event": "ncsc-pqc",
+   "summary": "Computer Weekly looks at how the UAE is preparing for quantum computers that could break today's encryption.",
+   "why": "Adds to the post-quantum migration theme; searches for 'what is pqc' are rising worldwide."
+  },
+  {
+   "src": "guardian-tech",
+   "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+   "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+   "published": "2026-12-18T09:00:02Z",
+   "cat": "ai",
+   "industry": "ai",
+   "uk": "high",
+   "event": "ai-age-verification",
+   "summary": "The Guardian reports that the Home Office tested AI age-estimation tools on images of child asylum seekers without consent, and rights groups say the tools misjudged many children as adults.",
+   "why": "Raises AI bias, consent and data protection questions that UK organisations using AI must manage; relevant to AI governance and safeguarding."
+  },
+  {
+   "src": "openai-news",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "published": "2026-12-18T00:00:00Z",
+   "cat": "ai",
+   "industry": "business",
+   "uk": "medium",
+   "event": "ai-marketing-tools",
+   "summary": "OpenAI promoted ChatGPT for Marketing, which turns customer research into briefs, emails, ads and videos.",
+   "why": "Marketers are being sold AI workflows; digital marketing learners will look for practical AI marketing skills."
+  },
+  {
+   "src": "openai-news",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "published": "2026-12-18T00:00:00Z",
+   "cat": "ai",
+   "industry": "business",
+   "uk": "low",
+   "event": "ai-at-work",
+   "summary": "A case study from OpenAI shows a small financial advice firm using ChatGPT and Codex to automate paperwork and build internal tools.",
+   "why": "Vendor case study; supports AI-at-work content for small businesses."
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Guidance: Requirements for training cytology screeners working in the NHS Cervical Screening Programme (NHS CSP)",
+   "url": "https://www.gov.uk/government/publications/requirements-for-training-cytology-screeners-working-in-the-nhs-cervical-screening-programme-nhs-csp",
+   "published": "2026-12-17T16:51:34Z",
+   "cat": "elearning",
+   "industry": "health",
+   "uk": "low",
+   "event": "nhs-cytology-training",
+   "summary": "NHS England updated the training requirements for cytology screeners in the NHS Cervical Screening Programme.",
+   "why": "Specialist clinical training; background only for our catalogue."
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Official Statistics: Children missing education: Autumn term 2026/27",
+   "url": "https://www.gov.uk/government/statistics/announcements/children-missing-education-autumn-term-202627",
+   "published": "2026-12-17T15:57:27Z",
+   "cat": "elearning",
+   "industry": "teaching",
+   "uk": "medium",
+   "event": "children-missing-education",
+   "summary": "DfE published autumn term 2026/27 figures on children missing education in England.",
+   "why": "Children missing education is a safeguarding concern; useful evidence for safeguarding and attendance content."
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Official Statistics: Elective home education: Autumn term 2026/27",
+   "url": "https://www.gov.uk/government/statistics/announcements/elective-home-education-autumn-term-202627",
+   "published": "2026-12-17T15:54:17Z",
+   "cat": "elearning",
+   "industry": "teaching",
+   "uk": "low",
+   "event": "children-missing-education",
+   "summary": "DfE published autumn term 2026/27 figures on children in elective home education in England.",
+   "why": "Context for home education and safeguarding content."
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: Ban on the sale of high-caffeine energy drinks to children under 16: draft implementation guidance",
+   "url": "https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance",
+   "published": "2026-12-17T10:21:29Z",
+   "cat": "elearning",
+   "industry": "business",
+   "uk": "medium",
+   "event": "energy-drink-ban",
+   "summary": "DHSC published draft guidance for shops and food authorities on the planned ban on selling high-caffeine energy drinks to under-16s.",
+   "why": "Retailers will need to train till staff on age checks, a hook for retail compliance and food safety training."
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Banning the sale of high-caffeine energy drinks to children",
+   "url": "https://www.gov.uk/government/consultations/banning-the-sale-of-high-caffeine-energy-drinks-to-children",
+   "published": "2026-12-16T17:48:32Z",
+   "cat": "elearning",
+   "industry": "business",
+   "uk": "medium",
+   "event": "energy-drink-ban",
+   "summary": "The government confirmed its plan to ban sales of high-caffeine energy drinks to under-16s and published its response.",
+   "why": "Same development; supports retail staff training content."
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: Adult social care outcomes framework: handbook of definitions",
+   "url": "https://www.gov.uk/government/publications/adult-social-care-outcomes-framework-handbook-of-definitions",
+   "published": "2026-12-17T09:30:05Z",
+   "cat": "elearning",
+   "industry": "health",
+   "uk": "low",
+   "event": "asc-outcomes-2026",
+   "summary": "DHSC updated the handbook of definitions for the adult social care outcomes framework.",
+   "why": "Technical background for care managers."
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: General Practice Workforce, 30 November 2026",
+   "url": "https://www.gov.uk/government/statistics/general-practice-workforce-30-november-2026",
+   "published": "2026-12-17T09:30:03Z",
+   "cat": "elearning",
+   "industry": "health",
+   "uk": "low",
+   "event": "nhs-workforce-stats",
+   "summary": "NHS England published GP practice workforce figures to the end of November 2026.",
+   "why": "Context for healthcare career and admin content."
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Official Statistics: Connect to Work to September 2026",
+   "url": "https://www.gov.uk/government/statistics/connect-to-work-to-september-2026",
+   "published": "2026-12-17T08:23:55Z",
+   "cat": "elearning",
+   "industry": "careers",
+   "uk": "medium",
+   "event": "connect-to-work",
+   "summary": "DWP published quarterly statistics on Connect to Work, its supported employment programme for disabled people and those with health conditions.",
+   "why": "Shows the scale of supported employment, relevant to employability and job-readiness courses."
+  },
+  {
+   "src": "register",
+   "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
+   "url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
+   "published": "2026-12-17T00:29:16Z",
+   "cat": "it",
+   "industry": "it",
+   "uk": "low",
+   "event": "vmware-migration",
+   "summary": "A Japanese cloud provider replaced VMware with HPE's platform after licence cost increases.",
+   "why": "Adds to the VMware migration theme for virtualisation skills."
+  },
+  {
+   "src": "gov-cqc",
+   "title": "Corporate report: CQC annual report and accounts 2025 to 2026",
+   "url": "https://www.gov.uk/government/publications/cqc-annual-report-and-accounts-2025-to-2026",
+   "published": "2026-12-15T12:57:12Z",
+   "cat": "elearning",
+   "industry": "health",
+   "uk": "medium",
+   "event": "cqc-annual-report",
+   "summary": "The Care Quality Commission published its annual report and accounts for 2025 to 2026.",
+   "why": "Care providers read CQC's priorities when planning compliance training."
+  },
+  {
+   "src": "openai-news",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "published": "2026-12-15T06:00:00Z",
+   "cat": "ai",
+   "industry": "business",
+   "uk": "medium",
+   "event": "enterprise-ai-demand",
+   "summary": "OpenAI reports that enterprise AI use more than doubled in 2026 and that leading firms are pulling ahead of the rest.",
+   "why": "Vendor data, but it supports the case for AI skills training for staff and managers."
+  },
+  {
+   "src": "edsurge",
+   "title": "Pressure Mounts on Google to Allow Schools to Opt Out of AI Features",
+   "url": "https://www.edsurge.com/news/pressure-mounts-on-google-to-allow-schools-to-opt-out-of-ai-features",
+   "published": "2026-12-14T00:00:00Z",
+   "cat": "elearning",
+   "industry": "teaching",
+   "uk": "low",
+   "event": "google-ai-schools-settlement",
+   "summary": "More than 50 US education groups asked Google to let schools switch off its AI features, and a senator has called for action.",
+   "why": "Part of the school AI debate behind our AI for teachers suggestion."
+  },
+  {
+   "src": "edsurge",
+   "title": "Parents Who Distrust AI in Classrooms Have a Point. Here’s the Bar Edtech Should Clear.",
+   "url": "https://www.edsurge.com/news/parents-who-distrust-ai-in-classrooms-have-a-point-heres-the-bar-edtech-should-clear",
+   "published": "2026-12-14T00:00:00Z",
+   "cat": "elearning",
+   "industry": "teaching",
+   "uk": "low",
+   "event": "google-ai-schools-settlement",
+   "summary": "An EdSurge opinion piece argues edtech vendors should prove their AI tools improve learning and protect pupil data before schools adopt them.",
+   "why": "Opinion; useful angle for AI in schools content."
+  },
+  {
+   "src": "openai-news",
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11T19:00:00Z",
+   "cat": "ai",
+   "industry": "ai",
+   "uk": "medium",
+   "event": "frontier-model-releases",
+   "summary": "OpenAI released GPT-6.3 Astra as its new flagship model for complex work.",
+   "why": "Another major model release that dates AI tool guides and keeps AI course interest up."
+  },
+  {
+   "src": "openai-news",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "published": "2026-12-11T00:00:00Z",
+   "cat": "ai",
+   "industry": "it",
+   "uk": "medium",
+   "event": "ai-vuln-discovery",
+   "summary": "Mozilla says testing with OpenAI's GPT-6 Cyber found 146 Firefox bugs in about three weeks.",
+   "why": "Shows AI changing vulnerability discovery, which supports the AI in cyber security suggestion."
+  },
+  {
+   "src": "microsoft-blog",
+   "title": "AI safety can’t wait—We need bold action now to protect the public",
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "published": "2026-12-08T12:00:02Z",
+   "cat": "ai",
+   "industry": "ai",
+   "uk": "medium",
+   "event": "ai-safety-standards",
+   "summary": "Microsoft published a call for stronger public action on AI safety, citing incidents in 2026 where AI systems ignored instructions.",
+   "why": "UK searches for Microsoft's AI safety warning rose; supports AI governance content."
+  },
+  {
+   "src": "openai-news",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "published": "2026-12-05T09:00:00Z",
+   "cat": "it",
+   "industry": "it",
+   "uk": "medium",
+   "event": "ncsc-pqc",
+   "summary": "OpenAI and Anthropic jointly reported weaknesses in some cryptography used online and backed faster moves to stronger, quantum-safe methods.",
+   "why": "Strengthens the post-quantum migration story for UK IT teams."
+  },
+  {
+   "src": "edsurge",
+   "title": "AI Toys Are Entering Early Childhood. Where Is the Evidence That They Help Children Learn?",
+   "url": "https://www.edsurge.com/news/ai-toys-are-entering-early-childhood-where-is-the-evidence-that-they-help-children-learn",
+   "published": "2026-12-08T00:00:00Z",
+   "cat": "elearning",
+   "industry": "teaching",
+   "uk": "low",
+   "event": "ai-chatbot-child-safety",
+   "summary": "EdSurge reviews research questioning what young children learn from AI-powered toys.",
+   "why": "Relevant to early years practitioners and parents; online safety angle."
+  },
+  {
+   "src": "elearning-industry",
+   "title": "AI In Learning: Where It Truly Adds Value (And Where It Doesn't)",
+   "url": "https://elearningindustry.com/ai-in-learning-where-it-truly-adds-value-and-where-it-doesnt",
+   "published": "2026-12-14T16:00:45Z",
+   "cat": "elearning",
+   "industry": "education",
+   "uk": "low",
+   "event": "ld-ai-strategy",
+   "summary": "An eLearning Industry article sets out where AI helps in course design and delivery and where it does not.",
+   "why": "Opinion; supports content for L&D and course designers."
+  },
+  {
+   "src": "elearning-industry",
+   "title": "How To Measure Whether AI Roleplay Training Builds Real Skills",
+   "url": "https://elearningindustry.com/how-to-measure-whether-ai-roleplay-training-builds-real-skills",
+   "published": "2026-12-12T10:00:26Z",
+   "cat": "elearning",
+   "industry": "education",
+   "uk": "low",
+   "event": "ld-ai-strategy",
+   "summary": "eLearning Industry proposes a four-layer way to check whether AI roleplay training changes skills, not just completion.",
+   "why": "Opinion; useful for L&D audiences."
+  }
+ ]
+}

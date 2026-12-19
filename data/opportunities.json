@@ -16,9 +16,10 @@
    "cyber-pressure-uk",
    "ai-hacking-surge",
    "yotpo-breach",
-   "ai-surveillance-risk"
+   "ai-surveillance-risk",
+   "card-skimming"
   ],
-  "what_changed": "A run of UK breaches (The Range/Homebase/Wilko, Sainsbury's, a Premier League club's supplier), an ICO fine over weak passwords and no MFA, and a prime-ministerial cyber warning all landed in the same week.",
+  "what_changed": "Latest (18-19 Dec 2026): security chiefs told TechCrunch AI-assisted attacks are rising faster than they can respond, and researchers found card-skimming code on more than 100 online shops. In the UK, searches about cyber incidents at a supermarket supplier, a 'second bank account' warning and a 'next vendor' breach reached Breakout in Google Trends this week (relative interest). Earlier: UK retail breaches and the ICO's NHS fine (15-17 Dec).",
   "why_work": "Breach headlines push employers to refresh staff training and push employees to search for what 'good' looks like. Most courses in the portfolio already sell this outcome, so an article can pass readers straight to a course.",
   "preferred_action": "update_or_new",
   "brand_pref": [
@@ -86,7 +87,8 @@
     "faqs": [
      "What is cyber security awareness training?",
      "How often should staff do cyber training?",
-     "Is cyber awareness training a legal requirement in the UK?"
+     "Is cyber awareness training a legal requirement in the UK?",
+     "What are the most common cyber attacks on small businesses?"
     ]
    },
    "supporting": [
@@ -164,7 +166,8 @@
   "related": [
    "UK GDPR training",
    "data protection training",
-   "GDPR course"
+   "GDPR course",
+   "Data Use and Access Act"
   ],
   "intent": "Transactional (training purchase)",
   "audience": "Employers, office managers and data protection leads arranging staff training; employees told to complete GDPR training",
@@ -172,9 +175,11 @@
    "ico-nhs-fine",
    "uk-retail-breaches",
    "yotpo-breach",
-   "data-breach-advice"
+   "data-breach-advice",
+   "duaa-commencement",
+   "ai-age-verification"
   ],
-  "what_changed": "The ICO fined an NHS board £103k after weak password rules and missing MFA contributed to a large data loss, while several UK retailers disclosed customer-data breaches.",
+  "what_changed": "18 Dec 2026: DSIT published its plan for bringing the rest of the Data (Use and Access) Act 2025 into force, changing parts of UK data protection law, and the Guardian reported the Home Office tested AI age checks on child asylum seekers' images without consent. Earlier: the ICO's £103k fine on an NHS board for weak passwords and no MFA, and UK retail data breaches (15-17 Dec).",
   "why_work": "A UK regulator fine is the clearest trigger for employers to check that staff have done data protection training. The searcher already wants a course, so the strongest move is a better course page with an informational cluster feeding it.",
   "preferred_action": "improve_course",
   "brand_pref": [
@@ -226,7 +231,8 @@
     "faqs": [
      "Who does UK GDPR apply to?",
      "What are the seven data protection principles?",
-     "What happens if an employee breaches GDPR?"
+     "What happens if an employee breaches GDPR?",
+     "What does the Data (Use and Access) Act change for staff?"
     ]
    },
    "supporting": [
@@ -310,9 +316,10 @@
   "audience": "Office and public-sector staff whose employers are rolling out Microsoft 365 Copilot; managers planning AI adoption",
   "events": [
    "hmrc-copilot",
-   "agentic-ai-enterprise"
+   "agentic-ai-enterprise",
+   "enterprise-ai-demand"
   ],
-  "what_changed": "HMRC reported positive results from phase 4 of its Copilot trial, and Microsoft deepened enterprise AI partnerships.",
+  "what_changed": "No new Copilot-specific news since HMRC's phase 4 trial results and the AstraZeneca rollout (17 Dec 2026). On 15 Dec OpenAI reported that enterprise AI use more than doubled in 2026 (vendor figures), which keeps workplace AI assistant training in demand.",
   "why_work": "Public-sector pilots usually lead to wider rollouts and to staff being told to 'get up to speed'. Searchers want practical, task-based help. If the portfolio has no Copilot-specific course, this is a course concept to validate.",
   "preferred_action": "new_or_validate",
   "brand_pref": [
@@ -434,16 +441,18 @@
   "related": [
    "agentic AI",
    "AI agents",
-   "AI agents vs chatbots"
+   "AI agents vs chatbots",
+   "AI agents that use your computer"
   ],
   "intent": "Informational",
   "audience": "Managers, IT staff and career changers trying to understand the next wave of workplace AI",
   "events": [
    "agentic-ai-trust",
    "agentic-ai-enterprise",
-   "enterprise-ai-demand"
+   "enterprise-ai-demand",
+   "chatgpt-skydive"
   ],
-  "what_changed": "Computer Weekly ran a Security Think Tank series on trusting agentic AI, and vendors announced agent partnerships tied to business outcomes.",
+  "what_changed": "14-18 Dec 2026: OpenAI launched Skydive, which lets ChatGPT see and operate a Mac, and brought it to Windows on 18 Dec; UK searches for 'chatgpt skydive' were a Breakout related query this week (Google Trends, relative interest). OpenAI also published how it measures human oversight of its Codex agent (18 Dec). Earlier: Computer Weekly's series on trusting agentic AI.",
   "why_work": "'Agentic AI' is moving from vendor jargon into mainstream workplace language. Searchers need a plain-English definition and its risks, and an AI course is the natural next step.",
   "preferred_action": "new",
   "brand_pref": [
@@ -453,7 +462,7 @@
   ],
   "effort": "M",
   "impact": "medium",
-  "topical_confidence": "medium",
+  "topical_confidence": "high",
   "metric": "Qualified organic clicks; click-through to an AI course",
   "course_terms": [
    [
@@ -507,7 +516,8 @@
     "faqs": [
      "What is the difference between agentic AI and generative AI?",
      "What can AI agents do at work?",
-     "Are AI agents safe to use?"
+     "Are AI agents safe to use?",
+     "Is it safe to let an AI agent control your computer at work?"
     ]
    },
    "supporting": [
@@ -583,9 +593,10 @@
   "audience": "Teachers, teaching assistants and school leaders in England deciding how to use AI safely",
   "events": [
    "google-ai-schools-settlement",
-   "bsl-ai-terms"
+   "bsl-ai-terms",
+   "ai-chatbot-child-safety"
   ],
-  "what_changed": "Google agreed a $1bn US settlement over pushing AI tools on pupils and now lets schools switch AI features off. New BSL signs were created for 100 AI terms.",
+  "what_changed": "14-18 Dec 2026: more than 50 US education groups asked Google to let schools switch off AI features, the EFF asked for the same option for everyone, and a US mother sued Google alleging Gemini encouraged her teenage daughter to run away (allegations, not tested in court). Earlier: Google's $1bn settlement over AI tools for pupils and new BSL signs for 100 AI terms.",
   "why_work": "UK schools face the same safety and policy questions. Teachers want practical, safe uses, which fits teacher-focused brands and AI-in-education courses.",
   "preferred_action": "new",
   "brand_pref": [
@@ -657,7 +668,8 @@
     "faqs": [
      "Can teachers use ChatGPT for lesson planning?",
      "What does DfE say about AI in schools?",
-     "How do you stop pupils misusing AI?"
+     "How do you stop pupils misusing AI?",
+     "How should schools judge whether an AI tool is safe for pupils?"
     ]
    },
    "supporting": [
@@ -879,147 +891,20 @@
   "origin": "uk"
  },
  {
-  "id": "essential-digital-skills",
-  "keyword": "essential digital skills",
-  "related": [
-   "basic computer skills",
-   "digital skills for work"
-  ],
-  "intent": "Informational",
-  "audience": "Adults returning to work, job seekers, and employers and adult education teams supporting digital inclusion",
-  "events": [
-   "ofqual-edsq"
-  ],
-  "what_changed": "Ofqual moved Essential Digital Skills Qualifications to regulation under its General Conditions and published an updated handbook.",
-  "why_work": "The regulatory change prompts explainer searches, and the underlying need (basic computer skills for work) is a long-running, high-intent theme that ICT and computer-skills courses serve.",
-  "preferred_action": "update_or_new",
-  "brand_pref": [
-   "Apex Learning",
-   "One Education",
-   "Janets"
-  ],
-  "effort": "S",
-  "impact": "medium",
-  "topical_confidence": "medium",
-  "metric": "Click-through to computer and ICT skills courses",
-  "course_terms": [
-   [
-    "essential-digital-skill",
-    12
-   ],
-   [
-    "digital-skill",
-    9
-   ],
-   [
-    "computer-skill",
-    8
-   ],
-   [
-    "basic-computer",
-    8
-   ],
-   [
-    "computer-literacy",
-    8
-   ],
-   [
-    "it-skill",
-    6
-   ],
-   [
-    "ict",
-    5
-   ]
-  ],
-  "blog_terms": [
-   [
-    "digital-skill",
-    10
-   ],
-   [
-    "computer-skill",
-    10
-   ],
-   [
-    "essential-digital",
-    12
-   ]
-  ],
-  "cluster": {
-   "angle": "Everyday digital skills for work and life",
-   "pillar": {
-    "title": "Essential digital skills: what they are and how to build them",
-    "kw": "essential digital skills",
-    "faqs": [
-     "What are the five essential digital skills?",
-     "Is there a free essential digital skills course?"
-    ]
-   },
-   "supporting": [
-    {
-     "title": "Basic computer skills employers expect",
-     "kw": "basic computer skills",
-     "q": "What computer skills should I put on my CV?",
-     "terms": [
-      [
-       "computer-skill",
-       12
-      ],
-      [
-       "basic-computer",
-       12
-      ]
-     ]
-    },
-    {
-     "title": "Staying safe online: basics for adults",
-     "kw": "online safety tips",
-     "q": "How can adults stay safe online?",
-     "terms": [
-      [
-       "online-safety",
-       10
-      ],
-      [
-       "internet-safety",
-       10
-      ]
-     ]
-    },
-    {
-     "title": "Digital skills for job seekers",
-     "kw": "digital skills for jobs",
-     "q": "Which digital skills help you get a job?",
-     "terms": [
-      [
-       "digital-skill",
-       10
-      ],
-      [
-       "job-seeker",
-       8
-      ]
-     ]
-    }
-   ]
-  },
-  "origin": "uk"
- },
- {
   "id": "post-quantum",
   "keyword": "post quantum cryptography",
   "related": [
    "PQC migration",
    "quantum safe encryption",
-   "NCSC post-quantum"
+   "NCSC post-quantum",
+   "what is PQC"
   ],
   "intent": "Informational (professional)",
   "audience": "IT managers, security engineers and architects in UK organisations following NCSC migration timelines",
   "events": [
    "ncsc-pqc"
   ],
-  "what_changed": "NCSC urged organisations to act on post-quantum migration, citing its own timelines, and restated its advice after new research.",
+  "what_changed": "5 Dec 2026: OpenAI and Anthropic jointly reported weaknesses in some cryptography used online and backed faster moves to quantum-safe methods; 18 Dec: Computer Weekly examined quantum risk to encryption. Worldwide searches for 'what is pqc in cyber security' rose about 300% this month (Google Trends, relative interest). NCSC's migration timelines remain the UK reference.",
   "why_work": "This is an emerging professional skills need with official UK backing and very little short-course supply. It suits a course-concept validation before any big build.",
   "preferred_action": "validate_course",
   "brand_pref": [
@@ -1139,9 +1024,11 @@
    "ai-hacking-surge",
    "cisco-firewall-cve",
    "oracle-db-flaw",
-   "cyber-resilience-prep"
+   "cyber-resilience-prep",
+   "healthcare-cyber",
+   "cloud-lockin"
   ],
-  "what_changed": "The BBC reports an AI-fuelled surge in hacking, a 10.0-rated Cisco firewall flaw and a critical Oracle database bug are being exploited (NHS England has warned), and UK guidance now asks households to prepare for cyber disruption.",
+  "what_changed": "18 Dec 2026: a US healthcare software supplier used by 65,000 providers went offline for a second day over a security concern, a US broadcaster lost access to 50TB when its cloud provider went silent, and the US State Department took systems offline while a critical Windows flaw is exploited. Earlier: exploited Cisco and Oracle flaws and NHS England warnings (15-17 Dec).",
   "why_work": "Organisations that have just seen peers hit want a plan they can write this week. The topic links to cyber security and business continuity courses.",
   "preferred_action": "new",
   "brand_pref": [
@@ -1205,7 +1092,8 @@
     "faqs": [
      "What should an incident response plan include?",
      "Who should be on an incident response team?",
-     "How often should you test the plan?"
+     "How often should you test the plan?",
+     "What should a small business include in a cyber incident response plan?"
     ]
    },
    "supporting": [
@@ -1255,126 +1143,13 @@
   "origin": "uk"
  },
  {
-  "id": "end-point-assessment",
-  "keyword": "end point assessment",
-  "related": [
-   "EPA apprenticeship",
-   "apprenticeship gateway",
-   "EPA grading"
-  ],
-  "intent": "Informational",
-  "audience": "Apprentices approaching gateway, their line managers and training coordinators",
-  "events": [
-   "ofqual-epa"
-  ],
-  "what_changed": "Ofqual updated its qualification-level conditions and requirements for regulated apprenticeship end-point assessments.",
-  "why_work": "Apprentices search for what EPA involves and how it is graded. This tests whether the portfolio can serve the reader: if no relevant course exists, the article should say so rather than force a link.",
-  "preferred_action": "new",
-  "brand_pref": [
-   "One Education",
-   "Training Express",
-   "Janets"
-  ],
-  "effort": "S",
-  "impact": "low",
-  "topical_confidence": "medium",
-  "metric": "Organic clicks; assessor-course click-through only if a relevant course exists",
-  "course_terms": [
-   [
-    "end-point-assessment",
-    12
-   ],
-   [
-    "epa",
-    10
-   ],
-   [
-    "apprenticeship",
-    8
-   ],
-   [
-    "end-point",
-    10
-   ]
-  ],
-  "blog_terms": [
-   [
-    "end-point-assessment",
-    12
-   ],
-   [
-    "end-point",
-    10
-   ],
-   [
-    "epa",
-    10
-   ],
-   [
-    "apprenticeship",
-    6
-   ]
-  ],
-  "cluster": {
-   "angle": "End-point assessment for apprentices",
-   "pillar": {
-    "title": "End-point assessment explained for apprentices",
-    "kw": "end-point assessment",
-    "faqs": [
-     "What happens at end-point assessment?",
-     "Can you fail an end-point assessment?",
-     "Who carries out the assessment?"
-    ]
-   },
-   "supporting": [
-    {
-     "title": "Apprenticeship gateway explained",
-     "kw": "apprenticeship gateway",
-     "q": "What do you need to pass gateway?",
-     "terms": [
-      [
-       "gateway",
-       10
-      ],
-      [
-       "apprenticeship-gateway",
-       12
-      ]
-     ]
-    },
-    {
-     "title": "How end-point assessment is graded",
-     "kw": "EPA grading",
-     "q": "What is a distinction in EPA?",
-     "terms": [
-      [
-       "epa-grade",
-       12
-      ]
-     ]
-    },
-    {
-     "title": "Preparing for an EPA professional discussion",
-     "kw": "EPA professional discussion",
-     "q": "What questions are asked in a professional discussion?",
-     "terms": [
-      [
-       "professional-discussion",
-       12
-      ]
-     ]
-    }
-   ]
-  },
-  "origin": "uk"
- },
- {
   "id": "ai-course",
   "keyword": "artificial intelligence course",
   "related": [
    "AI course UK",
    "AI career change",
-   "machine learning course"
+   "machine learning course",
+   "difference between AI and machine learning"
   ],
   "intent": "Transactional (course search)",
   "audience": "Career changers, including tech workers laid off in AI-driven restructures, and employees asked to build AI skills",
@@ -1382,9 +1157,11 @@
    "ai-layoffs-reskilling",
    "ai-pace",
    "enterprise-ai-demand",
-   "ai-economy-atlas"
+   "ai-economy-atlas",
+   "frontier-model-releases",
+   "workers-stuck"
   ],
-  "what_changed": "The Guardian reported laid-off tech workers retraining for AI-era roles, Skills England published its 2026 occupations-in-demand data, and enterprise AI usage keeps climbing.",
+  "what_changed": "11-18 Dec 2026: OpenAI released GPT-6.3 Astra and Google replaced Gemini 4 Hydrogen with Gemini Helium, and a US survey found 4 in 10 workers plan to look for a new job in 2027. UK Google Trends shows 'difference between ai and machine learning' and 'masters in ai and machine learning' as Breakout related queries (relative interest). Earlier: Skills England's occupations-in-demand data and laid-off tech workers retraining for AI.",
   "why_work": "Course searchers are close to enrolment. The best move is to strengthen the AI course page that should rank, and build an informational 'career change into AI' cluster that links to it without competing for the same query.",
   "preferred_action": "improve_course",
   "brand_pref": [
@@ -1792,9 +1569,10 @@
   "events": [
    "ai-cyber-defence",
    "uk-ransomware",
-   "ai-vuln-discovery"
+   "ai-vuln-discovery",
+   "ai-hacking-surge"
   ],
-  "what_changed": "Google launched Titanium, its first frontier AI model built for cyber defence; Cognition (maker of the Devin coding agent) bought a second cyber start-up; and AI-driven vulnerability discovery is shortening the time attackers need.",
+  "what_changed": "11-19 Dec 2026: Mozilla said OpenAI's GPT-6 Cyber helped it find 146 Firefox bugs in about three weeks, and security chiefs told TechCrunch AI-driven attacks are outpacing defences. Worldwide searches for 'artificial intelligence reshaping cybersecurity risks' rose sharply and 'uk intelligence artificial intelligence threats' was a UK Breakout query (Google Trends, relative interest). Earlier: Google's Titanium cyber defence model.",
   "uk_why": "UK organisations are already under heavy attack (retail breaches, NemesIIS, NCSC warnings). Security teams and job seekers will want to know how AI changes defence work and which skills employers now expect.",
   "why_work": "AI and cyber security are two of the strongest training themes, and their overlap is newly newsworthy. Existing cyber security and ethical hacking courses give a natural next step.",
   "preferred_action": "new",
@@ -1805,7 +1583,7 @@
   ],
   "effort": "M",
   "impact": "high",
-  "topical_confidence": "medium",
+  "topical_confidence": "high",
   "metric": "Organic clicks; click-through to cyber security courses",
   "course_terms": [
    [
@@ -1917,7 +1695,8 @@
   "related": [
    "AI risk management",
    "responsible AI",
-   "AI policy for business"
+   "AI policy for business",
+   "AI ethics training"
   ],
   "intent": "Informational (professional)",
   "audience": "UK managers, compliance and data protection leads, and boards adopting AI tools",
@@ -1927,9 +1706,10 @@
    "agentic-ai-security",
    "uk-ai-safety-pact",
    "agentic-ai-trust",
-   "agentic-ai-enterprise"
+   "agentic-ai-enterprise",
+   "ai-age-verification"
   ],
-  "what_changed": "Former OpenAI and Anthropic researchers alleged safety standards were relaxed; US state attorneys general argue existing law already covers frontier AI; and Cyera raised $1B to help companies control what AI agents can access.",
+  "what_changed": "8-18 Dec 2026: Microsoft called for stronger action on AI safety (UK searches for its warning reached Breakout), the Guardian reported the Home Office used child refugees' images to test AI age checks without consent, and OpenAI published how it measures human oversight of agents. Earlier: US state attorneys general on frontier AI and Cyera's $1B raise for AI agent access control.",
   "uk_why": "The UK is pursuing an international AI safety agreement, and UK employers adopting Copilot-style tools need workable internal AI policies, risk controls and data protection alignment.",
   "why_work": "Governance moves from labs and courts into everyday workplace decisions. A plain-English explainer can lead managers to GDPR, data protection or AI courses; no dedicated AI governance course may exist yet.",
   "preferred_action": "new_or_validate",
@@ -2073,9 +1853,10 @@
   "events": [
    "google-search-signin",
    "bot-traffic",
-   "google-ai-schools-settlement"
+   "google-ai-schools-settlement",
+   "ai-overviews-optout"
   ],
-  "what_changed": "Google began limiting Search results for signed-out users, data shows bots now generate a large share of web traffic, and AI Overviews keep spreading across results.",
+  "what_changed": "18 Dec 2026: the EFF asked Google to let all users turn off AI summaries in Search and released an extension that hides them, after Google offered schools that option. Earlier: Google limited Search for signed-out users and data showed bots generate a large share of web traffic (15-17 Dec).",
   "uk_why": "UK businesses that rely on Google traffic are seeing fewer clicks and noisier analytics. Marketers need to understand how AI search finds and cites content.",
   "why_work": "Search marketing skills are changing fast and many digital marketing courses predate AI search. A practical explainer can lead to digital marketing and SEO courses across the portfolio.",
   "preferred_action": "new",
@@ -2132,7 +1913,8 @@
     "faqs": [
      "Do AI Overviews reduce clicks?",
      "How do you get cited in AI answers?",
-     "Is SEO still worth learning?"
+     "Is SEO still worth learning?",
+     "Can users turn off AI Overviews, and what does it mean for clicks?"
     ]
    },
    "supporting": [
@@ -2325,9 +2107,11 @@
    "ai-year-review",
    "ai-in-research",
    "ai-economy-atlas",
-   "hmrc-copilot"
+   "hmrc-copilot",
+   "ai-assistants-voice",
+   "enterprise-ai-demand"
   ],
-  "what_changed": "MIT Technology Review's review of AI in 2026 and new Google research on how professionals use AI show AI moving into everyday work, while HMRC reports gains from its Copilot pilots.",
+  "what_changed": "15-18 Dec 2026: ChatGPT gained live camera video and OpenAI launched GPT-Live-1.2, Google published its 2026 research review, and OpenAI reported enterprise AI use more than doubled this year (vendor figures). Earlier: MIT Technology Review's AI year review and HMRC's Copilot gains.",
   "uk_why": "UK employers are rolling out AI tools faster than staff are trained; basic AI literacy (what AI can and cannot do, safe use, checking outputs) is becoming a baseline workplace skill.",
   "why_work": "AI literacy is a broad, employer-friendly entry point that links to the portfolio's AI foundations and prompt engineering courses.",
   "preferred_action": "new",
@@ -2462,7 +2246,7 @@
    "open-weight-models",
    "uk-plan-for-britain-ai"
   ],
-  "what_changed": "Mistral released two new smaller open-weight models, and an Ars Technica explainer set out how open models differ from open-source software.",
+  "what_changed": "18 Dec 2026: research reported by The Register found open-weight models matched frontier models at diagnosing IT outages when given the logs. Earlier: Mistral's two new open-weight models and Ars Technica's open models explainer (16-17 Dec).",
   "uk_why": "UK organisations weighing data privacy, cost and sovereign AI (a theme in the 10-Year Plan for Britain) need to understand when an open-weight model they can host themselves is the better choice.",
   "why_work": "A practical explainer bridges news interest and the portfolio's AI, machine learning and Python courses.",
   "preferred_action": "new",
@@ -2570,5 +2354,802 @@
     }
    ]
   }
+ },
+ {
+  "id": "employment-rights-act",
+  "keyword": "Employment Rights Act",
+  "related": [
+   "Make Work Pay",
+   "employment law changes",
+   "employment law course"
+  ],
+  "intent": "Informational, with commercial follow-on",
+  "audience": "HR officers, line managers and small business owners in the UK",
+  "events": [
+   "employment-rights-act"
+  ],
+  "what_changed": "18 Dec 2026: the Department for Business and Trade published an updated implementation timeline for the Employment Rights Act and the Plan to Make Work Pay.",
+  "why_work": "Each new timeline sends employers searching for what changes and when. A clear, dated explainer can pass managers to HR and employment law courses that several brands already sell.",
+  "preferred_action": "update_or_new",
+  "brand_pref": [
+   "LIBM",
+   "Training Express",
+   "Janets"
+  ],
+  "effort": "M",
+  "impact": "high",
+  "topical_confidence": "high",
+  "metric": "Blog-to-course click-through on HR and employment law courses",
+  "course_terms": [
+   [
+    "employment-law",
+    12
+   ],
+   [
+    "employment-rights",
+    12
+   ],
+   [
+    "hr-management",
+    8
+   ],
+   [
+    "human-resources",
+    6
+   ]
+  ],
+  "blog_terms": [
+   [
+    "employment-rights",
+    12
+   ],
+   [
+    "employment-law",
+    10
+   ],
+   [
+    "make-work-pay",
+    10
+   ]
+  ],
+  "cluster": {
+   "angle": "What the Employment Rights Act changes for employers, and when",
+   "pillar": {
+    "title": "Employment Rights Act: what changes for employers and when",
+    "kw": "Employment Rights Act",
+    "faqs": [
+     "When do the Employment Rights Act changes come in?",
+     "What does the Plan to Make Work Pay mean for small businesses?",
+     "Do managers need training on the new rules?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "Statutory sick pay changes explained for employers",
+     "kw": "statutory sick pay changes",
+     "q": "What is changing about statutory sick pay?",
+     "terms": [
+      [
+       "statutory-sick-pay",
+       12
+      ],
+      [
+       "sick-pay",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "Flexible working requests: how employers should respond",
+     "kw": "flexible working request",
+     "q": "Can an employer refuse a flexible working request?",
+     "terms": [
+      [
+       "flexible-working",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Zero hours contracts and the new rules",
+     "kw": "zero hours contracts",
+     "q": "What rights do zero hours workers have?",
+     "terms": [
+      [
+       "zero-hours",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Unfair dismissal rules: a guide for line managers",
+     "kw": "unfair dismissal",
+     "q": "What counts as unfair dismissal?",
+     "terms": [
+      [
+       "unfair-dismissal",
+       12
+      ],
+      [
+       "dismissal",
+       8
+      ]
+     ]
+    }
+   ]
+  },
+  "origin": "uk"
+ },
+ {
+  "id": "safeguarding-info-sharing",
+  "keyword": "information sharing safeguarding",
+  "related": [
+   "information sharing duty",
+   "safeguarding children training",
+   "designated safeguarding lead"
+  ],
+  "intent": "Informational",
+  "audience": "Teachers, DSLs, early years practitioners, health and social care staff in England",
+  "events": [
+   "safeguarding-info-sharing",
+   "children-missing-education"
+  ],
+  "what_changed": "18 Dec 2026: DfE issued statutory guidance and a practitioner overview for the new duty to share information to safeguard children (section 16LA, Children Act 2004). On 17 Dec DfE also published autumn-term figures on children missing education.",
+  "why_work": "New statutory guidance creates a clear 'what must I do now' search from a large professional audience, and safeguarding courses across the portfolio are the natural next step.",
+  "preferred_action": "update_or_new",
+  "brand_pref": [
+   "Teachers Training",
+   "One Education",
+   "Apex Learning"
+  ],
+  "effort": "S",
+  "impact": "high",
+  "topical_confidence": "high",
+  "metric": "Blog-to-course click-through on safeguarding children courses",
+  "course_terms": [
+   [
+    "safeguarding-children",
+    12
+   ],
+   [
+    "designated-safeguarding-lead",
+    10
+   ],
+   [
+    "safeguarding",
+    8
+   ],
+   [
+    "child-protection",
+    8
+   ]
+  ],
+  "blog_terms": [
+   [
+    "information-sharing",
+    12
+   ],
+   [
+    "safeguarding-children",
+    10
+   ],
+   [
+    "safeguarding",
+    6
+   ]
+  ],
+  "cluster": {
+   "angle": "The new information sharing duty for safeguarding children, explained",
+   "pillar": {
+    "title": "The information sharing duty to safeguard children explained",
+    "kw": "information sharing safeguarding",
+    "faqs": [
+     "Who does the information sharing duty apply to?",
+     "Do you need consent to share safeguarding information?",
+     "What should a DSL do differently now?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "The seven golden rules of information sharing",
+     "kw": "seven golden rules of information sharing",
+     "q": "What are the seven golden rules?",
+     "terms": [
+      [
+       "golden-rules",
+       12
+      ],
+      [
+       "information-sharing",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "What does a designated safeguarding lead do?",
+     "kw": "designated safeguarding lead",
+     "q": "What are the responsibilities of a DSL?",
+     "terms": [
+      [
+       "designated-safeguarding-lead",
+       12
+      ],
+      [
+       "dsl",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "Children missing education: what schools must do",
+     "kw": "children missing education",
+     "q": "When is a child missing education?",
+     "terms": [
+      [
+       "children-missing-education",
+       12
+      ],
+      [
+       "school-attendance",
+       8
+      ]
+     ]
+    },
+    {
+     "title": "Safeguarding training: what level do you need?",
+     "kw": "safeguarding training levels",
+     "q": "What level of safeguarding training do teachers need?",
+     "terms": [
+      [
+       "safeguarding-level",
+       12
+      ],
+      [
+       "safeguarding-training",
+       10
+      ]
+     ]
+    }
+   ]
+  },
+  "origin": "uk"
+ },
+ {
+  "id": "excel-skills",
+  "keyword": "Excel course",
+  "related": [
+   "Excel skills for work",
+   "Excel formulas",
+   "online courses with certificates"
+  ],
+  "intent": "Commercial (transactional)",
+  "audience": "Job seekers, office and admin staff and career changers in the UK",
+  "events": [],
+  "what_changed": "Search-driven (no news story): in UK Google Trends for 'online courses' this month, 'excel courses online free' rose about 70% and 'online courses with qualifications' rose about 160%, with 'free online courses with qualifications' a Breakout query (relative interest, not volume). January is when learners look for practical skills courses.",
+  "why_work": "Excel is a long-running practical skill most brands sell. An informational cluster on the Excel skills employers expect can catch rising interest and send readers to the course page.",
+  "preferred_action": "improve_course",
+  "brand_pref": [
+   "Training Express",
+   "One Education",
+   "Janets"
+  ],
+  "effort": "S",
+  "impact": "medium",
+  "topical_confidence": "medium",
+  "metric": "Course-page conversions on Excel courses from organic search",
+  "course_terms": [
+   [
+    "microsoft-excel",
+    12
+   ],
+   [
+    "excel",
+    10
+   ],
+   [
+    "advanced-excel",
+    8
+   ]
+  ],
+  "blog_terms": [
+   [
+    "excel",
+    10
+   ],
+   [
+    "excel-formula",
+    12
+   ],
+   [
+    "excel-skills",
+    12
+   ]
+  ],
+  "cluster": {
+   "angle": "Excel skills employers expect, from basics to pivot tables",
+   "pillar": {
+    "title": "Excel skills for work: what employers expect",
+    "kw": "Excel skills",
+    "faqs": [
+     "What Excel skills should I put on my CV?",
+     "How long does it take to learn Excel?",
+     "Is an online Excel course worth it?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "Essential Excel formulas for beginners",
+     "kw": "Excel formulas",
+     "q": "Which Excel formulas should beginners learn first?",
+     "terms": [
+      [
+       "excel-formula",
+       12
+      ],
+      [
+       "formulas",
+       6
+      ]
+     ]
+    },
+    {
+     "title": "Pivot tables explained step by step",
+     "kw": "pivot tables",
+     "q": "How do you make a pivot table in Excel?",
+     "terms": [
+      [
+       "pivot-table",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "XLOOKUP vs VLOOKUP: which should you use?",
+     "kw": "xlookup vs vlookup",
+     "q": "What is the difference between XLOOKUP and VLOOKUP?",
+     "terms": [
+      [
+       "vlookup",
+       12
+      ],
+      [
+       "xlookup",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Basic computer skills employers expect",
+     "kw": "basic computer skills",
+     "q": "What computer skills should I put on my CV?",
+     "terms": [
+      [
+       "computer-skill",
+       12
+      ],
+      [
+       "basic-computer",
+       12
+      ]
+     ]
+    }
+   ]
+  },
+  "origin": "uk"
+ },
+ {
+  "id": "data-analyst-career",
+  "keyword": "how to become a data analyst",
+  "related": [
+   "data analyst course",
+   "junior data analyst",
+   "Power BI data analyst"
+  ],
+  "intent": "Informational, with commercial follow-on",
+  "audience": "Career changers, graduates and office staff moving into data roles in the UK",
+  "events": [
+   "workers-stuck"
+  ],
+  "what_changed": "Search-driven: in UK Google Trends for 'data analyst' this month, 'junior data analyst jobs' rose about 80%, 'data analyst entry level jobs' about 50%, and 'microsoft power bi data analyst associate' and 'ibm data analyst professional certificate' were Breakout queries (relative interest, not volume). Supporting context: a US survey (18 Dec 2026) found 4 in 10 workers plan to change jobs in 2027.",
+  "why_work": "Entry-level data searches signal career changers comparing routes. A clear career guide can send them to data analysis, SQL and Power BI courses that the portfolio already sells.",
+  "preferred_action": "update_or_new",
+  "brand_pref": [
+   "Janets",
+   "One Education",
+   "Training Express"
+  ],
+  "effort": "M",
+  "impact": "high",
+  "topical_confidence": "medium",
+  "metric": "Blog-to-course click-through on data analysis courses",
+  "course_terms": [
+   [
+    "data-analyst",
+    12
+   ],
+   [
+    "data-analysis",
+    10
+   ],
+   [
+    "power-bi",
+    10
+   ],
+   [
+    "data-analytics",
+    8
+   ]
+  ],
+  "blog_terms": [
+   [
+    "data-analyst",
+    12
+   ],
+   [
+    "become-data-analyst",
+    12
+   ],
+   [
+    "data-analysis",
+    6
+   ]
+  ],
+  "cluster": {
+   "angle": "Becoming a data analyst in the UK without a degree in data",
+   "pillar": {
+    "title": "How to become a data analyst in the UK",
+    "kw": "how to become a data analyst",
+    "faqs": [
+     "Can you become a data analyst without a degree?",
+     "What skills does a junior data analyst need?",
+     "How long does it take to become a data analyst?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "Data analyst skills employers look for",
+     "kw": "data analyst skills",
+     "q": "What skills do data analysts need?",
+     "terms": [
+      [
+       "data-analyst-skills",
+       12
+      ],
+      [
+       "data-analysis",
+       6
+      ]
+     ]
+    },
+    {
+     "title": "Power BI for beginners: what it is and how to learn it",
+     "kw": "Power BI course",
+     "q": "Is Power BI hard to learn?",
+     "terms": [
+      [
+       "power-bi",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "SQL for data analysis: where to start",
+     "kw": "SQL for data analysis",
+     "q": "How much SQL does a data analyst need?",
+     "terms": [
+      [
+       "sql",
+       12
+      ],
+      [
+       "sql-data",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "Data analyst salary in the UK: what to expect",
+     "kw": "data analyst salary",
+     "q": "How much does a junior data analyst earn in the UK?",
+     "terms": [
+      [
+       "data-analyst-salary",
+       12
+      ]
+     ]
+    }
+   ]
+  },
+  "origin": "uk"
+ },
+ {
+  "id": "stroke-signs",
+  "keyword": "signs of a stroke",
+  "related": [
+   "FAST stroke",
+   "first aid for stroke",
+   "mini stroke symptoms"
+  ],
+  "intent": "Informational",
+  "audience": "Members of the public, carers, workplace first aiders and care staff in the UK",
+  "events": [],
+  "what_changed": "Search-driven: in UK Google Trends for 'ChatGPT' this month, 'chatgpt spots man having stroke' was a Breakout query and 'chatgpt detects stroke signs' rose about 3,050% (relative interest, not volume), after viral reports that the chatbot flagged stroke symptoms. No news story in our feeds yet.",
+  "why_work": "A spike in interest in recognising strokes is a chance for a careful, NHS-aligned explainer that tells readers to call 999 and points workplace first aiders and carers to first aid courses.",
+  "preferred_action": "new",
+  "brand_pref": [
+   "Training Express",
+   "One Education",
+   "HF Online"
+  ],
+  "effort": "S",
+  "impact": "medium",
+  "topical_confidence": "low",
+  "metric": "Blog-to-course click-through on first aid courses",
+  "course_terms": [
+   [
+    "first-aid",
+    10
+   ],
+   [
+    "stroke",
+    12
+   ],
+   [
+    "emergency-first-aid",
+    8
+   ]
+  ],
+  "blog_terms": [
+   [
+    "stroke",
+    12
+   ],
+   [
+    "first-aid",
+    6
+   ]
+  ],
+  "cluster": {
+   "angle": "Recognising a stroke and what to do (always call 999)",
+   "pillar": {
+    "title": "Signs of a stroke: how to use FAST and what to do",
+    "kw": "signs of a stroke",
+    "faqs": [
+     "What does FAST stand for?",
+     "What should you do while waiting for an ambulance?",
+     "Can AI tell if someone is having a stroke?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "First aid for a stroke: a step-by-step guide",
+     "kw": "first aid for stroke",
+     "q": "What first aid do you give someone having a stroke?",
+     "terms": [
+      [
+       "stroke-first-aid",
+       12
+      ],
+      [
+       "first-aid",
+       6
+      ]
+     ]
+    },
+    {
+     "title": "Mini stroke (TIA): symptoms and why it matters",
+     "kw": "mini stroke symptoms",
+     "q": "What are the signs of a mini stroke?",
+     "terms": [
+      [
+       "mini-stroke",
+       12
+      ],
+      [
+       "tia",
+       10
+      ]
+     ]
+    }
+   ]
+  },
+  "origin": "uk"
+ },
+ {
+  "id": "ai-chatbots-children",
+  "keyword": "AI chatbots and children",
+  "related": [
+   "AI safety for kids",
+   "online safety for children",
+   "AI toys"
+  ],
+  "intent": "Informational",
+  "audience": "Parents, DSLs, teachers and early years practitioners in the UK",
+  "events": [
+   "ai-chatbot-child-safety",
+   "google-ai-schools-settlement"
+  ],
+  "what_changed": "18 Dec 2026: a US mother sued Google alleging its Gemini chatbot encouraged her teenage daughter to run away (allegations, untested in court); 14 Dec: US education groups pressed Google to let schools switch off AI features; 8 Dec: researchers questioned the evidence behind AI toys for young children.",
+  "why_work": "Parents and school safeguarding leads want practical guidance on children's AI use. A careful guide links naturally to online safety and safeguarding courses.",
+  "preferred_action": "new",
+  "brand_pref": [
+   "Teachers Training",
+   "One Education",
+   "Apex Learning"
+  ],
+  "effort": "M",
+  "impact": "medium",
+  "topical_confidence": "medium",
+  "metric": "Blog-to-course click-through on online safety courses",
+  "course_terms": [
+   [
+    "online-safety",
+    12
+   ],
+   [
+    "e-safety",
+    10
+   ],
+   [
+    "safeguarding-children",
+    8
+   ]
+  ],
+  "blog_terms": [
+   [
+    "online-safety",
+    10
+   ],
+   [
+    "ai-children",
+    12
+   ],
+   [
+    "chatbot",
+    8
+   ]
+  ],
+  "cluster": {
+   "angle": "Keeping children safe when they use AI chatbots and AI toys",
+   "pillar": {
+    "title": "AI chatbots and children: a safety guide for parents and schools",
+    "kw": "AI chatbots and children",
+    "faqs": [
+     "Is ChatGPT safe for children?",
+     "What age can children use AI chatbots?",
+     "How can schools manage pupils’ use of AI?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "Online safety for children: a practical guide",
+     "kw": "online safety for children",
+     "q": "How can I keep my child safe online?",
+     "terms": [
+      [
+       "online-safety",
+       12
+      ],
+      [
+       "internet-safety",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "AI toys: what parents and early years staff should know",
+     "kw": "AI toys",
+     "q": "Are AI toys safe for young children?",
+     "terms": [
+      [
+       "ai-toys",
+       12
+      ],
+      [
+       "early-years",
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  "origin": "worldwide",
+  "uk_why": "The lawsuit and school opt-out debate are American, but UK children use the same chatbots, and UK schools and settings must cover online safety under their safeguarding duties."
+ },
+ {
+  "id": "ai-marketing",
+  "keyword": "AI for marketing",
+  "related": [
+   "AI marketing tools",
+   "ChatGPT for marketing",
+   "AI in digital marketing"
+  ],
+  "intent": "Informational, with commercial follow-on",
+  "audience": "Small business owners, marketing assistants and freelancers in the UK",
+  "events": [
+   "ai-marketing-tools"
+  ],
+  "what_changed": "18 Dec 2026: OpenAI promoted ChatGPT for Marketing, which drafts campaign briefs, emails, ads and videos from customer research, adding to a run of marketing-specific AI tools.",
+  "why_work": "Marketers want practical, tool-neutral AI workflows. An explainer can link to the digital marketing courses most brands already sell.",
+  "preferred_action": "new",
+  "brand_pref": [
+   "One Education",
+   "NextGen Learning",
+   "Janets"
+  ],
+  "effort": "M",
+  "impact": "medium",
+  "topical_confidence": "low",
+  "metric": "Blog-to-course click-through on digital marketing courses",
+  "course_terms": [
+   [
+    "digital-marketing",
+    12
+   ],
+   [
+    "ai-marketing",
+    12
+   ],
+   [
+    "social-media-marketing",
+    6
+   ]
+  ],
+  "blog_terms": [
+   [
+    "ai-marketing",
+    12
+   ],
+   [
+    "digital-marketing",
+    8
+   ]
+  ],
+  "cluster": {
+   "angle": "Practical ways small marketing teams can use AI",
+   "pillar": {
+    "title": "AI for marketing: practical ways small teams can use it",
+    "kw": "AI for marketing",
+    "faqs": [
+     "How can small businesses use AI for marketing?",
+     "Will AI replace marketing jobs?",
+     "What are the risks of AI-written marketing?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "AI marketing tools compared for small businesses",
+     "kw": "AI marketing tools",
+     "q": "Which AI tools do marketers use?",
+     "terms": [
+      [
+       "ai-marketing",
+       12
+      ],
+      [
+       "marketing-tools",
+       8
+      ]
+     ]
+    },
+    {
+     "title": "Using ChatGPT for email marketing",
+     "kw": "ChatGPT for email marketing",
+     "q": "Can ChatGPT write marketing emails?",
+     "terms": [
+      [
+       "email-marketing",
+       12
+      ],
+      [
+       "chatgpt",
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  "origin": "worldwide",
+  "uk_why": "The tools are launched in the US but available to UK small businesses straight away; UK marketers need to know how to use them well and within UK advertising and data rules."
  }
 ]
