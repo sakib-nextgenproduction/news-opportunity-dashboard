@@ -2392,5 +2392,153 @@
   "source_image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
   "w": 640,
   "h": 360
+ },
+ "https://www.bbc.co.uk/news/articles/cm0eve81dlxro": {
+  "page": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.bbc.co.uk/news/articles/cwgklldrp8lko": {
+  "page": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/": {
+  "page": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/": {
+  "page": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": {
+  "page": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "file": "media/news/ec58ed4a7e9c.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+  "w": 640,
+  "h": 418
+ },
+ "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": {
+  "page": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "file": "media/news/a064e7997338.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+  "w": 640,
+  "h": 427
+ },
+ "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/": {
+  "page": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "file": "media/news/ff3b62ea322d.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/12/x4-classic-doggy-wallpaper.jpeg?resize=1200,675",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026": {
+  "page": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "file": "media/news/996c5552ab10.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,14.8716671826,100,70.2566656348",
+  "w": 640,
+  "h": 334
+ },
+ "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/": {
+  "page": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "file": "media/news/b0ef875cf3d2.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1366159069.jpg?resize=1200,900",
+  "w": 640,
+  "h": 480
+ },
+ "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out": {
+  "page": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "file": "media/news/0a5d666f9e61.webp",
+  "source_image": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=feee4cf80dc8a90669318c7a1327bcf5",
+  "w": 640,
+  "h": 336
+ },
+ "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026": {
+  "page": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "file": "media/news/55036d1e032c.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": {
+  "page": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "file": "media/news/62ac0a4ffafc.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic": {
+  "page": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models": {
+  "page": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": {
+  "page": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware": {
+  "page": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theverge.com/tech/1059462/best-things-installer-2026": {
+  "page": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "file": "media/news/628588c4c4ef.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0%2C3.4314055370866%2C100%2C93.137188925827&w=1200",
+  "w": 640,
+  "h": 334
+ },
+ "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/": {
+  "page": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "file": "media/news/99610d5858b0.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://elearningindustry.com/would-anyone-finish-your-elearning-if-nobody-chased-them": {
+  "page": "https://elearningindustry.com/would-anyone-finish-your-elearning-if-nobody-chased-them",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "file": "media/news/21296f488aa0.webp",
+  "source_image": "https://cdn.elearningindustry.com/wp-content/uploads/2026/11/shutterstock_2628665565-1024x634.jpg",
+  "w": 640,
+  "h": 396
+ },
+ "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots": {
+  "page": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848": {
+  "page": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706": {
+  "page": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown": {
+  "page": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+  "checked": "2026-12-20T06:16:05+00:00",
+  "error": "image shows a person's face; not reused"
  }
 }

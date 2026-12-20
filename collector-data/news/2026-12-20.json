@@ -1,0 +1,3462 @@
+{
+ "collected_at": "2026-12-20T06:16:05+00:00",
+ "source_runs": [
+  {
+   "source": "bbc-tech",
+   "status": "ok",
+   "items_in_window": 17
+  },
+  {
+   "source": "guardian-tech",
+   "status": "ok",
+   "items_in_window": 24
+  },
+  {
+   "source": "register",
+   "status": "ok",
+   "items_in_window": 50
+  },
+  {
+   "source": "computer-weekly",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "ncsc",
+   "status": "ok",
+   "items_in_window": 1
+  },
+  {
+   "source": "gov-dfe",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "gov-dsit",
+   "status": "ok",
+   "items_in_window": 10
+  },
+  {
+   "source": "gov-skills-england",
+   "status": "ok",
+   "items_in_window": 6
+  },
+  {
+   "source": "gov-ofqual",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "fe-week",
+   "status": "failed",
+   "error": "HTTP 403"
+  },
+  {
+   "source": "google-ai-blog",
+   "status": "ok",
+   "items_in_window": 18
+  },
+  {
+   "source": "techcrunch",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "the-verge",
+   "status": "ok",
+   "items_in_window": 10
+  },
+  {
+   "source": "ars-technica",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "mit-tech-review",
+   "status": "ok",
+   "items_in_window": 10
+  },
+  {
+   "source": "openai-news",
+   "status": "ok",
+   "items_in_window": 35
+  },
+  {
+   "source": "microsoft-blog",
+   "status": "ok",
+   "items_in_window": 1
+  },
+  {
+   "source": "aws-news",
+   "status": "ok",
+   "items_in_window": 1
+  },
+  {
+   "source": "edsurge",
+   "status": "ok",
+   "items_in_window": 14
+  },
+  {
+   "source": "elearning-industry",
+   "status": "ok",
+   "items_in_window": 25
+  },
+  {
+   "source": "class-central",
+   "status": "ok",
+   "items_in_window": 2
+  },
+  {
+   "source": "gov-dhsc",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "gov-dwp",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "hr-dive",
+   "status": "ok",
+   "items_in_window": 10
+  },
+  {
+   "source": "gov-cqc",
+   "status": "ok",
+   "items_in_window": 1
+  },
+  {
+   "source": "gov-nhse",
+   "status": "ok",
+   "items_in_window": 20
+  },
+  {
+   "source": "gov-dbt",
+   "status": "ok",
+   "items_in_window": 20
+  }
+ ],
+ "items": [
+  {
+   "src": "bbc-tech",
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+   "published": "2026-12-20T00:40:33Z",
+   "desc": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "id": "d4790e1f4a"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+   "published": "2026-12-19T23:05:29Z",
+   "desc": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+   "id": "f3ebdae91b"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "007 will return - James Bond game sequel revealed to be in the works",
+   "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
+   "published": "2026-12-18T18:08:57Z",
+   "desc": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+   "id": "172f78a57e"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+   "published": "2026-12-18T16:25:48Z",
+   "desc": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "id": "c913e4bdc4"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
+   "published": "2026-12-18T15:20:54Z",
+   "desc": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+   "id": "e2ef6912a0"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+   "published": "2026-12-18T07:06:04Z",
+   "desc": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+   "id": "8444b6121c"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "Crypto thefts soar past $9bn to new high, researchers say",
+   "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
+   "published": "2026-12-18T02:13:28Z",
+   "desc": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+   "id": "20635b0e48"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "Amazon versus Walmart – the race for faster delivery",
+   "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
+   "published": "2026-12-18T00:02:50Z",
+   "desc": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+   "id": "52b21c7294"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "published": "2026-12-17T23:22:33Z",
+   "desc": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "id": "e223a2c59c"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+   "published": "2026-12-17T14:03:48Z",
+   "desc": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+   "id": "2ee5b77e09"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "England's esports team crowned champions of Europe",
+   "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo",
+   "published": "2026-12-17T13:05:17Z",
+   "desc": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+   "id": "c4a1d21246"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "A company has been hacked and my data has been stolen - what should I do?",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo",
+   "published": "2026-12-17T10:07:16Z",
+   "desc": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+   "id": "8648e61c65"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
+   "published": "2026-12-17T03:28:01Z",
+   "desc": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+   "id": "b7862217bd"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "Tech Life",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0",
+   "published": "2026-12-15T21:00:00Z",
+   "desc": "A music streaming platform is banning fully AI-generated content.",
+   "id": "f8822b9794"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "Tech Life",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz",
+   "published": "2026-12-08T21:00:00Z",
+   "desc": "AI is helping to provide essential government services to the people of Ukraine.",
+   "id": "c4947bb1eb"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "Tech Now",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5",
+   "published": "2026-12-19T01:00:00Z",
+   "desc": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+   "id": "e044262168"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "Tech Now",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5",
+   "published": "2026-12-12T01:00:00Z",
+   "desc": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+   "id": "f1c33b68d3"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+   "published": "2026-12-18T08:22:11Z",
+   "desc": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hi",
+   "id": "0d8a13b42e"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "Doctors fear AI could hurt patients, but they’re still training it",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+   "published": "2026-12-18T12:51:48Z",
+   "desc": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away f",
+   "id": "6fcaad83a4"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+   "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+   "published": "2026-12-18T09:00:02Z",
+   "desc": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology desi",
+   "id": "e390ab9a34"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "HSBC prevents AI agents from accessing customer accounts",
+   "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+   "published": "2026-12-17T13:33:05Z",
+   "desc": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning",
+   "id": "fcb1ec913b"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
+   "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
+   "published": "2026-12-17T18:44:07Z",
+   "desc": "Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in plan A potential ban on smartphones for primary schoolchildren and free bus travel for 16- ",
+   "id": "d52fbafa16"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "published": "2026-12-17T19:15:50Z",
+   "desc": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce ",
+   "id": "dc4d4192a8"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+   "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+   "published": "2026-12-17T13:16:11Z",
+   "desc": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive desig",
+   "id": "6a383742a3"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+   "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+   "published": "2026-12-19T17:00:41Z",
+   "desc": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, acc",
+   "id": "0a5d666f9e"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+   "published": "2026-12-19T14:00:39Z",
+   "desc": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a mo",
+   "id": "e63e72b3b6"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+   "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+   "published": "2026-12-19T14:00:38Z",
+   "desc": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choos",
+   "id": "eec795efd1"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "published": "2026-12-18T19:37:05Z",
+   "desc": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading ",
+   "id": "1f345144a9"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "‘It’s me but not me’: can AI give good beauty advice?",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+   "published": "2026-12-19T12:00:38Z",
+   "desc": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my pho",
+   "id": "df45eb8221"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
+   "url": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+   "published": "2026-12-17T14:00:42Z",
+   "desc": "Video game dupes are nothing new – but they’re surging thanks to AI, and sometimes even hitting the market before the original Get our weekend culture and lifestyle email Nas Nakarus’s video game is t",
+   "id": "dd59bb9586"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "Is the Simba Hybrid Pro mattress worth the hype? I slept on it for five months to find out",
+   "url": "https://www.theguardian.com/thefilter/2025/mar/23/simba-hybrid-pro-mattress-review",
+   "published": "2026-12-17T10:00:08Z",
+   "desc": "Simba’s premium mattress just got an upgrade. Here’s what impressed me – and what could be better • The best mattresses, tested • The best mattresses for side sleepers Two years ago, I put in months o",
+   "id": "34d12a8eed"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "Tech is booming. Its laid-off workers are scrambling",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
+   "published": "2026-12-16T17:00:49Z",
+   "desc": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that the software giant Oracle would slash its workfo",
+   "id": "46bea58caf"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
+   "published": "2026-12-17T14:00:42Z",
+   "desc": "If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them Get our daily political email , free app or daily new",
+   "id": "7866a76924"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "We can’t let billionaire tech CEOs set the rules | Elizabeth Warren",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
+   "published": "2026-12-11T12:00:06Z",
+   "desc": "Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt Last week, Americans witnessed on live television the dangers of letting AI ",
+   "id": "c9d045da76"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "AI is about to bestow income inequality we’ve never seen before",
+   "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+   "published": "2026-12-11T11:00:04Z",
+   "desc": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them? The",
+   "id": "43cc46385e"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "Sonos Beam Ultra review: the best compact soundbar for a serious TV upgrade",
+   "url": "https://www.theguardian.com/technology/2026/dec/08/sonos-beam-ultra-review-best-compact-soundbar-tv-upgrade",
+   "published": "2026-12-08T07:00:54Z",
+   "desc": "New bar packs nine speakers into small footprint for crystal clear dialogue, quality music, surpringly powerful bass and all the Dolby Atmos trimmings Sonos’s latest soundbar squeezes nine speakers fo",
+   "id": "4a965b826e"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
+   "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+   "published": "2026-12-18T14:00:10Z",
+   "desc": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a followup Hakan Abrak looks delighted, and he has every reason to: his game stu",
+   "id": "fdc91593f3"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "Grand Theft Auto for the girls: why women are flocking to GTA VI",
+   "url": "https://www.theguardian.com/games/2026/dec/18/grand-theft-auto-for-the-girls-why-women-are-flocking-to-gta-vi",
+   "published": "2026-12-18T10:00:03Z",
+   "desc": "Grand Theft Auto VI has brought new players to the series in droves – and thanks largely to Lucia, the series’ first female protagonist, a lot of them are women Jenny Stone’s home is a Grand Theft Aut",
+   "id": "144487ecfb"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "Is 2026 the year games awards finally got political?",
+   "url": "https://www.theguardian.com/games/2026/dec/16/pushing-button-is-2026-the-year-games-awards-finally-got-political",
+   "published": "2026-12-16T15:00:41Z",
+   "desc": "People in the creative industries are increasingly using awards shows to express political convictions. It’s no surprise that game developers also want to be heard At the glitzy Game Awards last week,",
+   "id": "711e0adf2d"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?",
+   "url": "https://www.theguardian.com/games/2026/dec/11/bioshock-2028-memento-mori",
+   "published": "2026-12-11T16:00:47Z",
+   "desc": "Franchise head Rod Fergusson reveals what players can expect from the newly announced 2028 BioShock remake and teases the long-awaited fourth game in the series, Bioshock Memento Mori When you need tr",
+   "id": "d6f56cb377"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "The seven best video games to play with your kids this Christmas",
+   "url": "https://www.theguardian.com/games/2026/dec/11/the-seven-best-video-games-to-play-with-your-kids-this-christmas",
+   "published": "2026-12-11T12:30:05Z",
+   "desc": "Relive the excitement of Zelda through fresh eyes, build a Pokémon paradise, dance like only your family’s watching and get snap happy with Bluey There’s nothing quite like getting a video game for Ch",
+   "id": "2d89c181f9"
+  },
+  {
+   "src": "register",
+   "title": "Never-before-seen cyberweapon used in US water system attacks",
+   "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+   "published": "2026-12-19T10:39:00Z",
+   "desc": "Turntag is the tenth known strain of ICS malware",
+   "id": "6e2189de4b"
+  },
+  {
+   "src": "register",
+   "title": "British space worms splash down to help long-term space missions",
+   "url": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
+   "published": "2026-12-19T09:19:00Z",
+   "desc": "Tiny wrigglers return from ISS as part of UK project to help improve human health in space flight",
+   "id": "57b1d0a4f6"
+  },
+  {
+   "src": "register",
+   "title": "Perplexity's new agent collaborates with a medley of models",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+   "published": "2026-12-18T21:24:17Z",
+   "desc": "Perplexity for Engineering adds to its namesake company's confusing product lineup",
+   "id": "8fd269a1bc"
+  },
+  {
+   "src": "register",
+   "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+   "published": "2026-12-18T20:47:01Z",
+   "desc": "Turns out LLMs are far better at pinning down problems when the clues are already in context",
+   "id": "b9857856f7"
+  },
+  {
+   "src": "register",
+   "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+   "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+   "published": "2026-12-18T18:06:04Z",
+   "desc": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+   "id": "f134227ad1"
+  },
+  {
+   "src": "register",
+   "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
+   "published": "2026-12-18T16:55:00Z",
+   "desc": "The EFF wants to know",
+   "id": "eb4d4ec072"
+  },
+  {
+   "src": "register",
+   "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
+   "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+   "published": "2026-12-18T16:23:46Z",
+   "desc": "AI biz enlists scientists to test hundreds of unproven theories about the natural world",
+   "id": "5f6db9d9d9"
+  },
+  {
+   "src": "register",
+   "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+   "published": "2026-12-18T14:27:00Z",
+   "desc": "Password manager's postmortem reveals holes in endpoint security and software release controls",
+   "id": "73562f1d93"
+  },
+  {
+   "src": "register",
+   "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
+   "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+   "published": "2026-12-18T13:29:00Z",
+   "desc": "Not much Christmas cheer for staff at chipmaker's datacenter business",
+   "id": "b3e5881185"
+  },
+  {
+   "src": "register",
+   "title": "'Techflation' will swallow much of next year's IT budget increases",
+   "url": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
+   "published": "2026-12-18T12:29:00Z",
+   "desc": "IDC reckons higher prices will absorb 40% of extra spending among firms planning significant rises",
+   "id": "634de95b31"
+  },
+  {
+   "src": "register",
+   "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
+   "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+   "published": "2026-12-18T11:45:00Z",
+   "desc": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
+   "id": "3ddfa12122"
+  },
+  {
+   "src": "register",
+   "title": "Enterprises eye PostgreSQL escape route from Oracle",
+   "url": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
+   "published": "2026-12-18T11:00:00Z",
+   "desc": "Survey finds strong interest in open source database, but skills gaps and application compatibility complicate the move",
+   "id": "e158046cd0"
+  },
+  {
+   "src": "register",
+   "title": "When changing a Windows network setting could set your laptop on fire",
+   "url": "https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284",
+   "published": "2026-12-18T10:15:00Z",
+   "desc": "One developer needed ten computers to fix a bug with a hardware body count",
+   "id": "12df239d03"
+  },
+  {
+   "src": "register",
+   "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+   "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+   "published": "2026-12-18T09:30:00Z",
+   "desc": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
+   "id": "0edb062205"
+  },
+  {
+   "src": "register",
+   "title": "'Twas the night before Christmas and the angry client couldn't identify an Ethernet cable",
+   "url": "https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864",
+   "published": "2026-12-18T08:30:00Z",
+   "desc": "Support chap missed team drinks and made sure the client got a dose of humbug",
+   "id": "4d43a7d3d6"
+  },
+  {
+   "src": "register",
+   "title": "Three critical VMware vulns allow attackers to execute code on the host",
+   "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+   "published": "2026-12-18T06:11:16Z",
+   "desc": "One’s a VM escape made possible by a virtual SVGA device",
+   "id": "00d2cc132d"
+  },
+  {
+   "src": "register",
+   "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
+   "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+   "published": "2026-12-18T05:24:13Z",
+   "desc": "No wonder revenue grew 366 percent and margins were vast",
+   "id": "551f0cbf1b"
+  },
+  {
+   "src": "register",
+   "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+   "url": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+   "published": "2026-12-18T01:00:00Z",
+   "desc": "SPONSORED EXPLAINER: Closing the dual exposure window",
+   "id": "bbec9b24ca"
+  },
+  {
+   "src": "register",
+   "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
+   "published": "2026-12-18T01:00:00Z",
+   "desc": "SPONSORED FEATURE: Organizations shouldn't have to treat complex whole-rack AI as a series of components, says ASUS. That's what its factory validation and testing is for.",
+   "id": "8a2ce2cad2"
+  },
+  {
+   "src": "register",
+   "title": "Australia approves a new spaceport way down south with good access to desirable orbits",
+   "url": "https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566",
+   "published": "2026-12-18T00:34:06Z",
+   "desc": "Also helpfully close to ‘world’s busiest’ re-entry range",
+   "id": "f92903bcd2"
+  },
+  {
+   "src": "register",
+   "title": "Bing Wallpaper caught interfering with Chrome default search dialog",
+   "url": "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556",
+   "published": "2026-12-18T00:30:30Z",
+   "desc": "Microsoft appears to have issued a hasty server-side fix to situation that evokes past attempts to alter user preferences",
+   "id": "d9e082c3a7"
+  },
+  {
+   "src": "register",
+   "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+   "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+   "published": "2026-12-18T00:01:00Z",
+   "desc": "SPONSORED EXPLAINER: More threats, unified protection",
+   "id": "8fc324294c"
+  },
+  {
+   "src": "register",
+   "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+   "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+   "published": "2026-12-17T23:32:20Z",
+   "desc": "CVE-2026-131524 allows attackers to get root and run rampant",
+   "id": "e5b5ba882d"
+  },
+  {
+   "src": "register",
+   "title": "Inception joins the ARTEX hacking party",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+   "published": "2026-12-17T22:28:50Z",
+   "desc": "Unit 42 spotted the extortionists using the AI framework to target orgs",
+   "id": "1841d98a15"
+  },
+  {
+   "src": "register",
+   "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
+   "url": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
+   "published": "2026-12-17T22:02:00Z",
+   "desc": "'First public signal' that spyware companies are using commercial LLMs to develop attack chains",
+   "id": "70b76dc057"
+  },
+  {
+   "src": "register",
+   "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+   "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+   "published": "2026-12-17T21:06:00Z",
+   "desc": "Small test hints at shoulder-surfing risks while shredded Epstein documents pieced back together",
+   "id": "cf5b9fac02"
+  },
+  {
+   "src": "register",
+   "title": "Pirated book search index Anna's Archive sunk after 'enforcement action'",
+   "url": "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504",
+   "published": "2026-12-17T21:04:24Z",
+   "desc": "Internet pirates lose access to servers and most donations - but leave a treasure map for their successors, matey",
+   "id": "b3545a53db"
+  },
+  {
+   "src": "register",
+   "title": "Imagine a social network without the surveillance",
+   "url": "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
+   "published": "2026-12-17T20:32:23Z",
+   "desc": "Nodle deploys Mutual Contact Discovery protocol to bring contacts together in private",
+   "id": "5647344ed0"
+  },
+  {
+   "src": "register",
+   "title": "China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter",
+   "url": "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454",
+   "published": "2026-12-17T19:49:13Z",
+   "desc": "Let them eat CUDA",
+   "id": "f3c2a67acb"
+  },
+  {
+   "src": "register",
+   "title": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand",
+   "url": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
+   "published": "2026-12-17T18:09:41Z",
+   "desc": "PJM wants authority to force new bit barns onto backup power to help keep the lights on in the Washington, D.C., area",
+   "id": "5a1e915607"
+  },
+  {
+   "src": "register",
+   "title": "Oracle squashes critical database bug that's been lurking since 2002",
+   "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+   "published": "2026-12-17T17:35:00Z",
+   "desc": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
+   "id": "12db48c0a3"
+  },
+  {
+   "src": "register",
+   "title": "OVHcloud workers turn up the heat over sweltering datacenters",
+   "url": "https://www.theregister.com/off-prem/2026/12/17/ovhcloud-workers-turn-up-the-heat-over-sweltering-datacenters/5317365",
+   "published": "2026-12-17T16:33:00Z",
+   "desc": "Union seeks €200 monthly pay rise and €1,000 heatwave bonus as strike spreads across French sites",
+   "id": "4ec22ec58a"
+  },
+  {
+   "src": "register",
+   "title": "From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786",
+   "published": "2026-12-17T16:00:00Z",
+   "desc": "SPONSORED FEATURE: Most organizations aren't short of AI ambition. The challenge is to get AI out of the lab and into the business.",
+   "id": "b8bbde4a5e"
+  },
+  {
+   "src": "register",
+   "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+   "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+   "published": "2026-12-17T15:34:00Z",
+   "desc": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
+   "id": "df60d944f6"
+  },
+  {
+   "src": "register",
+   "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
+   "url": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
+   "published": "2026-12-17T14:20:00Z",
+   "desc": "Redmond's festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked mail",
+   "id": "b0e69f87d5"
+  },
+  {
+   "src": "register",
+   "title": "Google coughs up $1B payout after switching Gemini on for kids",
+   "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
+   "published": "2026-12-17T13:14:00Z",
+   "desc": "FTC says under-13 rollout bypassed parental consent as proposed settlement promises chatbot-free Search option",
+   "id": "68c4363ec0"
+  },
+  {
+   "src": "register",
+   "title": "MySQL database dump left online for anyone to download",
+   "url": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
+   "published": "2026-12-17T12:27:00Z",
+   "desc": "Don't put your .sql backups in the public web root",
+   "id": "8ddd4bedfa"
+  },
+  {
+   "src": "register",
+   "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
+   "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
+   "published": "2026-12-17T11:43:00Z",
+   "desc": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
+   "id": "a4cbce35b1"
+  },
+  {
+   "src": "register",
+   "title": "UK plans £150 BBC fee – even for households that don't watch",
+   "url": "https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241",
+   "published": "2026-12-17T11:13:54Z",
+   "desc": "Proposed media license would replace TV charge from 2028, with £100 tier subject to consultation",
+   "id": "b7bbfc503a"
+  },
+  {
+   "src": "register",
+   "title": "Windows kept orphaned notification icons hanging around to shame badly behaved apps",
+   "url": "https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074",
+   "published": "2026-12-17T10:15:00Z",
+   "desc": "Must have been a lot of red faces in Redmond...",
+   "id": "37b4a0d855"
+  },
+  {
+   "src": "register",
+   "title": "Kids' card details caught up in HyperJar payment processor breach",
+   "url": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+   "published": "2026-12-17T09:30:00Z",
+   "desc": "Prepaid provider won't name affected partner or say how many customers were exposed",
+   "id": "f3a2d20212"
+  },
+  {
+   "src": "register",
+   "title": "Redis recovering after attackers creamed creds, boosted backups",
+   "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+   "published": "2026-12-17T03:56:04Z",
+   "desc": "Database outfit confident this didn’t escalate to a supply chain attack",
+   "id": "09d7dbc549"
+  },
+  {
+   "src": "register",
+   "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
+   "url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
+   "published": "2026-12-17T00:29:16Z",
+   "desc": "After cost increases hurt margins, move brings 'a sustainable cloud service infrastructure'",
+   "id": "f6dabda649"
+  },
+  {
+   "src": "register",
+   "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+   "url": "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+   "published": "2026-12-16T22:06:52Z",
+   "desc": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
+   "id": "732feeeb32"
+  },
+  {
+   "src": "register",
+   "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
+   "url": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+   "published": "2026-12-16T21:21:28Z",
+   "desc": "Chipmakers earmark nearly $100B for new fab capacity",
+   "id": "48acfc70cd"
+  },
+  {
+   "src": "register",
+   "title": "Undertext promises to record whether work came from humans or bots",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
+   "published": "2026-12-16T21:03:34Z",
+   "desc": "Instead of detecting AI, we could document human work",
+   "id": "d5903c4e35"
+  },
+  {
+   "src": "register",
+   "title": "Critical Fortinet authentication bypass flaw under attack",
+   "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
+   "published": "2026-12-16T18:26:52Z",
+   "desc": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
+   "id": "41481f36ec"
+  },
+  {
+   "src": "register",
+   "title": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
+   "url": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+   "published": "2026-12-16T18:08:14Z",
+   "desc": "'Sophisticated criminal syndicate' believed to be behind Grand Theft Auto mission real-life plot to steal tractor-trailer loads of AI hardware",
+   "id": "d49ba5ac55"
+  },
+  {
+   "src": "register",
+   "title": "Democrats want AI datacenters to pay for their power habit",
+   "url": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
+   "published": "2026-12-16T16:45:00Z",
+   "desc": "Sponsors say levy could raise $440B over a decade to support workers and families",
+   "id": "7967917ea3"
+  },
+  {
+   "src": "register",
+   "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
+   "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
+   "published": "2026-12-16T16:00:00Z",
+   "desc": "Offering promises to squeeze more than 1,600 tok/s from Meta's Muse Spark Open model by making long-time rivals play nice",
+   "id": "1636ef3715"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "Quantum computing puts UAE cyber security in focus",
+   "url": "https://www.computerweekly.com/news/366655871/Quantum-computing-puts-UAE-cyber-security-in-focus",
+   "published": "2026-12-18T09:27:00Z",
+   "desc": "Quantum computing could transform drug discovery, artificial intelligence and scientific research, but its ability to undermine existing encryption methods is accelerating the need for organisations t",
+   "id": "6912d196e7"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "The agentic tightrope: balancing AI autonomy with enterprise control",
+   "url": "https://www.computerweekly.com/opinion/The-agentic-tightrope-balancing-AI-autonomy-with-enterprise-control",
+   "published": "2026-12-18T09:13:00Z",
+   "desc": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
+   "id": "6a681ce36d"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "Hire AI agents like you hire staff members",
+   "url": "https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members",
+   "published": "2026-12-18T08:30:00Z",
+   "desc": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
+   "id": "4711318746"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "AstraZeneca pushes forward with MS Copilot automation",
+   "url": "https://www.computerweekly.com/news/366656072/AstraZeneca-pushes-forward-with-MS-Copilot-automation",
+   "published": "2026-12-18T08:04:00Z",
+   "desc": "AstraZeneca is using AI to support drug discovery and clinical trials, and is now developing agents across the business",
+   "id": "213eb0ee86"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "UAE AI adoption puts specialist skills and data sovereignty in focus",
+   "url": "https://www.computerweekly.com/news/366656004/UAE-AI-adoption-puts-specialist-skills-and-data-sovereignty-in-focus",
+   "published": "2026-12-18T05:53:00Z",
+   "desc": "SCC Middle East CEO Daniel Valle speaks to Computer Weekly about the challenges of moving AI from experimentation to enterprise-wide deployment, the importance of sovereign infrastructure and the tech",
+   "id": "0a2759ed72"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "Designing AI governance fit for scale",
+   "url": "https://www.computerweekly.com/opinion/Designing-AI-governance-fit-for-scale",
+   "published": "2026-12-17T12:17:00Z",
+   "desc": "The business value of agentic AI at scale depends on governance, meaning safe, explainable actions, with strong data and oversight. Teams need to be up-skilled, too",
+   "id": "938a3b0e29"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "Burnham’s plan for Britain: Focus on sovereign chips and AI",
+   "url": "https://www.computerweekly.com/news/366655927/Burnhams-plan-for-Britain-Focus-on-sovereign-chips-and-AI",
+   "published": "2026-12-17T12:00:00Z",
+   "desc": "The 10-Year Plan for Britain covers funding AI and homegrown AI startups along with a goal to boost public procurement of British tech",
+   "id": "6b3e9cab4c"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "Amazon could be forced to disclose info on use of ‘anti-union’ AI",
+   "url": "https://www.computerweekly.com/news/366655911/Amazon-could-be-forced-to-disclose-info-on-use-of-anti-union-AI",
+   "published": "2026-12-17T11:08:00Z",
+   "desc": "An upcoming employment tribunal related to Amazon’s alleged union-busting activity in the UK could force the e-commerce giant to divulge more information about its use of an artificial intelligence to",
+   "id": "eb6061fb77"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "The fishhook of techno-solutionism at the border",
+   "url": "https://www.computerweekly.com/opinion/The-fishhook-of-techno-solutionism-at-the-border",
+   "published": "2026-12-17T09:24:00Z",
+   "desc": "Governments globally have been busy setting up the “infrastructure for authoritarian repression” with their increasing use of advanced technologies to police and manage their borders",
+   "id": "d29333329f"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "Commvault: AI-driven enterprises must rethink cyber recovery as continuous process",
+   "url": "https://www.computerweekly.com/news/366655999/Commvault-AI-driven-enterprises-must-rethink-cyber-recovery-as-continuous-process",
+   "published": "2026-12-17T07:59:00Z",
+   "desc": "Darren Thomson, vice-president and field CTO for EMEA at Commvault, explains why recoverability will become a critical measure of enterprise AI readiness, and why businesses in the UAE are moving fast",
+   "id": "faf06c8ff2"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "Meta urged to review Instagram memorialisation procedures following Noah Donohoe inquest",
+   "url": "https://www.computerweekly.com/news/366655845/Meta-urged-to-review-Instagram-memorialisation-procedures-following-Noah-Donohoe-inquest",
+   "published": "2026-12-17T04:30:00Z",
+   "desc": "Concerns highlighted by Computer Weekly over the safeguards governing memorialisation of children’s Instagram accounts are expected to prompt intervention by the coroner at the inquest into the death ",
+   "id": "2a5e2dbc09"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "Political pressure used ‘again’ to force legislation to overturn more subpostmaster convictions",
+   "url": "https://www.computerweekly.com/news/366655909/Political-pressure-used-again-to-force-legislation-to-overturn-more-subpostmaster-convictions",
+   "published": "2026-12-17T04:12:00Z",
+   "desc": "The Post Office Horizon scandal advisory board is applying political pressure to push for legislation to overturn Capture and DWP convictions",
+   "id": "e141a530c2"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "Liverpool fans caught up in third-party breach",
+   "url": "https://www.computerweekly.com/news/366655907/Liverpool-fans-caught-up-in-third-party-breach",
+   "published": "2026-12-16T13:43:00Z",
+   "desc": "Football supporter data was compromised through a cyber attack on e-commerce platform Yotpo.",
+   "id": "3055f4567f"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "UK must plan better to combat evolving ransomware threat",
+   "url": "https://www.computerweekly.com/news/366655941/UK-must-plan-better-to-combat-evolving-ransomware-threat",
+   "published": "2026-12-16T13:22:00Z",
+   "desc": "The UK and its allies have scored some great successes against the cyber criminal underworld, but these successes are forcing ransomware gangs to evolve to keep ahead",
+   "id": "fdc7247991"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "Oracle quarterly results show a trillion tokens used in enterprise AI consumption",
+   "url": "https://www.computerweekly.com/news/366655866/Oracle-quarterly-results-show-a-trillion-tokens-used-in-enterprise-AI-consumption",
+   "published": "2026-12-16T10:38:00Z",
+   "desc": "The company is pushing forward AI datacentre expansion as it goes after new contracts following changes in US regulations",
+   "id": "0c20a6b1c2"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "More UK retailers swamped by wave of breaches",
+   "url": "https://www.computerweekly.com/news/366655588/More-UK-retailers-swamped-by-wave-of-breaches",
+   "published": "2026-12-16T10:26:00Z",
+   "desc": "The parent company of Homebase, The Range and Wilko becomes the latest UK retailer to succumb to a cyber incident",
+   "id": "fce4588c70"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "Celonis and Microsoft tie up could presage strategic counterweight to ERP giants",
+   "url": "https://www.computerweekly.com/news/366655906/Celonis-and-Microsoft-tie-up-could-presage-strategic-counterweight-to-ERP-giants",
+   "published": "2026-12-16T09:40:00Z",
+   "desc": "At Celosphere in Munich, Microsoft and Celonis announced partnering to add process intelligence to Microsoft IQ, with the aim of helping enterprises tie AI agents to measurable business outcomes",
+   "id": "ea55b65472"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "HMRC shows positive gains in phase 4 of Copilot trial",
+   "url": "https://www.computerweekly.com/news/366655958/HMRC-shows-positive-gains-in-phase-4-of-Copilot-trial",
+   "published": "2026-12-16T09:11:00Z",
+   "desc": "Microsoft’s Copilot AI tool is being tested in a series of pilots at HMRC to see how people can use it in their day-to-day jobs",
+   "id": "01ec79ba2c"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "Agentic autonomy must be earned, not granted",
+   "url": "https://www.computerweekly.com/opinion/Agentic-autonomy-must-be-earned-not-granted",
+   "published": "2026-12-16T08:25:00Z",
+   "desc": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
+   "id": "3c84c30ee1"
+  },
+  {
+   "src": "computer-weekly",
+   "title": "Subpostmasters deliver ‘scandal isn’t over yet’ message to Andy Burnham",
+   "url": "https://www.computerweekly.com/news/366655791/Subpostmasters-deliver-scandal-isnt-over-yet-message-to-Andy-Burnham",
+   "published": "2026-12-16T08:00:00Z",
+   "desc": "Prominent Post Office scandal ‘survivors’ deliver a message to Downing Street in person, demanding action on hugely important but unresolved issues",
+   "id": "e1741f92ad"
+  },
+  {
+   "src": "ncsc",
+   "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+   "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+   "published": "2026-12-09T12:00:00Z",
+   "desc": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+   "id": "680ea01dc1"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Transparency data: MenB vaccination programme: eligible residential further education settings",
+   "url": "https://www.gov.uk/government/publications/menb-vaccination-eligible-residential-further-education-settings",
+   "published": "2026-12-18T16:33:20Z",
+   "desc": "List of residential further education settings whose students may be eligible for the one-off MenB vaccination programme.",
+   "id": "014d79e0cf"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Statutory guidance: Information sharing to safeguard children and young people",
+   "url": "https://www.gov.uk/government/publications/information-sharing-to-safeguard-children-and-young-people",
+   "published": "2026-12-18T16:03:54Z",
+   "desc": "Statutory information sharing duty guidance for practitioners and organisations providing safeguarding and welfare services for children and young people.",
+   "id": "e9ee0c86ad"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Promotional material: Practitioner overview: information sharing to safeguard children",
+   "url": "https://www.gov.uk/government/publications/practitioner-overview-information-sharing-to-safeguard-children",
+   "published": "2026-12-18T16:03:00Z",
+   "desc": "For practitioners covered by the Information Sharing Duty, under section 16LA (s16LA) of the Children Act 2004.",
+   "id": "990768bdc4"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Guidance: Find, join or create a network for school business professionals",
+   "url": "https://www.gov.uk/government/publications/join-or-create-a-network-for-school-business-professionals",
+   "published": "2026-12-18T15:52:02Z",
+   "desc": "How business professionals working in schools can find, join or create a local network and benefit from the opportunities that networking offers.",
+   "id": "0552ecc4e4"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Guidance: 14 to 19 technical and applied qualifications: technical guidance",
+   "url": "https://www.gov.uk/government/publications/14-to-19-technical-and-applied-qualifications-technical-guidance",
+   "published": "2026-12-18T12:12:21Z",
+   "desc": "Guidance for awarding organisations submitting technical and applied qualifications for school and college performance tables.",
+   "id": "67cc21e0a3"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Guidance: Further education: initial teacher education",
+   "url": "https://www.gov.uk/government/publications/further-education-initial-teacher-education",
+   "published": "2026-12-18T12:09:40Z",
+   "desc": "Information for providers of initial teacher education (ITE) for the further education (FE) sector.",
+   "id": "349cb54798"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Policy paper: Oak National Academy: strategic remit and funding",
+   "url": "https://www.gov.uk/government/publications/oak-national-academy-strategic-remit-and-funding",
+   "published": "2026-12-18T11:59:03Z",
+   "desc": "The government's decisions on the remit and funding for Oak National Academy (Oak).",
+   "id": "e96e502362"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Guidance: Early years stronger practice advisers: S31 local authority grant",
+   "url": "https://www.gov.uk/government/publications/early-years-stronger-practice-advisers-s31-local-authority-grant",
+   "published": "2026-12-18T11:00:04Z",
+   "desc": "Funding for local authorities to promote and support referrals of early years settings to get support from stronger practice advisers.",
+   "id": "66e13ccebd"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Corporate report: Further Education Commissioner: annual report 2025 to 2026",
+   "url": "https://www.gov.uk/government/publications/further-education-commissioner-annual-report-2025-to-2026",
+   "published": "2026-12-18T10:53:27Z",
+   "desc": "Report on the activity of the Further Education Commissioner.",
+   "id": "fe7e83caa7"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Guidance: Special educational needs person level survey: technical specification",
+   "url": "https://www.gov.uk/government/publications/special-educational-needs-person-level-survey-technical-specification",
+   "published": "2026-12-18T10:03:44Z",
+   "desc": "Technical specification and validation rules for local authorities completing returns for the 2028 special educational needs person level surveys (SEN2).",
+   "id": "3a2f94832a"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Guidance: Approved technical and higher technical qualifications",
+   "url": "https://www.gov.uk/government/publications/approved-technical-and-higher-technical-qualifications",
+   "published": "2026-12-18T10:01:28Z",
+   "desc": "The higher technical qualifications and technical occupation qualifications that meet Department for Education (DfE) approval criteria.",
+   "id": "52bd70c370"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Reclaiming childhood: Young people at heart of Government's Plan for Britain",
+   "url": "https://www.gov.uk/government/news/reclaiming-childhood-young-people-at-heart-of-governments-plan-for-britain",
+   "published": "2026-12-17T22:30:01Z",
+   "desc": "The Prime Minister has kickstarted his 10-year Plan for Britain, with a fundamental shift in support for young people.",
+   "id": "79e2ebe17d"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Official Statistics: National Achievement Rate Tables",
+   "url": "https://www.gov.uk/government/statistics/announcements/national-achievement-rate-tables",
+   "published": "2026-12-17T17:07:58Z",
+   "desc": "National achievement rates tables for apprenticeship and further education provision.",
+   "id": "bc96347f31"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Policy paper: House of Lords Numeracy for Life Committee: government response",
+   "url": "https://www.gov.uk/government/publications/house-of-lords-numeracy-for-life-committee-government-response",
+   "published": "2026-12-17T17:00:54Z",
+   "desc": "The government's response to recommendations in the House of Lords Numeracy for Life Committee's 'Making it Count' report.",
+   "id": "5ed1d79866"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Official Statistics: Stability measures for children looked after in England: 2026",
+   "url": "https://www.gov.uk/government/statistics/announcements/stability-measures-for-children-looked-after-in-england-2026",
+   "published": "2026-12-17T16:03:48Z",
+   "desc": "Statistics on the stability of Children Looked After (CLA) in their placement and in their professional support, for CLA on 31 March 2026.",
+   "id": "ac20964ce4"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Guidance: Holiday activities and food programme: grant allocations",
+   "url": "https://www.gov.uk/government/publications/holiday-activities-and-food-programme-grant-allocations",
+   "published": "2026-12-17T16:00:54Z",
+   "desc": "Local authority allocations for the holiday activities and food programme, and local authority support for school-age childcare.",
+   "id": "ca146e16f2"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Guidance: Holiday activities and food programme",
+   "url": "https://www.gov.uk/government/publications/holiday-activities-and-food-programme",
+   "published": "2026-12-17T15:58:29Z",
+   "desc": "Guidance for local authorities that will receive funding to deliver the holiday activities and food programme.",
+   "id": "4fdc02c579"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Official Statistics: Children missing education: Autumn term 2026/27",
+   "url": "https://www.gov.uk/government/statistics/announcements/children-missing-education-autumn-term-202627",
+   "published": "2026-12-17T15:57:27Z",
+   "desc": "Information on the number and characteristics of children missing education (CME) in England.",
+   "id": "5b4199d2b2"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Official Statistics: Elective home education: Autumn term 2026/27",
+   "url": "https://www.gov.uk/government/statistics/announcements/elective-home-education-autumn-term-202627",
+   "published": "2026-12-17T15:54:17Z",
+   "desc": "Information on the number and characteristics of children in elective home education (EHE) in England.",
+   "id": "9baea4fff2"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Official Statistics: Pupil attendance in schools",
+   "url": "https://www.gov.uk/government/statistics/announcements/pupil-attendance-in-schools--102",
+   "published": "2026-12-17T15:53:21Z",
+   "desc": "Data on the levels of attendance and overall, authorised and unauthorised absence in state-funded primary, secondary and special schools.",
+   "id": "2ec754520d"
+  },
+  {
+   "src": "gov-dsit",
+   "title": "Data Use and Access Act 2025: plans for commencement",
+   "url": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+   "published": "2026-12-18T17:15:17Z",
+   "desc": "A summary of the government’s plans for bringing into force provisions in the Data (Use and Access) Act 2025.",
+   "id": "4c4ae514ee"
+  },
+  {
+   "src": "gov-dsit",
+   "title": "Transparency data: Premises contracted and built, Project Gigabit contracts",
+   "url": "https://www.gov.uk/government/publications/premises-contracted-and-built-project-gigabit-contracts",
+   "published": "2026-12-18T16:30:02Z",
+   "desc": "Building Digital UK (BDUK) reports on premises contracted and built under Project Gigabit contracts.",
+   "id": "17812fff14"
+  },
+  {
+   "src": "gov-dsit",
+   "title": "Transparency data: DSIT: senior officials’ business expenses and hospitality: July to September 2026",
+   "url": "https://www.gov.uk/government/publications/dsit-senior-officials-business-expenses-and-hospitality-july-to-september-2026",
+   "published": "2026-12-17T12:04:13Z",
+   "desc": "Data on senior officials’ (SCS2+) business expenses, hospitality, and meetings with external individuals and organisations.",
+   "id": "3206140727"
+  },
+  {
+   "src": "gov-dsit",
+   "title": "Research: ​​Evaluation of the 5G Testbeds and Trials programme​",
+   "url": "https://www.gov.uk/government/publications/evaluation-of-the-5g-testbeds-and-trials-programme",
+   "published": "2026-12-17T11:32:56Z",
+   "desc": "Evaluation of the final impact and value for money of the 5G Testbeds and Trials (5GTT) programme.",
+   "id": "b1c8a93e39"
+  },
+  {
+   "src": "gov-dsit",
+   "title": "Transparency data: DSIT: business appointment rules advice 2026",
+   "url": "https://www.gov.uk/government/publications/dsit-business-appointment-rules-advice-2026",
+   "published": "2026-12-15T16:00:12Z",
+   "desc": "Information about outside appointments or employment taken up by former members of DSIT and advice given under the business appointment rules.",
+   "id": "eba3c47ff9"
+  },
+  {
+   "src": "gov-dsit",
+   "title": "Transparency data: DSIT spending over £25,000 in 2026",
+   "url": "https://www.gov.uk/government/publications/dsit-spending-over-25000-in-2026",
+   "published": "2026-12-15T16:00:09Z",
+   "desc": "The Department for Science, Innovation and Technology (DSIT) spending over £25,000 in 2026.",
+   "id": "90287d1bc3"
+  },
+  {
+   "src": "gov-dsit",
+   "title": "Preparing for the 2G switch-off: mobile phones and smart devices",
+   "url": "https://www.gov.uk/guidance/preparing-for-the-2g-switch-off-mobile-phones-and-smart-devices",
+   "published": "2026-12-10T16:32:39Z",
+   "desc": "How to identify if your mobile device is 2G-only and check if your phone or smart device will connect with 4G or 5G, before the 2G switch-off.",
+   "id": "37b2e33b60"
+  },
+  {
+   "src": "gov-dsit",
+   "title": "Telecommunications Modernisation: Connectivity Timeline",
+   "url": "https://www.gov.uk/guidance/telecommunications-modernisation-connectivity-timeline",
+   "published": "2026-12-10T16:31:58Z",
+   "desc": "This connectivity timeline lists current dates for telecommunications modernisations supplied by network operators.",
+   "id": "feff649f0f"
+  },
+  {
+   "src": "gov-dsit",
+   "title": "Commercial Innovation Hub",
+   "url": "https://www.gov.uk/guidance/commercial-innovation-hub",
+   "published": "2026-12-10T15:26:43Z",
+   "desc": "The Commercial Innovation Hub helps public sector organisations connect with innovative suppliers and procure innovative solutions.",
+   "id": "a9a74cbfed"
+  },
+  {
+   "src": "gov-dsit",
+   "title": "Research: Estimate of Data Centre Capacity: Great Britain 2024",
+   "url": "https://www.gov.uk/government/publications/estimate-of-data-centre-capacity-great-britain-2024",
+   "published": "2026-12-09T11:34:22Z",
+   "desc": "Estimates of data centre capacity by region, measured in megawatts",
+   "id": "799407038b"
+  },
+  {
+   "src": "gov-skills-england",
+   "title": "Research: Exploring skills needs in England: a qualitative study",
+   "url": "https://www.gov.uk/government/publications/exploring-skills-needs-in-england-a-qualitative-study",
+   "published": "2026-12-18T10:10:04Z",
+   "desc": "This report explores skills mismatches across sectors and areas in England using qualitative research with employers, providers and local stakeholders.",
+   "id": "cd5fd25908"
+  },
+  {
+   "src": "gov-skills-england",
+   "title": "Research: Occupations in demand: 2026",
+   "url": "https://www.gov.uk/government/publications/occupations-in-demand-2026",
+   "published": "2026-12-17T09:30:17Z",
+   "desc": "Data and commentary on demand for occupations in the UK labour market.",
+   "id": "9bfcbde513"
+  },
+  {
+   "src": "gov-skills-england",
+   "title": "Learning lessons from international skills systems",
+   "url": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems",
+   "published": "2026-12-14T16:50:40Z",
+   "desc": "A new study of how countries across the world track and respond to workforce skills challenges has been published by Skills England.",
+   "id": "73cd8cded8"
+  },
+  {
+   "src": "gov-skills-england",
+   "title": "Research: International approaches to addressing skills needs",
+   "url": "https://www.gov.uk/government/publications/international-approaches-to-addressing-skills-needs",
+   "published": "2026-12-14T15:20:05Z",
+   "desc": "This research aimed to better understand how other countries identify and respond to skills challenges in their workforce.",
+   "id": "8527594baa"
+  },
+  {
+   "src": "gov-skills-england",
+   "title": "Policy paper: Skills Passport Insight Report",
+   "url": "https://www.gov.uk/government/publications/skills-passport-insight-report",
+   "published": "2026-12-09T09:30:00Z",
+   "desc": "This report explores the potential of skills passports, working closely with employers, sectors and partners to understand where they can add value and succeed.",
+   "id": "6aa1709823"
+  },
+  {
+   "src": "gov-skills-england",
+   "title": "Thousands of new jobs for young people as reindustrialisation to drive opportunity across the country",
+   "url": "https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country",
+   "published": "2026-12-06T00:01:10Z",
+   "desc": "Thousands more young people will get opportunities to build skilled, well-paid careers in growing industries in their areas as the Business Secretary today ramps up the Government’s mission to reindus",
+   "id": "1042255915"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Guidance: Alternative assessment: guide to the data submission process",
+   "url": "https://www.gov.uk/government/publications/alternative-assessment-guide-to-the-data-submission-process",
+   "published": "2026-12-18T17:56:11Z",
+   "desc": "Guide to the data submission process.",
+   "id": "91fdc2b72a"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Guidance: VTQ Malpractice: guide to the data submission process",
+   "url": "https://www.gov.uk/government/publications/vtq-malpractice-guide-to-the-data-submission-process",
+   "published": "2026-12-18T17:41:13Z",
+   "desc": "Guide to the submission process.",
+   "id": "7c9f9e3a76"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Regulation: EPA qualification-level conditions and requirements",
+   "url": "https://www.gov.uk/government/publications/epa-qualification-level-conditions-and-requirements",
+   "published": "2026-12-18T16:10:46Z",
+   "desc": "Rules and regulations for Ofqual-regulated apprenticeship end-point assessments",
+   "id": "ef44ce5afb"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Qualification reform hub",
+   "url": "https://www.gov.uk/guidance/qualification-reform-hub",
+   "published": "2026-12-18T09:30:03Z",
+   "desc": "Ofqual is working with government and the education sector to deliver significant changes to qualifications in England. You can find the latest updates here.",
+   "id": "bb00ae5042"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Policy paper: Ofqual’s action plan for the prevention of qualification fraud",
+   "url": "https://www.gov.uk/government/publications/ofquals-action-plan-for-the-prevention-of-qualification-fraud",
+   "published": "2026-12-17T13:34:54Z",
+   "desc": "Ofqual sets out strengthened measures to find and tackle qualification fraud, aiming to stop people gaining certificates without doing the work to demonstrate their skills and knowledge.",
+   "id": "7bd167adc1"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Transparency data: Ofqual Freedom of Information statistics",
+   "url": "https://www.gov.uk/government/publications/ofqual-freedom-of-information-statistics",
+   "published": "2026-12-16T09:30:07Z",
+   "desc": "Compliance statistics detailing performance of the handling of requests for information under the Freedom of Information Act 2000.",
+   "id": "33b272bd28"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Guidance: Types of regulated qualifications",
+   "url": "https://www.gov.uk/government/publications/types-of-regulated-qualifications",
+   "published": "2026-12-15T16:00:08Z",
+   "desc": "The types (or descriptions) of regulated qualifications that you can apply to develop, deliver and award.",
+   "id": "70eddc6134"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Transparency data: Ofqual workforce management information",
+   "url": "https://www.gov.uk/government/publications/ofqual-workforce-management-information",
+   "published": "2026-12-15T15:55:20Z",
+   "desc": "Reports on staff numbers and costs for Ofqual – updated monthly.",
+   "id": "c175cb5acd"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "About these rules and guidance",
+   "url": "https://www.gov.uk/guidance/ofqual-handbook-essential-digital-skills-qualifications/about-these-rules-and-guidance",
+   "published": "2026-12-15T14:05:15Z",
+   "desc": "Information about these rules and guidance, including who and what they apply to.",
+   "id": "be7fe3f81a"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Ofqual Handbook: Essential Digital Skills Qualifications",
+   "url": "https://www.gov.uk/guidance/ofqual-handbook-essential-digital-skills-qualifications",
+   "published": "2026-12-15T14:05:15Z",
+   "desc": "Additional rules and guidance for Essential Digital Skills Qualifications",
+   "id": "985ecf6cab"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Notice: Notice of Withdrawal of the Essential Digital Skills Qualification Level Conditions and associated requirements and guidance",
+   "url": "https://www.gov.uk/government/publications/notice-of-withdrawal-of-the-essential-digital-skills-qualification-level-conditions-and-associated-requirements-and-guidance",
+   "published": "2026-12-15T14:00:03Z",
+   "desc": "Ofqual will now regulate Essential Digital Skills Qualifications through our General Conditions of Recognition, rather than through Qualification Level Conditions.",
+   "id": "8808ecaac4"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Guidance: Reformed qualification accreditation updates",
+   "url": "https://www.gov.uk/government/publications/reformed-qualification-accreditation-updates",
+   "published": "2026-12-15T09:51:06Z",
+   "desc": "Regular updates on accreditation progress, currently for V Levels, Foundation Certificates and Occupational Certificates for first teach 2027.",
+   "id": "1e1f5afafc"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Corporate report: National assessments regulation annual report 2026",
+   "url": "https://www.gov.uk/government/publications/national-assessments-regulation-annual-report-2026",
+   "published": "2026-12-15T09:30:00Z",
+   "desc": "Statutory national curriculum assessments are regulated by Ofqual. This report details the regulatory activity and findings relating to the national assessments in 2026.",
+   "id": "d5a76c8c31"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Research: Stakeholder perceptions of selected and constructed response questions in exams",
+   "url": "https://www.gov.uk/government/publications/stakeholder-perceptions-of-selected-and-constructed-response-questions-in-exams",
+   "published": "2026-12-11T11:47:19Z",
+   "desc": "This study investigates how students, teachers and parents perceive selected response and constructed response question formats in high-stakes examinations in England.",
+   "id": "4b1263726a"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Research: The use of selected response items in general qualifications",
+   "url": "https://www.gov.uk/government/publications/the-use-of-selected-response-items-in-general-qualifications",
+   "published": "2026-12-11T11:47:06Z",
+   "desc": "An investigation of challenges associated with increasing use of selected-response formats, where test takers must choose an answer, in GCSE and AS/A Level assessments.",
+   "id": "38468ee7ec"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Notice: Notices of monetary penalty and costs recovery: Pearson",
+   "url": "https://www.gov.uk/government/publications/notices-of-monetary-penalty-and-costs-recovery-pearson",
+   "published": "2026-12-10T15:23:04Z",
+   "desc": "Ofqual has issued Pearson with a monetary penalty of £420,000 for multiple breaches of the General Conditions of Recognition.",
+   "id": "579e648e9d"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Official Statistics: Malpractice in GCSE, AS and A Level: summer 2026 exam series",
+   "url": "https://www.gov.uk/government/statistics/malpractice-in-gcse-as-and-a-level-summer-2026-exam-series",
+   "published": "2026-12-10T09:30:11Z",
+   "desc": "Number of cases of malpractice in England where a penalty was issued, for GCSE, AS and A Level, in the summer exam series.",
+   "id": "7007db1fb7"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Corporate report: Ofqual Delivery report 2026",
+   "url": "https://www.gov.uk/government/publications/ofqual-delivery-report-2026",
+   "published": "2026-12-10T09:30:11Z",
+   "desc": "This report provides an overview of regulated qualification delivery during the 2025 to 2026 academic year.",
+   "id": "7cdb096eae"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Official Statistics: Reviews of marking and moderation for GCSE, AS and A Level: summer 2026 exam series",
+   "url": "https://www.gov.uk/government/statistics/reviews-of-marking-and-moderation-for-gcse-as-and-a-level-summer-2026-exam-series",
+   "published": "2026-12-10T09:30:00Z",
+   "desc": "Statistics on the number of reviews of marking, reviews of moderation and administrative error reviews for GCSEs, AS and A Levels in England.",
+   "id": "c09cfa7c2f"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Guidance: Regulation of end-point assessments: status",
+   "url": "https://www.gov.uk/government/publications/regulation-of-end-point-assessments-status",
+   "published": "2026-12-09T16:39:03Z",
+   "desc": "Confirmed apprenticeship end-point assessments (EPAs) for standards regulated by Ofqual.",
+   "id": "a789c2112b"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "published": "2026-12-18T16:00:00Z",
+   "desc": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+   "id": "2311d667b1"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "published": "2026-12-17T17:00:00Z",
+   "desc": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+   "id": "68b223ca4c"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "published": "2026-12-17T17:00:00Z",
+   "desc": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+   "id": "839530fbda"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "What artists taught us about creative tools in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "published": "2026-12-17T14:00:00Z",
+   "desc": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+   "id": "9536f9f14d"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "published": "2026-12-16T16:00:00Z",
+   "desc": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "id": "49d14c1f92"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "published": "2026-12-15T18:00:00Z",
+   "desc": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+   "id": "cfa097ca47"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "published": "2026-12-15T17:30:00Z",
+   "desc": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "id": "4655025a19"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "published": "2026-12-15T15:00:00Z",
+   "desc": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+   "id": "a4534d5435"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "3 things we learned from 60 million AI interactions",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "published": "2026-12-15T14:00:00Z",
+   "desc": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+   "id": "77ed80f7ef"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "New updates to SynthID Detector",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "published": "2026-12-10T17:00:00Z",
+   "desc": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+   "id": "d6611e3edd"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "published": "2026-12-10T17:00:00Z",
+   "desc": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+   "id": "6f49eb95de"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "published": "2026-12-10T17:00:00Z",
+   "desc": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+   "id": "e3583bb034"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "Our work with the Farm Bureau to support U.S. farmers",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "published": "2026-12-10T16:00:00Z",
+   "desc": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+   "id": "3f30a6934e"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "published": "2026-12-09T22:30:00Z",
+   "desc": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "id": "ede7fc8631"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "We’re co-designing an AI research assistant for policymakers.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "published": "2026-12-09T17:00:00Z",
+   "desc": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+   "id": "3c6f4e3927"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "published": "2026-12-08T17:00:00Z",
+   "desc": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+   "id": "6beea87121"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "published": "2026-12-08T17:00:00Z",
+   "desc": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "id": "2539737451"
+  },
+  {
+   "src": "google-ai-blog",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "published": "2026-12-07T18:00:00Z",
+   "desc": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+   "id": "be4a6b22ba"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+   "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+   "published": "2026-12-19T21:26:42Z",
+   "desc": "NYC passed a separate ban on December 12.",
+   "id": "bf7e826993"
+  },
+  {
+   "src": "techcrunch",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "published": "2026-12-19T20:43:28Z",
+   "desc": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "id": "ec58ed4a7e"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "published": "2026-12-19T20:05:57Z",
+   "desc": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "id": "a064e79973"
+  },
+  {
+   "src": "techcrunch",
+   "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+   "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+   "published": "2026-12-19T18:00:00Z",
+   "desc": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+   "id": "ff3b62ea32"
+  },
+  {
+   "src": "techcrunch",
+   "title": "The best gadgets to make traveling easier this holiday season",
+   "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+   "published": "2026-12-19T17:23:18Z",
+   "desc": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+   "id": "b0ef875cf3"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Cybersecurity leaders are not alright",
+   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+   "published": "2026-12-19T02:45:00Z",
+   "desc": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to ",
+   "id": "4be900d8df"
+  },
+  {
+   "src": "techcrunch",
+   "title": "What Colossal didn’t say about its dire wolves",
+   "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+   "published": "2026-12-19T01:10:18Z",
+   "desc": "The dire wolf story is coming apart.",
+   "id": "6471771f02"
+  },
+  {
+   "src": "techcrunch",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "published": "2026-12-18T23:43:27Z",
+   "desc": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "id": "2cdcfbd5f1"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+   "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+   "published": "2026-12-18T22:30:13Z",
+   "desc": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+   "id": "45481d8b15"
+  },
+  {
+   "src": "techcrunch",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "published": "2026-12-18T22:19:44Z",
+   "desc": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "id": "0c9d9d2aa4"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "published": "2026-12-18T20:48:26Z",
+   "desc": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode",
+   "id": "d62a01499d"
+  },
+  {
+   "src": "techcrunch",
+   "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+   "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+   "published": "2026-12-18T19:29:10Z",
+   "desc": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+   "id": "ff226f5578"
+  },
+  {
+   "src": "techcrunch",
+   "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+   "published": "2026-12-18T17:04:15Z",
+   "desc": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+   "id": "5c0b14703c"
+  },
+  {
+   "src": "techcrunch",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "published": "2026-12-18T16:00:00Z",
+   "desc": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+   "id": "2eef5e54d0"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "published": "2026-12-18T01:32:25Z",
+   "desc": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+   "id": "1fd9096066"
+  },
+  {
+   "src": "techcrunch",
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "published": "2026-12-18T01:02:00Z",
+   "desc": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+   "id": "7496165dde"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+   "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+   "published": "2026-12-17T22:55:45Z",
+   "desc": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+   "id": "9edbb4891a"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "published": "2026-12-17T22:16:36Z",
+   "desc": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+   "id": "7557cda062"
+  },
+  {
+   "src": "techcrunch",
+   "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+   "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+   "published": "2026-12-17T21:03:48Z",
+   "desc": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+   "id": "6b561a800b"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "published": "2026-12-17T20:58:38Z",
+   "desc": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+   "id": "6ee19beacb"
+  },
+  {
+   "src": "the-verge",
+   "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+   "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+   "published": "2026-12-19T18:00:00Z",
+   "desc": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite",
+   "id": "996c5552ab"
+  },
+  {
+   "src": "the-verge",
+   "title": "The Verge’s 2026 holiday gift guide for kids",
+   "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+   "published": "2026-12-19T15:00:00Z",
+   "desc": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a h",
+   "id": "55036d1e03"
+  },
+  {
+   "src": "the-verge",
+   "title": "The year AI got better, and the backlash got worse",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "published": "2026-12-19T15:00:00Z",
+   "desc": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
+   "id": "62ac0a4ffa"
+  },
+  {
+   "src": "the-verge",
+   "title": "Of course AI can’t make GTA VI",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "published": "2026-12-19T14:00:00Z",
+   "desc": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the",
+   "id": "e6d959b1ae"
+  },
+  {
+   "src": "the-verge",
+   "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+   "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+   "published": "2026-12-19T14:00:00Z",
+   "desc": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings'",
+   "id": "38918de659"
+  },
+  {
+   "src": "the-verge",
+   "title": "Our favorite Installer things of 2026",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "published": "2026-12-19T13:00:00Z",
+   "desc": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installe",
+   "id": "628588c4c4"
+  },
+  {
+   "src": "the-verge",
+   "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+   "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+   "published": "2026-12-18T23:47:42Z",
+   "desc": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile brow",
+   "id": "92b78ba7f8"
+  },
+  {
+   "src": "the-verge",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "published": "2026-12-18T23:04:08Z",
+   "desc": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also",
+   "id": "2fe628f83e"
+  },
+  {
+   "src": "the-verge",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "published": "2026-12-18T22:37:33Z",
+   "desc": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC",
+   "id": "d2f963af8d"
+  },
+  {
+   "src": "the-verge",
+   "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+   "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+   "published": "2026-12-18T19:01:12Z",
+   "desc": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until Dece",
+   "id": "b600dea643"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+   "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+   "published": "2026-12-19T21:46:30Z",
+   "desc": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+   "id": "4f524aab29"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Trump aims to cement lax methane rules for oil and gas",
+   "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+   "published": "2026-12-19T12:15:32Z",
+   "desc": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+   "id": "99610d5858"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+   "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+   "published": "2026-12-18T23:23:02Z",
+   "desc": "During recycling, the carbon dioxide gets captured into a mineral.",
+   "id": "6a4469b64a"
+  },
+  {
+   "src": "ars-technica",
+   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+   "published": "2026-12-18T22:55:08Z",
+   "desc": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+   "id": "c4eafe5620"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "published": "2026-12-18T21:59:31Z",
+   "desc": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+   "id": "153fb1ae79"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+   "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+   "published": "2026-12-18T21:06:44Z",
+   "desc": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+   "id": "1292f17b6f"
+  },
+  {
+   "src": "ars-technica",
+   "title": "State Department takes systems offline amid cybersecurity investigation",
+   "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+   "published": "2026-12-18T20:48:59Z",
+   "desc": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+   "id": "89e6da27de"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Foxfire is the key to this wooden necklace's green glow",
+   "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+   "published": "2026-12-18T19:40:03Z",
+   "desc": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+   "id": "bd91b46a2a"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+   "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+   "published": "2026-12-18T18:41:54Z",
+   "desc": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+   "id": "9e2add8012"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+   "published": "2026-12-18T17:59:32Z",
+   "desc": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+   "id": "964c096dc9"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+   "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+   "published": "2026-12-18T17:45:32Z",
+   "desc": "Help raise a charity haul that's already near $9,000 in just a few days.",
+   "id": "e38a815c5b"
+  },
+  {
+   "src": "ars-technica",
+   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+   "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+   "published": "2026-12-18T17:23:52Z",
+   "desc": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+   "id": "e54c613aa5"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+   "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "published": "2026-12-18T17:00:22Z",
+   "desc": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+   "id": "4d8bcf20ed"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Edible \"battery noodles\" used to power implants",
+   "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+   "published": "2026-12-18T17:00:17Z",
+   "desc": "A biodegradable battery noodle can link up with devices in the digestive tract.",
+   "id": "894f0f650e"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "published": "2026-12-18T16:33:45Z",
+   "desc": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+   "id": "a733323c21"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+   "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+   "published": "2026-12-18T15:47:52Z",
+   "desc": "Is one-handed use obsolete?",
+   "id": "b2a5a9355f"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+   "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+   "published": "2026-12-18T12:00:01Z",
+   "desc": "\"Could there be a spot that could do that without putting the population at risk?\"",
+   "id": "41ba6ab6a9"
+  },
+  {
+   "src": "ars-technica",
+   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+   "published": "2026-12-17T21:45:45Z",
+   "desc": "OpenAI canceled plans to unveil the gadget this year.",
+   "id": "b5db69034a"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Celebrate the holidays with this nanoscale Christmas tree",
+   "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+   "published": "2026-12-17T20:51:14Z",
+   "desc": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+   "id": "1d68d58916"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+   "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+   "published": "2026-12-17T19:51:27Z",
+   "desc": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+   "id": "edbdef6c79"
+  },
+  {
+   "src": "mit-tech-review",
+   "title": "The Download: Changing Hollywood’s longevity narrative",
+   "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+   "published": "2026-12-18T13:10:00Z",
+   "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants t",
+   "id": "927f00e688"
+  },
+  {
+   "src": "mit-tech-review",
+   "title": "Why people aren’t always on board with longevity research",
+   "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+   "published": "2026-12-18T10:00:00Z",
+   "desc": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physi",
+   "id": "3d5dbc7f49"
+  },
+  {
+   "src": "mit-tech-review",
+   "title": "The shocking methane math of the data center boom",
+   "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+   "published": "2026-12-18T10:00:00Z",
+   "desc": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Develo",
+   "id": "687bc979a3"
+  },
+  {
+   "src": "mit-tech-review",
+   "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+   "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+   "published": "2026-12-17T18:30:17Z",
+   "desc": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes",
+   "id": "43560fdc01"
+  },
+  {
+   "src": "mit-tech-review",
+   "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+   "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+   "published": "2026-12-17T13:10:00Z",
+   "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a cr",
+   "id": "70c82f5999"
+  },
+  {
+   "src": "mit-tech-review",
+   "title": "Why is the world so worried about China’s control of rare earths?",
+   "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+   "published": "2026-12-17T11:00:00Z",
+   "desc": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysp",
+   "id": "024c88b8d6"
+  },
+  {
+   "src": "mit-tech-review",
+   "title": "These 10 charts show what changed in AI in 2026",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "published": "2026-12-17T09:40:09Z",
+   "desc": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same tim",
+   "id": "ae85e8ca46"
+  },
+  {
+   "src": "mit-tech-review",
+   "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+   "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+   "published": "2026-12-16T14:10:00Z",
+   "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The i",
+   "id": "a37920c922"
+  },
+  {
+   "src": "mit-tech-review",
+   "title": "Bots have taken over the internet. The data confirms it",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "published": "2026-12-16T14:00:00Z",
+   "desc": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the lat",
+   "id": "c2431685fe"
+  },
+  {
+   "src": "mit-tech-review",
+   "title": "Modernizing enterprise infrastructure for AI",
+   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "published": "2026-12-16T13:30:00Z",
+   "desc": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders ar",
+   "id": "e5d3209b73"
+  },
+  {
+   "src": "openai-news",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "published": "2026-12-18T11:30:00Z",
+   "desc": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "id": "7937d54a3b"
+  },
+  {
+   "src": "openai-news",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "published": "2026-12-18T08:00:00Z",
+   "desc": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "id": "d7e1ba763c"
+  },
+  {
+   "src": "openai-news",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published": "2026-12-18T08:00:00Z",
+   "desc": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "id": "3aeade938f"
+  },
+  {
+   "src": "openai-news",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "published": "2026-12-18T00:00:00Z",
+   "desc": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "id": "82e2ef08ec"
+  },
+  {
+   "src": "openai-news",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "published": "2026-12-18T00:00:00Z",
+   "desc": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "id": "d0c14dbf5a"
+  },
+  {
+   "src": "openai-news",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "published": "2026-12-18T00:00:00Z",
+   "desc": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "id": "73dd2a7b88"
+  },
+  {
+   "src": "openai-news",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "published": "2026-12-18T00:00:00Z",
+   "desc": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "id": "d89c0cd582"
+  },
+  {
+   "src": "openai-news",
+   "title": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report",
+   "published": "2026-12-17T17:00:00Z",
+   "desc": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "id": "7379159793"
+  },
+  {
+   "src": "openai-news",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "published": "2026-12-17T00:00:00Z",
+   "desc": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "id": "3bf7f4bcff"
+  },
+  {
+   "src": "openai-news",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "published": "2026-12-16T00:00:00Z",
+   "desc": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "id": "bab42aca15"
+  },
+  {
+   "src": "openai-news",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "published": "2026-12-16T00:00:00Z",
+   "desc": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "id": "4c652b4198"
+  },
+  {
+   "src": "openai-news",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "published": "2026-12-15T18:00:00Z",
+   "desc": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "id": "4474ad40f1"
+  },
+  {
+   "src": "openai-news",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "published": "2026-12-15T18:00:00Z",
+   "desc": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "id": "3234257a61"
+  },
+  {
+   "src": "openai-news",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "published": "2026-12-15T06:00:00Z",
+   "desc": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "id": "6276ecf027"
+  },
+  {
+   "src": "openai-news",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "published": "2026-12-15T08:00:00Z",
+   "desc": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "id": "b998739adf"
+  },
+  {
+   "src": "openai-news",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "published": "2026-12-14T20:00:00Z",
+   "desc": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "id": "596894ac2d"
+  },
+  {
+   "src": "openai-news",
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "published": "2026-12-14T18:00:00Z",
+   "desc": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "id": "250fe17bbc"
+  },
+  {
+   "src": "openai-news",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "published": "2026-12-14T12:00:00Z",
+   "desc": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "id": "763f7b94f1"
+  },
+  {
+   "src": "openai-news",
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "published": "2026-12-14T18:00:00Z",
+   "desc": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "id": "6b47347d51"
+  },
+  {
+   "src": "openai-news",
+   "title": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "published": "2026-12-14T00:00:00Z",
+   "desc": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "id": "b14c2b6f42"
+  },
+  {
+   "src": "openai-news",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "published": "2026-12-14T00:00:00Z",
+   "desc": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "id": "e7d1442e16"
+  },
+  {
+   "src": "openai-news",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published": "2026-12-14T00:00:00Z",
+   "desc": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "id": "9c6dcac455"
+  },
+  {
+   "src": "openai-news",
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11T19:00:00Z",
+   "desc": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "id": "a0beaac744"
+  },
+  {
+   "src": "openai-news",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "published": "2026-12-11T00:00:00Z",
+   "desc": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "id": "e9e709dd79"
+  },
+  {
+   "src": "openai-news",
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "published": "2026-12-10T15:00:00Z",
+   "desc": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "id": "6038bf24f1"
+  },
+  {
+   "src": "openai-news",
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "published": "2026-12-10T14:00:00Z",
+   "desc": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "id": "26704865ba"
+  },
+  {
+   "src": "openai-news",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "published": "2026-12-10T12:00:00Z",
+   "desc": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "id": "869e6acd58"
+  },
+  {
+   "src": "openai-news",
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "published": "2026-12-10T08:00:00Z",
+   "desc": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "id": "f21ee4ef23"
+  },
+  {
+   "src": "openai-news",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "published": "2026-12-09T18:00:00Z",
+   "desc": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "id": "550e879ddd"
+  },
+  {
+   "src": "openai-news",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "published": "2026-12-09T16:00:00Z",
+   "desc": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "id": "cb517d005a"
+  },
+  {
+   "src": "openai-news",
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "published": "2026-12-09T09:00:00Z",
+   "desc": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "id": "e76431827b"
+  },
+  {
+   "src": "openai-news",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "published": "2026-12-08T18:00:00Z",
+   "desc": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "id": "32a73805d6"
+  },
+  {
+   "src": "openai-news",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "published": "2026-12-08T08:00:00Z",
+   "desc": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "id": "cc87b25e86"
+  },
+  {
+   "src": "openai-news",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "published": "2026-12-08T05:00:00Z",
+   "desc": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "id": "9d8294588b"
+  },
+  {
+   "src": "openai-news",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "published": "2026-12-05T09:00:00Z",
+   "desc": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "id": "819f28e69b"
+  },
+  {
+   "src": "microsoft-blog",
+   "title": "AI safety can’t wait—We need bold action now to protect the public",
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "published": "2026-12-08T12:00:02Z",
+   "desc": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities ",
+   "id": "926ef7e1e5"
+  },
+  {
+   "src": "aws-news",
+   "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+   "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+   "published": "2026-12-14T16:30:02Z",
+   "desc": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.",
+   "id": "054d6d4f70"
+  },
+  {
+   "src": "edsurge",
+   "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
+   "url": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
+   "published": "2026-12-18T00:00:00Z",
+   "desc": "",
+   "id": "e396e32242"
+  },
+  {
+   "src": "edsurge",
+   "title": "After Reading and Writing: Why the Essay Was Always a Proxy for Something Else",
+   "url": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
+   "published": "2026-12-17T00:00:00Z",
+   "desc": "Assignments that stretch student thinking must change at the pace of technology.",
+   "id": "0ca2da7420"
+  },
+  {
+   "src": "edsurge",
+   "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
+   "url": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
+   "published": "2026-12-16T00:00:00Z",
+   "desc": "Preparing students for an AI-driven future requires prioritizing connection and community over metrics and proficiency.",
+   "id": "25d68ac64d"
+  },
+  {
+   "src": "edsurge",
+   "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
+   "url": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
+   "published": "2026-12-16T00:00:00Z",
+   "desc": "The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC over its handling of AI features on ...",
+   "id": "0c6767dd72"
+  },
+  {
+   "src": "edsurge",
+   "title": "New Research Reveals What It Really Takes to Reach Students and Families",
+   "url": "https://www.edsurge.com/news/new-research-reveals-what-it-really-takes-to-reach-students-and-families",
+   "published": "2026-12-16T00:00:00Z",
+   "desc": "Two conversations about the latest education research and the difference between sending something and making a real connection.",
+   "id": "797ac0d540"
+  },
+  {
+   "src": "edsurge",
+   "title": "Phone Bans Bring New Edtech Challenge for Administrators: What’s the Best Way to Enforce the Rules?",
+   "url": "https://www.edsurge.com/news/phone-bans-bring-new-edtech-challenge-for-administrators-whats-the-best-way-to-enforce-the-rules",
+   "published": "2026-12-15T00:00:00Z",
+   "desc": "Geofencing apps, signal-blocking bags and smart lockers promise ease, but most schools rely on cheaper, tech-free solutions.",
+   "id": "a9d3d8a9dc"
+  },
+  {
+   "src": "edsurge",
+   "title": "Pressure Mounts on Google to Allow Schools to Opt Out of AI Features",
+   "url": "https://www.edsurge.com/news/pressure-mounts-on-google-to-allow-schools-to-opt-out-of-ai-features",
+   "published": "2026-12-14T00:00:00Z",
+   "desc": "Over 50 educational organizations send a letter urging action, and a senator calls for a congressional inquiry.",
+   "id": "027f36bb11"
+  },
+  {
+   "src": "edsurge",
+   "title": "Parents Who Distrust AI in Classrooms Have a Point. Here’s the Bar Edtech Should Clear.",
+   "url": "https://www.edsurge.com/news/parents-who-distrust-ai-in-classrooms-have-a-point-heres-the-bar-edtech-should-clear",
+   "published": "2026-12-14T00:00:00Z",
+   "desc": "Vendors should have to prove their AI products improve learning, protect student data and leave teachers in charge.",
+   "id": "2767120c0c"
+  },
+  {
+   "src": "edsurge",
+   "title": "AI Can Explain the Framework. What Can Your PD Provider Add?",
+   "url": "https://www.edsurge.com/news/ai-can-explain-the-framework-what-can-your-pd-provider-add",
+   "published": "2026-12-11T00:00:00Z",
+   "desc": "Artificial intelligence should raise the bar for professional development, not replace it.",
+   "id": "b4962675d8"
+  },
+  {
+   "src": "edsurge",
+   "title": "Sponsored: Teaching AI With Empathy — and an Eye on the Future",
+   "url": "https://www.edsurge.com/news/teaching-ai-with-empathy-and-an-eye-on-the-future",
+   "published": "2026-12-10T00:00:00Z",
+   "desc": "Sponsored by General Motors. Two educators explain how they help students replace fear of AI with collaboration, critical thinking and workplace readiness.",
+   "id": "88eeac4717"
+  },
+  {
+   "src": "edsurge",
+   "title": "What Happens When Teachers Stop Trying to Look the Part?",
+   "url": "https://www.edsurge.com/news/what-happens-when-teachers-stop-trying-to-look-the-part",
+   "published": "2026-12-09T00:00:00Z",
+   "desc": "Two teachers, a decade apart in their careers, on dropping the polished version of themselves in the classroom — and what their students gain when they do.",
+   "id": "a26af65108"
+  },
+  {
+   "src": "edsurge",
+   "title": "How AI Can Help Students Improve Their Own Thinking",
+   "url": "https://www.edsurge.com/news/how-ai-can-help-students-to-improve-their-own-thinking",
+   "published": "2026-12-09T00:00:00Z",
+   "desc": "As AI use grows, it will be increasingly important that students stop believing AI knows best and learn to question the answers in front of them.",
+   "id": "7edac1e036"
+  },
+  {
+   "src": "edsurge",
+   "title": "AI Toys Are Entering Early Childhood. Where Is the Evidence That They Help Children Learn?",
+   "url": "https://www.edsurge.com/news/ai-toys-are-entering-early-childhood-where-is-the-evidence-that-they-help-children-learn",
+   "published": "2026-12-08T00:00:00Z",
+   "desc": "Research raises questions about what young children learn when their stuffed animals start talking back.",
+   "id": "a00dfcd835"
+  },
+  {
+   "src": "edsurge",
+   "title": "Sponsored: Beyond the Panel: Why Your Interactive Display’s Processing Power Matters More Than You Think",
+   "url": "https://www.edsurge.com/news/beyond-the-panel-why-your-interactive-displays-processing-power-matters-more-than-you-think",
+   "published": "2026-12-07T00:00:00Z",
+   "desc": "Sponsored by Intel. How modular OPS technology turns front-of-room displays into standardized, upgradable classroom hubs — simplifying IT management and extending hardware ...",
+   "id": "e7d0bfdd6f"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Would Anyone Finish Your eLearning If Nobody Chased Them?",
+   "url": "https://elearningindustry.com/would-anyone-finish-your-elearning-if-nobody-chased-them",
+   "published": "2026-12-19T12:00:40Z",
+   "desc": "When the answer to almost any workplace question is a few seconds away, a learning module has to offer something an answer cannot. Here is a four-question test for deciding which of your courses deser",
+   "id": "21296f488a"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Christmas Icebreaker Questions For Work: 75 Inclusive Prompts For Teams",
+   "url": "https://elearningindustry.com/christmas-icebreaker-questions",
+   "published": "2026-12-18T20:00:20Z",
+   "desc": "Find 75 Christmas icebreaker questions for work, including inclusive, reflective, virtual, and team-building prompts for December meetings. This post was first published on eLearning Industry .",
+   "id": "1322beb96b"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "LMS Positioning Strategy: How To Differentiate Your Platform In A Crowded Market",
+   "url": "https://elearningindustry.com/lms-positioning-strategy-how-to-differentiate-your-platform-in-a-crowded-market",
+   "published": "2026-12-18T14:00:52Z",
+   "desc": "Does your website look identical to your competitors? If potential buyers can't understand what makes you unique, your chances of converting them are slim. That's why you need to enforce a clear posit",
+   "id": "40dd476c26"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Extended Enterprise Learning: How To Grow Revenue With Customer, Partner, And Member Training",
+   "url": "https://elearningindustry.com/extended-enterprise-learning-how-to-grow-revenue-with-customer-partner-and-member-training",
+   "published": "2026-12-18T14:00:16Z",
+   "desc": "How To Grow Revenue With Extended Enterprise Learning Extended enterprise learning grows revenue in three ways: it keeps your customers longer, equips your partners to sell and support more, and creat",
+   "id": "2369176f79"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "AI Can Write Your Training Courses. Who Checks The Facts?",
+   "url": "https://elearningindustry.com/ai-can-write-your-training-courses-who-checks-the-facts",
+   "published": "2026-12-18T12:00:57Z",
+   "desc": "AI turns company documents into courses in minutes. The hard part moves to verification, provenance and AI literacy. What this means for L&D teams in practice. This post was first published on eLearni",
+   "id": "81b4bc3eb6"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "The State Of L&D Maturity Report [eBook Launch]",
+   "url": "https://elearningindustry.com/the-state-of-ld-maturity-report-ebook-launch",
+   "published": "2026-12-17T20:00:00Z",
+   "desc": "How can you improve L&D maturity and demonstrate learning’s contribution to business results? This research report by 360Learning examines where learning teams get stuck and offers practical recommend",
+   "id": "d3695db6fa"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "LMS Reports: The Key Reporting Features & Analytics Enterprise Organizations Need",
+   "url": "https://elearningindustry.com/lms-reports-the-key-reporting-features-analytics-enterprise-organizations-need",
+   "published": "2026-12-17T18:00:09Z",
+   "desc": "Learn the key reporting features and capabilities enterprises should look for in an LMS platform, and how to tell exactly what you need most. This post was first published on eLearning Industry .",
+   "id": "918dc5c0be"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "How Businesses Can Implement an Effective Customer Education Strategy",
+   "url": "https://elearningindustry.com/how-businesses-can-implement-an-effective-customer-education-strategy",
+   "published": "2026-12-17T16:00:45Z",
+   "desc": "A successful customer education program requires more than simply creating a collection of instructional videos. This post was first published on eLearning Industry .",
+   "id": "391d2438bc"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "LMS For Customer Training: Use Cases, Features, And How To Choose The Right Platform",
+   "url": "https://elearningindustry.com/lms-for-customer-training-use-cases-features-and-how-to-choose-the-right-platform",
+   "published": "2026-12-17T14:00:13Z",
+   "desc": "Explore customer training LMS use cases, essential features, and platform selection tips to streamline onboarding, improve product adoption, reduce customer churn, and drive revenue. This post was fir",
+   "id": "c8ff02b361"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Thought Leader Q&A: Discussing Why AI Makes Strategic L&D Non-Negotiable With David James",
+   "url": "https://elearningindustry.com/thought-leader-qa-discussing-why-ai-makes-strategic-ld-non-negotiable-with-david-james",
+   "published": "2026-12-16T20:00:00Z",
+   "desc": "This Thought Leader Q&A with 360Learning CLO David James explains how L&D teams can move beyond AI-driven content creation to master performance consulting and organizational influence in 2027. This p",
+   "id": "8416e789c5"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Category Marketing: How Learning Tech Brands Can Become The Name Buyers Associate With A Market",
+   "url": "https://elearningindustry.com/category-marketing-how-learning-tech-brands-can-become-the-name-buyers-associate-with-a-market",
+   "published": "2026-12-16T14:00:43Z",
+   "desc": "The competition in the learning tech field is brutal, as more and more tools are becoming available every single year. Category marketing can help you make a difference and be known as the best in you",
+   "id": "5cd485049c"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Keep AI-Assisted Course Updates Reviewable",
+   "url": "https://elearningindustry.com/keep-ai-assisted-course-updates-reviewable",
+   "published": "2026-12-16T12:00:56Z",
+   "desc": "A practical workflow for small training teams to review AI-assisted changes, test assessments and keep a clear course history. This post was first published on eLearning Industry .",
+   "id": "9ff0989cd7"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Partner Training: What It Is And How To Build A Program",
+   "url": "https://elearningindustry.com/partner-training",
+   "published": "2026-12-15T20:00:25Z",
+   "desc": "Partner training explained: what to teach, how external audiences differ from employees, six build steps, and the features that keep partners engaged. This post was first published on eLearning Indust",
+   "id": "defb6eaee5"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Beyond the Completion Rate: How to Quantify the Business Impact of Customer and Partner Training",
+   "url": "https://elearningindustry.com/beyond-the-completion-rate-how-to-quantify-the-business-impact-of-customer-and-partner-training",
+   "published": "2026-12-15T12:00:35Z",
+   "desc": "Customer and partner training rarely lacks data; it lacks a way to connect that data to outcomes the business already tracks. This post was first published on eLearning Industry .",
+   "id": "a83ca62319"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Performance Consulting For L&D: Diagnose Problems Before Building Training",
+   "url": "https://elearningindustry.com/performance-consulting-in-learning-and-development",
+   "published": "2026-12-14T20:00:17Z",
+   "desc": "Learn how performance consulting in Learning and Development helps L&D diagnose performance gaps, uncover root causes, and determine when training is the right solution. This post was first published ",
+   "id": "3a0306b0fe"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "How ArcelorMittal's 125,000 Employees Power Performance Through Collective Intelligence",
+   "url": "https://elearningindustry.com/how-arcelormittals-employees-power-performance-through-collective-intelligence",
+   "published": "2026-12-14T18:00:53Z",
+   "desc": "Discover how ArcelorMittal deploys an enterprise LMS to 150,000 learners, drive collaborative learning at scale, and deliver measurable business impact. This post was first published on eLearning Indu",
+   "id": "846f214135"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "AI In Learning: Where It Truly Adds Value (And Where It Doesn't)",
+   "url": "https://elearningindustry.com/ai-in-learning-where-it-truly-adds-value-and-where-it-doesnt",
+   "published": "2026-12-14T16:00:45Z",
+   "desc": "AI has a lot to offer for eLearning, but it works best when used with a clear purpose. When organizations combine AI's strengths with strong instructional design, they can build learning experiences t",
+   "id": "59882704e3"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Did The Training Work? How To Measure Effectiveness At The Skill Level",
+   "url": "https://elearningindustry.com/did-the-training-work-how-to-measure-effectiveness-at-the-skill-level",
+   "published": "2026-12-14T14:00:19Z",
+   "desc": "A completion rate tells you people finished a course. It does not tell you they can do the job any better. Here is how to measure training effectiveness where it counts: at the level of the skill. Thi",
+   "id": "1f97d517c2"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Brand Entity SEO: How to Help Search Engines and AI Understand Your Business",
+   "url": "https://elearningindustry.com/brand-entity-seo",
+   "published": "2026-12-14T12:00:58Z",
+   "desc": "Unlock the potential of brand entity SEO to represent your business accurately across search engines and directories. This post was first published on eLearning Industry .",
+   "id": "264e1f4a4a"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Three Online Course Design Assumptions That Fail Career Changers",
+   "url": "https://elearningindustry.com/three-online-course-design-assumptions-that-fail-career-changers",
+   "published": "2026-12-13T10:00:56Z",
+   "desc": "Most online course design assumes a learner who already has the job. Career changers break that assumption three ways — and the drop-off looks like a content problem when it isn't. This post was first",
+   "id": "3ae648ae78"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "How To Measure Whether AI Roleplay Training Builds Real Skills",
+   "url": "https://elearningindustry.com/how-to-measure-whether-ai-roleplay-training-builds-real-skills",
+   "published": "2026-12-12T10:00:26Z",
+   "desc": "Completion rates show attendance, not skill. Learn a four-layer model to measure AI roleplay training: behavior scores, readiness thresholds, on-the-job transfer, and business impact, plus a starter s",
+   "id": "301d9a7853"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Do U.S. Employees Feel Protected At Work? [eBook Launch]",
+   "url": "https://elearningindustry.com/do-u-s-employees-feel-protected-at-work-ebook-launch",
+   "published": "2026-12-11T20:00:00Z",
+   "desc": "Do employees feel genuinely protected at work, and what role does compliance training play in preventing workplace misconduct? This research report by TalentLMS uncovers hidden gaps in workplace safet",
+   "id": "da10336bb7"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "The Power Of Customer Training: Evaluating Return On Investment (ROI)",
+   "url": "https://elearningindustry.com/the-power-of-customer-training-evaluating-return-on-investment-roi",
+   "published": "2026-12-11T14:00:02Z",
+   "desc": "Discover how to measure customer training ROI, connect learning initiatives to business outcomes, and improve product adoption, customer retention, and revenue growth. This post was first published on",
+   "id": "a6d79b308a"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Building Mobile Learning Apps Without a Dev Team: A Practical Guide for L&D",
+   "url": "https://elearningindustry.com/building-mobile-learning-apps-without-a-dev-team-a-practical-guide-for-ld",
+   "published": "2026-12-11T12:00:14Z",
+   "desc": "Discover how L&D teams can build mobile learning apps for frontline workers without developers using no-code platforms, automation, and cross-platform tools. This post was first published on eLearning",
+   "id": "a4a84442a0"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Proving It Worked: A Learning Results Framework [eBook Launch]",
+   "url": "https://elearningindustry.com/proving-it-worked-a-learning-results-framework-ebook-launch",
+   "published": "2026-12-10T20:00:00Z",
+   "desc": "How can you measure training impact beyond completion rates and demonstrate that learning has made a meaningful difference? This eBook by Kashida introduces a six-step framework with practical tools t",
+   "id": "be9d56f372"
+  },
+  {
+   "src": "class-central",
+   "title": "Inside the Coding Tests Google, Meta and Netflix Use: What Happens After You Hit Submit",
+   "url": "https://www.classcentral.com/report/codesignal-coding-tests/",
+   "published": "2026-12-17T08:45:42Z",
+   "desc": "Entry-level hiring is down, and AI tools now write much of the code. CodeSignal’s Brian Genisio told me what employers now want from new coders instead. The post Inside the Coding Tests Google, Meta a",
+   "id": "1e02aca777"
+  },
+  {
+   "src": "class-central",
+   "title": "The 250 Most Popular Online Courses (2027 Edition)",
+   "url": "https://www.classcentral.com/report/most-popular-courses-2027/",
+   "published": "2026-12-15T17:46:54Z",
+   "desc": "Google's AI course is this year's most popular new course, with about 2 million enrollments, more than five times last year's #1. Also on the list: the psychology of psychopaths. The post The 250 Most",
+   "id": "9b2cc3feab"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Transparency data: MenB vaccination programme: eligible residential further education settings",
+   "url": "https://www.gov.uk/government/publications/menb-vaccination-eligible-residential-further-education-settings",
+   "published": "2026-12-18T16:33:20Z",
+   "desc": "List of residential further education settings whose students may be eligible for the one-off MenB vaccination programme.",
+   "id": "014d79e0cf"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Independent report: Independent review into mental health conditions, ADHD and autism: final report",
+   "url": "https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report",
+   "published": "2026-12-18T14:34:53Z",
+   "desc": "Final report detailing the findings of the independent review into the prevalence and support for mental health conditions, ADHD and autism.",
+   "id": "32b613c360"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: Infant and follow-on formula and food for special medical purposes",
+   "url": "https://www.gov.uk/government/publications/infant-and-follow-on-formula-and-food-for-special-medical-purposes",
+   "published": "2026-12-18T11:00:04Z",
+   "desc": "Guidance on infant and follow-on formula, the application form for infant and follow-on formula made from protein hydrolysates, and forms to notify the authority.",
+   "id": "5aea4a8a88"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: Local Healthwatch and independent NHS complaints advocacy service grant allocations 2026 to 2027",
+   "url": "https://www.gov.uk/government/publications/local-healthwatch-and-independent-nhs-complaints-advocacy-service-grant-allocations-2026-to-2027",
+   "published": "2026-12-18T10:00:10Z",
+   "desc": "Allocations of local authority funding for local Healthwatch organisations and independent NHS complaints advocacy services for the financial year 2026 to 2027.",
+   "id": "568b185919"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "2027 rate published as government saves from off-patent medicines",
+   "url": "https://www.gov.uk/government/news/2027-rate-published-as-government-saves-from-off-patent-medicines",
+   "published": "2026-12-17T17:59:00Z",
+   "desc": "Government publishes the 2027 VPAG payment rate for branded medicines.",
+   "id": "61994e52a9"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: DHSC public appointments: 2026 to 2027",
+   "url": "https://www.gov.uk/government/publications/dhsc-public-appointments-2026-to-2027",
+   "published": "2026-12-17T15:39:26Z",
+   "desc": "Non-executive appointments to the Department of Health and Social Care's public bodies and committees from April 2026 to March 2027.",
+   "id": "677ad5ad7e"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: The 2024 voluntary scheme for branded medicines pricing, access and growth: payment percentage for 2027",
+   "url": "https://www.gov.uk/government/publications/the-2024-voluntary-scheme-for-branded-medicines-pricing-access-and-growth-payment-percentage-for-2027",
+   "published": "2026-12-17T14:00:02Z",
+   "desc": "Sets out the payment due from members of the voluntary scheme for branded medicines pricing, access and growth in 2027.",
+   "id": "ed6aca9aca"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Transparency data: Voluntary scheme aggregate net sales and payment information: November 2026",
+   "url": "https://www.gov.uk/government/publications/voluntary-scheme-aggregate-net-sales-and-payment-information-november-2026",
+   "published": "2026-12-17T14:00:02Z",
+   "desc": "Information on how the 2024 voluntary scheme for branded medicines pricing, access and growth (VPAG) is controlling spend on branded medicines in the NHS.",
+   "id": "780bf2cd7f"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Young people urged to get free MenB jab as deadline extended",
+   "url": "https://www.gov.uk/government/news/young-people-urged-to-get-free-menb-jab-as-deadline-extended",
+   "published": "2026-12-17T13:06:00Z",
+   "desc": "Ministers have agreed the extension in England to give eligible young people more time to get vaccinated over the holidays and when they return to university.",
+   "id": "397f1fada2"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: Ban on the sale of high-caffeine energy drinks to children under 16: draft implementation guidance",
+   "url": "https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance",
+   "published": "2026-12-17T10:21:29Z",
+   "desc": "Information for businesses and food authorities about the restrictions on sales of high-caffeine energy drinks to children under 16 in England.",
+   "id": "76701aad98"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Healthcare for UK nationals living in Portugal",
+   "url": "https://www.gov.uk/guidance/healthcare-in-portugal-including-madeira",
+   "published": "2026-12-17T10:02:08Z",
+   "desc": "How to get state healthcare if you live, work or study in Portugal.",
+   "id": "87b422c089"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: Adult social care outcomes framework: handbook of definitions",
+   "url": "https://www.gov.uk/government/publications/adult-social-care-outcomes-framework-handbook-of-definitions",
+   "published": "2026-12-17T09:30:05Z",
+   "desc": "Sets out the technical detail of each adult social care outcomes framework (ASCOF) measure.",
+   "id": "38a2eea1e3"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Official Statistics: Measures from the adult social care outcomes framework, England: 2025 to 2026",
+   "url": "https://www.gov.uk/government/statistics/measures-from-the-adult-social-care-outcomes-framework-england-2025-to-2026",
+   "published": "2026-12-17T09:30:04Z",
+   "desc": "Findings from ASCOF, which measures how well care services achieve outcomes including quality of life and whether long-term support needs are being met.",
+   "id": "98a890d2ed"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Banning the sale of high-caffeine energy drinks to children",
+   "url": "https://www.gov.uk/government/consultations/banning-the-sale-of-high-caffeine-energy-drinks-to-children",
+   "published": "2026-12-16T17:48:32Z",
+   "desc": "The government is seeking views on the proposed ban on the sale of high-caffeine energy drinks to children under the age of 16 years in England.",
+   "id": "3069208f26"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Impact assessment: Banning the sale of high-caffeine energy drinks to children: final impact assessment",
+   "url": "https://www.gov.uk/government/publications/banning-the-sale-of-high-caffeine-energy-drinks-to-children-final-impact-assessment",
+   "published": "2026-12-16T17:46:51Z",
+   "desc": "Sets out the department’s assessment of the ban and its impacts on children, the food and drink industry, enforcement authorities and the health and care sector.",
+   "id": "afe2ae8c8a"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Official Statistics: Adult social care client level data, England: quarterly update to March 2026",
+   "url": "https://www.gov.uk/government/statistics/announcements/adult-social-care-client-level-data-england-quarterly-update-to-march-2026--2",
+   "published": "2026-12-16T16:49:02Z",
+   "desc": "Official statistics in development on insights from client level data from local authorities, including information on assessments and long-term support. We are updating this release to correct a prev",
+   "id": "63c0464d7f"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Official Statistics: Adult social care client level data, England: quarterly update to March 2026",
+   "url": "https://www.gov.uk/government/statistics/adult-social-care-client-level-data-england-quarterly-update-to-march-2026",
+   "published": "2026-12-16T16:20:18Z",
+   "desc": "Official statistics in development on insights from client level data from local authorities, including information on assessments and long-term support.",
+   "id": "dd89293d74"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Guidance: Adult social care priorities for local authorities: 2027 to 2028",
+   "url": "https://www.gov.uk/government/publications/adult-social-care-priorities-for-local-authorities-2027-to-2028",
+   "published": "2026-12-16T15:41:00Z",
+   "desc": "Sets out national priorities for local authorities that deliver adult social care services.",
+   "id": "506c038daa"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Official Statistics: Children’s public health nursing: workforce and activity, 2025",
+   "url": "https://www.gov.uk/government/statistics/childrens-public-health-nursing-workforce-and-activity-2025",
+   "published": "2026-12-16T12:29:09Z",
+   "desc": "Official statistics in development on healthy child programme activity, school nursing services and associated workforces in England in 2025.",
+   "id": "5f132eae7d"
+  },
+  {
+   "src": "gov-dhsc",
+   "title": "Policy paper: Government response to HSCC's report on fixing the food environment",
+   "url": "https://www.gov.uk/government/publications/government-response-to-hsccs-report-on-fixing-the-food-environment",
+   "published": "2026-12-16T11:43:00Z",
+   "desc": "The government's response to the House of Commons' Health and Social Care Committee's (HSCC) 'Food and Weight Management: fixing the food environment' report.",
+   "id": "f39917fefb"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Guidance: Disability Confident service providers",
+   "url": "https://www.gov.uk/government/publications/disability-confident-service-providers",
+   "published": "2026-12-18T14:26:03Z",
+   "desc": "This document gives the contact details of service providers who may be able to help businesses become Disability Confident employers.",
+   "id": "7339cecba0"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Research: Quantitative survey of NEET and non-NEET young people aged 16 to 24",
+   "url": "https://www.gov.uk/government/publications/quantitative-survey-of-neet-and-non-neet-young-people-aged-16-to-24",
+   "published": "2026-12-18T14:23:58Z",
+   "desc": "A quantitative survey commissioned by DWP to improve the understanding of the experiences, circumstances and aspirations of young people aged 16 to 24 who are not in education, employment or training ",
+   "id": "2c19ee1a83"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Temporary disruption to some DWP online services",
+   "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+   "published": "2026-12-18T13:05:37Z",
+   "desc": "A careful and phased recovery of DWP online systems is underway.",
+   "id": "6422c35a9a"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Research: Welfare cap report: December 2026",
+   "url": "https://www.gov.uk/government/publications/welfare-cap-report-december-2026",
+   "published": "2026-12-18T11:18:14Z",
+   "desc": "An annual report on the welfare cap.",
+   "id": "4a33435314"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Reclaiming childhood: Young people at heart of Government's Plan for Britain",
+   "url": "https://www.gov.uk/government/news/reclaiming-childhood-young-people-at-heart-of-governments-plan-for-britain",
+   "published": "2026-12-17T22:30:01Z",
+   "desc": "The Prime Minister has kickstarted his 10-year Plan for Britain, with a fundamental shift in support for young people.",
+   "id": "79e2ebe17d"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Accredited official statistics: Abstract of DWP benefit rate statistics 2026",
+   "url": "https://www.gov.uk/government/statistics/announcements/abstract-of-dwp-benefit-rate-statistics-2026",
+   "published": "2026-12-17T16:12:49Z",
+   "desc": "An annual publication covering statistics on benefit rates, their annual up-rating, and indices of prices and earnings in Great Britain.",
+   "id": "f96587c17d"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Guidance: Advice for decision making: staff guide",
+   "url": "https://www.gov.uk/government/publications/advice-for-decision-making-staff-guide",
+   "published": "2026-12-17T12:05:37Z",
+   "desc": "Advice for DWP decision makers on Universal Credit, PIP and contribution-based JSA and ESA for people who are eligible for Universal Credit.",
+   "id": "eb79a46a21"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Official Statistics: Use of Discretionary Housing Payments: April to September 2026",
+   "url": "https://www.gov.uk/government/statistics/use-of-discretionary-housing-payments-april-to-september-2026",
+   "published": "2026-12-17T09:30:00Z",
+   "desc": "Analysis of local authorities' use of Discretionary Housing Payments (Wales) from April to September 2026, based on local authority mid-year returns.",
+   "id": "5ebdf94a40"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Official Statistics: Connect to Work to September 2026",
+   "url": "https://www.gov.uk/government/statistics/connect-to-work-to-september-2026",
+   "published": "2026-12-17T08:23:55Z",
+   "desc": "Quarterly official statistics on Connect to Work. This release includes data covering the period from April 2025 to September 2026.",
+   "id": "8622a7ad59"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Research: List of upcoming releases of management information and ad hoc analyses",
+   "url": "https://www.gov.uk/government/publications/list-of-upcoming-releases-of-management-information-and-ad-hoc-analyses",
+   "published": "2026-12-16T17:05:11Z",
+   "desc": "List of upcoming releases of DWP management information and ad hoc analyses.",
+   "id": "e108370a44"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Official Statistics: Universal Credit Health statistics, April 2019 to September 2026",
+   "url": "https://www.gov.uk/government/statistics/universal-credit-health-statistics-april-2019-to-september-2026",
+   "published": "2026-12-16T16:50:01Z",
+   "desc": "These statistics cover the number of people on Universal Credit with a health condition or disability restricting their ability to work.",
+   "id": "20fe9331ff"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Transparency data: DWP: workforce management information September 2026",
+   "url": "https://www.gov.uk/government/publications/dwp-workforce-management-information-september-2026",
+   "published": "2026-12-16T15:35:58Z",
+   "desc": "Report on departmental staff numbers and costs.",
+   "id": "9ed833cd63"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Guidance: Housing Benefit adjudication circulars 2026",
+   "url": "https://www.gov.uk/government/publications/housing-benefit-adjudication-circulars-2026",
+   "published": "2026-12-16T15:30:48Z",
+   "desc": "Adjudication circulars provide updates to the Housing Benefit guidance manual for local authority staff.",
+   "id": "215df9ce69"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Form: DWP information leaflets: how to order them",
+   "url": "https://www.gov.uk/government/publications/dwp-information-leaflets-how-to-order-them",
+   "published": "2026-12-16T15:09:51Z",
+   "desc": "Guidance and order form for advisers and intermediaries who need to order DWP information leaflets and reply envelopes.",
+   "id": "76ef60438a"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Official Statistics: Child Maintenance Service statistics: data to September 2026",
+   "url": "https://www.gov.uk/government/statistics/child-maintenance-service-statistics-data-to-september-2026",
+   "published": "2026-12-16T14:03:07Z",
+   "desc": "Quarterly statistics on the Child Maintenance Service to September 2026.",
+   "id": "24adf5ec80"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Official Statistics: Pre-release access to DWP statistics",
+   "url": "https://www.gov.uk/government/statistics/pre-release-access-to-statistics-order-2008",
+   "published": "2026-12-16T13:14:12Z",
+   "desc": "Job titles of people with pre-release access to Department for Work and Pensions (DWP) statistics and the organisations they belong to.",
+   "id": "578ddb22f8"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Defined Benefit Pension Scheme Sponsor Swaps",
+   "url": "https://www.gov.uk/government/consultations/defined-benefit-pension-scheme-sponsor-swaps",
+   "published": "2026-12-16T12:00:00Z",
+   "desc": "This consultation sets out proposals for the regulation of Defined Benefit sponsor swaps.",
+   "id": "35f82abdc1"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Research: Upcoming DWP research publications",
+   "url": "https://www.gov.uk/government/publications/list-of-upcoming-research-publications",
+   "published": "2026-12-16T10:26:17Z",
+   "desc": "This document provides details of upcoming Department for Work and Pensions (DWP) research publications.",
+   "id": "fda1fadb60"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Official Statistics: Benefit cap: number of households capped to August 2026",
+   "url": "https://www.gov.uk/government/statistics/benefit-cap-number-of-households-capped-to-august-2026",
+   "published": "2026-12-16T09:30:07Z",
+   "desc": "Statistics on households that have had their benefits capped between 15 April 2013 and August 2026.",
+   "id": "524afd46b5"
+  },
+  {
+   "src": "gov-dwp",
+   "title": "Research: Cold Weather Payment estimates: 2026 to 2027",
+   "url": "https://www.gov.uk/government/publications/cold-weather-payment-estimates-2026-to-2027",
+   "published": "2026-12-16T09:30:03Z",
+   "desc": "Management Information for Cold Weather Payments made in England and Wales from 1 November 2026 to 11 December 2026 (estimated).",
+   "id": "817a2b5d6f"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Americans’ support for single-payer healthcare hits record high: Gallup",
+   "url": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/",
+   "published": "2026-12-18T19:58:00Z",
+   "desc": "For the first time in 16 years of Gallup’s surveys, most Americans want a public healthcare system. But support remains mostly among Democrats and independents, more of whom now favor single payer.",
+   "id": "357679df6a"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit",
+   "url": "https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/",
+   "published": "2026-12-18T19:58:00Z",
+   "desc": "We’re rounding up last week’s stories, including a new rule regarding foreign worker wage tiers.",
+   "id": "8350232959"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Employers’ mandatory union meetings are back on the table, NLRB says",
+   "url": "https://www.hrdive.com/news/employers-mandatory-union-meetings-back-on-the-table-nlrb/886340/",
+   "published": "2026-12-18T19:57:00Z",
+   "desc": "The decision represents one of the first major efforts to undo the Biden administration’s labor-friendly agenda at the board.",
+   "id": "327f0f67c3"
+  },
+  {
+   "src": "hr-dive",
+   "title": "4 in 10 US workers say they’re eyeing the door going into 2027",
+   "url": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/",
+   "published": "2026-12-18T19:57:00Z",
+   "desc": "More than half of people surveyed said they felt stuck in their current positions, while one-third cited burnout, according to a new study.",
+   "id": "87aa6ce568"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
+   "url": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/",
+   "published": "2026-12-17T20:55:00Z",
+   "desc": "The FAIR Leave Act passed the Senate this week, and now the expanded Family and Medical Leave Act parameters await the president’s approval.",
+   "id": "937512c2aa"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Employees worry leaders will give AI the credit for their work, survey finds",
+   "url": "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/",
+   "published": "2026-12-17T20:55:00Z",
+   "desc": "If employees don’t know how their skills will be valued, organizations may not be ready for what’s next, a Perceptyx leader said.",
+   "id": "04c5efca72"
+  },
+  {
+   "src": "hr-dive",
+   "title": "6 tips to keep your HR team happy this holiday season",
+   "url": "https://www.hrdive.com/news/6-tips-to-keep-your-hr-team-happy-this-holiday-season/886118/",
+   "published": "2026-12-17T20:55:00Z",
+   "desc": "Employers should prioritize clear guidelines for PTO, gift giving and more, write attorneys from Jackson Lewis P.C.",
+   "id": "f1f99029a6"
+  },
+  {
+   "src": "hr-dive",
+   "title": "What is slowing time-to-hire?",
+   "url": "https://www.hrdive.com/news/what-is-slowing-time-to-hire/886186/",
+   "published": "2026-12-17T20:54:00Z",
+   "desc": "Moving from interview to offer is taking 26% longer now than it did ten years ago, per a new Glassdoor study.",
+   "id": "807f1edcf6"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Is the holiday bonus disappearing?",
+   "url": "https://www.hrdive.com/news/is-the-holiday-bonus-disappearing/886140/",
+   "published": "2026-12-17T17:09:00Z",
+   "desc": "Glassdoor reviews “often juxtapose holiday bonus cuts against record profits or productivity,” the company said, pointing to ongoing workforce tension.",
+   "id": "ce7b8b646f"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Less than a third of employers say they’re prioritizing pay changes",
+   "url": "https://www.hrdive.com/news/few-employers-prioritizing-compensation-changes/886058/",
+   "published": "2026-12-16T19:55:00Z",
+   "desc": "“Economic uncertainty and the need to remain competitive will put compensation dollars to the test during year-end pay review,” a workforce rewards solutions leader said.",
+   "id": "0c7f9ac5f0"
+  },
+  {
+   "src": "gov-cqc",
+   "title": "Corporate report: CQC annual report and accounts 2025 to 2026",
+   "url": "https://www.gov.uk/government/publications/cqc-annual-report-and-accounts-2025-to-2026",
+   "published": "2026-12-15T12:57:12Z",
+   "desc": "Care Quality Commission (CQC) annual report and accounts for the 2025 to 2026 financial year.",
+   "id": "d10b485e88"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Guidance: Requirements for training cytology screeners working in the NHS Cervical Screening Programme (NHS CSP)",
+   "url": "https://www.gov.uk/government/publications/requirements-for-training-cytology-screeners-working-in-the-nhs-cervical-screening-programme-nhs-csp",
+   "published": "2026-12-17T16:51:34Z",
+   "desc": "Clinical professional leads who advise the NHS CSP helped to update this guidance. It sets out a clear and consistent approach to training, assessment, and quality assurance.",
+   "id": "1f1b83b2e3"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: General Practice Workforce, 30 November 2026",
+   "url": "https://www.gov.uk/government/statistics/general-practice-workforce-30-november-2026",
+   "published": "2026-12-17T09:30:03Z",
+   "desc": "Information about the GP workforce in General Practices, including by type, gender, and age. Includes information on the numbers and details of the GP workforce for England, Sustainability and Transfo",
+   "id": "3ff98fe4bd"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Diagnostic imaging dataset for August 2026",
+   "url": "https://www.gov.uk/government/statistics/diagnostic-imaging-dataset-for-august-2026",
+   "published": "2026-12-17T09:30:03Z",
+   "desc": "A central collection of detailed information about diagnostic imaging tests carried out on NHS patients in England.",
+   "id": "3c7ac1730a"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Statistics on people with a learning disability and autistic people in mental health hospitals, AT: November 2026, MHSDS: October 2026",
+   "url": "https://www.gov.uk/government/statistics/statistics-on-people-with-a-learning-disability-and-autistic-people-in-mental-health-hospitals-at-november-2026-mhsds-october-2026",
+   "published": "2026-12-17T09:30:02Z",
+   "desc": "Latest Monthly statistics from the Assuring Transformation collection and MHSDS collection.",
+   "id": "ed6e63faba"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Primary Care Network Workforce, 30 November 2026",
+   "url": "https://www.gov.uk/government/statistics/primary-care-network-workforce-30-november-2026",
+   "published": "2026-12-17T09:30:02Z",
+   "desc": "This data shows numbers and details of staff working in Primary Care Networks (PCNs).",
+   "id": "547966974b"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Maternity Services Monthly Statistics, Final September 2026, Provisional October 2026, official statistics",
+   "url": "https://www.gov.uk/government/statistics/maternity-services-monthly-statistics-final-september-2026-provisional-october-2026-official-statistics",
+   "published": "2026-12-17T09:30:02Z",
+   "desc": "Monthly publication of statistics from the Maternity Services Data Set.",
+   "id": "d34e5f10da"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Female Genital Mutilation - Quarterly Report: July to September 2026",
+   "url": "https://www.gov.uk/government/statistics/female-genital-mutilation-quarterly-report-july-to-september-2026",
+   "published": "2026-12-17T09:30:02Z",
+   "desc": "The Female Genital Mutilation (FGM) Enhanced Dataset (SCCI 2026) is a repository for individual level data collected by healthcare providers in England, including acute hospital providers, mental heal",
+   "id": "94cd4af16c"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Guidance: Newborn blood spot screening: data collection and reports",
+   "url": "https://www.gov.uk/government/publications/newborn-blood-spot-screening-data-collection-and-performance-analysis-report",
+   "published": "2026-12-14T10:06:14Z",
+   "desc": "Annual reports on data collected by the NHS Newborn Blood Spot (NBS) Screening Programme.",
+   "id": "da41fd9396"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Guidance: Screening tests for you and your baby: babies in special care units",
+   "url": "https://www.gov.uk/government/publications/screening-tests-for-you-and-your-baby-babies-in-special-care-units",
+   "published": "2026-12-10T17:00:39Z",
+   "desc": "Information about newborn screening tests for parents of babies in special care units.",
+   "id": "336bc2e0c2"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Transparency data: Baseline data: cardiovascular disease modern service framework",
+   "url": "https://www.gov.uk/government/publications/baseline-data-cardiovascular-disease-modern-service-framework",
+   "published": "2026-12-10T11:00:04Z",
+   "desc": "Baseline data for measuring progress against the 12 priority data standards.",
+   "id": "93494a55e2"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Timeliness of Acute Hospital Discharges (Discharge Ready Date) for October 2026",
+   "url": "https://www.gov.uk/government/statistics/timeliness-of-acute-hospital-discharges-discharge-ready-date-for-october-2026",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "The Discharge Ready Date (DRD) publication reports on patients that were discharged in a given month and if they were timely.",
+   "id": "5547fb69b9"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Accredited official statistics: Referral to treatment waiting times statistics for consultant-led elective care for October 2026",
+   "url": "https://www.gov.uk/government/statistics/referral-to-treatment-waiting-times-statistics-for-consultant-led-elective-care-for-october-2026",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "Information on Consultant-led Referral to Treatment waiting times, monitoring length of time from referral through to elective treatment.",
+   "id": "cae77f3722"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Accredited official statistics: A&E attendances and emergency admissions for November 2026",
+   "url": "https://www.gov.uk/government/statistics/ae-attendances-and-emergency-admissions-for-november-2026",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "Monthly A&E performance and emergency admissions for all A&E types, including Minor Injury Units and Walk-in Centres.",
+   "id": "6c96a9d506"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: NHS 111 Patient Experience Survey for April 2026 to September 2026 inclusive",
+   "url": "https://www.gov.uk/government/statistics/nhs-111-patient-experience-survey-for-april-2026-to-september-2026-inclusive",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "Follow-up surveys for users of the NHS 111 / Integrated Urgent Care service.",
+   "id": "2e6670468f"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Mixed Sex Accommodation breaches for October 2026",
+   "url": "https://www.gov.uk/government/statistics/mixed-sex-accommodation-breaches-for-october-2026",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "Number of breaches of the policy on mixed sex accommodation in relation to sleeping accommodation for the month.",
+   "id": "245dc3c5df"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Patient Safety Event Data Quarterly Publication Q2 2026/26",
+   "url": "https://www.gov.uk/government/statistics/patient-safety-event-data-quarterly-publication-q2-202626",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "We publish quarterly official statistics in development on events recorded to the Learn from Patient Safety Events (LFPSE) service. This quarterly publication is based on patient safety event records.",
+   "id": "2d9cffb617"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Accredited official statistics: Ambulance Quality Indicators Systems Indicators for November 2026",
+   "url": "https://www.gov.uk/government/statistics/ambulance-quality-indicators-systems-indicators-for-november-2026",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "Monthly information for each Ambulance Service in England on ambulance incidents including call answer, handover, and response times.",
+   "id": "7f2b61c7ef"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Venous Thromboembolism (VTE) Risk Assessment Quarterly Publication Q2 2026/27",
+   "url": "https://www.gov.uk/government/statistics/venous-thromboembolism-vte-risk-assessment-quarterly-publication-q2-202627",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "Provider level information on the number and proportion of acute hospital patient admissions (aged 16 and over) who have been risk assessed for Venous thromboembolism (VTE).",
+   "id": "d05c17c462"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Official Statistics: Integrated Urgent Care Aggregate Data Collection (IUC ADC) for October 2026 (Official statistics)",
+   "url": "https://www.gov.uk/government/statistics/integrated-urgent-care-aggregate-data-collection-iuc-adc-for-october-2026-official-statistics",
+   "published": "2026-12-10T09:30:06Z",
+   "desc": "Monthly data supporting IUC KPIs for the NHS 111 contract areas in England, summarising clinical assessment, advice and treatment.",
+   "id": "70a856ec76"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Accredited official statistics: Smoking, Drinking and Drug Use among Young People in England, 2025",
+   "url": "https://www.gov.uk/government/statistics/smoking-drinking-and-drug-use-among-young-people-in-england-2025",
+   "published": "2026-12-10T09:30:05Z",
+   "desc": "The survey report presents information on the percentage of pupils who have ever smoked, tried alcohol or taken drugs and on their regular use.",
+   "id": "e2d879d8b7"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Policy paper: Implementing the Plan to Make Work Pay and Employment Rights Act",
+   "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act",
+   "published": "2026-12-18T14:00:00Z",
+   "desc": "The updated implementation timeline for the government’s Plan to Make Work Pay and the Employment Rights Act 2025.",
+   "id": "dce337885e"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general licence (global combat air programme)",
+   "url": "https://www.gov.uk/government/publications/open-general-licence-global-combat-air-programme",
+   "published": "2026-12-18T10:52:22Z",
+   "desc": "Licence allowing use of the Global Combat Air Programme (GCAP), subject to certain conditions.",
+   "id": "8e928c1fd1"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (exports in support of Turkish Aerospace Industries TF-X programme)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-exports-in-support-of-turkish-aerospace-industries-tf-x-programme",
+   "published": "2026-12-18T10:52:04Z",
+   "desc": "Licence allowing the export or transfer of goods, software or technology for the Turkish Aerospace Industries TF-X Programme.",
+   "id": "972c4ad2af"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Transparency data: Horizon redress schemes: progress report for 2026",
+   "url": "https://www.gov.uk/government/publications/horizon-redress-schemes-progress-report-for-2026",
+   "published": "2026-12-18T10:07:17Z",
+   "desc": "Observations on progress and data in the Group Litigation Order (GLO) Scheme, the Horizon Convictions Redress Scheme (HCRS) and the Horizon Shortfall Scheme Appeals (HSSA).",
+   "id": "da09eb4211"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (certified companies)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-certified-companies",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence for the export of military goods to certified companies in the EU.",
+   "id": "173910739f"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (export after repair/replacement under warranty: military goods)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-after-repair-replacement-under-warranty-military-goods",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence for the export of military goods which have been imported into the UK for repair or replacement under warranty.",
+   "id": "44cb7e2cb0"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence software and source code for military goods",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-software-and-source-code-for-military-goods",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence allowing the export of a wide range of software and source codes for military goods.",
+   "id": "eac5b47c3e"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence: exports under the US-UK defence trade co-operation treaty",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-under-the-us-uk-defence-trade-co-operation-treaty",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence for the export or transfer of military goods or technology under the US-UK Defence Trade Co-operation Treaty from the UK to the US.",
+   "id": "116b838a18"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (military goods: collaborative project Typhoon)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-goods-collaborative-project-typhoon",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence for the export of military goods for the production, development or maintenance of Typhoon aircraft.",
+   "id": "65d1ff81d8"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (export for repair/replacement under warranty: dual-use items)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-for-repair-replacement-under-warranty-dual-use-items",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence allowing the export of dual-use items returned to the original country of import for repair or replacement under warranty.",
+   "id": "d1a407ef85"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (oil and gas exploration: dual-use items)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-oil-and-gas-exploration-dual-use-items",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence allowing the export of a range of dual-use items in support of contracts within the oil and gas industry.",
+   "id": "f61ce8b5b5"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (export for repair/replacement under warranty: military goods)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-for-repair-replacement-under-warranty-military-goods--7",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence for the export of military goods which have been imported into the UK to be returned to the original country for repair or replacement.",
+   "id": "4f1743e6d5"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence military goods: for demonstration",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-goods-for-demonstration--9",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence for the export of military goods for demonstration.",
+   "id": "55522982a5"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (exports in support of Joint Strike Fighter: F-35 Lightning II)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-exports-in-support-of-joint-strike-fighter-f-35-lightning-ii",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence allowing the export or transfer of goods, software or technology for the Joint Strike Fighter (F-35 Lightning II) (JSF) programme.",
+   "id": "5fc5f1af6c"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (military goods: A400M collaborative programme)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-goods-a400m-collaborative-programme",
+   "published": "2026-12-18T10:00:11Z",
+   "desc": "Licence allowing the export or transfer of goods, software or technology for the A400M collaborative programme.",
+   "id": "016eefbaac"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (information security items)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-information-security-items",
+   "published": "2026-12-18T10:00:10Z",
+   "desc": "Licence allowing the export of information security items.",
+   "id": "ea38096197"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (export of dual-use items to EU member states)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-of-dual-use-items-to-eu-member-states",
+   "published": "2026-12-18T10:00:10Z",
+   "desc": "Licence for the export of of dual-use items to EU member states.",
+   "id": "3c8f8f4bcf"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (PCBs and components for dual-use items)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-pcbs-and-components-for-dual-use-items",
+   "published": "2026-12-18T10:00:10Z",
+   "desc": "Licence allowing the export or transfer of printed circuit boards (PCBs) and components for dual-use goods.",
+   "id": "d200e4ad64"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence PCBs and components for military goods",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-pcbs-and-components-for-military-goods",
+   "published": "2026-12-18T10:00:10Z",
+   "desc": "Licence allowing the export or transfer of printed circuit boards (PCBs) and components for military goods.",
+   "id": "f85cf501b5"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Open general export licence (military components)",
+   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-components",
+   "published": "2026-12-18T10:00:10Z",
+   "desc": "Licence for the export of military components intended for use as parts of equipment previously supplied under licence.",
+   "id": "47cff9387d"
+  }
+ ]
+}

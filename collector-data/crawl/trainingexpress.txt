@@ -1,4 +1,4 @@
-BRAND	trainingexpress.org.uk	index:200	courses:3934	posts:621
+BRAND	trainingexpress.org.uk	index:200	courses:3934	posts:623
 H	course-sitemap.xml	200	201
 H	course-sitemap10.xml	200	197
 H	course-sitemap11.xml	200	200
@@ -22,7 +22,7 @@ H	course-sitemap9.xml	200	200
 H	post-sitemap.xml	200	200
 H	post-sitemap2.xml	200	200
 H	post-sitemap3.xml	200	198
-H	post-sitemap4.xml	200	24
+H	post-sitemap4.xml	200	26
 N	cyber-awareness:c	3
 N	gdpr-staff:c	66
 N	gdpr-staff:b	1

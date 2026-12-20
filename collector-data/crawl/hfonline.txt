@@ -1,4 +1,4 @@
-BRAND	uk.hfonline.org	index:200	courses:4153	posts:367
+BRAND	uk.hfonline.org	index:200	courses:4153	posts:382
 H	bundle_course-sitemap.xml	200	11
 H	course-sitemap.xml	200	201
 H	course-sitemap10.xml	200	199
@@ -22,7 +22,7 @@ H	course-sitemap7.xml	200	200
 H	course-sitemap8.xml	200	198
 H	course-sitemap9.xml	200	200
 H	post-sitemap.xml	200	201
-H	post-sitemap2.xml	200	167
+H	post-sitemap2.xml	200	182
 N	cyber-awareness:c	2
 N	gdpr-staff:c	14
 N	agentic-ai:c	3
@@ -48,6 +48,7 @@ N	stroke-signs:c	75
 N	ai-chatbots-children:c	23
 N	ai-marketing:c	30
 N	ai-in-healthcare:c	1
+N	ai-in-healthcare:b	1
 N	ai-in-healthcare:s2	1
 N	idea-adhd-autism-support:c	25
 N	idea-ai-for-health-professionals:c	1
@@ -165,6 +166,7 @@ Q	ai-marketing:c	/course/digital-skills-digital-marketing/	11.85	200	1	1	course	
 Q	ai-marketing:c	/course/digital-marketing-6/	11.85	200	1	1	course	0		Digital Marketing	
 Q	ai-marketing:c	/course/digital-marketing-5/	11.85	200	1	1	course	0		Digital Marketing - Academy for Health & Fitness	
 Q	ai-in-healthcare:c	/course/ai-in-healthcare-course-online/	21.75	200	1	1	course	0		AI in Healthcare Course Online	og-differs
+Q	ai-in-healthcare:b	/ai-in-healthcare-and-social-care/	21.70	200	1	1	post	0	2026-12-19	AI in Healthcare and Social Care: A Complete Guide	
 Q	ai-in-healthcare:s2	/the-role-of-gdpr-in-protecting-patient-data-in-health-and-social-care/	11.40	200	1	1	post	0	2025-03-28	GDPR in Health and Social Care: What You Should Know	og-differs
 Q	idea-adhd-autism-support:c	/course/understanding-autism-adhd-awareness/	19.80	200	1	1	course	0		Understanding Autism & ADHD Awareness	
 Q	idea-ai-for-health-professionals:c	/course/ai-in-healthcare-course-online/	21.75	200	1	1	course	0		AI in Healthcare Course Online	og-differs

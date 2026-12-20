@@ -1,11 +1,13 @@
-BRAND	theteacherstraining.com	index:200	courses:1229	posts:90
+BRAND	theteacherstraining.com	index:200	courses:1246	posts:93
 H	course-sitemap.xml	200	1001
-H	course-sitemap2.xml	200	229
-H	post-sitemap.xml	200	91
+H	course-sitemap2.xml	200	246
+H	post-sitemap.xml	200	94
 N	cyber-awareness:c	1
+N	cyber-awareness:s3	1
 N	gdpr-staff:c	8
+N	gdpr-staff:s2	1
 N	ai-teachers:b	2
-N	ect-induction:c	70
+N	ect-induction:c	73
 N	ect-induction:b	7
 N	ect-induction:s1	3
 N	ect-induction:s2	1
@@ -42,7 +44,7 @@ N	news-2c19ee1a83:c	3
 N	news-2eef5e54d0:c	2
 N	news-2fe628f83e:c	2
 N	news-32b613c360:c	23
-N	news-349cb54798:c	35
+N	news-349cb54798:c	38
 N	news-3aeade938f:c	2
 N	news-4be900d8df:c	4
 N	news-4c4ae514ee:c	8
@@ -71,9 +73,11 @@ N	news-e390ab9a34:c	8
 N	news-e9ee0c86ad:c	14
 N	news-eb4d4ec072:c	1
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
+Q	cyber-awareness:s3	/data-breach-in-schools/	16.80	200	1	1	post	0	2026-12-19	Data Breach in Schools: What to Do in the First 72 Hours	
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training • The Teachers Training	
 Q	gdpr-staff:c	/course/gdpr-training-for-teachers/	21.80	200	1	1	course	0		GDPR Training for Teachers • The Teachers Training	
 Q	gdpr-staff:c	/course/gdpr-training-for-schools/	21.80	200	1	1	course	0		GDPR Training for Schools • The Teachers Training	
+Q	gdpr-staff:s2	/subject-access-request-school/	11.80	200	1	1	post	0	2026-12-19	Subject Access Requests in Schools: How to Respond	
 Q	ai-teachers:b	/ai-in-the-classroom-supercharging-teachers-with-powerful-tools/	23.55	200	1	1	post	0	2024-04-18	AI in the Classroom: Supercharging Teachers with Powerful Tools • The Teachers Training	
 Q	ai-teachers:b	/chatgpt-astra-for-teachers/	11.80	200	1	1	post	0	2026-12-17	ChatGPT Astra for Teachers: UK Cost, DfE Rules & 12 Uses	
 Q	ect-induction:c	/course/classroom-management-training-for-teachers/	10.75	200	1	1	course	0		Classroom Management Training for Teachers • The Teachers Training	

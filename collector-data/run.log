@@ -1,10 +1,10 @@
-news ok bbc-tech 18
-news ok guardian-tech 25
+news ok bbc-tech 17
+news ok guardian-tech 24
 news ok register 50
 news ok computer-weekly 20
 news ok ncsc 1
 news ok gov-dfe 20
-news ok gov-dsit 11
+news ok gov-dsit 10
 news ok gov-skills-england 6
 news ok gov-ofqual 20
 news FAILED fe-week HTTP 403
@@ -13,7 +13,7 @@ news ok techcrunch 20
 news ok the-verge 10
 news ok ars-technica 20
 news ok mit-tech-review 10
-news ok openai-news 36
+news ok openai-news 35
 news ok microsoft-blog 1
 news ok aws-news 1
 news ok edsurge 14
@@ -25,24 +25,23 @@ news ok hr-dive 10
 news ok gov-cqc 1
 news ok gov-nhse 20
 news ok gov-dbt 20
-news images 0 saved, 0 without image
+news images 11 saved, 12 without image
 competitor images 0 saved, 0 without image
-crawl ok Janets {'index': 200, 'files': 21, 'failed_files': [], 'courses': 3581, 'posts': 229, 'verified_pages': 78}
-crawl ok One Education {'index': 200, 'files': 36, 'failed_files': [], 'courses': 6089, 'posts': 962, 'verified_pages': 100}
-crawl ok Apex Learning {'index': 200, 'files': 18, 'failed_files': [], 'courses': 3190, 'posts': 300, 'verified_pages': 76}
-crawl ok HF Online {'index': 200, 'files': 24, 'failed_files': [], 'courses': 4153, 'posts': 367, 'verified_pages': 80}
-crawl ok Alpha Academy {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2516, 'posts': 444, 'verified_pages': 78}
-crawl ok Teachers Training {'index': 200, 'files': 3, 'failed_files': [], 'courses': 1229, 'posts': 90, 'verified_pages': 58}
+crawl ok Janets {'index': 200, 'files': 21, 'failed_files': [], 'courses': 3581, 'posts': 234, 'verified_pages': 78}
+crawl ok One Education {'index': 200, 'files': 36, 'failed_files': [], 'courses': 6089, 'posts': 963, 'verified_pages': 100}
+crawl ok Apex Learning {'index': 200, 'files': 18, 'failed_files': [], 'courses': 3190, 'posts': 301, 'verified_pages': 76}
+crawl ok HF Online {'index': 200, 'files': 24, 'failed_files': [], 'courses': 4153, 'posts': 382, 'verified_pages': 81}
+crawl ok Alpha Academy {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2520, 'posts': 447, 'verified_pages': 78}
+crawl ok Teachers Training {'index': 200, 'files': 3, 'failed_files': [], 'courses': 1246, 'posts': 93, 'verified_pages': 60}
 crawl ok John Academy {'index': 200, 'files': 5, 'failed_files': [], 'courses': 3177, 'posts': 484, 'verified_pages': 78}
 crawl ok NextGen Learning {'index': 200, 'files': 12, 'failed_files': [], 'courses': 1957, 'posts': 383, 'verified_pages': 92}
-crawl ok StudyHub {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2927, 'posts': 261, 'verified_pages': 75}
+crawl ok StudyHub {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2927, 'posts': 263, 'verified_pages': 75}
 crawl ok IOMH {'index': 200, 'files': 4, 'failed_files': [], 'courses': 2366, 'posts': 185, 'verified_pages': 72}
-crawl ok Thames College {'index': 200, 'files': 7, 'failed_files': [], 'courses': 5583, 'posts': 612, 'verified_pages': 83}
+crawl ok Thames College {'index': 200, 'files': 7, 'failed_files': [], 'courses': 5583, 'posts': 614, 'verified_pages': 83}
 crawl ok Coursegate {'index': 200, 'files': 11, 'failed_files': [], 'courses': 1860, 'posts': 148, 'verified_pages': 68}
 crawl ok Skill Up {'index': 200, 'files': 5, 'failed_files': [], 'courses': 3746, 'posts': 203, 'verified_pages': 77}
-crawl ok Cambridge Open Academy {'index': 200, 'files': 3, 'failed_files': ['course-sitemap.xml'], 'courses': 312, 'posts': 36, 'verified_pages': 37}
+crawl ok Cambridge Open Academy {'index': 200, 'files': 3, 'failed_files': ['course-sitemap.xml'], 'courses': 312, 'posts': 38, 'verified_pages': 37}
 crawl ok LIBM {'index': 200, 'files': 3, 'failed_files': [], 'courses': 1077, 'posts': 57, 'verified_pages': 61}
-crawl ok Training Express {'index': 200, 'files': 24, 'failed_files': [], 'courses': 3934, 'posts': 621, 'verified_pages': 96}
-trends 36 ok of 36
+crawl ok Training Express {'index': 200, 'files': 24, 'failed_files': [], 'courses': 3934, 'posts': 623, 'verified_pages': 96}
 trending [{'geo': 'GB', 'status': 'ok', 'items': 10}, {'geo': 'US', 'status': 'ok', 'items': 10}, {'geo': 'IN', 'status': 'ok', 'items': 10}, {'geo': 'AU', 'status': 'ok', 'items': 10}, {'geo': 'CA', 'status': 'ok', 'items': 10}]
 rising 12 of 12

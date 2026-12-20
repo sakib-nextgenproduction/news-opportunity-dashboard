@@ -1,15 +1,15 @@
 {
- "collected_at": "2026-12-19T08:29:54+00:00",
+ "collected_at": "2026-12-20T06:16:05+00:00",
  "source_runs": [
   {
    "source": "bbc-tech",
    "status": "ok",
-   "items_in_window": 18
+   "items_in_window": 17
   },
   {
    "source": "guardian-tech",
    "status": "ok",
-   "items_in_window": 25
+   "items_in_window": 24
   },
   {
    "source": "register",
@@ -34,7 +34,7 @@
   {
    "source": "gov-dsit",
    "status": "ok",
-   "items_in_window": 11
+   "items_in_window": 10
   },
   {
    "source": "gov-skills-england",
@@ -79,7 +79,7 @@
   {
    "source": "openai-news",
    "status": "ok",
-   "items_in_window": 36
+   "items_in_window": 35
   },
   {
    "source": "microsoft-blog",
@@ -138,6 +138,22 @@
   }
  ],
  "items": [
+  {
+   "src": "bbc-tech",
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+   "published": "2026-12-20T00:40:33Z",
+   "desc": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "id": "d4790e1f4a"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+   "published": "2026-12-19T23:05:29Z",
+   "desc": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+   "id": "f3ebdae91b"
+  },
   {
    "src": "bbc-tech",
    "title": "007 will return - James Bond game sequel revealed to be in the works",
@@ -228,22 +244,6 @@
   },
   {
    "src": "bbc-tech",
-   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-   "published": "2026-12-17T02:23:09Z",
-   "desc": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-   "id": "107786b0f1"
-  },
-  {
-   "src": "bbc-tech",
-   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
-   "published": "2026-12-17T01:19:32Z",
-   "desc": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-   "id": "c15cad6f2d"
-  },
-  {
-   "src": "bbc-tech",
    "title": "Tech Life",
    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0",
    "published": "2026-12-15T21:00:00Z",
@@ -273,14 +273,6 @@
    "published": "2026-12-12T01:00:00Z",
    "desc": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
    "id": "f1c33b68d3"
-  },
-  {
-   "src": "bbc-tech",
-   "title": "Tech Now",
-   "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw",
-   "published": "2026-12-05T01:00:17Z",
-   "desc": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
-   "id": "0273fb5776"
   },
   {
    "src": "guardian-tech",
@@ -340,35 +332,43 @@
   },
   {
    "src": "guardian-tech",
-   "title": "Anthropic paid UK staff £1.2m on average last year",
-   "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
-   "published": "2026-12-18T14:57:29Z",
-   "desc": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in ",
-   "id": "c6dacd8825"
+   "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+   "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+   "published": "2026-12-19T17:00:41Z",
+   "desc": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, acc",
+   "id": "0a5d666f9e"
   },
   {
    "src": "guardian-tech",
-   "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
-   "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
-   "published": "2026-12-17T12:02:40Z",
-   "desc": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is ",
-   "id": "f9bde77221"
+   "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+   "published": "2026-12-19T14:00:39Z",
+   "desc": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a mo",
+   "id": "e63e72b3b6"
   },
   {
    "src": "guardian-tech",
-   "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-   "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
-   "published": "2026-12-16T19:09:31Z",
-   "desc": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade regul",
-   "id": "0f0c0fb8eb"
+   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+   "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+   "published": "2026-12-19T14:00:38Z",
+   "desc": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choos",
+   "id": "eec795efd1"
   },
   {
    "src": "guardian-tech",
-   "title": "Meta planned to scan and destroy books to train AI systems, documents show",
-   "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
-   "published": "2026-12-16T18:39:55Z",
-   "desc": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artifici",
-   "id": "89e5c34f5b"
+   "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "published": "2026-12-18T19:37:05Z",
+   "desc": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading ",
+   "id": "1f345144a9"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "‘It’s me but not me’: can AI give good beauty advice?",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+   "published": "2026-12-19T12:00:38Z",
+   "desc": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my pho",
+   "id": "df45eb8221"
   },
   {
    "src": "guardian-tech",
@@ -396,14 +396,6 @@
   },
   {
    "src": "guardian-tech",
-   "title": "The 16 best gifts for minimalists who don’t need more clutter – from a slim backpack to better bath towels",
-   "url": "https://www.theguardian.com/thefilter-us/2026/dec/02/best-holiday-gifts-ideas-minimalists",
-   "published": "2026-12-16T15:19:12Z",
-   "desc": "From a sleek laptop backpack to the only knife set you need, these gifts will replace inferior alternatives – and last for years The best holiday gifts – tested by the Guardian Stuck on what to gift? ",
-   "id": "ead0df7eaa"
-  },
-  {
-   "src": "guardian-tech",
    "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
    "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
    "published": "2026-12-17T14:00:42Z",
@@ -425,14 +417,6 @@
    "published": "2026-12-11T11:00:04Z",
    "desc": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them? The",
    "id": "43cc46385e"
-  },
-  {
-   "src": "guardian-tech",
-   "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
-   "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-   "published": "2026-12-04T22:13:48Z",
-   "desc": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US",
-   "id": "16be707787"
   },
   {
    "src": "guardian-tech",
@@ -481,6 +465,22 @@
    "published": "2026-12-11T12:30:05Z",
    "desc": "Relive the excitement of Zelda through fresh eyes, build a Pokémon paradise, dance like only your family’s watching and get snap happy with Bluey There’s nothing quite like getting a video game for Ch",
    "id": "2d89c181f9"
+  },
+  {
+   "src": "register",
+   "title": "Never-before-seen cyberweapon used in US water system attacks",
+   "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+   "published": "2026-12-19T10:39:00Z",
+   "desc": "Turntag is the tenth known strain of ICS malware",
+   "id": "6e2189de4b"
+  },
+  {
+   "src": "register",
+   "title": "British space worms splash down to help long-term space missions",
+   "url": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
+   "published": "2026-12-19T09:19:00Z",
+   "desc": "Tiny wrigglers return from ISS as part of UK project to help improve human health in space flight",
+   "id": "57b1d0a4f6"
   },
   {
    "src": "register",
@@ -865,22 +865,6 @@
    "published": "2026-12-16T16:00:00Z",
    "desc": "Offering promises to squeeze more than 1,600 tok/s from Meta's Muse Spark Open model by making long-time rivals play nice",
    "id": "1636ef3715"
-  },
-  {
-   "src": "register",
-   "title": "Autonomy for the Europeans: ESA given the go for astro launching",
-   "url": "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972",
-   "published": "2026-12-16T14:44:00Z",
-   "desc": "European Space Agency clambers into the pilot's seat. Or at least starts thinking about it",
-   "id": "031863304c"
-  },
-  {
-   "src": "register",
-   "title": "Microsoft extends classic Outlook's life support to at least 2035",
-   "url": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
-   "published": "2026-12-16T14:00:00Z",
-   "desc": "Automatic migration shelved as Redmond insists new client enjoys 'strong adoption'",
-   "id": "a4033fb4e2"
   },
   {
    "src": "computer-weekly",
@@ -1291,14 +1275,6 @@
    "id": "799407038b"
   },
   {
-   "src": "gov-dsit",
-   "title": "Transparency data: GDS Responsible AI Advisory Panel: meeting summaries",
-   "url": "https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries",
-   "published": "2026-12-04T09:30:01Z",
-   "desc": "Summary of the meetings for the GDS Responsible AI Advisory Panel.",
-   "id": "548226b44d"
-  },
-  {
    "src": "gov-skills-england",
    "title": "Research: Exploring skills needs in England: a qualitative study",
    "url": "https://www.gov.uk/government/publications/exploring-skills-needs-in-england-a-qualitative-study",
@@ -1652,6 +1628,46 @@
   },
   {
    "src": "techcrunch",
+   "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+   "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+   "published": "2026-12-19T21:26:42Z",
+   "desc": "NYC passed a separate ban on December 12.",
+   "id": "bf7e826993"
+  },
+  {
+   "src": "techcrunch",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "published": "2026-12-19T20:43:28Z",
+   "desc": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "id": "ec58ed4a7e"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "published": "2026-12-19T20:05:57Z",
+   "desc": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "id": "a064e79973"
+  },
+  {
+   "src": "techcrunch",
+   "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+   "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+   "published": "2026-12-19T18:00:00Z",
+   "desc": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+   "id": "ff3b62ea32"
+  },
+  {
+   "src": "techcrunch",
+   "title": "The best gadgets to make traveling easier this holiday season",
+   "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+   "published": "2026-12-19T17:23:18Z",
+   "desc": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+   "id": "b0ef875cf3"
+  },
+  {
+   "src": "techcrunch",
    "title": "Cybersecurity leaders are not alright",
    "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
    "published": "2026-12-19T02:45:00Z",
@@ -1771,44 +1787,52 @@
    "id": "6ee19beacb"
   },
   {
-   "src": "techcrunch",
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-   "published": "2026-12-17T20:52:29Z",
-   "desc": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-   "id": "1671aa9739"
+   "src": "the-verge",
+   "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+   "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+   "published": "2026-12-19T18:00:00Z",
+   "desc": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite",
+   "id": "996c5552ab"
   },
   {
-   "src": "techcrunch",
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "published": "2026-12-17T19:55:41Z",
-   "desc": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-   "id": "25955f3191"
+   "src": "the-verge",
+   "title": "The Verge’s 2026 holiday gift guide for kids",
+   "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+   "published": "2026-12-19T15:00:00Z",
+   "desc": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a h",
+   "id": "55036d1e03"
   },
   {
-   "src": "techcrunch",
-   "title": "Small pipes could be a big business — if Autofac can automate it",
-   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "published": "2026-12-17T19:30:32Z",
-   "desc": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig in",
-   "id": "4dbfecb42e"
+   "src": "the-verge",
+   "title": "The year AI got better, and the backlash got worse",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "published": "2026-12-19T15:00:00Z",
+   "desc": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
+   "id": "62ac0a4ffa"
   },
   {
-   "src": "techcrunch",
-   "title": "Google Finance lands on iPhone with a dedicated iOS app",
-   "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-   "published": "2026-12-17T19:01:29Z",
-   "desc": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
-   "id": "b097f8584a"
+   "src": "the-verge",
+   "title": "Of course AI can’t make GTA VI",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "published": "2026-12-19T14:00:00Z",
+   "desc": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the",
+   "id": "e6d959b1ae"
   },
   {
-   "src": "techcrunch",
-   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "published": "2026-12-17T18:29:37Z",
-   "desc": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-   "id": "76c0668f7f"
+   "src": "the-verge",
+   "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+   "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+   "published": "2026-12-19T14:00:00Z",
+   "desc": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings'",
+   "id": "38918de659"
+  },
+  {
+   "src": "the-verge",
+   "title": "Our favorite Installer things of 2026",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "published": "2026-12-19T13:00:00Z",
+   "desc": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installe",
+   "id": "628588c4c4"
   },
   {
    "src": "the-verge",
@@ -1843,52 +1867,20 @@
    "id": "b600dea643"
   },
   {
-   "src": "the-verge",
-   "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-   "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-   "published": "2026-12-18T15:21:38Z",
-   "desc": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest ",
-   "id": "230d346136"
+   "src": "ars-technica",
+   "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+   "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+   "published": "2026-12-19T21:46:30Z",
+   "desc": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+   "id": "4f524aab29"
   },
   {
-   "src": "the-verge",
-   "title": "007 First Light is getting a sequel",
-   "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-   "published": "2026-12-18T15:18:04Z",
-   "desc": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-u",
-   "id": "64d72d9932"
-  },
-  {
-   "src": "the-verge",
-   "title": "The Snap Specs are a disaster",
-   "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-   "published": "2026-12-18T14:39:32Z",
-   "desc": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy the",
-   "id": "bd27f92cf1"
-  },
-  {
-   "src": "the-verge",
-   "title": "The first live-action Zelda movie footage is coming next week",
-   "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-   "published": "2026-12-18T14:21:39Z",
-   "desc": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action L",
-   "id": "1ad46f1099"
-  },
-  {
-   "src": "the-verge",
-   "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-   "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-   "published": "2026-12-18T14:18:28Z",
-   "desc": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements comin",
-   "id": "f32d97a58e"
-  },
-  {
-   "src": "the-verge",
-   "title": "Silksong’s first expansion feels like a grand pirate adventure",
-   "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-   "published": "2026-12-18T14:00:00Z",
-   "desc": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using",
-   "id": "33d54d62b1"
+   "src": "ars-technica",
+   "title": "Trump aims to cement lax methane rules for oil and gas",
+   "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+   "published": "2026-12-19T12:15:32Z",
+   "desc": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+   "id": "99610d5858"
   },
   {
    "src": "ars-technica",
@@ -2033,22 +2025,6 @@
    "published": "2026-12-17T19:51:27Z",
    "desc": "Memory production for Apple's in-house modems is expected to begin in 2028.",
    "id": "edbdef6c79"
-  },
-  {
-   "src": "ars-technica",
-   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-   "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-   "published": "2026-12-17T19:18:22Z",
-   "desc": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-   "id": "d2aa08076f"
-  },
-  {
-   "src": "ars-technica",
-   "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-   "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-   "published": "2026-12-17T18:46:25Z",
-   "desc": "TikTok plans to appeal the Digital Services Act ruling.",
-   "id": "31d6cf9652"
   },
   {
    "src": "mit-tech-review",
@@ -2411,14 +2387,6 @@
    "id": "819f28e69b"
   },
   {
-   "src": "openai-news",
-   "title": "Expanding AI access for California’s public servants",
-   "url": "https://openai.com/index/expanding-ai-access-california-government",
-   "published": "2026-12-04T16:00:00Z",
-   "desc": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-   "id": "9d20888656"
-  },
-  {
    "src": "microsoft-blog",
    "title": "AI safety can’t wait—We need bold action now to protect the public",
    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
@@ -2545,6 +2513,14 @@
    "published": "2026-12-07T00:00:00Z",
    "desc": "Sponsored by Intel. How modular OPS technology turns front-of-room displays into standardized, upgradable classroom hubs — simplifying IT management and extending hardware ...",
    "id": "e7d0bfdd6f"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "Would Anyone Finish Your eLearning If Nobody Chased Them?",
+   "url": "https://elearningindustry.com/would-anyone-finish-your-elearning-if-nobody-chased-them",
+   "published": "2026-12-19T12:00:40Z",
+   "desc": "When the answer to almost any workplace question is a few seconds away, a learning module has to offer something an answer cannot. Here is a four-question test for deciding which of your courses deser",
+   "id": "21296f488a"
   },
   {
    "src": "elearning-industry",
@@ -2737,14 +2713,6 @@
    "published": "2026-12-10T20:00:00Z",
    "desc": "How can you measure training impact beyond completion rates and demonstrate that learning has made a meaningful difference? This eBook by Kashida introduces a six-step framework with practical tools t",
    "id": "be9d56f372"
-  },
-  {
-   "src": "elearning-industry",
-   "title": "Designing VR Safety Scenarios That Train Decisions, Not Just Steps",
-   "url": "https://elearningindustry.com/designing-vr-safety-scenarios-that-train-decisions-not-just-steps",
-   "published": "2026-12-10T16:00:05Z",
-   "desc": "Most VR safety modules teach people to follow steps, but incidents happen when someone has to make a call the procedure did not anticipate. Five research-backed design choices turn a VR walkthrough in",
-   "id": "9be23a12dd"
   },
   {
    "src": "class-central",
