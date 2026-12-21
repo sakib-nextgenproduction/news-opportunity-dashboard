@@ -1,9 +1,9 @@
-BRAND	www.johnacademy.co.uk	index:200	courses:3177	posts:484
+BRAND	www.johnacademy.co.uk	index:200	courses:3177	posts:486
 H	course-sitemap.xml	200	1001
 H	course-sitemap2.xml	200	999
 H	course-sitemap3.xml	200	1000
 H	course-sitemap4.xml	200	178
-H	post-sitemap.xml	200	485
+H	post-sitemap.xml	200	487
 N	cyber-awareness:c	2
 N	gdpr-staff:c	7
 N	gdpr-staff:s4	1

@@ -1,0 +1,464 @@
+{
+ "checked_on": "2026-12-21",
+ "method": {
+  "trends": "Google Trends via the Trends site's own data feed in Chrome. UK (geo=GB), web search, past 12 months, weekly relative interest 0-100 for the suggestion keyword alone. Relative interest is not search volume and cannot pass the BLOG-CLUSTERS.md volume gate.",
+  "serp": "google.co.uk, gl=uk, hl=en-GB, signed-in personal Chrome profile (results may be lightly personalised). Top organic results, People Also Ask and AI Overview presence captured for the pillar keyword."
+ },
+ "keywords": {
+  "cyber-awareness": {
+   "trend_kw": "cyber security awareness",
+   "weeks": 52,
+   "avg12m": 19,
+   "last4w": 25,
+   "prior": 19,
+   "zero_weeks": 33,
+   "trends_checked_on": "2026-12-21",
+   "serp_kw": "cyber security awareness",
+   "aio": true,
+   "top": [
+    "cybersecurityawareness.co.uk",
+    "trendmicro.com",
+    "justcybersecurity.co.uk",
+    "spanning.com",
+    "ncsc.gov.uk",
+    "fortinet.com",
+    "pecb.com",
+    "mimecast.com"
+   ],
+   "paa": [
+    "What do you mean by cybersecurity awareness?",
+    "What are five types of cyber security?",
+    "What is the theme for cyber awareness Month in 2026?",
+    "What is cyber security 10 points?"
+   ],
+   "note": "Mixed SERP of vendor definitions and UK training providers; informational intent confirmed. No portfolio brand in the top 8.",
+   "serp_checked_on": "2026-12-17"
+  },
+  "gdpr-staff": {
+   "trend_kw": "GDPR training for staff",
+   "weeks": 52,
+   "avg12m": 4,
+   "last4w": 48,
+   "prior": 0,
+   "zero_weeks": 50,
+   "trends_checked_on": "2026-12-21",
+   "serp_kw": "UK GDPR explained",
+   "aio": true,
+   "top": [
+    "gov.uk",
+    "knowsley.gov.uk",
+    "ico.org.uk",
+    "gdprsummary.com",
+    "twobirds.com",
+    "schoolleaders.thekeysupport.com",
+    "legalsolutions.thomsonreuters.co.uk",
+    "gdpradvisor.co.uk"
+   ],
+   "paa": [
+    "What are the 7 principles of UK GDPR?",
+    "What are the 8 privacy principles?",
+    "What are the 8 basic rights of GDPR?",
+    "What's the difference between UK GDPR and EU GDPR?"
+   ],
+   "note": "Official and legal sites dominate the informational SERP (gov.uk, ICO, law firms). A plain explainer will struggle; prefer the practical staff angle and the course page.",
+   "serp_checked_on": "2026-12-17"
+  },
+  "copilot-work": {
+   "trend_kw": "Microsoft Copilot training",
+   "weeks": 52,
+   "avg12m": 27,
+   "last4w": 7,
+   "prior": 29,
+   "zero_weeks": 27,
+   "trends_checked_on": "2026-12-21",
+   "serp_kw": "Microsoft Copilot guide",
+   "aio": true,
+   "top": [
+    "learn.microsoft.com",
+    "support.microsoft.com",
+    "support.microsoft.com",
+    "support.microsoft.com",
+    "adoption.microsoft.com",
+    "theaiacademy.com",
+    "nbold.com"
+   ],
+   "paa": [
+    "How to properly use Microsoft Copilot?",
+    "Is Copilot better than ChatGPT?",
+    "How does Microsoft Copilot work?",
+    "How can I learn about Microsoft Copilot?"
+   ],
+   "note": "Microsoft's own pages hold five of the top seven results. Avoid the generic 'guide' angle; a task-based UK workplace angle (for example Copilot prompts for office tasks) is more winnable.",
+   "serp_checked_on": "2026-12-17"
+  },
+  "agentic-ai": {
+   "trend_kw": "what is agentic AI",
+   "weeks": 52,
+   "avg12m": 43,
+   "last4w": 26,
+   "prior": 45,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-21",
+   "serp_kw": "agentic AI",
+   "aio": true,
+   "top": [
+    "agentic.ai",
+    "cloud.google.com",
+    "mitsloan.mit.edu",
+    "ibm.com",
+    "gov.uk",
+    "en.wikipedia.org",
+    "salesforce.com",
+    "hai.stanford.edu"
+   ],
+   "paa": [
+    "What is actually agentic AI?",
+    "Is ChatGPT an agentic AI?",
+    "What's the difference between generative AI and agentic AI?",
+    "Is Gemini Genai or agentic AI?"
+   ],
+   "note": "Big-brand and academic SERP (Google, IBM, MIT, Stanford, gov.uk). High competition; target the comparison questions from People Also Ask as supporting posts.",
+   "serp_checked_on": "2026-12-17"
+  },
+  "ai-teachers": {
+   "trend_kw": "AI for teachers",
+   "weeks": 52,
+   "avg12m": 47,
+   "last4w": 24,
+   "prior": 49,
+   "zero_weeks": 1,
+   "trends_checked_on": "2026-12-21",
+   "serp_kw": "AI for teachers",
+   "aio": true,
+   "top": [
+    "nextgenlearning.org.uk",
+    "teachertoolkit.co.uk",
+    "aiforteachers.ai",
+    "eduaide.ai",
+    "magicschool.ai",
+    "educationhub.blog.gov.uk",
+    "canva.com",
+    "edu.google.com"
+   ],
+   "paa": [
+    "What is the best AI for teachers?",
+    "How is AI used for teachers?",
+    "Did Bill Gates say AI will replace teachers?",
+    "What are the 7 main types of AI?"
+   ],
+   "note": "NextGen Learning ranks first in Google UK. Protect and update that page rather than publishing a competing post on another brand. The recent dip is consistent with the December school holiday.",
+   "portfolio_ranking": [
+    {
+     "brand": "NextGen Learning",
+     "position": 1,
+     "title": "Top 10 AI Tools for Teachers: Best AI Teaching Tools for Lesson"
+    }
+   ],
+   "serp_checked_on": "2026-12-17"
+  },
+  "ect-induction": {
+   "trend_kw": "early career teacher induction",
+   "weeks": 0,
+   "avg12m": null,
+   "last4w": null,
+   "prior": null,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-21",
+   "serp_kw": "ECT induction",
+   "aio": false,
+   "top": [
+    "gov.uk",
+    "assets.publishing.service.gov.uk",
+    "eani.org.uk",
+    "getintoteaching.education.gov.uk",
+    "cobis.org.uk",
+    "engage-education.com",
+    "saffronteachingschoolhub.net",
+    "neu.org.uk"
+   ],
+   "paa": [
+    "Do you have to do ECT after PGCE?",
+    "How long is the statutory induction period for early career teachers (ECTs)?",
+    "Can I teach abroad as an ECT student?",
+    "Which is better, PGCE or QTS?"
+   ],
+   "note": "Google Trends returned no UK data for the long phrase. The SERP is dominated by official and sector bodies; win the practical questions (PGCE vs QTS, induction length) rather than the head term.",
+   "serp_checked_on": "2026-12-17"
+  },
+  "post-quantum": {
+   "trend_kw": "post quantum cryptography",
+   "weeks": 52,
+   "avg12m": 6,
+   "last4w": 38,
+   "prior": 3,
+   "zero_weeks": 32,
+   "trends_checked_on": "2026-12-21",
+   "serp_kw": "post-quantum cryptography",
+   "aio": true,
+   "top": [
+    "ncsc.gov.uk",
+    "en.wikipedia.org",
+    "csrc.nist.gov",
+    "cloud.google.com",
+    "cloudflare.com",
+    "post-quantum.com",
+    "security.gov.uk",
+    "anthropic.com"
+   ],
+   "paa": [
+    "What is post-quantum cryptographic?",
+    "Who are the leaders in PQC?",
+    "Is PQC a replacement for AES?",
+    "Is RSA still used today?"
+   ],
+   "note": "Sparse but recently rising UK interest. Authority-heavy SERP (NCSC, NIST, Cloudflare). Supports a small waitlist test, not a large content push.",
+   "serp_checked_on": "2026-12-17"
+  },
+  "incident-response": {
+   "trend_kw": "cyber incident response plan",
+   "weeks": 52,
+   "avg12m": 3,
+   "last4w": 44,
+   "prior": 0,
+   "zero_weeks": 50,
+   "trends_checked_on": "2026-12-21",
+   "serp_kw": "incident response plan",
+   "aio": true,
+   "top": [
+    "cisa.gov",
+    "microsoft.com",
+    "cisco.com",
+    "wiz.io",
+    "gov.uk",
+    "paloaltonetworks.co.uk",
+    "securitymetrics.com",
+    "cloud.google.com"
+   ],
+   "paa": [
+    "What is an incident response plan?",
+    "What are P1, P2, P3, and P4 incidents?",
+    "What are the 5 steps to incident response?"
+   ],
+   "note": "Vendor and government pages lead; several mention templates. A UK SME-specific angle is the opening.",
+   "serp_checked_on": "2026-12-17"
+  },
+  "ai-course": {
+   "trend_kw": "artificial intelligence course",
+   "weeks": 52,
+   "avg12m": 44,
+   "last4w": 6,
+   "prior": 47,
+   "zero_weeks": 8,
+   "trends_checked_on": "2026-12-21",
+   "serp_kw": "AI career change",
+   "aio": true,
+   "top": [
+    "abmagazine.accaglobal.com",
+    "coursera.org",
+    "globalsolutionservices.co.uk",
+    "simplilearn.com",
+    "itcareerswitch.co.uk",
+    "jobcentreguide.co.uk",
+    "founderz.com",
+    "uselearnai.com"
+   ],
+   "paa": [
+    "How is AI changing careers?",
+    "Which career will be replaced by AI?",
+    "What career is Gen Z most interested in?",
+    "Will AI replace 80% of jobs?"
+   ],
+   "note": "Course-search interest fell sharply in the last four weeks; check again in January before investing (December dip likely). The career-change SERP is fragmented and winnable.",
+   "serp_checked_on": "2026-12-17"
+  },
+  "data-centre-technician": {
+   "trend_kw": "data centre technician",
+   "weeks": 52,
+   "avg12m": 1,
+   "last4w": 12,
+   "prior": 0,
+   "zero_weeks": 50,
+   "trends_checked_on": "2026-12-21",
+   "serp_kw": "data centre technician",
+   "aio": true,
+   "top": [
+    "cnet-training.com",
+    "careers.microsoft.com",
+    "uk.indeed.com",
+    "prsjobs.com",
+    "coursera.org",
+    "reddit.com",
+    "datacenters.google"
+   ],
+   "paa": [
+    "What does a data center technician do?",
+    "How do I become a data centre technician?",
+    "How much do data centre technicians get paid?"
+   ],
+   "note": "Job boards and employer careers pages lead, so the query is partly job-seeking. Sparse UK interest; keep low priority.",
+   "serp_checked_on": "2026-12-17"
+  },
+  "eyfs-framework": {
+   "trend_kw": "EYFS framework",
+   "weeks": 52,
+   "avg12m": 51,
+   "last4w": 34,
+   "prior": 52,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-21",
+   "serp_kw": "eyfs framework",
+   "aio": true,
+   "top": [
+    "gov.uk",
+    "assets.publishing.service.gov.uk",
+    "ndna.org.uk",
+    "icmec.org",
+    "beamishps.org.uk",
+    "trainingexpress.org.uk",
+    "ambition.org.uk",
+    "highspeedtraining.co.uk"
+   ],
+   "paa": [
+    "What are the 7 key areas of EYFS?",
+    "What are the new changes to the EYFS in 2026?",
+    "What is the EYFS framework in the early years?",
+    "What are the 8 EYLF principles?"
+   ],
+   "note": "Strong, steady UK interest. Training Express already ranks sixth with the page this plan recommends updating; adding the 2026 changes (a live People Also Ask question) is the clearest win.",
+   "portfolio_ranking": [
+    {
+     "brand": "Training Express",
+     "position": 6,
+     "title": "What Is the EYFS Framework? Complete Beginner's Guide ..."
+    }
+   ],
+   "serp_checked_on": "2026-12-17"
+  },
+  "ai-cyber-defence": {
+   "trend_kw": "AI in cyber security",
+   "weeks": 52,
+   "avg12m": 33,
+   "last4w": 19,
+   "prior": 34,
+   "zero_weeks": 13,
+   "trends_checked_on": "2026-12-21"
+  },
+  "ai-governance": {
+   "trend_kw": "AI governance",
+   "weeks": 52,
+   "avg12m": 54,
+   "last4w": 18,
+   "prior": 57,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-21"
+  },
+  "ai-search-seo": {
+   "trend_kw": "SEO for AI search",
+   "weeks": 52,
+   "avg12m": 16,
+   "last4w": 30,
+   "prior": 15,
+   "zero_weeks": 36,
+   "trends_checked_on": "2026-12-21"
+  },
+  "ai-video-tools": {
+   "trend_kw": "AI video creation",
+   "weeks": 52,
+   "avg12m": 44,
+   "last4w": 17,
+   "prior": 46,
+   "zero_weeks": 4,
+   "trends_checked_on": "2026-12-21"
+  },
+  "ai-literacy": {
+   "trend_kw": "AI literacy",
+   "weeks": 52,
+   "avg12m": 45,
+   "last4w": 12,
+   "prior": 48,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-21"
+  },
+  "open-source-ai": {
+   "trend_kw": "open source AI models",
+   "weeks": 52,
+   "avg12m": 35,
+   "last4w": 14,
+   "prior": 37,
+   "zero_weeks": 8,
+   "trends_checked_on": "2026-12-21"
+  },
+  "employment-rights-act": {
+   "trend_kw": "Employment Rights Act",
+   "weeks": 52,
+   "avg12m": 29,
+   "last4w": 17,
+   "prior": 30,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-21"
+  },
+  "safeguarding-info-sharing": {
+   "trend_kw": "information sharing safeguarding",
+   "weeks": 52,
+   "avg12m": 29,
+   "last4w": 15,
+   "prior": 30,
+   "zero_weeks": 18,
+   "trends_checked_on": "2026-12-21"
+  },
+  "excel-skills": {
+   "trend_kw": "Excel course",
+   "weeks": 52,
+   "avg12m": 70,
+   "last4w": 35,
+   "prior": 73,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-21"
+  },
+  "data-analyst-career": {
+   "trend_kw": "how to become a data analyst",
+   "weeks": 52,
+   "avg12m": 4,
+   "last4w": 5,
+   "prior": 4,
+   "zero_weeks": 48,
+   "trends_checked_on": "2026-12-21"
+  },
+  "stroke-signs": {
+   "trend_kw": "signs of a stroke",
+   "weeks": 52,
+   "avg12m": 49,
+   "last4w": 47,
+   "prior": 49,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-21"
+  },
+  "ai-chatbots-children": {
+   "trend_kw": "AI chatbots and children",
+   "weeks": 0,
+   "avg12m": null,
+   "last4w": null,
+   "prior": null,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-21"
+  },
+  "ai-marketing": {
+   "trend_kw": "AI for marketing",
+   "weeks": 52,
+   "avg12m": 35,
+   "last4w": 30,
+   "prior": 35,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-21"
+  },
+  "ai-in-healthcare": {
+   "trend_kw": "AI in healthcare",
+   "weeks": 52,
+   "avg12m": 40,
+   "last4w": 18,
+   "prior": 42,
+   "zero_weeks": 0,
+   "trends_checked_on": "2026-12-21"
+  }
+ }
+}

@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-20T06:16:05+00:00",
+ "collected_at": "2026-12-21T06:41:46+00:00",
  "window": "past 30 days",
  "items": [
   {
@@ -23,16 +23,12 @@
      "value": 19
     },
     {
-     "query": "artificial intelligence review",
-     "value": 16
-    },
-    {
      "query": "what is ai",
-     "value": 15
+     "value": 17
     },
     {
      "query": "artificial movie",
-     "value": 13
+     "value": 14
     },
     {
      "query": "gov.uk artificial intelligence un statement",
@@ -40,7 +36,11 @@
     },
     {
      "query": "artificial intelligence movie",
-     "value": 12
+     "value": 13
+    },
+    {
+     "query": "artificial intelligence review",
+     "value": 13
     },
     {
      "query": "artificial intelligence news",
@@ -57,15 +57,11 @@
      "growth": "Breakout"
     },
     {
-     "query": "artificial intelligence in medicine",
-     "growth": "Breakout"
-    },
-    {
-     "query": "polar capital artificial intelligence fund",
-     "growth": "Breakout"
-    },
-    {
      "query": "artificial intelligence hacking surge",
+     "growth": "Breakout"
+    },
+    {
+     "query": "artificial intelligence in medicine",
      "growth": "Breakout"
     },
     {
@@ -73,7 +69,7 @@
      "growth": "Breakout"
     },
     {
-     "query": "uk intelligence artificial intelligence threats",
+     "query": "a.i. artificial intelligence",
      "growth": "Breakout"
     },
     {
@@ -85,7 +81,11 @@
      "growth": "Breakout"
     },
     {
-     "query": "what is artificial intelligence with examples",
+     "query": "mohamed bin zayed university of artificial intelligence",
+     "growth": "Breakout"
+    },
+    {
+     "query": "polar capital artificial intelligence fund",
      "growth": "Breakout"
     }
    ]
@@ -99,36 +99,36 @@
      "value": 100
     },
     {
-     "query": "chatgpt login",
-     "value": 84
-    },
-    {
-     "query": "free chatgpt",
-     "value": 83
+     "query": "chatgpt free",
+     "value": 86
     },
     {
      "query": "what is chatgpt",
-     "value": 82
+     "value": 86
+    },
+    {
+     "query": "chatgpt login",
+     "value": 85
     },
     {
      "query": "chatgpt uk",
-     "value": 72
+     "value": 75
     },
     {
      "query": "chatgpt gpt",
-     "value": 42
+     "value": 43
     },
     {
      "query": "chatgpt app",
-     "value": 25
+     "value": 26
     },
     {
      "query": "chatgpt plus",
-     "value": 22
+     "value": 23
     },
     {
      "query": "chatgpt spots man having stroke",
-     "value": 19
+     "value": 20
     },
     {
      "query": "chatgpt business",
@@ -150,22 +150,22 @@
     },
     {
      "query": "chatgpt detects stroke signs",
-     "growth": "+3,050%"
+     "growth": "+3,200%"
     },
     {
      "query": "chatgpt dot",
-     "growth": "+300%"
+     "growth": "+350%"
     },
     {
      "query": "chatgpt dots",
-     "growth": "+110%"
-    },
-    {
-     "query": "chatgpt business hub",
-     "growth": "+40%"
+     "growth": "+120%"
     },
     {
      "query": "cha",
+     "growth": "+60%"
+    },
+    {
+     "query": "grok ai",
      "growth": "+40%"
     }
    ]
@@ -175,52 +175,48 @@
    "geo": "GB",
    "top": [
     {
-     "query": "uk cyber security",
+     "query": "cyber security uk",
      "value": 100
     },
     {
-     "query": "uk supermarket refrigeration cyber security",
-     "value": 50
-    },
-    {
      "query": "uk second bank account cyber security",
-     "value": 37
+     "value": 59
     },
     {
      "query": "what is cyber security",
-     "value": 21
+     "value": 32
     },
     {
      "query": "cyber security jobs",
-     "value": 17
+     "value": 25
+    },
+    {
+     "query": "ai cyber security",
+     "value": 13
+    },
+    {
+     "query": "cyber attack",
+     "value": 13
     },
     {
      "query": "national cyber security",
-     "value": 8
+     "value": 12
     },
     {
      "query": "cyber security course",
-     "value": 7
+     "value": 12
+    },
+    {
+     "query": "uk supermarket refrigeration cyber security",
+     "value": 11
     },
     {
      "query": "next vendor cyber security breach",
-     "value": 6
-    },
-    {
-     "query": "cybersecurity",
-     "value": 6
-    },
-    {
-     "query": "cyber security salary",
-     "value": 6
+     "value": 9
     }
    ],
    "rising": [
     {
-     "query": "uk supermarket refrigeration cyber security",
-     "growth": "Breakout"
-    },
-    {
      "query": "uk second bank account cyber security",
      "growth": "Breakout"
     },
@@ -229,16 +225,16 @@
      "growth": "Breakout"
     },
     {
-     "query": "dwp cyber security",
+     "query": "l&g cyber security ucits etf",
      "growth": "Breakout"
     },
     {
-     "query": "uk cyber security",
-     "growth": "+200%"
+     "query": "dwp cyber security",
+     "growth": "+500%"
     },
     {
-     "query": "cyber security stocks",
-     "growth": "+60%"
+     "query": "cyber security etf",
+     "growth": "+250%"
     }
    ]
   },
@@ -252,44 +248,48 @@
     },
     {
      "query": "what is machine learning",
-     "value": 93
+     "value": 98
     },
     {
      "query": "ai and machine learning",
-     "value": 44
-    },
-    {
-     "query": "machine learning models",
-     "value": 38
+     "value": 46
     },
     {
      "query": "machine learning engineer",
-     "value": 37
+     "value": 42
+    },
+    {
+     "query": "machine learning models",
+     "value": 36
     },
     {
      "query": "is machine learning ai",
+     "value": 33
+    },
+    {
+     "query": "machine learning engineering",
      "value": 29
     },
     {
-     "query": "machine learning course",
+     "query": "machine learning engineer jobs",
      "value": 19
     },
     {
-     "query": "what is ai",
+     "query": "ucl machine learning",
      "value": 18
     },
     {
-     "query": "machine learning jobs",
+     "query": "machine learning course",
      "value": 18
-    },
-    {
-     "query": "data science",
-     "value": 17
     }
    ],
    "rising": [
     {
      "query": "early learning centre bubble machine",
+     "growth": "Breakout"
+    },
+    {
+     "query": "mlp machine learning",
      "growth": "Breakout"
     },
     {
@@ -301,19 +301,7 @@
      "growth": "Breakout"
     },
     {
-     "query": "svm machine learning",
-     "growth": "Breakout"
-    },
-    {
-     "query": "andrew ng machine learning",
-     "growth": "Breakout"
-    },
-    {
-     "query": "is machine learning the same as ai",
-     "growth": "Breakout"
-    },
-    {
-     "query": "azure machine learning studio",
+     "query": "cnn machine learning",
      "growth": "Breakout"
     },
     {
@@ -321,11 +309,19 @@
      "growth": "Breakout"
     },
     {
-     "query": "designing machine learning systems",
+     "query": "svm machine learning",
      "growth": "Breakout"
     },
     {
-     "query": "what is f1 score in machine learning",
+     "query": "azure machine learning studio",
+     "growth": "Breakout"
+    },
+    {
+     "query": "is machine learning the same as ai",
+     "growth": "Breakout"
+    },
+    {
+     "query": "designing machine learning systems",
      "growth": "Breakout"
     }
    ]
@@ -335,49 +331,49 @@
    "geo": "GB",
    "top": [
     {
-     "query": "free online courses",
+     "query": "online free courses",
      "value": 100
     },
     {
+     "query": "free courses",
+     "value": 99
+    },
+    {
      "query": "online courses uk",
-     "value": 54
+     "value": 55
     },
     {
      "query": "online university courses",
-     "value": 25
+     "value": 26
     },
     {
      "query": "online training courses",
-     "value": 23
+     "value": 24
     },
     {
      "query": "free online courses uk",
-     "value": 20
+     "value": 22
     },
     {
      "query": "online college courses",
-     "value": 18
+     "value": 19
     },
     {
      "query": "online courses with certificates",
-     "value": 17
+     "value": 18
     },
     {
      "query": "online courses with certificates free",
-     "value": 14
+     "value": 15
     },
     {
      "query": "online certificate courses",
      "value": 12
-    },
-    {
-     "query": "it courses online",
-     "value": 10
     }
    ],
    "rising": [
     {
-     "query": "bsl courses online",
+     "query": "online sewing courses",
      "growth": "Breakout"
     },
     {
@@ -385,36 +381,36 @@
      "growth": "Breakout"
     },
     {
-     "query": "online sewing courses",
-     "growth": "Breakout"
-    },
-    {
      "query": "dog grooming courses online",
      "growth": "Breakout"
     },
     {
-     "query": "massive open online courses",
-     "growth": "+1,950%"
+     "query": "ai courses online free with certificate",
+     "growth": "Breakout"
     },
     {
-     "query": "payroll courses online",
-     "growth": "+160%"
+     "query": "imperial college london free online courses",
+     "growth": "+3,500%"
     },
     {
-     "query": "harvard online courses",
-     "growth": "+150%"
+     "query": "government free online courses with certificates",
+     "growth": "+300%"
+    },
+    {
+     "query": "online courses with qualifications",
+     "growth": "+170%"
+    },
+    {
+     "query": "alison online courses",
+     "growth": "+120%"
+    },
+    {
+     "query": "online nail courses",
+     "growth": "+120%"
     },
     {
      "query": "harvard free online courses",
-     "growth": "+110%"
-    },
-    {
-     "query": "online language courses",
-     "growth": "+70%"
-    },
-    {
-     "query": "online art courses",
-     "growth": "+60%"
+     "growth": "+80%"
     }
    ]
   },
@@ -432,18 +428,10 @@
     },
     {
      "query": "data analyst salary",
-     "value": 35
-    },
-    {
-     "query": "business data analyst",
-     "value": 19
+     "value": 34
     },
     {
      "query": "what is a data analyst",
-     "value": 18
-    },
-    {
-     "query": "nhs data analyst",
      "value": 18
     },
     {
@@ -452,24 +440,40 @@
     },
     {
      "query": "senior data analyst",
-     "value": 16
+     "value": 15
     },
     {
      "query": "junior data analyst",
      "value": 15
     },
     {
+     "query": "data analyst jobs uk",
+     "value": 15
+    },
+    {
      "query": "data analyst course",
-     "value": 14
+     "value": 15
+    },
+    {
+     "query": "graduate data analyst",
+     "value": 13
     }
    ],
    "rising": [
     {
-     "query": "data analyst contract jobs",
+     "query": "data analyst jobs birmingham",
      "growth": "Breakout"
     },
     {
-     "query": "hmrc data analyst jobs",
+     "query": "junior data analyst jobs london",
+     "growth": "Breakout"
+    },
+    {
+     "query": "data analyst jobs glasgow",
+     "growth": "Breakout"
+    },
+    {
+     "query": "data analyst contract jobs",
      "growth": "Breakout"
     },
     {
@@ -481,24 +485,20 @@
      "growth": "Breakout"
     },
     {
-     "query": "data analyst entry level jobs",
-     "growth": "+160%"
+     "query": "data analyst course free online with certificate",
+     "growth": "+4,050%"
     },
     {
-     "query": "financial data analyst",
-     "growth": "+70%"
-    },
-    {
-     "query": "power bi",
-     "growth": "+50%"
+     "query": "coursera data analyst course",
+     "growth": "+3,750%"
     },
     {
      "query": "junior data analyst jobs",
-     "growth": "+40%"
+     "growth": "+150%"
     },
     {
-     "query": "data analyst degree",
-     "growth": "+40%"
+     "query": "entry level data analyst jobs",
+     "growth": "+60%"
     }
    ]
   },
@@ -516,60 +516,40 @@
     },
     {
      "query": "what is artificial intelligence",
-     "value": 33
+     "value": 35
     },
     {
      "query": "artificial analysis",
-     "value": 15
+     "value": 16
     },
     {
      "query": "generative artificial intelligence",
-     "value": 12
-    },
-    {
-     "query": "artificial intelligence review",
-     "value": 12
+     "value": 13
     },
     {
      "query": "what is ai",
-     "value": 12
+     "value": 13
+    },
+    {
+     "query": "artificial intelligence review",
+     "value": 13
     },
     {
      "query": "artificial intelligence and machine learning",
-     "value": 10
+     "value": 11
     },
     {
      "query": "artificial intelligence applications",
-     "value": 10
+     "value": 11
     },
     {
      "query": "artificial intelligence tools",
-     "value": 9
+     "value": 10
     }
    ],
    "rising": [
     {
-     "query": "best seo tool",
-     "growth": "Breakout"
-    },
-    {
      "query": "anthropic investor artificial intelligence risk",
-     "growth": "Breakout"
-    },
-    {
-     "query": "artificial intelligence solving math problems",
-     "growth": "Breakout"
-    },
-    {
-     "query": "riemann hypothesis",
-     "growth": "Breakout"
-    },
-    {
-     "query": "artificial intelligence bpo worker displacement",
-     "growth": "Breakout"
-    },
-    {
-     "query": "johann rupert artificial intelligence warning",
      "growth": "Breakout"
     },
     {
@@ -577,7 +557,19 @@
      "growth": "Breakout"
     },
     {
-     "query": "capitec artificial intelligence anti-scam",
+     "query": "artificial intelligence bpo worker displacement",
+     "growth": "Breakout"
+    },
+    {
+     "query": "artificial intelligence reshaping cybersecurity risks",
+     "growth": "Breakout"
+    },
+    {
+     "query": "artificial intelligence hacking surge",
+     "growth": "Breakout"
+    },
+    {
+     "query": "johann rupert artificial intelligence warning",
      "growth": "Breakout"
     },
     {
@@ -585,7 +577,15 @@
      "growth": "Breakout"
     },
     {
+     "query": "capitec artificial intelligence fraud tool",
+     "growth": "Breakout"
+    },
+    {
      "query": "artificial intelligence completes degree classes",
+     "growth": "Breakout"
+    },
+    {
+     "query": "artificial intelligence impact indian workforce",
      "growth": "Breakout"
     }
    ]
@@ -600,11 +600,11 @@
     },
     {
      "query": "chatgpt gemini",
-     "value": 87
+     "value": 82
     },
     {
      "query": "chatgpt login",
-     "value": 72
+     "value": 69
     },
     {
      "query": "chatgpt free",
@@ -612,7 +612,7 @@
     },
     {
      "query": "chatgpt web",
-     "value": 52
+     "value": 53
     },
     {
      "query": "chatgpt gpt",
@@ -623,21 +623,21 @@
      "value": 24
     },
     {
+     "query": "chatgpt download",
+     "value": 23
+    },
+    {
      "query": "chatgpt online",
      "value": 23
     },
     {
-     "query": "chatgpt download",
-     "value": 22
-    },
-    {
      "query": "chatgpt gratis",
-     "value": 19
+     "value": 18
     }
    ],
    "rising": [
     {
-     "query": "skydive chatgpt",
+     "query": "chatgpt skydive",
      "growth": "Breakout"
     },
     {
@@ -646,11 +646,11 @@
     },
     {
      "query": "chatgpt spots man having stroke",
-     "growth": "+1,150%"
+     "growth": "+1,250%"
     },
     {
      "query": "chatgpt dots",
-     "growth": "+110%"
+     "growth": "+100%"
     },
     {
      "query": "chatgpt.com",
@@ -668,46 +668,42 @@
     },
     {
      "query": "cyber security jobs",
-     "value": 53
+     "value": 58
     },
     {
      "query": "cyber security ai",
-     "value": 46
+     "value": 49
     },
     {
      "query": "cyber security course",
-     "value": 40
+     "value": 43
     },
     {
      "query": "cybersecurity",
-     "value": 39
-    },
-    {
-     "query": "cyber security degree",
-     "value": 28
+     "value": 41
     },
     {
      "query": "cyber security salary",
-     "value": 28
+     "value": 30
     },
     {
      "query": "cyber security company",
-     "value": 27
+     "value": 29
+    },
+    {
+     "query": "cyber security degree",
+     "value": 29
     },
     {
      "query": "cyber security job",
-     "value": 24
+     "value": 27
     },
     {
-     "query": "uk supermarket refrigeration cyber security",
-     "value": 21
+     "query": "cyber security companies",
+     "value": 22
     }
    ],
    "rising": [
-    {
-     "query": "uk supermarket refrigeration cyber security",
-     "growth": "Breakout"
-    },
     {
      "query": "uk second bank account cyber security",
      "growth": "Breakout"
@@ -730,19 +726,23 @@
     },
     {
      "query": "david jones cyber security incident",
-     "growth": "+2,750%"
+     "growth": "+2,850%"
     },
     {
      "query": "woolworths cyber security",
-     "growth": "+650%"
+     "growth": "+550%"
     },
     {
-     "query": "what is pqc in cyber security",
+     "query": "top cyber security stocks",
      "growth": "+300%"
     },
     {
-     "query": "soc full form in cyber security",
-     "growth": "+250%"
+     "query": "artex",
+     "growth": "+180%"
+    },
+    {
+     "query": "best cyber security etf",
+     "growth": "+160%"
     }
    ]
   },
@@ -756,7 +756,7 @@
     },
     {
      "query": "what is machine learning",
-     "value": 71
+     "value": 72
     },
     {
      "query": "machine learning models",
@@ -764,44 +764,40 @@
     },
     {
      "query": "machine learning algorithms",
-     "value": 54
+     "value": 52
     },
     {
      "query": "ai and machine learning",
-     "value": 39
+     "value": 42
+    },
+    {
+     "query": "deep learning",
+     "value": 30
     },
     {
      "query": "machine learning engineer",
-     "value": 31
+     "value": 30
     },
     {
      "query": "artificial intelligence",
-     "value": 23
+     "value": 24
     },
     {
      "query": "machine learning pdf",
-     "value": 21
+     "value": 23
     },
     {
      "query": "machine learning course",
-     "value": 14
-    },
-    {
-     "query": "artificial intelligence and machine learning",
-     "value": 13
+     "value": 15
     }
    ],
    "rising": [
     {
      "query": "machine learning algorithms",
-     "growth": "+170%"
+     "growth": "+130%"
     },
     {
      "query": "machine learning models",
-     "growth": "+70%"
-    },
-    {
-     "query": "machine learning projects",
      "growth": "+70%"
     },
     {
@@ -815,16 +811,16 @@
    "geo": "Worldwide",
    "top": [
     {
-     "query": "free online courses",
+     "query": "online free courses",
      "value": 100
     },
     {
      "query": "best online courses",
-     "value": 38
+     "value": 36
     },
     {
      "query": "online university courses",
-     "value": 28
+     "value": 27
     },
     {
      "query": "online certificate courses",
@@ -832,19 +828,19 @@
     },
     {
      "query": "online college courses",
-     "value": 23
+     "value": 22
     },
     {
      "query": "online courses with certificates",
-     "value": 18
+     "value": 17
+    },
+    {
+     "query": "online ai courses",
+     "value": 17
     },
     {
      "query": "ai courses",
-     "value": 17
-    },
-    {
-     "query": "ai courses online",
-     "value": 17
+     "value": 16
     },
     {
      "query": "free certificate courses online",
@@ -852,24 +848,28 @@
     },
     {
      "query": "online courses with certificate",
-     "value": 16
+     "value": 15
     }
    ],
    "rising": [
     {
-     "query": "relias learning courses online",
-     "growth": "+250%"
-    },
-    {
-     "query": "nasa free online courses with certificate",
-     "growth": "+130%"
+     "query": "educourse free online courses",
+     "growth": "+200%"
     },
     {
      "query": "workday courses online",
-     "growth": "+110%"
+     "growth": "+80%"
     },
     {
      "query": "unicef free online courses",
+     "growth": "+60%"
+    },
+    {
+     "query": "pharmacy tech online courses",
+     "growth": "+50%"
+    },
+    {
+     "query": "relias learning courses online",
      "growth": "+50%"
     },
     {
@@ -888,18 +888,22 @@
     },
     {
      "query": "data analyst salary",
-     "value": 58
+     "value": 61
     },
     {
      "query": "data analyst job",
-     "value": 56
+     "value": 57
     },
     {
      "query": "what is data analyst",
-     "value": 43
+     "value": 44
     },
     {
      "query": "business data analyst",
+     "value": 41
+    },
+    {
+     "query": "data analyst course",
      "value": 39
     },
     {
@@ -907,28 +911,19 @@
      "value": 38
     },
     {
-     "query": "data analyst course",
-     "value": 37
-    },
-    {
      "query": "what is a data analyst",
-     "value": 29
-    },
-    {
-     "query": "senior data analyst",
-     "value": 21
+     "value": 30
     },
     {
      "query": "data analyst remote",
-     "value": 21
+     "value": 22
+    },
+    {
+     "query": "senior data analyst",
+     "value": 22
     }
    ],
-   "rising": [
-    {
-     "query": "data analyst resume sample",
-     "growth": "+50%"
-    }
-   ]
+   "rising": []
   }
  ]
 }
