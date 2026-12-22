@@ -2456,10 +2456,8 @@
  "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out": {
   "page": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
   "checked": "2026-12-20T06:16:05+00:00",
-  "file": "media/news/0a5d666f9e61.webp",
   "source_image": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=feee4cf80dc8a90669318c7a1327bcf5",
-  "w": 640,
-  "h": 336
+  "error": "removed in daily review: shows an identifiable person"
  },
  "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026": {
   "page": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
@@ -2821,10 +2819,8 @@
  "https://www.bbc.co.uk/news/articles/cwm22n3r0575o": {
   "page": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
   "checked": "2026-12-22T06:31:52+00:00",
-  "file": "media/news/968396b9bcc4.webp",
   "source_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
-  "w": 640,
-  "h": 360
+  "error": "removed in daily review: shows an identifiable person (named executive)"
  },
  "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/": {
   "page": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
@@ -2895,10 +2891,8 @@
  "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": {
   "page": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
   "checked": "2026-12-22T06:31:52+00:00",
-  "file": "media/news/26f65af84593.webp",
   "source_image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
-  "w": 640,
-  "h": 377
+  "error": "removed in daily review: shows an identifiable person (named executive)"
  },
  "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": {
   "page": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
