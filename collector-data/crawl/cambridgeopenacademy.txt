@@ -22,40 +22,47 @@ N	data-analyst-career:c	4
 N	stroke-signs:c	5
 N	ai-chatbots-children:c	1
 N	ai-marketing:c	3
+N	bsl-course:c	2
+N	dog-grooming-course:c	3
 N	idea-adhd-autism-support:c	3
 N	idea-employment-rights-managers:c	1
 N	idea-safeguarding-information-sharing:c	2
 N	idea-children-ai-safety:c	1
-N	news-04c5efca72:c	2
+N	news-0a5d666f9e:c	2
 N	news-0c9d9d2aa4:c	2
-N	news-0d8a13b42e:c	2
 N	news-153fb1ae79:c	1
 N	news-2eef5e54d0:c	3
 N	news-2fe628f83e:c	2
 N	news-32b613c360:c	3
 N	news-349cb54798:c	1
-N	news-3aeade938f:c	2
+N	news-3dba398731:c	5
 N	news-4be900d8df:c	3
-N	news-506c038daa:c	2
-N	news-5b4199d2b2:c	1
+N	news-58dc13e8be:c	5
+N	news-60c0e7ed2f:c	4
 N	news-6912d196e7:c	3
-N	news-6f050d677f:c	1
+N	news-70e02b673f:c	2
 N	news-73562f1d93:c	2
-N	news-73dd2a7b88:c	3
-N	news-76701aad98:c	2
-N	news-807f1edcf6:c	1
+N	news-7bf8937b38:c	2
 N	news-89e6da27de:c	3
-N	news-98a890d2ed:c	2
+N	news-968396b9bc:c	2
 N	news-990768bdc4:c	1
+N	news-996a2b0ffa:c	5
+N	news-9b1ea4bc9b:c	2
+N	news-9d5c7c324c:c	2
 N	news-a733323c21:c	1
+N	news-b0e7b232a2:c	2
 N	news-b9857856f7:c	2
+N	news-c49cdafd7d:c	1
 N	news-c6dacd8825:c	3
-N	news-d10b485e88:c	2
+N	news-d4790e1f4a:c	2
 N	news-dce337885e:c	1
 N	news-e158046cd0:c	3
 N	news-e54c613aa5:c	2
+N	news-e56a13b1ab:c	1
 N	news-e9ee0c86ad:c	2
 N	news-eb4d4ec072:c	1
+N	news-eec795efd1:c	2
+N	news-f19e92938c:c	2
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-intermediate/	34.75	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	
 Q	copilot-work:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	5.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT	
@@ -95,37 +102,47 @@ Q	ai-chatbots-children:c	/course/safeguarding-children-internet-safety-course-2/
 Q	ai-marketing:c	/course/digital-marketing-course-for-beginners/	11.75	200	1	1	course	0		Digital Marketing Course for Beginners | CPD Accredited	
 Q	ai-marketing:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	11.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools	
 Q	ai-marketing:c	/course/social-media-marketing-course-the-step-by-step-guide-2/	5.55	200	1	1	course	0		Social Media Marketing Course | Branding Strategy Online	
+Q	bsl-course:c	/course/british-sign-language-course/	21.80	200	1	1	course	0		British Sign Language Course | Cambridge Open Academy	
+Q	bsl-course:c	/course/british-sign-language-course-2/	21.75	200	1	1	course	0		British Sign Language Course | Learn BSL Online UK	
+Q	dog-grooming-course:c	/course/dog-grooming-course/	11.85	200	1	1	course	0		Setting Up Your Dog Grooming Business Course – Cambridge Open Academy	og-differs
+Q	dog-grooming-course:c	/course/dog-care-and-grooming/	11.80	200	1	1	course	0		Dog Care and Grooming Course | Cambridge Open Academy	
+Q	dog-grooming-course:c	/course/basics-of-dog-grooming/	11.80	200	1	1	course	0		Basics of Dog Grooming – Cambridge Open Academy	
 Q	idea-adhd-autism-support:c	/course/autism-training-2/	9.85	200	1	1	course	0		Autism Training Online | Cambridge Open Academy	
 Q	idea-employment-rights-managers:c	/course/hr-management-course/	7.85	200	1	1	course	0		HR Management Course – Cambridge Open Academy	
 Q	idea-safeguarding-information-sharing:c	/course/safeguarding-children-internet-safety-course-2/	11.70	200	1	1	course	0		Child Internet Safety Course | Online Training	
 Q	idea-children-ai-safety:c	/course/safeguarding-children-internet-safety-course-2/	7.70	200	1	1	course	0		Child Internet Safety Course | Online Training	
-Q	news-04c5efca72:c	/course/leadership-management-training-course-2/	10.75	200	1	1	course	0		Leadership & Management Training Course Online	
+Q	news-0a5d666f9e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	
 Q	news-0c9d9d2aa4:c	/course/content-writing-copy-writing-for-seo-and-sales-2/	9.60	200	1	1	course	0		Content Writing & Copy Writing Course | SEO and Sales	
-Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	
 Q	news-153fb1ae79:c	/course/safeguarding-children-internet-safety-course-2/	9.70	200	1	1	course	0		Child Internet Safety Course | Online Training	
 Q	news-2eef5e54d0:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	9.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools	
 Q	news-2fe628f83e:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	5.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools	
 Q	news-32b613c360:c	/course/autism-training-2/	9.85	200	1	1	course	0		Autism Training Online | Cambridge Open Academy	
 Q	news-349cb54798:c	/course/primary-teacher-training-2/	7.80	200	1	1	course	0		Primary Teacher Training – Cambridge Open Academy	
-Q	news-3aeade938f:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	9.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools	
+Q	news-3dba398731:c	/course/it-ethical-hacking-it-security/	7.80	200	1	1	course	0		Ethical Hacking & IT Security Course | Cambridge Open Academy	
 Q	news-4be900d8df:c	/course/cyber-security-awareness-training/	19.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	
-Q	news-506c038daa:c	/course/health-and-social-care-level-3-course/	7.65	200	1	1	course	0		Health and Social Care Level 3 Course Online	
-Q	news-5b4199d2b2:c	/course/safeguarding-children-internet-safety-course-2/	9.70	200	1	1	course	0		Child Internet Safety Course | Online Training	
+Q	news-58dc13e8be:c	/course/it-ethical-hacking-it-security/	9.80	200	1	1	course	0		Ethical Hacking & IT Security Course | Cambridge Open Academy	
+Q	news-60c0e7ed2f:c	/course/foundations-of-artificial-intelligence-course-online/	9.70	200	1	1	course	0		Foundations of Artificial Intelligence Course Online	
 Q	news-6912d196e7:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	
-Q	news-6f050d677f:c	/course/customer-service-training-course/	11.80	200	1	1	course	0		Customer Service Training Course | Innovative Techniques	
+Q	news-70e02b673f:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	
 Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	
-Q	news-73dd2a7b88:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	19.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools	
-Q	news-76701aad98:c	/course/online-food-hygiene-course/	5.80	200	1	1	course	0		Food Hygiene Course | Online Food Safety Training & Certificate	
-Q	news-807f1edcf6:c	/course/recruitment-consultant-diploma-2/	21.80	200	1	1	course	0		Recruitment Consultant Diploma | Recruitment Training	
+Q	news-7bf8937b38:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	5.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools	
 Q	news-89e6da27de:c	/course/cyber-security-awareness-training/	5.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	
-Q	news-98a890d2ed:c	/course/health-and-social-care-level-3-course/	7.65	200	1	1	course	0		Health and Social Care Level 3 Course Online	
+Q	news-968396b9bc:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	
 Q	news-990768bdc4:c	/course/safeguarding-children-internet-safety-course-2/	11.70	200	1	1	course	0		Child Internet Safety Course | Online Training	
+Q	news-996a2b0ffa:c	/course/it-ethical-hacking-it-security/	7.80	200	1	1	course	0		Ethical Hacking & IT Security Course | Cambridge Open Academy	
+Q	news-9b1ea4bc9b:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	
+Q	news-9d5c7c324c:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	11.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools	
 Q	news-a733323c21:c	/course/generative-ai-for-dynamic-java-web-applications-with-chatgpt/	7.55	200	1	1	course	0		Generative AI for Dynamic Java Web Applications with ChatGPT	
+Q	news-b0e7b232a2:c	/course/content-writing-copy-writing-for-seo-and-sales-2/	9.60	200	1	1	course	0		Content Writing & Copy Writing Course | SEO and Sales	
 Q	news-b9857856f7:c	/course/python-for-data-science-machine-learning-course/	7.65	200	1	1	course	0		Python for Data Science & Machine Learning Course	
+Q	news-c49cdafd7d:c	/course/comptia-a-220-1002/	5.80	200	1	1	course	0		CompTIA A+ 220-1002 Course Online | Cambridge Open Academy	
 Q	news-c6dacd8825:c	/course/foundations-of-artificial-intelligence-course-online/	9.70	200	1	1	course	0		Foundations of Artificial Intelligence Course Online	
-Q	news-d10b485e88:c	/course/health-and-social-care-level-3-course/	7.65	200	1	1	course	0		Health and Social Care Level 3 Course Online	
+Q	news-d4790e1f4a:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	7.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools	
 Q	news-dce337885e:c	/course/hr-management-course/	9.85	200	1	1	course	0		HR Management Course – Cambridge Open Academy	
 Q	news-e158046cd0:c	/course/sql-training/	5.90	200	1	1	course	0		SQL Training Course – Cambridge Open Academy	
 Q	news-e54c613aa5:c	/course/level-3-e-commerce-management-course/	5.70	200	1	1	course	0		Level 3 E-commerce Management Course With Certificate	
+Q	news-e56a13b1ab:c	/course/hr-management-course/	9.85	200	1	1	course	0		HR Management Course – Cambridge Open Academy	
 Q	news-e9ee0c86ad:c	/course/safeguarding-children-internet-safety-course-2/	19.70	200	1	1	course	0		Child Internet Safety Course | Online Training	
 Q	news-eb4d4ec072:c	/course/content-writing-copy-writing-for-seo-and-sales-2/	9.60	200	1	1	course	0		Content Writing & Copy Writing Course | SEO and Sales	
+Q	news-eec795efd1:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	11.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools	
+Q	news-f19e92938c:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Cambridge Open Academy	

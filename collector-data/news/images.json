@@ -3073,5 +3073,243 @@
   "source_image": "https://techcrunch.com/wp-content/uploads/2026/12/att-building-549322663.jpg?resize=1200,799",
   "w": 640,
   "h": 426
+ },
+ "https://www.gov.uk/government/consultations/make-work-pay-duty-to-inform-workers-of-right-to-join-a-union": {
+  "page": "https://www.gov.uk/government/consultations/make-work-pay-duty-to-inform-workers-of-right-to-join-a-union",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/": {
+  "page": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/9d5c7c324c85.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923": {
+  "page": "https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://elearningindustry.com/ltem-through-an-actionable-data-lens-what-tiers-1-to-3-can-and-cannot-tell-you": {
+  "page": "https://elearningindustry.com/ltem-through-an-actionable-data-lens-what-tiers-1-to-3-can-and-cannot-tell-you",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://openai.com/index/voyager": {
+  "page": "https://openai.com/index/voyager",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/6c6bf9729b70.webp",
+  "source_image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.gov.uk/government/publications/independent-review-into-antisemitism-in-schools-and-colleges": {
+  "page": "https://www.gov.uk/government/publications/independent-review-into-antisemitism-in-schools-and-colleges",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895": {
+  "page": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.gov.uk/government/publications/cyber-resilience-pledge-list-of-signatories": {
+  "page": "https://www.gov.uk/government/publications/cyber-resilience-pledge-list-of-signatories",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.gov.uk/government/case-studies/reception-quality-webinar-series": {
+  "page": "https://www.gov.uk/government/case-studies/reception-quality-webinar-series",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.gov.uk/government/consultations/regulating-engineering-and-manufacturing-v-levels-at-subject-level": {
+  "page": "https://www.gov.uk/government/consultations/regulating-engineering-and-manufacturing-v-levels-at-subject-level",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.gov.uk/guidance/telecommunications-modernisation-connectivity-timeline": {
+  "page": "https://www.gov.uk/guidance/telecommunications-modernisation-connectivity-timeline",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables": {
+  "page": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/1bd4853d2ef4.webp",
+  "source_image": "https://i.guim.co.uk/img/media/561681f84fe886223335296c8c60005dbd616d55/1068_680_6349_5080/master/6349.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8b6f02bee36c89da3e7190f7454d4fd7",
+  "w": 640,
+  "h": 336
+ },
+ "https://openai.com/index/introducing-gpt-6-2-cyber": {
+  "page": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/996a2b0ffaad.webp",
+  "source_image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749": {
+  "page": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.computerweekly.com/news/366655726/Top-10-cyber-crime-stories-of-2026": {
+  "page": "https://www.computerweekly.com/news/366655726/Top-10-cyber-crime-stories-of-2026",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/436c7f82f1da.webp",
+  "source_image": "https://www.computerweekly.com/visuals/ComputerWeekly/Hero Images/security-hacker-cyber-crime-adobe.jpg",
+  "w": 640,
+  "h": 213
+ },
+ "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/": {
+  "page": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/0f46d47e2b10.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193239681-1152x648.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": {
+  "page": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/e83611b2fea1.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+  "w": 640,
+  "h": 427
+ },
+ "https://www.gov.uk/government/publications/dfe-spend-control-data-july-to-september-2026": {
+  "page": "https://www.gov.uk/government/publications/dfe-spend-control-data-july-to-september-2026",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887": {
+  "page": "https://www.theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/": {
+  "page": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/2fdaa7906030.webp",
+  "source_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/h_16495910.jpg?resize=1200,600",
+  "w": 640,
+  "h": 320
+ },
+ "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026": {
+  "page": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry": {
+  "page": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/a8f74311d289.webp",
+  "source_image": "https://i.guim.co.uk/img/media/034a1df97c69e57a8a6fef07ea2b094e189637cb/822_0_6383_5107/master/6383.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=763aa3dfedc7e70d53ea030a4cd50819",
+  "w": 640,
+  "h": 336
+ },
+ "https://www.gov.uk/government/publications/children-looked-after-return-2026-to-2027-technical-specifications": {
+  "page": "https://www.gov.uk/government/publications/children-looked-after-return-2026-to-2027-technical-specifications",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/": {
+  "page": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/12ce2ce351f0.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
+  "w": 640,
+  "h": 405
+ },
+ "https://www.gov.uk/government/statistics/announcements/summary-hospital-level-mortality-indicator-shmi-deaths-associated-with-hospitalisation-england-september-2025-august-2026": {
+  "page": "https://www.gov.uk/government/statistics/announcements/summary-hospital-level-mortality-indicator-shmi-deaths-associated-with-hospitalisation-england-september-2025-august-2026",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.theregister.com/ai-and-ml/2026/12/21/its-not-the-end-of-the-world-as-we-know-it-and-we-dont-feel-fine/5317810": {
+  "page": "https://www.theregister.com/ai-and-ml/2026/12/21/its-not-the-end-of-the-world-as-we-know-it-and-we-dont-feel-fine/5317810",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407": {
+  "page": "https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/": {
+  "page": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/089674a87485.webp",
+  "source_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/TECH-FAILS_DEF.jpg?resize=1200,600",
+  "w": 640,
+  "h": 320
+ },
+ "https://www.gov.uk/government/consultations/regulating-sport-and-leisure-v-levels-at-subject-level": {
+  "page": "https://www.gov.uk/government/consultations/regulating-sport-and-leisure-v-levels-at-subject-level",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.gov.uk/government/consultations/regulating-construction-v-levels-at-subject-level": {
+  "page": "https://www.gov.uk/government/consultations/regulating-construction-v-levels-at-subject-level",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.gov.uk/government/statistics/trade-and-investment-factsheets-partner-names-beginning-with-p-to-r": {
+  "page": "https://www.gov.uk/government/statistics/trade-and-investment-factsheets-partner-names-beginning-with-p-to-r",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615": {
+  "page": "https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193": {
+  "page": "https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theguardian.com/commentisfree/2026/dec/21/the-best-year-2026-internet-donald-trump-world-american": {
+  "page": "https://www.theguardian.com/commentisfree/2026/dec/21/the-best-year-2026-internet-donald-trump-world-american",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/5f80e4b5074d.webp",
+  "source_image": "https://i.guim.co.uk/img/media/eb3c64a4ac071adac5e0dfd7ad61cc889a563d8f/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=aa7227c0e88b46e0c5edf6fd2fbe0ac9",
+  "w": 640,
+  "h": 336
+ },
+ "https://openai.com/index/gpt-ada-physics": {
+  "page": "https://openai.com/index/gpt-ada-physics",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/161319e6b534.webp",
+  "source_image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+  "w": 640,
+  "h": 360
+ },
+ "https://openai.com/index/next-generation-game-development": {
+  "page": "https://openai.com/index/next-generation-game-development",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/f63c4d8b71c5.webp",
+  "source_image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+  "w": 640,
+  "h": 360
+ },
+ "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
+  "page": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/1c9692f31592.webp",
+  "source_image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.edsurge.com/news/i-never-sent-students-to-the-office-now-i-am-the-office": {
+  "page": "https://www.edsurge.com/news/i-never-sent-students-to-the-office-now-i-am-the-office",
+  "checked": "2026-12-22T09:10:30+00:00",
+  "file": "media/news/7f8c9d3e9f1c.webp",
+  "source_image": "https://images.ctfassets.net/eflsecw4kznd/4cVSdGbg5MqoSjC79bMD2D/552201c5f5d2bca20bdec230692a0ab8/shutterstock_433491700.jpg?w=1200",
+  "w": 640,
+  "h": 526
  }
 }

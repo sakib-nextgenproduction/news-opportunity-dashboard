@@ -1,7 +1,7 @@
-BRAND	www.alphaacademy.org	index:200	courses:2517	posts:447
+BRAND	www.alphaacademy.org	index:200	courses:2518	posts:447
 H	course-sitemap.xml	200	996
-H	course-sitemap2.xml	200	994
-H	course-sitemap3.xml	200	533
+H	course-sitemap2.xml	200	993
+H	course-sitemap3.xml	200	535
 H	post-sitemap.xml	200	448
 N	cyber-awareness:c	4
 N	gdpr-staff:c	7
@@ -33,6 +33,15 @@ N	data-analyst-career:b	1
 N	stroke-signs:c	28
 N	ai-chatbots-children:c	7
 N	ai-marketing:c	35
+N	bsl-course:c	11
+N	bsl-course:b	9
+N	bsl-course:s1	1
+N	bsl-course:s2	1
+N	dog-grooming-course:c	8
+N	dog-grooming-course:b	3
+N	nail-technician-course:c	13
+N	nail-technician-course:b	1
+N	training-evaluation:c	1
 N	idea-adhd-autism-support:c	8
 N	idea-employability-young-people:c	2
 N	idea-ai-for-ld-teams:c	1
@@ -41,47 +50,60 @@ N	idea-employment-rights-managers:c	19
 N	idea-safeguarding-information-sharing:c	5
 N	idea-children-ai-safety:c	7
 N	idea-data-protection-reform:c	7
-N	news-04c5efca72:c	25
+N	idea-ai-scam-awareness:c	1
+N	news-0472c5380c:c	7
+N	news-0a5d666f9e:c	4
 N	news-0c9d9d2aa4:c	38
-N	news-0d8a13b42e:c	4
 N	news-0edb062205:c	7
 N	news-153fb1ae79:c	7
-N	news-1599e4f879:c	1
-N	news-213eb0ee86:c	1
+N	news-28cadc63e3:c	1
 N	news-2c19ee1a83:c	2
 N	news-2eef5e54d0:c	7
 N	news-2fe628f83e:c	8
 N	news-32b613c360:c	14
 N	news-349cb54798:c	3
-N	news-3aeade938f:c	7
+N	news-3dba398731:c	16
+N	news-40dd48507e:c	1
 N	news-4be900d8df:c	11
 N	news-4c4ae514ee:c	7
-N	news-506c038daa:c	11
-N	news-5b4199d2b2:c	5
+N	news-58dc13e8be:c	16
+N	news-60c0e7ed2f:c	18
 N	news-66e13ccebd:c	5
 N	news-6912d196e7:c	11
-N	news-6f050d677f:c	13
+N	news-6e2189de4b:c	1
+N	news-70e02b673f:c	4
 N	news-7339cecba0:c	6
 N	news-73562f1d93:c	4
-N	news-73dd2a7b88:c	27
-N	news-76701aad98:c	15
-N	news-807f1edcf6:c	9
+N	news-7bf8937b38:c	7
 N	news-81b4bc3eb6:c	1
-N	news-8622a7ad59:c	2
+N	news-827a5694f3:c	5
 N	news-89e6da27de:c	11
-N	news-98a890d2ed:c	5
+N	news-968396b9bc:c	4
 N	news-990768bdc4:c	5
+N	news-996a2b0ffa:c	16
+N	news-9b1ea4bc9b:c	4
+N	news-9ba978cd7e:c	1
+N	news-9d5c7c324c:c	20
 N	news-a733323c21:c	3
+N	news-b0e7b232a2:c	38
 N	news-b9857856f7:c	24
+N	news-bc8fe79b84:c	7
+N	news-c05b8b953f:c	5
+N	news-c49cdafd7d:c	5
 N	news-c4eafe5620:c	5
 N	news-c6dacd8825:c	15
-N	news-d10b485e88:c	11
+N	news-c98fd50693:c	1
+N	news-cdd5f21f5d:c	7
+N	news-d4790e1f4a:c	7
 N	news-dce337885e:c	26
 N	news-e158046cd0:c	11
-N	news-e390ab9a34:c	7
 N	news-e54c613aa5:c	4
+N	news-e56a13b1ab:c	26
 N	news-e9ee0c86ad:c	12
 N	news-eb4d4ec072:c	20
+N	news-eec795efd1:c	20
+N	news-f19e92938c:c	5
+N	news-ff0e1fcae7:c	1
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Alpha Academy	
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-diploma/	34.75	200	1	1	course	0		Cyber Security Awareness Training Diploma | Alpha Academy	
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-3/	34.75	200	1	1	course	0		Cyber Security Awareness Training | Alpha Academy	
@@ -151,6 +173,23 @@ Q	ai-chatbots-children:c	/course/safeguarding-children-training/	7.85	200	1	1	co
 Q	ai-marketing:c	/course/digital-marketing-masterclass/	11.85	200	1	1	course	0		Digital Marketing Course Masterclass Online-Alpha Academy	og-differs
 Q	ai-marketing:c	/course/digital-marketing-course/	11.85	200	1	1	course	0		Digital Marketing Course | Alpha Academy	
 Q	ai-marketing:c	/course/principles-of-digital-marketing/	11.80	200	1	1	course	0		Digital Marketing Course UK: A Comprehensive Guide	og-differs
+Q	bsl-course:c	/course/british-sign-language-bsl-beginners-level/	33.70	200	1	1	course	0		British Sign language (BSL): Beginners Level	
+Q	bsl-course:c	/course/british-sign-language-bsl-levels-1-2/	33.65	200	1	1	course	0		British Sign Language (BSL) Levels 1 & 2 Course	
+Q	bsl-course:c	/course/british-sign-language-bsl-level-1-2/	33.65	200	1	1	course	0		Certificate In British Sign Language Course - Alpha Academy	og-differs
+Q	bsl-course:b	/importance-of-british-sign-language-course/	21.70	200	1	1	post	0	2024-06-04	British Sign Language Course: Why it is more important than ever | Alpha Academy	
+Q	bsl-course:b	/5-good-reasons-to-learn-sign-language/	21.65	200	1	1	post	0	2019-03-04	5 Good Reasons To learn sign language | Alpha Academy	
+Q	bsl-course:s1	/bsl-alphabet-2/	11.85	200	1	1	post	0	2026-07-28	The Complete BSL Alphabet Guide to Fingerspelling	
+Q	bsl-course:s2	/deaf-awareness-in-the-workplace/	17.75	200	1	1	post	0	2026-11-16	Deaf Awareness in the Workplace: How Staff Can Help	
+Q	dog-grooming-course:c	/course/dog-groomer-training-diploma/	11.80	200	1	1	course	0		Dog Groomer Training Diploma | Alpha Academy	
+Q	dog-grooming-course:c	/course/dog-care-and-grooming/	11.80	200	1	1	course	0		Dog Care and Grooming | Alpha Academy	
+Q	dog-grooming-course:c	/course/basics-of-dog-grooming/	11.80	200	1	1	course	0		Basics of Dog Grooming | Alpha Academy	
+Q	dog-grooming-course:b	/dog-grooming-career/	11.85	200	1	1	post	0	2019-09-11	Why Dog Grooming is a Great New Career? | Alpha Academy	
+Q	dog-grooming-course:b	/increase-dog-grooming-salary/	11.80	200	1	1	post	0	2019-11-05	Top Ways To Boost Your Dog Grooming Salary | Alpha Academy	
+Q	nail-technician-course:c	/course/gel-manicure-and-nail-technician-diploma/	21.70	200	1	1	course	0		Gel Manicure and Nail Technician Diploma | Alpha Academy	
+Q	nail-technician-course:c	/course/nail-technician-diploma-with-gel-manicure-training/	21.65	200	1	1	course	0		Nail Technician Diploma with Gel Manicure Training	
+Q	nail-technician-course:c	/course/nail-technician/	11.90	200	1	1	course	0		Nail Technician Course Online | Alpha Academy	
+Q	nail-technician-course:b	/easy-steps-to-become-a-certified-nail-technician/	23.60	200	1	1	post	0	2020-03-18	Become a Nail Technician | Nail Artist | Nail Designer	og-differs
+Q	training-evaluation:c	/course/instructional-design-foundations-and-applications/	5.75	200	1	1	course	0		Instructional Design Foundations | Alpha Academy	og-differs
 Q	idea-adhd-autism-support:c	/course/complete-teaching-assistant-ta-sen-autism-adhd-dyslexia/	19.60	200	1	1	course	0		Teaching Assistant Course: TA, SEN, Autism & ADHD	og-differs
 Q	idea-employability-young-people:c	/course/job-search-skill-effective-cv-writing/	7.70	200	1	1	course	0		Job Search & Effective CV Writing | Alpha Academy	og-differs
 Q	idea-ai-for-ld-teams:c	/course/instructional-design-foundations-and-applications/	11.75	200	1	1	course	0		Instructional Design Foundations | Alpha Academy	og-differs
@@ -159,44 +198,57 @@ Q	idea-employment-rights-managers:c	/course/uk-employment-law/	11.85	200	1	1	cou
 Q	idea-safeguarding-information-sharing:c	/course/safeguarding-children-training/	11.85	200	1	1	course	0		Safeguarding Children level 2 | Alpha Academy	
 Q	idea-children-ai-safety:c	/course/online-safety-and-harms/	11.80	200	1	1	course	0		Online Safety and Harms | Alpha Academy	
 Q	idea-data-protection-reform:c	/course/gdpr-data-protection-training-course/	21.75	200	1	1	course	0		GDPR Data Protection Training Course | Alpha Academy	
-Q	news-04c5efca72:c	/course/lean-leadership-and-change-management-diploma/	20.70	200	1	1	course	0		Lean Leadership and Change Management Diploma	
+Q	idea-ai-scam-awareness:c	/course/fraud-awareness-and-prevention-training/	9.75	200	1	1	course	0		Fraud Awareness and Prevention Training | Alpha Academy	
+Q	news-0472c5380c:c	/course/gdpr-uk-training/	19.85	200	1	1	course	0		GDPR UK Training | Alpha Academy	
+Q	news-0a5d666f9e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Alpha Academy	
 Q	news-0c9d9d2aa4:c	/course/diploma-in-search-engine-optimisation-seo/	19.70	200	1	1	course	0		Diploma in Search Engine Optimisation (SEO) | Alpha Academy	
-Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Alpha Academy	
 Q	news-0edb062205:c	/course/gdpr-data-protection-training-course/	21.75	200	1	1	course	0		GDPR Data Protection Training Course | Alpha Academy	
 Q	news-153fb1ae79:c	/course/online-safety-and-harms/	11.80	200	1	1	course	0		Online Safety and Harms | Alpha Academy	
-Q	news-1599e4f879:c	/course/administration-of-medication-in-schools/	9.75	200	1	1	course	0		Administration of Medication in Schools | Alpha Academy	
-Q	news-213eb0ee86:c	/course/microsoft-copilot-at-work/	23.80	200	1	1	course	0		Microsoft Copilot Course Online – Copilot at Work | Alpha Academy	og-differs
+Q	news-28cadc63e3:c	/course/business-continuity-crisis-management/	7.80	200	1	1	course	0		Business Continuity and Crisis Management | Online Course	og-differs
 Q	news-2c19ee1a83:c	/course/cv-writing-interview-skills-training-certificate/	15.70	200	1	1	course	0		CV Writing & Interview Skills Training Certificate	
 Q	news-2eef5e54d0:c	/course/using-excel-with-chatgpt/	9.80	200	1	1	course	0		Using Excel with ChatGPT Course | Alpha Academy	
 Q	news-2fe628f83e:c	/course/agentic-ai-course/	11.85	200	1	1	course	0		Agentic AI Course Online – Build and Ship AI Agents | Alpha Academy	
 Q	news-32b613c360:c	/course/complete-teaching-assistant-ta-sen-autism-adhd-dyslexia/	19.60	200	1	1	course	0		Teaching Assistant Course: TA, SEN, Autism & ADHD	og-differs
 Q	news-349cb54798:c	/course/teacher-training-skills/	7.85	200	1	1	course	0		Teacher Training Course: Teaching Skills Training Online | Alpha Academy	og-differs
-Q	news-3aeade938f:c	/course/using-excel-with-chatgpt/	9.80	200	1	1	course	0		Using Excel with ChatGPT Course | Alpha Academy	
+Q	news-3dba398731:c	/course/comptia-cysa-cyber-security-analyst-course/	13.70	200	1	1	course	0		CompTIA CySA+ Cyber Security Analyst Course	
+Q	news-40dd48507e:c	/course/business-continuity-crisis-management/	7.80	200	1	1	course	0		Business Continuity and Crisis Management | Online Course	og-differs
 Q	news-4be900d8df:c	/course/cyber-security-awareness-training/	19.80	200	1	1	course	0		Cyber Security Awareness Training | Alpha Academy	
 Q	news-4c4ae514ee:c	/course/gdpr-data-protection-training-course/	23.75	200	1	1	course	0		GDPR Data Protection Training Course | Alpha Academy	
-Q	news-506c038daa:c	/course/training-certificate-elderly-care/	9.80	200	1	1	course	0		Elderly Care Training Certificate | Alpha Academy	
-Q	news-5b4199d2b2:c	/course/safeguarding-children-training/	9.85	200	1	1	course	0		Safeguarding Children level 2 | Alpha Academy	
+Q	news-58dc13e8be:c	/course/ethical-rfid-hacking-course/	9.80	200	1	1	course	0		Ethical RFID Hacking Course | Alpha Academy	
+Q	news-60c0e7ed2f:c	/course/machine-learning-crash-course/	5.80	200	1	1	course	0		Machine Learning Crash Course | Alpha Academy	
 Q	news-66e13ccebd:c	/course/eyfs-teaching-assistant/	11.85	200	1	1	course	0		EYFS Teaching Assistant Course | Alpha Academy	
 Q	news-6912d196e7:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security | Alpha Academy	
-Q	news-6f050d677f:c	/course/customer-service-training/	11.85	200	1	1	course	0		Customer Service Training | Alpha Academy	
+Q	news-6e2189de4b:c	/course/business-continuity-crisis-management/	7.80	200	1	1	course	0		Business Continuity and Crisis Management | Online Course	og-differs
+Q	news-70e02b673f:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Alpha Academy	
 Q	news-7339cecba0:c	/course/equality-diversity-and-discrimination/	19.80	200	1	1	course	0		Equality, Diversity and Discrimination | Alpha Academy	
 Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Alpha Academy	
-Q	news-73dd2a7b88:c	/course/digital-marketing-masterclass/	11.85	200	1	1	course	0		Digital Marketing Course Masterclass Online-Alpha Academy	og-differs
-Q	news-76701aad98:c	/course/food-safety-and-hygiene/	5.80	200	1	1	course	0		Food Safety and Hygiene | Alpha Academy	
-Q	news-807f1edcf6:c	/course/level-3-diploma-in-hr-recruitment-consultant/	26.65	200	1	1	course	0		Diploma in HR & Recruitment Consultant	og-differs
+Q	news-7bf8937b38:c	/course/using-excel-with-chatgpt/	5.80	200	1	1	course	0		Using Excel with ChatGPT Course | Alpha Academy	
 Q	news-81b4bc3eb6:c	/course/instructional-design-foundations-and-applications/	9.75	200	1	1	course	0		Instructional Design Foundations | Alpha Academy	og-differs
-Q	news-8622a7ad59:c	/course/job-search-skill-effective-cv-writing/	7.70	200	1	1	course	0		Job Search & Effective CV Writing | Alpha Academy	og-differs
+Q	news-827a5694f3:c	/course/eyfs-teaching-assistant/	11.85	200	1	1	course	0		EYFS Teaching Assistant Course | Alpha Academy	
 Q	news-89e6da27de:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security | Alpha Academy	
-Q	news-98a890d2ed:c	/course/management-of-health-and-social-care/	7.70	200	1	1	course	0		Management of Health and Social Care Course & Certification	
+Q	news-968396b9bc:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Alpha Academy	
 Q	news-990768bdc4:c	/course/safeguarding-children-training/	11.85	200	1	1	course	0		Safeguarding Children level 2 | Alpha Academy	
+Q	news-996a2b0ffa:c	/course/comptia-cysa-cyber-security-analyst-course/	13.70	200	1	1	course	0		CompTIA CySA+ Cyber Security Analyst Course	
+Q	news-9b1ea4bc9b:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Alpha Academy	
+Q	news-9ba978cd7e:c	/course/agentic-ai-course/	11.85	200	1	1	course	0		Agentic AI Course Online – Build and Ship AI Agents | Alpha Academy	
+Q	news-9d5c7c324c:c	/course/digital-marketing-masterclass/	9.85	200	1	1	course	0		Digital Marketing Course Masterclass Online-Alpha Academy	og-differs
 Q	news-a733323c21:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	7.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI	
+Q	news-b0e7b232a2:c	/course/diploma-in-search-engine-optimisation-seo/	19.70	200	1	1	course	0		Diploma in Search Engine Optimisation (SEO) | Alpha Academy	
 Q	news-b9857856f7:c	/course/machine-learning-crash-course/	7.80	200	1	1	course	0		Machine Learning Crash Course | Alpha Academy	
+Q	news-bc8fe79b84:c	/course/gdpr-uk-training/	19.85	200	1	1	course	0		GDPR UK Training | Alpha Academy	
+Q	news-c05b8b953f:c	/course/equality-diversity-and-discrimination/	19.80	200	1	1	course	0		Equality, Diversity and Discrimination | Alpha Academy	
+Q	news-c49cdafd7d:c	/course/it-support-technician/	9.85	200	1	1	course	0		IT Support Technician Course | Alpha Academy	
 Q	news-c4eafe5620:c	/course/business-continuity-crisis-management/	9.80	200	1	1	course	0		Business Continuity and Crisis Management | Online Course	og-differs
 Q	news-c6dacd8825:c	/course/machine-learning-crash-course/	7.80	200	1	1	course	0		Machine Learning Crash Course | Alpha Academy	
-Q	news-d10b485e88:c	/course/training-certificate-elderly-care/	9.80	200	1	1	course	0		Elderly Care Training Certificate | Alpha Academy	
+Q	news-c98fd50693:c	/course/instructional-design-foundations-and-applications/	9.75	200	1	1	course	0		Instructional Design Foundations | Alpha Academy	og-differs
+Q	news-cdd5f21f5d:c	/course/gdpr-uk-training/	19.85	200	1	1	course	0		GDPR UK Training | Alpha Academy	
+Q	news-d4790e1f4a:c	/course/using-excel-with-chatgpt/	7.80	200	1	1	course	0		Using Excel with ChatGPT Course | Alpha Academy	
 Q	news-dce337885e:c	/course/uk-employment-law/	11.85	200	1	1	course	0		UK Employment Law Course: Employment Law Training | Alpha Academy	
 Q	news-e158046cd0:c	/course/programming-autocad-with-sql-server-database-using-c/	11.60	200	1	1	course	0		Programming AutoCAD with SQL Server Database Using C#	
-Q	news-e390ab9a34:c	/course/gdpr-data-protection-training-course/	15.75	200	1	1	course	0		GDPR Data Protection Training Course | Alpha Academy	
 Q	news-e54c613aa5:c	/course/e-commerce-management-skills/	5.80	200	1	1	course	0		E-Commerce Management Skills | Alpha Academy	
+Q	news-e56a13b1ab:c	/course/uk-employment-law/	11.85	200	1	1	course	0		UK Employment Law Course: Employment Law Training | Alpha Academy	
 Q	news-e9ee0c86ad:c	/course/safeguarding-children-training/	19.85	200	1	1	course	0		Safeguarding Children level 2 | Alpha Academy	
 Q	news-eb4d4ec072:c	/course/onpage-seo-masterclass/	9.85	200	1	1	course	0		On-Page SEO Training | Online Course & Certification	og-differs
+Q	news-eec795efd1:c	/course/digital-marketing-masterclass/	7.85	200	1	1	course	0		Digital Marketing Course Masterclass Online-Alpha Academy	og-differs
+Q	news-f19e92938c:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Alpha Academy	
+Q	news-ff0e1fcae7:c	/course/agentic-ai-course/	11.85	200	1	1	course	0		Agentic AI Course Online – Build and Ship AI Agents | Alpha Academy	

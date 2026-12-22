@@ -1,7 +1,7 @@
-BRAND	theteacherstraining.com	index:200	courses:1251	posts:96
+BRAND	theteacherstraining.com	index:200	courses:1251	posts:97
 H	course-sitemap.xml	200	1001
 H	course-sitemap2.xml	200	251
-H	post-sitemap.xml	200	97
+H	post-sitemap.xml	200	98
 N	cyber-awareness:c	1
 N	cyber-awareness:s3	1
 N	gdpr-staff:c	8
@@ -27,6 +27,11 @@ N	data-analyst-career:c	8
 N	stroke-signs:c	18
 N	ai-chatbots-children:c	8
 N	ai-marketing:c	5
+N	bsl-course:c	4
+N	bsl-course:b	1
+N	training-evaluation:c	19
+N	training-evaluation:b	1
+N	training-evaluation:s2	1
 N	idea-adhd-autism-support:c	17
 N	idea-employability-young-people:c	1
 N	idea-ai-for-ld-teams:c	3
@@ -34,44 +39,53 @@ N	idea-employment-rights-managers:c	4
 N	idea-safeguarding-information-sharing:c	8
 N	idea-children-ai-safety:c	8
 N	idea-data-protection-reform:c	8
-N	news-04c5efca72:c	16
+N	idea-ai-scam-awareness:c	1
+N	news-0472c5380c:c	8
+N	news-0a5d666f9e:c	1
 N	news-0c9d9d2aa4:c	3
-N	news-0d8a13b42e:c	1
 N	news-0edb062205:c	8
 N	news-153fb1ae79:c	8
-N	news-1599e4f879:c	3
 N	news-2c19ee1a83:c	3
 N	news-2eef5e54d0:c	2
 N	news-2fe628f83e:c	2
 N	news-32b613c360:c	23
 N	news-349cb54798:c	38
-N	news-3aeade938f:c	2
+N	news-3dba398731:c	4
 N	news-4be900d8df:c	4
 N	news-4c4ae514ee:c	8
-N	news-506c038daa:c	5
-N	news-5b4199d2b2:c	8
+N	news-58dc13e8be:c	4
+N	news-60c0e7ed2f:c	1
 N	news-66e13ccebd:c	33
 N	news-6912d196e7:c	4
-N	news-6f050d677f:c	2
+N	news-70e02b673f:c	1
 N	news-7339cecba0:c	6
 N	news-73562f1d93:c	1
-N	news-73dd2a7b88:c	4
-N	news-76701aad98:c	8
-N	news-807f1edcf6:c	5
+N	news-7bf8937b38:c	2
 N	news-81b4bc3eb6:c	3
-N	news-8622a7ad59:c	1
+N	news-827a5694f3:c	33
 N	news-89e6da27de:c	4
-N	news-98a890d2ed:c	3
+N	news-968396b9bc:c	1
 N	news-990768bdc4:c	8
+N	news-996a2b0ffa:c	4
+N	news-9b1ea4bc9b:c	1
+N	news-9d5c7c324c:c	3
+N	news-b0e7b232a2:c	3
 N	news-b9857856f7:c	1
+N	news-bc8fe79b84:c	8
+N	news-c05b8b953f:c	3
 N	news-c4eafe5620:c	1
 N	news-c6dacd8825:c	1
-N	news-d10b485e88:c	5
+N	news-c98fd50693:c	3
+N	news-cdd5f21f5d:c	8
+N	news-d4790e1f4a:c	2
 N	news-dce337885e:c	4
+N	news-df3579e3b0:c	16
 N	news-e158046cd0:c	1
-N	news-e390ab9a34:c	8
+N	news-e56a13b1ab:c	4
 N	news-e9ee0c86ad:c	14
 N	news-eb4d4ec072:c	1
+N	news-eec795efd1:c	3
+N	news-f19e92938c:c	2
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
 Q	cyber-awareness:s3	/data-breach-in-schools/	16.80	200	1	1	post	0	2026-12-19	Data Breach in Schools: What to Do in the First 72 Hours	
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training • The Teachers Training	
@@ -122,6 +136,15 @@ Q	ai-chatbots-children:c	/course/safeguarding-children-level-3/	7.80	200	1	1	cou
 Q	ai-marketing:c	/course/digital-marketing/	11.90	200	1	1	course	0		Digital Marketing • The Teachers Training	
 Q	ai-marketing:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	11.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools • The Teachers Training	
 Q	ai-marketing:c	/course/learn-to-drive-traffic-into-sales-through-digital-marketing/	11.55	200	1	1	course	0		Learn to Drive Traffic into Sales through Digital Marketing • The Teachers Training	
+Q	bsl-course:c	/course/british-sign-language-bsl-course-for-sen-teachers/	33.60	200	1	1	course	0		British Sign Language (BSL) Course for SEN Teachers • The Teachers Training	
+Q	bsl-course:c	/course/british-sign-language-bsl-level-1-2-with-bonus-module/	33.50	200	1	1	course	0		British Sign Language (BSL) Level 1 & 2 with Bonus Module • The Teachers Training	
+Q	bsl-course:c	/course/bsl-level-2/	11.85	200	1	1	course	0		BSL Level 2 • The Teachers Training	
+Q	bsl-course:b	/british-sign-language/	21.85	200	1	1	post	0	2024-11-26	Learn British Sign Language (BSL) for Inclusion | The Teachers Training	
+Q	training-evaluation:c	/course/train-the-trainer/	11.85	200	1	1	course	0		Train the Trainer • The Teachers Training	
+Q	training-evaluation:c	/course/train-the-trainer-qualification/	11.80	200	1	1	course	0		Train The Trainer - Regulated Qualification • The Teachers Training	
+Q	training-evaluation:c	/course/train-the-trainer-diploma/	11.80	200	1	1	course	0		Train the Trainer Diploma | Training Design Skills	
+Q	training-evaluation:b	/kirkpatrick-model/	11.90	200	1	1	post	0	2026-12-18	Kirkpatrick Model: How to Measure Training That Works	og-differs
+Q	training-evaluation:s2	/training-needs-analysis/	11.85	200	1	1	post	0	2026-12-18	Training Needs Analysis: 6 Steps With a Worked Template	og-differs
 Q	idea-adhd-autism-support:c	/course/send-awareness-dyslexia-adhd-autism/	19.75	200	1	1	course	0		SEND Awareness Course – Dyslexia, ADHD & Autism	
 Q	idea-employability-young-people:c	/course/cv-writing-training/	7.85	200	1	1	course	0		CV Writing Training • The Teachers Training	
 Q	idea-ai-for-ld-teams:c	/course/instructional-design-pro-part-3/	11.75	200	1	1	course	0		Instructional Design Pro (Part 3) • The Teachers Training	
@@ -129,41 +152,50 @@ Q	idea-employment-rights-managers:c	/course/uk-employment-law/	11.85	200	1	1	cou
 Q	idea-safeguarding-information-sharing:c	/course/safeguarding-children-training/	11.85	200	1	1	course	0		Safeguarding Children Training • The Teachers Training	
 Q	idea-children-ai-safety:c	/course/safeguarding-children-training/	7.85	200	1	1	course	0		Safeguarding Children Training • The Teachers Training	
 Q	idea-data-protection-reform:c	/course/uk-data-protection-education/	11.80	200	1	1	course	0		A Guide to UK Data Protection: Education • The Teachers Training	
-Q	news-04c5efca72:c	/course/change-management/	14.90	200	1	1	course	0		Change Management • The Teachers Training	
+Q	idea-ai-scam-awareness:c	/course/fraud-awareness-and-prevention-training/	9.75	200	1	1	course	0		Fraud Awareness and Prevention Training • The Teachers Training	
+Q	news-0472c5380c:c	/course/gdpr-uk-training/	19.85	200	1	1	course	0		GDPR UK Training • The Teachers Training	
+Q	news-0a5d666f9e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
 Q	news-0c9d9d2aa4:c	/course/seo-master-search-engine-optimisation-in-2021/	19.65	200	1	1	course	0		SEO - Master Search Engine Optimisation in 2021 • The Teachers Training	
-Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
 Q	news-0edb062205:c	/course/healthcare-gdpr/	11.90	200	1	1	course	0		Healthcare GDPR • The Teachers Training	
 Q	news-153fb1ae79:c	/course/safeguarding-children-training/	9.85	200	1	1	course	0		Safeguarding Children Training • The Teachers Training	
-Q	news-1599e4f879:c	/course/school-administration/	9.90	200	1	1	course	0		School Administration • The Teachers Training	
 Q	news-2c19ee1a83:c	/course/cv-writing-training/	7.85	200	1	1	course	0		CV Writing Training • The Teachers Training	
 Q	news-2eef5e54d0:c	/course/chatgpt-complete-guide-with-expertise/	9.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise • The Teachers Training	
 Q	news-2fe628f83e:c	/course/chatgpt-complete-guide-with-expertise/	5.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise • The Teachers Training	
 Q	news-32b613c360:c	/course/send-awareness-dyslexia-adhd-autism/	19.75	200	1	1	course	0		SEND Awareness Course – Dyslexia, ADHD & Autism	
 Q	news-349cb54798:c	/course/teaching-skills-bundle/	7.85	200	1	1	course	0		Teaching Skills Bundle • The Teachers Training	
-Q	news-3aeade938f:c	/course/chatgpt-complete-guide-with-expertise/	9.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise • The Teachers Training	
+Q	news-3dba398731:c	/course/cyber-security/	7.90	200	1	1	course	0		Cyber Security • The Teachers Training	
 Q	news-4be900d8df:c	/course/cyber-security-awareness-training/	19.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
 Q	news-4c4ae514ee:c	/course/gdpr-uk-training/	21.85	200	1	1	course	0		GDPR UK Training • The Teachers Training	
-Q	news-506c038daa:c	/course/child-psychology-child-care-essentials-certificate/	9.75	200	1	1	course	0		Child Psychology & Child Care Essentials Certificate • The Teachers Training	
-Q	news-5b4199d2b2:c	/course/safeguarding-children-training/	9.85	200	1	1	course	0		Safeguarding Children Training • The Teachers Training	
+Q	news-58dc13e8be:c	/course/cyber-security/	7.90	200	1	1	course	0		Cyber Security • The Teachers Training	
+Q	news-60c0e7ed2f:c	/course/machine-learning-with-python/	5.80	200	1	1	course	0		Machine Learning with Python • The Teachers Training	
 Q	news-66e13ccebd:c	/course/early-years-foundation-stage-eyfs-training/	31.70	200	1	1	course	0		Early Years Foundation Stage Training | EYFS Course	
 Q	news-6912d196e7:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security • The Teachers Training	
-Q	news-6f050d677f:c	/course/customer-service-training/	11.85	200	1	1	course	0		Customer Service Training • The Teachers Training	
+Q	news-70e02b673f:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
 Q	news-7339cecba0:c	/course/equality-diversity-and-inclusion-edi/	19.75	200	1	1	course	0		Equality, Diversity and Inclusion (EDI) • The Teachers Training	
 Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
-Q	news-73dd2a7b88:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	19.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools • The Teachers Training	
-Q	news-76701aad98:c	/course/retail-psychology/	5.90	200	1	1	course	0		Retail Psychology • The Teachers Training	
-Q	news-807f1edcf6:c	/course/recruitment-consultant/	21.90	200	1	1	course	0		Recruitment Consultant • The Teachers Training	
+Q	news-7bf8937b38:c	/course/chatgpt-complete-guide-with-expertise/	5.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise • The Teachers Training	
 Q	news-81b4bc3eb6:c	/course/instructional-design-pro-part-3/	9.75	200	1	1	course	0		Instructional Design Pro (Part 3) • The Teachers Training	
-Q	news-8622a7ad59:c	/course/cv-writing-training/	7.85	200	1	1	course	0		CV Writing Training • The Teachers Training	
+Q	news-827a5694f3:c	/course/early-years-foundation-stage-eyfs-training/	21.70	200	1	1	course	0		Early Years Foundation Stage Training | EYFS Course	
 Q	news-89e6da27de:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security • The Teachers Training	
-Q	news-98a890d2ed:c	/course/health-and-social-care/	7.80	200	1	1	course	0		Health and Social Care • The Teachers Training	
+Q	news-968396b9bc:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
 Q	news-990768bdc4:c	/course/safeguarding-children-training/	11.85	200	1	1	course	0		Safeguarding Children Training • The Teachers Training	
+Q	news-996a2b0ffa:c	/course/cyber-security/	7.90	200	1	1	course	0		Cyber Security • The Teachers Training	
+Q	news-9b1ea4bc9b:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	
+Q	news-9d5c7c324c:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	11.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools • The Teachers Training	
+Q	news-b0e7b232a2:c	/course/seo-master-search-engine-optimisation-in-2021/	19.65	200	1	1	course	0		SEO - Master Search Engine Optimisation in 2021 • The Teachers Training	
 Q	news-b9857856f7:c	/course/machine-learning-with-python/	7.80	200	1	1	course	0		Machine Learning with Python • The Teachers Training	
+Q	news-bc8fe79b84:c	/course/gdpr-uk-training/	19.85	200	1	1	course	0		GDPR UK Training • The Teachers Training	
+Q	news-c05b8b953f:c	/course/equality-diversity-and-inclusion-edi/	19.75	200	1	1	course	0		Equality, Diversity and Inclusion (EDI) • The Teachers Training	
 Q	news-c4eafe5620:c	/course/cloud-computing/	7.90	200	1	1	course	0		Cloud Computing • The Teachers Training	
 Q	news-c6dacd8825:c	/course/machine-learning-with-python/	7.80	200	1	1	course	0		Machine Learning with Python • The Teachers Training	
-Q	news-d10b485e88:c	/course/child-psychology-child-care-essentials-certificate/	9.75	200	1	1	course	0		Child Psychology & Child Care Essentials Certificate • The Teachers Training	
+Q	news-c98fd50693:c	/course/instructional-design-pro-part-3/	9.75	200	1	1	course	0		Instructional Design Pro (Part 3) • The Teachers Training	
+Q	news-cdd5f21f5d:c	/course/gdpr-uk-training/	19.85	200	1	1	course	0		GDPR UK Training • The Teachers Training	
+Q	news-d4790e1f4a:c	/course/chatgpt-complete-guide-with-expertise/	7.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise • The Teachers Training	
 Q	news-dce337885e:c	/course/uk-employment-law/	11.85	200	1	1	course	0		UK Employment Law • The Teachers Training	
+Q	news-df3579e3b0:c	/course/train-the-trainer/	11.85	200	1	1	course	0		Train the Trainer • The Teachers Training	
 Q	news-e158046cd0:c	/course/sql-training/	5.90	200	1	1	course	0		SQL Training • The Teachers Training	
-Q	news-e390ab9a34:c	/course/healthcare-gdpr/	7.90	200	1	1	course	0		Healthcare GDPR • The Teachers Training	
+Q	news-e56a13b1ab:c	/course/uk-employment-law/	11.85	200	1	1	course	0		UK Employment Law • The Teachers Training	
 Q	news-e9ee0c86ad:c	/course/safeguarding-children-training/	19.85	200	1	1	course	0		Safeguarding Children Training • The Teachers Training	
 Q	news-eb4d4ec072:c	/course/seo-master-search-engine-optimisation-in-2021/	9.65	200	1	1	course	0		SEO - Master Search Engine Optimisation in 2021 • The Teachers Training	
+Q	news-eec795efd1:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	11.60	200	1	1	course	0		ChatGPT for Marketing and Productivity with AI Tools • The Teachers Training	
+Q	news-f19e92938c:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training • The Teachers Training	

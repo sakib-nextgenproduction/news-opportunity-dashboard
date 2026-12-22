@@ -30,48 +30,60 @@ N	stroke-signs:c	18
 N	ai-chatbots-children:c	8
 N	ai-marketing:c	14
 N	ai-in-healthcare:s2	1
+N	bsl-course:c	4
+N	bsl-course:b	2
+N	dog-grooming-course:c	3
+N	nail-technician-course:c	4
+N	nail-technician-course:b	1
+N	training-evaluation:c	3
 N	idea-adhd-autism-support:c	11
 N	idea-employability-young-people:c	3
 N	idea-employment-rights-managers:c	7
 N	idea-safeguarding-information-sharing:c	4
 N	idea-children-ai-safety:c	8
 N	idea-data-protection-reform:c	8
-N	news-04c5efca72:c	23
+N	news-0472c5380c:c	8
 N	news-0c9d9d2aa4:c	21
 N	news-0edb062205:c	8
 N	news-153fb1ae79:c	8
+N	news-28cadc63e3:c	1
 N	news-2c19ee1a83:c	4
 N	news-2eef5e54d0:c	6
 N	news-2fe628f83e:c	4
 N	news-32b613c360:c	15
 N	news-349cb54798:c	4
-N	news-3aeade938f:c	4
+N	news-3dba398731:c	9
 N	news-4be900d8df:c	5
 N	news-4c4ae514ee:c	8
-N	news-506c038daa:c	13
-N	news-5b4199d2b2:c	4
+N	news-58dc13e8be:c	11
 N	news-5c0b14703c:c	2
+N	news-60c0e7ed2f:c	15
 N	news-66e13ccebd:c	6
 N	news-6912d196e7:c	6
-N	news-6f050d677f:c	10
 N	news-7339cecba0:c	3
-N	news-73dd2a7b88:c	13
-N	news-76701aad98:c	12
-N	news-807f1edcf6:c	7
-N	news-8622a7ad59:c	3
+N	news-7bf8937b38:c	4
+N	news-827a5694f3:c	6
 N	news-89e6da27de:c	5
-N	news-98a890d2ed:c	8
 N	news-990768bdc4:c	3
+N	news-996a2b0ffa:c	9
+N	news-9d5c7c324c:c	10
+N	news-b0e7b232a2:c	21
 N	news-b9857856f7:c	27
+N	news-bc8fe79b84:c	8
+N	news-c05b8b953f:c	1
+N	news-c49cdafd7d:c	6
 N	news-c4eafe5620:c	1
 N	news-c6dacd8825:c	15
-N	news-d10b485e88:c	12
+N	news-cdd5f21f5d:c	8
+N	news-d4790e1f4a:c	4
 N	news-dce337885e:c	11
+N	news-df3579e3b0:c	3
 N	news-e158046cd0:c	12
-N	news-e390ab9a34:c	8
 N	news-e54c613aa5:c	4
+N	news-e56a13b1ab:c	11
 N	news-e9ee0c86ad:c	17
 N	news-eb4d4ec072:c	13
+N	news-eec795efd1:c	10
 Q	gdpr-staff:c	/course/gdpr-uk-training/	32.85	200	1	1	course	0		GDPR UK Training | Online Course & Certification	
 Q	gdpr-staff:c	/course/general-data-protection-regulation-gdpr-training-course/	30.65	200	1	1	course	0		General Data Protection Regulation (GDPR) training course | Online Course & Certification	
 Q	gdpr-staff:c	/course/data-protection-level-3-and-data-security-gdpr-training-certification/	30.55	200	1	1	course	0		Data Protection Level 3 and Data Security (GDPR) Training Certification | Online Course & 	
@@ -135,45 +147,66 @@ Q	ai-marketing:c	/course/digital-marketing-5/	11.85	200	1	1	course	0		Digital Ma
 Q	ai-marketing:c	/course/professional-digital-marketing-diploma/	11.80	200	1	1	course	0		Professional Digital Marketing Diploma | Studyhub	
 Q	ai-marketing:c	/course/digital-marketing-business-tips/	11.80	200	1	1	course	0		Digital Marketing Business Tips | Online Course & Certification	
 Q	ai-in-healthcare:s2	/caldicott-principles-ethical-considerations-in-patient-data-handling/	11.60	200	1	1	post	0	2024-07-15	Caldicott Principles: Ethical Considerations in Patient Data Handling | Studyhub	
+Q	bsl-course:c	/course/british-sign-language-bsl-course/	33.75	200	1	1	course	0		British Sign Language (BSL) Course | Online Course & Certification	
+Q	bsl-course:c	/course/british-sign-language-bsl-level-1-2-with-bonus-module/	33.50	200	1	1	course	0		British Sign Language (BSL) Level 1 & 2 with Bonus Module | Online Course & Certification	
+Q	bsl-course:c	/course/british-sign-language-interpreter-course/	21.75	200	1	1	course	0		British Sign Language Interpreter Course | Online Course & Certification	
+Q	bsl-course:b	/what-is-british-sign-language-why-learn-it-and-how-to-get-started/	33.35	200	1	1	post	0	2026-06-30	What Is British Sign Language? Why Learn It and How to Get Started	
+Q	bsl-course:b	/how-do-i-start-learning-british-sign-language-a-beginners-guide/	21.45	200	1	1	post	0	2026-09-29	How Do I Start Learning British Sign Language | Studyhub	
+Q	dog-grooming-course:c	/course/basics-of-dog-grooming/	11.80	200	1	1	course	0		Basics of Dog Grooming | Online Course & Certification	
+Q	dog-grooming-course:c	/course/setting-up-your-dog-grooming-business/	11.70	200	1	1	course	0		Setting Up Your Dog Grooming Business | Online Course & Certification	
+Q	dog-grooming-course:c	/course/diploma-in-dog-grooming-at-qls-level-5/	11.60	200	1	1	course	0		Diploma in Dog Grooming at QLS Level 5 | Certification	
+Q	nail-technician-course:c	/course/gel-manicure-and-nail-technician-diploma-2/	21.65	200	1	1	course	0		Gel Manicure and Nail Technician Diploma | Online Course & Certification	
+Q	nail-technician-course:c	/course/nail-technician-training/	11.85	200	1	1	course	0		Nail Technician Training | Online Course & Certification	
+Q	nail-technician-course:c	/course/nail-art/	9.90	200	1	1	course	0		Nail Art | Online Course & Certification	
+Q	nail-technician-course:b	/how-to-become-a-nail-technician-in-the-uk/	23.55	200	1	1	post	0	2024-01-12	How to Become a Nail Technician in the UK | Studyhub	
+Q	training-evaluation:c	/course/train-the-trainer-certification/	11.80	200	1	1	course	0		Train the Trainer Certification | Online Course Studyhub	
+Q	training-evaluation:c	/course/train-the-trainer-2/	11.80	200	1	1	course	0		Diploma in Train the Trainer at QLS Level 5 | Online Course & Certification	
+Q	training-evaluation:c	/course/level-7-advanced-diploma-in-strategic-learning-and-development/	9.55	200	1	1	course	0		Level 7 Advanced Diploma in Strategic Learning and Development | Studyhub	
 Q	idea-adhd-autism-support:c	/course/teaching-sen-teaching-autism-adhd/	19.80	200	1	1	course	0		Teaching (SEN Teaching, Autism, ADHD) | Online Course & Certification	
 Q	idea-employability-young-people:c	/course/cv-writing-and-job-searching/	7.75	200	1	1	course	0		CV Writing and Job Searching | Studyhub	
 Q	idea-employment-rights-managers:c	/course/uk-employment-law-practitioner/	11.80	200	1	1	course	0		UK Employment Law Practitioner | Online Course & Certification	
 Q	idea-safeguarding-information-sharing:c	/course/internet-safety-safeguarding-children/	11.80	200	1	1	course	0		Internet Safety: Safeguarding Children | Online Course & Certification	
 Q	idea-children-ai-safety:c	/course/online-fire-safety-course/	11.80	200	1	1	course	0		Certificate in Online Fire Safety Training at QLS Level 3 | Online Course & Certification	
 Q	idea-data-protection-reform:c	/course/data-protection-gdpr-practitioner/	21.80	200	1	1	course	0		Data Protection (GDPR) Practitioner at QLS Level 3 | Online Course & Certification	
-Q	news-04c5efca72:c	/course/diploma-in-change-management/	14.80	200	1	1	course	0		Change Manager Training - Studyhub	og-differs
+Q	news-0472c5380c:c	/course/gdpr-uk-training/	19.85	200	1	1	course	0		GDPR UK Training | Online Course & Certification	
 Q	news-0c9d9d2aa4:c	/course/seo-search-engine-optimisation/	19.80	200	1	1	course	0		SEO - Search Engine Optimisation | Online Course & Certification	
 Q	news-0edb062205:c	/course/data-protection-gdpr-practitioner/	21.80	200	1	1	course	0		Data Protection (GDPR) Practitioner at QLS Level 3 | Online Course & Certification	
 Q	news-153fb1ae79:c	/course/online-fire-safety-course/	11.80	200	1	1	course	0		Certificate in Online Fire Safety Training at QLS Level 3 | Online Course & Certification	
+Q	news-28cadc63e3:c	/course/information-governance-and-data-management-training/	7.70	200	1	1	course	0		Information Governance and Data Management Training | Studyhub	
 Q	news-2c19ee1a83:c	/course/cv-writing-proofreading-and-interview-skills/	15.70	200	1	1	course	0		CV Writing, Proofreading and Interview Skills | Online Course & Certification	
 Q	news-2eef5e54d0:c	/course/chatgpt-complete-guide-with-expertise/	9.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise | Online Course & Certification	
 Q	news-2fe628f83e:c	/course/chatgpt-complete-guide-with-expertise/	5.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise | Online Course & Certification	
 Q	news-32b613c360:c	/course/teaching-sen-teaching-autism-adhd/	19.80	200	1	1	course	0		Teaching (SEN Teaching, Autism, ADHD) | Online Course & Certification	
 Q	news-349cb54798:c	/course/primary-school-teacher-training/	7.80	200	1	1	course	0		Primary School Teacher Training | Online Course & Certification	
-Q	news-3aeade938f:c	/course/chatgpt-complete-guide-with-expertise/	9.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise | Online Course & Certification	
+Q	news-3dba398731:c	/course/it-ethical-hacking-it-security-and-it-cyber-attacking/	15.65	200	1	1	course	0		It: Ethical Hacking, IT Security and IT Cyber Attacking | Online Course & Certification	
 Q	news-4be900d8df:c	/course/cyber-security/	7.90	200	1	1	course	0		Cyber Security | Online Course & Certification	
 Q	news-4c4ae514ee:c	/course/data-protection-gdpr-practitioner/	23.80	200	1	1	course	0		Data Protection (GDPR) Practitioner at QLS Level 3 | Online Course & Certification	
-Q	news-506c038daa:c	/course/health-mental-health-and-social-adult-care/	17.70	200	1	1	course	0		Health, Mental Health and Social (Adult) Care | Online Course & Certification	
-Q	news-5b4199d2b2:c	/course/internet-safety-safeguarding-children/	9.80	200	1	1	course	0		Internet Safety: Safeguarding Children | Online Course & Certification	
+Q	news-58dc13e8be:c	/course/it-ethical-hacking-it-security-and-it-cyber-attacking/	17.65	200	1	1	course	0		It: Ethical Hacking, IT Security and IT Cyber Attacking | Online Course & Certification	
 Q	news-5c0b14703c:c	/course/information-governance-and-data-management-training/	9.70	200	1	1	course	0		Information Governance and Data Management Training | Studyhub	
+Q	news-60c0e7ed2f:c	/course/artificial-intelligence-basics/	9.85	200	1	1	course	0		Artificial Intelligence Basics | Online Course & Certification	
 Q	news-66e13ccebd:c	/course/early-years-foundation-stage-eyfs-2/	31.70	200	1	1	course	0		Early Years Foundation Stage (EYFS Practitioner) - Level 2 & 3 Diploma | Online Course & C	
 Q	news-6912d196e7:c	/course/java-certification-cryptography-architecture/	11.80	200	1	1	course	0		Java Certification Cryptography Architecture | Online Course & Certification	
-Q	news-6f050d677f:c	/course/customer-service-environment/	11.85	200	1	1	course	0		Customer Service & Environment | Online Course & Certification	
 Q	news-7339cecba0:c	/course/disability-awareness-inclusive-workspaces/	11.80	200	1	1	course	0		Disability Awareness & Inclusive Workspaces | Online Course Studyhub	
-Q	news-73dd2a7b88:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	19.60	200	1	1	course	0		ChatGPT for Marketing Content and Productivity with AI Tools |	
-Q	news-76701aad98:c	/course/retail-management/	5.90	200	1	1	course	0		Retail Management | Online Course & Certification	
-Q	news-807f1edcf6:c	/course/recruitment-consultant-level-5/	21.80	200	1	1	course	0		Recruitment Consultant Level 5 | Online Course & Certification	
-Q	news-8622a7ad59:c	/course/cv-writing-and-job-searching/	7.75	200	1	1	course	0		CV Writing and Job Searching | Studyhub	
+Q	news-7bf8937b38:c	/course/chatgpt-complete-guide-with-expertise/	5.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise | Online Course & Certification	
+Q	news-827a5694f3:c	/course/early-years-foundation-stage-eyfs-2/	21.70	200	1	1	course	0		Early Years Foundation Stage (EYFS Practitioner) - Level 2 & 3 Diploma | Online Course & C	
 Q	news-89e6da27de:c	/course/cyber-security/	5.90	200	1	1	course	0		Cyber Security | Online Course & Certification	
-Q	news-98a890d2ed:c	/course/health-mental-health-and-social-adult-care/	17.70	200	1	1	course	0		Health, Mental Health and Social (Adult) Care | Online Course & Certification	
 Q	news-990768bdc4:c	/course/internet-safety-safeguarding-children/	11.80	200	1	1	course	0		Internet Safety: Safeguarding Children | Online Course & Certification	
+Q	news-996a2b0ffa:c	/course/it-ethical-hacking-it-security-and-it-cyber-attacking/	15.65	200	1	1	course	0		It: Ethical Hacking, IT Security and IT Cyber Attacking | Online Course & Certification	
+Q	news-9d5c7c324c:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	11.60	200	1	1	course	0		ChatGPT for Marketing Content and Productivity with AI Tools |	
+Q	news-b0e7b232a2:c	/course/seo-search-engine-optimisation/	19.80	200	1	1	course	0		SEO - Search Engine Optimisation | Online Course & Certification	
 Q	news-b9857856f7:c	/course/linux-for-cloud-and-devops-engineers/	13.70	200	1	1	course	0		Linux for Cloud and DevOps Engineers | Online Course & Certification	
+Q	news-bc8fe79b84:c	/course/gdpr-uk-training/	19.85	200	1	1	course	0		GDPR UK Training | Online Course & Certification	
+Q	news-c05b8b953f:c	/course/equality-diversity-inclusion-training/	9.80	200	1	1	course	0		Equality, Diversity & Inclusion Training | Online Course Studyhub	
+Q	news-c49cdafd7d:c	/course/it-support-technician/	9.85	200	1	1	course	0		IT Support Technician | Online Course & Certification	
 Q	news-c4eafe5620:c	/course/cloud-computing/	7.90	200	1	1	course	0		Cloud Computing | Online Course & Certification	
 Q	news-c6dacd8825:c	/course/artificial-intelligence-basics/	9.85	200	1	1	course	0		Artificial Intelligence Basics | Online Course & Certification	
-Q	news-d10b485e88:c	/course/the-care-certificate-preparation/	9.80	200	1	1	course	0		Care Certificate Preparation at QLS Level 2 | Online Course & Certification	
+Q	news-cdd5f21f5d:c	/course/gdpr-uk-training/	19.85	200	1	1	course	0		GDPR UK Training | Online Course & Certification	
+Q	news-d4790e1f4a:c	/course/chatgpt-complete-guide-with-expertise/	7.75	200	1	1	course	0		ChatGPT Complete Guide with Expertise | Online Course & Certification	
 Q	news-dce337885e:c	/course/level-3-human-resource-management-and-uk-employment-law/	19.55	200	1	1	course	0		Certificate in Human Resources Management at QLS Level 3 | Online Course & Certification	
+Q	news-df3579e3b0:c	/course/train-the-trainer-certification/	11.80	200	1	1	course	0		Train the Trainer Certification | Online Course Studyhub	
 Q	news-e158046cd0:c	/course/sql-for-data-analytics-database-development/	11.70	200	1	1	course	0		SQL For Data Analytics & Database Development | Online Course	
-Q	news-e390ab9a34:c	/course/data-protection-gdpr-practitioner/	15.80	200	1	1	course	0		Data Protection (GDPR) Practitioner at QLS Level 3 | Online Course & Certification	
 Q	news-e54c613aa5:c	/course/building-e-commerce-applications-with-express/	5.70	200	1	1	course	0		Building E-Commerce Applications with Express | Online Course & Certification	
+Q	news-e56a13b1ab:c	/course/level-3-human-resource-management-and-uk-employment-law/	19.55	200	1	1	course	0		Certificate in Human Resources Management at QLS Level 3 | Online Course & Certification	
 Q	news-e9ee0c86ad:c	/course/internet-safety-safeguarding-children/	19.80	200	1	1	course	0		Internet Safety: Safeguarding Children | Online Course & Certification	
 Q	news-eb4d4ec072:c	/course/seo-masterclass/	9.90	200	1	1	course	0		SEO Masterclass | Online Course & Certification	
+Q	news-eec795efd1:c	/course/chatgpt-for-marketing-and-productivity-with-ai-tools/	11.60	200	1	1	course	0		ChatGPT for Marketing Content and Productivity with AI Tools |	

@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-22T06:31:52+00:00",
+ "collected_at": "2026-12-22T09:10:30+00:00",
  "source_runs": [
   {
    "source": "bbc-tech",
@@ -476,6 +476,14 @@
   },
   {
    "src": "register",
+   "title": "The missing middle of AI infrastructure",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
+   "published": "2026-12-22T09:00:00Z",
+   "desc": "PARTNER CONTENT: Enterprises have reasons to bring inference in-house. Finding somewhere to run it - and someone to look after it - is another matter.",
+   "id": "939dcb0d6d"
+  },
+  {
+   "src": "register",
    "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
    "url": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
    "published": "2026-12-22T00:02:45Z",
@@ -867,12 +875,12 @@
    "id": "b8bbde4a5e"
   },
   {
-   "src": "register",
-   "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
-   "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
-   "published": "2026-12-17T15:34:00Z",
-   "desc": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
-   "id": "df60d944f6"
+   "src": "computer-weekly",
+   "title": "Top 10 cyber crime stories of 2026",
+   "url": "https://www.computerweekly.com/news/366655726/Top-10-cyber-crime-stories-of-2026",
+   "published": "2026-12-22T04:00:00Z",
+   "desc": "While 2026 saw no repeat of the major cyber attacks that hit M&S and Jaguar Land Rover, cyber criminals remained as active as ever this year. Learn more in Computer Weekly’s top 10 cyber crime stories",
+   "id": "436c7f82f1"
   },
   {
    "src": "computer-weekly",
@@ -1025,14 +1033,6 @@
    "published": "2026-12-16T08:25:00Z",
    "desc": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
    "id": "3c84c30ee1"
-  },
-  {
-   "src": "computer-weekly",
-   "title": "Subpostmasters deliver ‘scandal isn’t over yet’ message to Andy Burnham",
-   "url": "https://www.computerweekly.com/news/366655791/Subpostmasters-deliver-scandal-isnt-over-yet-message-to-Andy-Burnham",
-   "published": "2026-12-16T08:00:00Z",
-   "desc": "Prominent Post Office scandal ‘survivors’ deliver a message to Downing Street in person, demanding action on hugely important but unresolved issues",
-   "id": "e1741f92ad"
   },
   {
    "src": "ncsc",

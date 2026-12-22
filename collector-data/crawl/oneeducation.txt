@@ -74,6 +74,13 @@ N	stroke-signs:c	43
 N	ai-chatbots-children:c	18
 N	ai-marketing:c	44
 N	ai-marketing:s2	1
+N	bsl-course:c	19
+N	bsl-course:b	18
+N	bsl-course:s3	3
+N	dog-grooming-course:c	5
+N	nail-technician-course:c	17
+N	nail-technician-course:b	1
+N	training-evaluation:c	18
 N	idea-adhd-autism-support:c	21
 N	idea-employability-young-people:c	6
 N	idea-postgresql-skills:c	1
@@ -82,48 +89,61 @@ N	idea-employment-rights-managers:c	27
 N	idea-safeguarding-information-sharing:c	20
 N	idea-children-ai-safety:c	18
 N	idea-data-protection-reform:c	17
-N	news-04c5efca72:c	41
+N	idea-ai-scam-awareness:c	2
+N	news-0472c5380c:c	17
+N	news-0a5d666f9e:c	3
 N	news-0c9d9d2aa4:c	58
-N	news-0d8a13b42e:c	3
 N	news-0edb062205:c	17
 N	news-153fb1ae79:c	18
-N	news-1599e4f879:c	4
+N	news-28cadc63e3:c	6
 N	news-2c19ee1a83:c	9
 N	news-2eef5e54d0:c	12
 N	news-2fe628f83e:c	10
 N	news-32b613c360:c	29
 N	news-349cb54798:c	15
-N	news-3aeade938f:c	10
+N	news-3dba398731:c	22
 N	news-3ddfa12122:c	1
+N	news-40dd48507e:c	5
 N	news-4be900d8df:c	12
 N	news-4c4ae514ee:c	17
-N	news-506c038daa:c	33
-N	news-5b4199d2b2:c	15
+N	news-58dc13e8be:c	24
 N	news-5c0b14703c:c	2
+N	news-60c0e7ed2f:c	28
 N	news-66e13ccebd:c	28
 N	news-6912d196e7:c	14
-N	news-6f050d677f:c	42
+N	news-6e2189de4b:c	5
+N	news-70e02b673f:c	3
 N	news-7339cecba0:c	10
 N	news-73562f1d93:c	3
-N	news-73dd2a7b88:c	43
-N	news-76701aad98:c	54
-N	news-807f1edcf6:c	30
+N	news-7bf8937b38:c	10
 N	news-81b4bc3eb6:c	4
-N	news-8622a7ad59:c	6
+N	news-827a5694f3:c	28
 N	news-89e6da27de:c	12
-N	news-98a890d2ed:c	14
+N	news-968396b9bc:c	3
 N	news-990768bdc4:c	14
+N	news-996a2b0ffa:c	22
+N	news-9b1ea4bc9b:c	3
+N	news-9d5c7c324c:c	34
 N	news-a733323c21:c	3
+N	news-b0e7b232a2:c	58
 N	news-b9857856f7:c	47
+N	news-bc8fe79b84:c	17
+N	news-c05b8b953f:c	5
+N	news-c49cdafd7d:c	8
 N	news-c4eafe5620:c	8
 N	news-c6dacd8825:c	25
-N	news-d10b485e88:c	32
+N	news-c98fd50693:c	4
+N	news-cdd5f21f5d:c	17
+N	news-d4790e1f4a:c	10
 N	news-dce337885e:c	41
+N	news-df3579e3b0:c	14
 N	news-e158046cd0:c	22
-N	news-e390ab9a34:c	17
 N	news-e54c613aa5:c	4
+N	news-e56a13b1ab:c	41
 N	news-e9ee0c86ad:c	52
 N	news-eb4d4ec072:c	28
+N	news-eec795efd1:c	34
+N	news-f19e92938c:c	5
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4) – One Education	
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-course/	34.75	200	1	1	course	0		Cyber Security Awareness Training – One Education	
 Q	cyber-awareness:c	/course/cyber-security-awareness-training-2/	34.75	200	1	1	course	0		Cyber Security Awareness Training (Intermediate) – One Education	
@@ -211,6 +231,23 @@ Q	ai-marketing:c	/course/digital-marketing-masterclass-incorporating-ai-into-you
 Q	ai-marketing:c	/course/digital-marketing-masterclass-incorporating-ai-into-your-online-business-2/	23.50	200	1	1	course	0		Digital Marketing Masterclass – One Education	
 Q	ai-marketing:c	/course/social-media-digital-marketing-training/	17.75	200	1	1	course	0		Social Media & Digital Marketing Training – One Education	
 Q	ai-marketing:s2	/how-to-use-email-marketing-for-gamification-in-education/	11.55	200	1	1	post	0	2023-03-15	How to Use Email Marketing for Gamification in Education	
+Q	bsl-course:c	/course/british-sign-language-bsl-level-2/	33.70	200	1	1	course	0		British Sign Language (BSL) Level 2 – One Education	
+Q	bsl-course:c	/course/british-sign-language-bsl-level-1-2/	33.65	200	1	1	course	0		British Sign Language Course (BSL) Level 1 & 2 @ £29 Only	og-differs
+Q	bsl-course:c	/course/british-sign-language-bsl-level-1-updated-2022/	33.60	200	1	1	course	0		British Sign Language (BSL) Level-1 (Updated 2022) – One Education	
+Q	bsl-course:b	/why-you-should-learn-british-sign-language-bsl/	44.60	200	1	1	post	0	2026-03-27	Why Should You Learn British Sign Language? – One Education	
+Q	bsl-course:b	/british-sign-language-dictionary-learn-bsl-anytime-anywhere/	44.60	200	1	1	post	0	2025-05-16	British Sign Language Dictionary: Learn BSL Anytime, Anywhere – One Education	
+Q	bsl-course:s3	/why-you-should-learn-british-sign-language-bsl/	17.60	200	1	1	post	0	2026-03-27	Why Should You Learn British Sign Language? – One Education	
+Q	bsl-course:s3	/british-sign-language-dictionary-learn-bsl-anytime-anywhere/	17.60	200	1	1	post	0	2025-05-16	British Sign Language Dictionary: Learn BSL Anytime, Anywhere – One Education	
+Q	dog-grooming-course:c	/course/dog-grooming/	11.90	200	1	1	course	0		Dog Grooming – One Education	
+Q	dog-grooming-course:c	/course/basics-of-dog-grooming/	11.80	200	1	1	course	0		Dog Grooming Basics	og-differs
+Q	dog-grooming-course:c	/course/dog-groomer-training-diploma-new/	11.75	200	1	1	course	0		Dog Groomer Training Diploma – One Education	
+Q	nail-technician-course:c	/course/nail-technician-manicure-pedicure-nail-art/	21.75	200	1	1	course	0		Nail Technician (Manicure, Pedicure, Nail Art) – One Education	
+Q	nail-technician-course:c	/course/gel-manicure-and-nail-technician-diploma/	21.70	200	1	1	course	0		Gel Manicure and Nail Technician Diploma – One Education	
+Q	nail-technician-course:c	/course/nail-technician/	11.90	200	1	1	course	0		Nail Technician – One Education	
+Q	nail-technician-course:b	/nail-technician/	11.90	200	1	1	post	0	2021-09-22	How to Become a Nail Technician? A Beginners' Guide – One Education	
+Q	training-evaluation:c	/course/train-the-trainer/	11.85	200	1	1	course	0		Train the Trainer Certification – One Education	
+Q	training-evaluation:c	/course/train-the-trainer-certification/	11.80	200	1	1	course	0		Train the Trainer Certification – One Education	
+Q	training-evaluation:c	/course/train-the-trainer-2/	11.80	200	1	1	course	0		Train the Trainer – One Education	
 Q	idea-adhd-autism-support:c	/course/autism-training/	9.90	200	1	1	course	0		Autism Training – One Education	
 Q	idea-employability-young-people:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing – One Education	
 Q	idea-postgresql-skills:c	/course/building-web-applications-with-django-and-postgresql/	11.65	200	1	1	course	0		Building Web Applications with Django and PostgreSQL – One Education	
@@ -219,45 +256,58 @@ Q	idea-employment-rights-managers:c	/course/employment-law-hr-management-recruit
 Q	idea-safeguarding-information-sharing:c	/course/safeguarding-children/	11.90	200	1	1	course	0		Safeguarding Children – One Education	
 Q	idea-children-ai-safety:c	/course/online-safety-and-harms/	11.80	200	1	1	course	0		Online Safety and Harms – One Education	
 Q	idea-data-protection-reform:c	/course/gdpr-data-protection-course/	21.80	200	1	1	course	0		GDPR Data Protection Course – One Education	
-Q	news-04c5efca72:c	/course/change-management/	14.90	200	1	1	course	0		Change Management – One Education	
+Q	idea-ai-scam-awareness:c	/course/fraud-awareness-and-prevention-training/	9.75	200	1	1	course	0		Fraud Awareness and Prevention Training – One Education	
+Q	news-0472c5380c:c	/course/gdpr-uk-training/	19.85	200	1	1	course	0		GDPR UK Training – One Education	
+Q	news-0a5d666f9e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4) – One Education	
 Q	news-0c9d9d2aa4:c	/course/seo-search-engine-optimisation/	19.80	200	1	1	course	0		Search Engine Optimisation - SEO | Online Course	
-Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4) – One Education	
 Q	news-0edb062205:c	/course/gdpr-data-protection-course/	21.80	200	1	1	course	0		GDPR Data Protection Course – One Education	
 Q	news-153fb1ae79:c	/course/online-safety-and-harms/	11.80	200	1	1	course	0		Online Safety and Harms – One Education	
-Q	news-1599e4f879:c	/course/school-administration-safety/	9.85	200	1	1	course	0		School Administration & Safety – One Education	
+Q	news-28cadc63e3:c	/course/cyber-security-incident-handling-and-incident-response/	11.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response – One Education	
 Q	news-2c19ee1a83:c	/course/certificate-in-cv-writing-and-interview-skills/	15.65	200	1	1	course	0		Certificate in CV Writing and Interview Skills – One Education	
 Q	news-2eef5e54d0:c	/course/using-excel-with-chatgpt/	9.80	200	1	1	course	0		Using Excel with ChatGPT – One Education	
 Q	news-2fe628f83e:c	/course/using-excel-with-chatgpt/	5.80	200	1	1	course	0		Using Excel with ChatGPT – One Education	
 Q	news-32b613c360:c	/course/autism-training/	9.90	200	1	1	course	0		Autism Training – One Education	
 Q	news-349cb54798:c	/course/teacher-training/	7.90	200	1	1	course	0		Teacher Training – One Education	
-Q	news-3aeade938f:c	/course/using-excel-with-chatgpt/	9.80	200	1	1	course	0		Using Excel with ChatGPT – One Education	
+Q	news-3dba398731:c	/course/cyber-security-ethical-hacking/	15.80	200	1	1	course	0		Cyber Security & Ethical Hacking – One Education	
 Q	news-3ddfa12122:c	/course/cyber-security-incident-handling-and-incident-response/	21.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response – One Education	
+Q	news-40dd48507e:c	/course/cyber-security-incident-handling-and-incident-response/	11.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response – One Education	
 Q	news-4be900d8df:c	/course/cyber-security-awareness-training/	19.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4) – One Education	
 Q	news-4c4ae514ee:c	/course/gdpr-data-protection-course/	23.80	200	1	1	course	0		GDPR Data Protection Course – One Education	
-Q	news-506c038daa:c	/course/level-3-certificate-in-preparing-to-work-in-adult-social-care-rqf/	19.45	200	0	0	?	0		One Education | 5000+ Accredited Online Courses	og-differs
-Q	news-5b4199d2b2:c	/course/safeguarding-children/	9.90	200	1	1	course	0		Safeguarding Children – One Education	
+Q	news-58dc13e8be:c	/course/cyber-security-ethical-hacking/	17.80	200	1	1	course	0		Cyber Security & Ethical Hacking – One Education	
 Q	news-5c0b14703c:c	/course/information-governance-2/	9.85	200	1	1	course	0		Information Governance – One Education	
+Q	news-60c0e7ed2f:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence – One Education	
 Q	news-66e13ccebd:c	/course/eyfs-early-years-foundation-stage-teaching-assistant-diploma/	31.60	200	1	1	course	0		EYFS – Early Years Foundation Stage Teaching Assistant Diploma – One Education	
 Q	news-6912d196e7:c	/course/cryptography/	11.95	200	1	1	course	0		Cryptography – One Education	
-Q	news-6f050d677f:c	/course/mastering-customer-service/	11.85	200	1	1	course	0		Mastering Customer Service – One Education	
+Q	news-6e2189de4b:c	/course/cyber-security-incident-handling-and-incident-response/	11.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response – One Education	
+Q	news-70e02b673f:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4) – One Education	
 Q	news-7339cecba0:c	/course/equality-diversity-and-inclusion-edi/	19.75	200	1	1	course	0		Equality, Diversity and Inclusion (EDI) – One Education	
 Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4) – One Education	
-Q	news-73dd2a7b88:c	/course/digital-marketing-masterclass-incorporating-ai-into-your-online-business/	23.55	200	1	1	course	0		Digital Marketing Masterclass: Incorporating AI into Your Online Business – One Education	
-Q	news-76701aad98:c	/course/retail-psychology/	5.90	200	1	1	course	0		Retail Psychology – One Education	
-Q	news-807f1edcf6:c	/course/hr-and-payroll-management-with-recruitment-consultant-diploma/	26.60	200	1	1	course	0		HR and Payroll Management with Recruitment Consultant Diploma – One Education	
+Q	news-7bf8937b38:c	/course/using-excel-with-chatgpt/	5.80	200	1	1	course	0		Using Excel with ChatGPT – One Education	
 Q	news-81b4bc3eb6:c	/course/instructional-design-pro/	9.85	200	1	1	course	0		Instructional Design Pro Course | CPD Accredited Certification – One Education	
-Q	news-8622a7ad59:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing – One Education	
+Q	news-827a5694f3:c	/course/eyfs-early-years-foundation-stage-teaching-assistant-diploma/	21.60	200	1	1	course	0		EYFS – Early Years Foundation Stage Teaching Assistant Diploma – One Education	
 Q	news-89e6da27de:c	/course/cyber-security-incident-handling-and-incident-response/	15.70	200	1	1	course	0		Cyber Security Incident Handling and Incident Response – One Education	
-Q	news-98a890d2ed:c	/course/adult-nursing-health-social-care-training/	9.70	200	1	1	course	0		Adult Nursing, Health & Social Care Training – One Education	
+Q	news-968396b9bc:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4) – One Education	
 Q	news-990768bdc4:c	/course/safeguarding-children/	11.90	200	1	1	course	0		Safeguarding Children – One Education	
+Q	news-996a2b0ffa:c	/course/cyber-security-ethical-hacking/	15.80	200	1	1	course	0		Cyber Security & Ethical Hacking – One Education	
+Q	news-9b1ea4bc9b:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4) – One Education	
+Q	news-9d5c7c324c:c	/course/digital-marketing-masterclass-incorporating-ai-into-your-online-business/	21.55	200	1	1	course	0		Digital Marketing Masterclass: Incorporating AI into Your Online Business – One Education	
 Q	news-a733323c21:c	/course/java-programming-with-chatgpt-learn-using-generative-ai/	7.60	200	1	1	course	0		Java Programming with ChatGPT Learn using Generative AI – One Education	
+Q	news-b0e7b232a2:c	/course/seo-search-engine-optimisation/	19.80	200	1	1	course	0		Search Engine Optimisation - SEO | Online Course	
 Q	news-b9857856f7:c	/course/linux-for-cloud-and-devops-engineers/	13.70	200	1	1	course	0		Linux for Cloud and DevOps Engineers – One Education	
+Q	news-bc8fe79b84:c	/course/gdpr-uk-training/	19.85	200	1	1	course	0		GDPR UK Training – One Education	
+Q	news-c05b8b953f:c	/course/equality-diversity-and-inclusion-edi/	19.75	200	1	1	course	0		Equality, Diversity and Inclusion (EDI) – One Education	
+Q	news-c49cdafd7d:c	/course/it-support-technician/	9.85	200	1	1	course	0		IT Support Technician – One Education	
 Q	news-c4eafe5620:c	/course/business-continuity-management/	9.85	200	1	1	course	0		Business Continuity Management – One Education	
 Q	news-c6dacd8825:c	/course/foundations-of-artificial-intelligence/	9.80	200	1	1	course	0		Foundations of Artificial Intelligence – One Education	
-Q	news-d10b485e88:c	/course/level-5-certificate-in-management-for-health-and-social-care-cpdqs-endorsed/	17.40	200	1	1	course	0		Level 5 Certificate In Management for Health and Social Care - CPDQS Endorsed – One Educat	
+Q	news-c98fd50693:c	/course/instructional-design-pro/	9.85	200	1	1	course	0		Instructional Design Pro Course | CPD Accredited Certification – One Education	
+Q	news-cdd5f21f5d:c	/course/gdpr-uk-training/	19.85	200	1	1	course	0		GDPR UK Training – One Education	
+Q	news-d4790e1f4a:c	/course/using-excel-with-chatgpt/	7.80	200	1	1	course	0		Using Excel with ChatGPT – One Education	
 Q	news-dce337885e:c	/course/hr-human-resources-management-employment-law-uk-payroll-recruitment-diploma-level-2/	29.40	200	1	1	course	0		HR: Human Resources Management (Employment Law, UK Payroll & Recruitment) Diploma Level 2 	
+Q	news-df3579e3b0:c	/course/train-the-trainer/	11.85	200	1	1	course	0		Train the Trainer Certification – One Education	
 Q	news-e158046cd0:c	/course/sql-database-basics-for-everyone/	11.75	200	1	1	course	0		SQL Database Basics for Everyone – One Education	
-Q	news-e390ab9a34:c	/course/gdpr-data-protection-course/	15.80	200	1	1	course	0		GDPR Data Protection Course – One Education	
 Q	news-e54c613aa5:c	/course/building-e-commerce-applications-with-express/	5.70	200	1	1	course	0		Building E-Commerce Applications with Express – One Education	
+Q	news-e56a13b1ab:c	/course/hr-human-resources-management-employment-law-uk-payroll-recruitment-diploma-level-2/	29.40	200	1	1	course	0		HR: Human Resources Management (Employment Law, UK Payroll & Recruitment) Diploma Level 2 	
 Q	news-e9ee0c86ad:c	/course/safeguarding-children/	19.90	200	1	1	course	0		Safeguarding Children – One Education	
 Q	news-eb4d4ec072:c	/course/seo-masterclass/	9.90	200	1	1	course	0		SEO – One Education	
+Q	news-eec795efd1:c	/course/digital-marketing-masterclass-incorporating-ai-into-your-online-business/	19.55	200	1	1	course	0		Digital Marketing Masterclass: Incorporating AI into Your Online Business – One Education	
+Q	news-f19e92938c:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training (Level 4) – One Education	

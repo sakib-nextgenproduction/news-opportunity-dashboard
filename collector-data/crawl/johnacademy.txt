@@ -42,52 +42,67 @@ N	ai-chatbots-children:s1	1
 N	ai-marketing:c	20
 N	ai-marketing:b	1
 N	ai-marketing:s1	1
+N	bsl-course:c	4
+N	bsl-course:b	10
+N	dog-grooming-course:c	7
+N	nail-technician-course:c	6
+N	training-evaluation:c	4
 N	idea-adhd-autism-support:c	11
 N	idea-employability-young-people:c	4
 N	idea-employment-rights-managers:c	13
 N	idea-safeguarding-information-sharing:c	1
 N	idea-children-ai-safety:c	6
 N	idea-data-protection-reform:c	7
-N	news-04c5efca72:c	35
+N	idea-ai-scam-awareness:c	1
+N	news-0472c5380c:c	7
+N	news-0a5d666f9e:c	2
 N	news-0c9d9d2aa4:c	17
-N	news-0d8a13b42e:c	2
 N	news-0edb062205:c	7
 N	news-153fb1ae79:c	6
-N	news-1599e4f879:c	1
+N	news-28cadc63e3:c	1
 N	news-2c19ee1a83:c	7
 N	news-2eef5e54d0:c	9
 N	news-2fe628f83e:c	5
 N	news-32b613c360:c	12
 N	news-349cb54798:c	6
-N	news-3aeade938f:c	5
+N	news-3dba398731:c	14
 N	news-4be900d8df:c	8
 N	news-4c4ae514ee:c	7
-N	news-506c038daa:c	9
-N	news-5b4199d2b2:c	2
+N	news-58dc13e8be:c	12
 N	news-5c0b14703c:c	1
+N	news-60c0e7ed2f:c	11
 N	news-66e13ccebd:c	6
 N	news-6912d196e7:c	8
-N	news-6f050d677f:c	24
+N	news-70e02b673f:c	2
 N	news-7339cecba0:c	8
 N	news-73562f1d93:c	2
-N	news-73dd2a7b88:c	16
-N	news-76701aad98:c	19
-N	news-807f1edcf6:c	17
-N	news-8622a7ad59:c	4
+N	news-7bf8937b38:c	5
+N	news-827a5694f3:c	6
 N	news-89e6da27de:c	8
-N	news-98a890d2ed:c	5
+N	news-968396b9bc:c	2
 N	news-990768bdc4:c	1
+N	news-996a2b0ffa:c	14
+N	news-9b1ea4bc9b:c	2
+N	news-9d5c7c324c:c	11
 N	news-a733323c21:c	1
+N	news-b0e7b232a2:c	17
 N	news-b9857856f7:c	15
+N	news-bc8fe79b84:c	7
+N	news-c05b8b953f:c	6
+N	news-c49cdafd7d:c	6
 N	news-c4eafe5620:c	4
 N	news-c6dacd8825:c	10
-N	news-d10b485e88:c	8
+N	news-cdd5f21f5d:c	7
+N	news-d4790e1f4a:c	5
 N	news-dce337885e:c	22
+N	news-df3579e3b0:c	3
 N	news-e158046cd0:c	9
-N	news-e390ab9a34:c	7
 N	news-e54c613aa5:c	3
+N	news-e56a13b1ab:c	22
 N	news-e9ee0c86ad:c	6
 N	news-eb4d4ec072:c	7
+N	news-eec795efd1:c	11
+N	news-f19e92938c:c	3
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training	
 Q	cyber-awareness:c	/course/cyber-security-awareness-video-training-course/	34.70	200	1	1	course	0		Cyber Security Awareness - Video Training Course | John Academy	
 Q	gdpr-staff:c	/course/gdpr-training-uk/	32.85	200	1	1	course	0		GDPR Training UK Course	
@@ -163,49 +178,73 @@ Q	ai-marketing:c	/course/digital-marketing-complete-course/	11.80	200	1	1	course
 Q	ai-marketing:c	/course/advanced-digital-marketing-course/	11.80	200	1	1	course	0		Advanced Digital Marketing Course | John Academy	
 Q	ai-marketing:b	/ai-in-digital-marketing-how-uk-small-businesses-are-adapting/	19.50	200	1	1	post	0	2026-08-14	AI in Digital Marketing: How UK Small Businesses Are Adapting	
 Q	ai-marketing:s1	/ai-in-digital-marketing-how-uk-small-businesses-are-adapting/	11.50	200	1	1	post	0	2026-08-14	AI in Digital Marketing: How UK Small Businesses Are Adapting	
+Q	bsl-course:c	/course/british-sign-language-bsl/	33.80	200	1	1	course	0		British Sign Language	og-differs
+Q	bsl-course:c	/course/british-sign-language-bsl-level-1-2new/	33.65	200	1	1	course	0		BSL Course Level 1 & 2 | John Academy	
+Q	bsl-course:c	/course/british-sign-language-bsl-level-1-2-new/	33.60	200	1	1	course	0		British Sign Language	og-differs
+Q	bsl-course:b	/learn-british-sign-language/	33.80	200	1	1	post	0	2024-05-31	How to Learn British Sign Language? A Beginner's Guide | John Academy	
+Q	bsl-course:b	/careers-in-british-sign-language/	21.75	200	1	1	post	0	2022-11-15	Top 7 Careers in the British Sign Language Field | John Academy	
+Q	dog-grooming-course:c	/course/dog-grooming-training/	11.85	200	1	1	course	0		Dog Grooming Training | John Academy	
+Q	dog-grooming-course:c	/course/dog-grooming-diploma/	11.85	200	1	1	course	0		Dog Grooming Diploma | John Academy	
+Q	dog-grooming-course:c	/course/dog-grooming-care-training/	11.80	200	1	1	course	0		Dog Grooming & Care Training | John Academy	
+Q	nail-technician-course:c	/course/nail-technician/	11.90	200	1	1	course	0		Nail Technician | John Academy	
+Q	nail-technician-course:c	/course/makeup-nail-technician-diploma/	11.80	200	1	1	course	0		Makeup & Nail Technician Diploma | John Academy	
+Q	nail-technician-course:c	/course/nail-technician-diploma-cpd-accredited/	11.75	200	1	1	course	0		Nail Technician Diploma CPD Accredited | Online Course 2024	
+Q	training-evaluation:c	/course/train-the-trainer-course/	11.80	200	1	1	course	0		Train the Trainer Course	
+Q	training-evaluation:c	/course/learning-and-development-manager/	9.80	200	1	1	course	0		Learning and Development Manager | John Academy	
+Q	training-evaluation:c	/course/learning-and-development-course/	9.80	200	1	1	course	0		Learning and Development Course | John Academy	
 Q	idea-adhd-autism-support:c	/course/teaching-assistant-complete-course-ta-sen-autism-adhd-dyslexia/	19.55	200	1	1	course	0		Teaching Assistant Complete Course	og-differs
 Q	idea-employability-young-people:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing	
 Q	idea-employment-rights-managers:c	/course/uk-employment-law/	11.85	200	1	1	course	0		UK Employment Law	
 Q	idea-safeguarding-information-sharing:c	/course/safeguarding-children-training/	11.85	200	1	1	course	0		Safeguarding Children Training	
 Q	idea-children-ai-safety:c	/course/online-gas-safety-training/	11.80	200	1	1	course	0		Gas Safety Training	og-differs
 Q	idea-data-protection-reform:c	/course/gdpr-data-protection-training-course/	21.75	200	1	1	course	0		GDPR Data Protection Training Course | John Academy	
-Q	news-04c5efca72:c	/course/lean-leadership-and-change-management-diploma/	20.70	200	1	1	course	0		Lean Leadership and Change Management Diploma | John Academy	
+Q	idea-ai-scam-awareness:c	/course/fraud-awareness-and-prevention-training/	9.75	200	1	1	course	0		Fraud Awareness and Prevention Training	
+Q	news-0472c5380c:c	/course/gdpr-training-uk/	19.85	200	1	1	course	0		GDPR Training UK Course	
+Q	news-0a5d666f9e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training	
 Q	news-0c9d9d2aa4:c	/course/search-engine-optimisation-seo-training/	19.75	200	1	1	course	0		Search Engine Optimisation (SEO) Training | John Academy	
-Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training	
 Q	news-0edb062205:c	/course/gdpr-data-protection-training-course/	21.75	200	1	1	course	0		GDPR Data Protection Training Course | John Academy	
 Q	news-153fb1ae79:c	/course/online-gas-safety-training/	11.80	200	1	1	course	0		Gas Safety Training	og-differs
-Q	news-1599e4f879:c	/course/administration-of-medication-in-schools/	9.75	200	1	1	course	0		Administration of Medication in Schools	
+Q	news-28cadc63e3:c	/course/information-governance-training/	7.85	200	1	1	course	0		Information Governance Training	
 Q	news-2c19ee1a83:c	/course/cv-writing-interview-skills-course/	15.75	200	1	1	course	0		CV Writing & Interview Skills Course	
 Q	news-2eef5e54d0:c	/course/using-chatgpt-with-excel/	9.80	200	1	1	course	0		Using ChatGPT with Excel	
 Q	news-2fe628f83e:c	/course/using-chatgpt-with-excel/	5.80	200	1	1	course	0		Using ChatGPT with Excel	
 Q	news-32b613c360:c	/course/teaching-assistant-complete-course-ta-sen-autism-adhd-dyslexia/	19.55	200	1	1	course	0		Teaching Assistant Complete Course	og-differs
 Q	news-349cb54798:c	/course/primary-teacher-training/	7.85	200	1	1	course	0		Primary Teacher Training | John Academy	
-Q	news-3aeade938f:c	/course/using-chatgpt-with-excel/	9.80	200	1	1	course	0		Using ChatGPT with Excel	
+Q	news-3dba398731:c	/course/cyber-security-course/	7.85	200	1	1	course	0		Cyber Security Course	
 Q	news-4be900d8df:c	/course/cyber-security-awareness-training/	19.80	200	1	1	course	0		Cyber Security Awareness Training	
 Q	news-4c4ae514ee:c	/course/gdpr-data-protection-training-course/	23.75	200	1	1	course	0		GDPR Data Protection Training Course | John Academy	
-Q	news-506c038daa:c	/course/health-and-social-care-for-adults/	17.70	200	1	1	course	0		Health and Social Care for Adults	
-Q	news-5b4199d2b2:c	/course/safeguarding-children-training/	9.85	200	1	1	course	0		Safeguarding Children Training	
+Q	news-58dc13e8be:c	/course/ethical-usb-flash-drive-hacking/	9.75	200	1	1	course	0		Ethical USB Flash Drive Hacking | John Academy	
 Q	news-5c0b14703c:c	/course/information-governance-training/	9.85	200	1	1	course	0		Information Governance Training	
+Q	news-60c0e7ed2f:c	/course/introduction-to-artificial-intelligence/	9.80	200	1	1	course	0		Artificial Intelligence	og-differs
 Q	news-66e13ccebd:c	/course/early-years-foundation-stage-eyfs-teaching-diploma/	31.65	200	1	1	course	0		Early Years Foundation Stage	og-differs
 Q	news-6912d196e7:c	/course/cyber-security-course/	5.85	200	1	1	course	0		Cyber Security Course	
-Q	news-6f050d677f:c	/course/customer-service-course/	11.85	200	1	1	course	0		Customer Service Course	
+Q	news-70e02b673f:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training	
 Q	news-7339cecba0:c	/course/equality-diversity-and-inclusion-certificate/	19.75	200	1	1	course	0		Equality, Diversity and Inclusion Certificate | John Academy	
 Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training	
-Q	news-73dd2a7b88:c	/course/diploma-in-digital-marketing/	11.80	200	1	1	course	0		Diploma in Digital Marketing | John Academy	
-Q	news-76701aad98:c	/course/level-2-certificate-in-food-hygiene-and-safety-for-retail/	11.50	200	1	1	course	0		Level 2 Certificate in Food Hygiene and Safety for Retail | John Academy	
-Q	news-807f1edcf6:c	/course/hr-recruitment-consultant-diploma/	26.80	200	1	1	course	0		HR & Recruitment Consultant Diploma	
-Q	news-8622a7ad59:c	/course/professional-cv-writing/	7.85	200	1	1	course	0		Professional CV Writing	
+Q	news-7bf8937b38:c	/course/using-chatgpt-with-excel/	5.80	200	1	1	course	0		Using ChatGPT with Excel	
+Q	news-827a5694f3:c	/course/early-years-foundation-stage-eyfs-teaching-diploma/	21.65	200	1	1	course	0		Early Years Foundation Stage	og-differs
 Q	news-89e6da27de:c	/course/cyber-security-course/	5.85	200	1	1	course	0		Cyber Security Course	
-Q	news-98a890d2ed:c	/course/health-and-social-care-for-adults/	17.70	200	1	1	course	0		Health and Social Care for Adults	
+Q	news-968396b9bc:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training	
 Q	news-990768bdc4:c	/course/safeguarding-children-training/	11.85	200	1	1	course	0		Safeguarding Children Training	
+Q	news-996a2b0ffa:c	/course/cyber-security-course/	7.85	200	1	1	course	0		Cyber Security Course	
+Q	news-9b1ea4bc9b:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training	
+Q	news-9d5c7c324c:c	/course/diploma-in-digital-marketing/	9.80	200	1	1	course	0		Diploma in Digital Marketing | John Academy	
 Q	news-a733323c21:c	/course/generative-ai-for-beginners/	7.80	200	1	1	course	0		Generative AI for Beginners	
+Q	news-b0e7b232a2:c	/course/search-engine-optimisation-seo-training/	19.75	200	1	1	course	0		Search Engine Optimisation (SEO) Training | John Academy	
 Q	news-b9857856f7:c	/course/machine-learning-for-beginners/	7.80	200	1	1	course	0		Online Machine Learning for Beginners Course	
+Q	news-bc8fe79b84:c	/course/gdpr-training-uk/	19.85	200	1	1	course	0		GDPR Training UK Course	
+Q	news-c05b8b953f:c	/course/equality-diversity-and-inclusion-certificate/	19.75	200	1	1	course	0		Equality, Diversity and Inclusion Certificate | John Academy	
+Q	news-c49cdafd7d:c	/course/it-support-training/	9.85	200	1	1	course	0		IT Support Training	
 Q	news-c4eafe5620:c	/course/diploma-in-cloud-computing/	7.80	200	1	1	course	0		Diploma in Cloud Computing	
 Q	news-c6dacd8825:c	/course/introduction-to-artificial-intelligence/	9.80	200	1	1	course	0		Artificial Intelligence	og-differs
-Q	news-d10b485e88:c	/course/level-2-certificate-in-elderly-care/	9.70	200	1	1	course	0		Certificate in Elderly Care	og-differs
+Q	news-cdd5f21f5d:c	/course/gdpr-training-uk/	19.85	200	1	1	course	0		GDPR Training UK Course	
+Q	news-d4790e1f4a:c	/course/using-chatgpt-with-excel/	7.80	200	1	1	course	0		Using ChatGPT with Excel	
 Q	news-dce337885e:c	/course/uk-employment-law/	11.85	200	1	1	course	0		UK Employment Law	
+Q	news-df3579e3b0:c	/course/train-the-trainer-course/	11.80	200	1	1	course	0		Train the Trainer Course	
 Q	news-e158046cd0:c	/course/database-basics/	5.90	200	1	1	course	0		Database Basics | John Academy	
-Q	news-e390ab9a34:c	/course/gdpr-data-protection-training-course/	15.75	200	1	1	course	0		GDPR Data Protection Training Course | John Academy	
 Q	news-e54c613aa5:c	/course/e-commerce-website-creating-course/	5.75	200	1	1	course	0		E-commerce Website Creating Course | John Academy	
+Q	news-e56a13b1ab:c	/course/uk-employment-law/	11.85	200	1	1	course	0		UK Employment Law	
 Q	news-e9ee0c86ad:c	/course/safeguarding-children-training/	19.85	200	1	1	course	0		Safeguarding Children Training	
 Q	news-eb4d4ec072:c	/course/diploma-in-seo/	9.85	200	1	1	course	0		Diploma in SEO | John Academy	
+Q	news-eec795efd1:c	/course/diploma-in-digital-marketing/	7.80	200	1	1	course	0		Diploma in Digital Marketing | John Academy	
+Q	news-f19e92938c:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training	

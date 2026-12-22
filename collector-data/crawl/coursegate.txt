@@ -1,4 +1,4 @@
-BRAND	coursegate.co.uk	index:200	courses:1861	posts:151
+BRAND	coursegate.co.uk	index:200	courses:1861	posts:152
 H	course-sitemap.xml	200	201
 H	course-sitemap10.xml	200	62
 H	course-sitemap2.xml	200	200
@@ -9,7 +9,7 @@ H	course-sitemap6.xml	200	200
 H	course-sitemap7.xml	200	200
 H	course-sitemap8.xml	200	199
 H	course-sitemap9.xml	200	200
-H	post-sitemap.xml	200	152
+H	post-sitemap.xml	200	153
 N	cyber-awareness:c	2
 N	cyber-awareness:b	1
 N	gdpr-staff:c	5
@@ -34,50 +34,62 @@ N	data-analyst-career:s2	1
 N	stroke-signs:c	29
 N	ai-chatbots-children:c	5
 N	ai-marketing:c	22
+N	bsl-course:c	3
+N	nail-technician-course:c	12
+N	nail-technician-course:b	1
+N	training-evaluation:c	7
 N	idea-adhd-autism-support:c	15
 N	idea-employability-young-people:c	3
 N	idea-employment-rights-managers:c	17
 N	idea-safeguarding-information-sharing:c	5
 N	idea-children-ai-safety:c	5
 N	idea-data-protection-reform:c	5
-N	news-04c5efca72:c	33
+N	idea-ai-scam-awareness:c	1
+N	news-0472c5380c:c	5
+N	news-0a5d666f9e:c	2
 N	news-0c9d9d2aa4:c	29
-N	news-0d8a13b42e:c	2
 N	news-0edb062205:c	5
 N	news-153fb1ae79:c	5
-N	news-1599e4f879:c	1
 N	news-2c19ee1a83:c	6
 N	news-2eef5e54d0:c	4
 N	news-2fe628f83e:c	3
 N	news-32b613c360:c	20
 N	news-349cb54798:c	10
-N	news-3aeade938f:c	3
+N	news-3dba398731:c	5
 N	news-4be900d8df:c	4
 N	news-4c4ae514ee:c	5
-N	news-506c038daa:c	20
-N	news-5b4199d2b2:c	4
+N	news-58dc13e8be:c	4
+N	news-60c0e7ed2f:c	3
 N	news-66e13ccebd:c	6
 N	news-6912d196e7:c	4
-N	news-6f050d677f:c	11
+N	news-70e02b673f:c	2
 N	news-7339cecba0:c	8
 N	news-73562f1d93:c	2
-N	news-73dd2a7b88:c	19
-N	news-76701aad98:c	20
-N	news-807f1edcf6:c	9
-N	news-8622a7ad59:c	3
+N	news-7bf8937b38:c	3
+N	news-827a5694f3:c	6
 N	news-89e6da27de:c	4
-N	news-98a890d2ed:c	13
+N	news-968396b9bc:c	2
 N	news-990768bdc4:c	4
+N	news-996a2b0ffa:c	5
+N	news-9b1ea4bc9b:c	2
+N	news-9d5c7c324c:c	16
+N	news-b0e7b232a2:c	29
 N	news-b9857856f7:c	3
+N	news-bc8fe79b84:c	5
+N	news-c05b8b953f:c	5
 N	news-c4eafe5620:c	1
 N	news-c6dacd8825:c	3
-N	news-d10b485e88:c	19
+N	news-cdd5f21f5d:c	5
+N	news-d4790e1f4a:c	3
 N	news-dce337885e:c	17
+N	news-df3579e3b0:c	7
 N	news-e158046cd0:c	2
-N	news-e390ab9a34:c	5
 N	news-e54c613aa5:c	2
+N	news-e56a13b1ab:c	17
 N	news-e9ee0c86ad:c	15
 N	news-eb4d4ec072:c	15
+N	news-eec795efd1:c	16
+N	news-f19e92938c:c	3
 Q	cyber-awareness:c	/course/cyber-security-awareness-training/	34.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate	
 Q	cyber-awareness:c	/course/level-4-diploma-in-cyber-security-awareness/	34.65	200	1	1	course	0		Level 4 Diploma in Cyber Security Awareness | Course Gate	
 Q	cyber-awareness:b	/cyber-security-awareness/	33.85	200	1	1	post	0	2021-06-03	The Importance of Cyber Security Awareness | Course Gate	
@@ -135,47 +147,65 @@ Q	ai-chatbots-children:c	/course/safeguarding-children-level-3/	7.80	200	1	1	cou
 Q	ai-marketing:c	/course/social-media-marketing-masterclass-complete-digital-marketing-strategy/	17.65	200	1	1	course	0		Social Media Marketing Masterclass - Complete Digital Marketing Strategy | Course Gate	
 Q	ai-marketing:c	/course/mastering-digital-marketing/	11.85	200	1	1	course	0		Mastering Digital Marketing | Course Gate	
 Q	ai-marketing:c	/course/digital-marketing-course/	11.85	200	1	1	course	0		Digital Marketing Course | Course Gate	
+Q	bsl-course:c	/course/british-sign-language-bsl-level-1-2/	33.65	200	1	1	course	0		British Sign Language Level 1 & 2 (BSL) | Course Gate	
+Q	bsl-course:c	/course/british-sign-language-bsl-health-and-medical-signs/	33.65	200	1	1	course	0		British Sign Language (BSL) - Health and Medical Signs | Course Gate	
+Q	bsl-course:c	/course/american-sign-language-asl-course/	9.75	200	1	1	course	0		American Sign Language (ASL) Course | Course Gate	
+Q	nail-technician-course:c	/course/nail-technician-diploma/	11.85	200	1	1	course	0		Nail Technician course | Become a Nail Technician | Course Gate	
+Q	nail-technician-course:c	/course/nail-technician-course/	11.85	200	1	1	course	0		Nail Technician | Course Gate	
+Q	nail-technician-course:c	/course/nail-technician-client-management/	11.80	200	1	1	course	0		Nail Technician & Client Management | Course Gate	
+Q	nail-technician-course:b	/how-to-become-a-nail-technician-from-home-uk/	23.55	200	1	1	post	0	2024-09-02	How to Become a Nail Technician From Home UK | Course Gate	
+Q	training-evaluation:c	/course/train-the-trainer/	11.85	200	1	1	course	0		Train the Trainer | Course Gate	
+Q	training-evaluation:c	/course/train-the-trainer-level-5/	11.75	200	1	1	course	0		Train the Trainer Level 5 Diploma | Course Gate	
+Q	training-evaluation:c	/course/train-the-trainer-level-4/	11.75	200	1	1	course	0		Train the Trainer level 4 | Course Gate	
 Q	idea-adhd-autism-support:c	/course/neurodiversity-support-awareness-autism-adhd-dyslexia/	27.70	200	1	1	course	0		Neurodiversity Support & Awareness (Autism, ADHD & Dyslexia) | Course Gate	
 Q	idea-employability-young-people:c	/course/cv-writing-masterclass/	7.85	200	1	1	course	0		CV Writing Masterclass | Course Gate	
 Q	idea-employment-rights-managers:c	/course/uk-employment-law/	11.85	200	1	1	course	0		UK Employment Law (Audio Course) | Course Gate	
 Q	idea-safeguarding-information-sharing:c	/course/safeguarding-children/	11.90	200	1	1	course	0		Safeguarding Children course | Course Gate	
 Q	idea-children-ai-safety:c	/course/online-training-in-fire-safety/	11.75	200	1	1	course	0		Online Training In Fire Safety | Course Gate	
 Q	idea-data-protection-reform:c	/course/data-protection-assistant/	11.85	200	1	1	course	0		Data Protection Assistant | Course Gate	
-Q	news-04c5efca72:c	/course/lean-leadership-and-change-management-diploma/	20.70	200	1	1	course	0		Lean Leadership and Change Management Diploma | Course Gate	
+Q	idea-ai-scam-awareness:c	/course/fraud-awareness-and-prevention-training/	9.75	200	1	1	course	0		Fraud Awareness and Prevention Training | Course Gate	
+Q	news-0472c5380c:c	/course/gdpr-certificate/	9.90	200	1	1	course	0		GDPR Certificate | Course Gate	
+Q	news-0a5d666f9e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate	
 Q	news-0c9d9d2aa4:c	/course/seo-search-engine-optimisation/	19.80	200	1	1	course	0		SEO - Search Engine Optimisation | Course Gate	
-Q	news-0d8a13b42e:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate	
 Q	news-0edb062205:c	/course/gdpr-certificate/	11.90	200	1	1	course	0		GDPR Certificate | Course Gate	
 Q	news-153fb1ae79:c	/course/online-training-in-fire-safety/	11.75	200	1	1	course	0		Online Training In Fire Safety | Course Gate	
-Q	news-1599e4f879:c	/course/school-administration-management-and-leadership/	9.75	200	1	1	course	0		School Administration, Management and Leadership | Course Gate	
 Q	news-2c19ee1a83:c	/course/certificate-in-cv-writing-and-interview-skills/	15.65	200	1	1	course	0		Certificate in CV Writing and Interview Skills | Course Gate	
 Q	news-2eef5e54d0:c	/course/master-chatgpt-complete-guide-from-beginner-to-experts/	9.60	200	1	1	course	0		Master ChatGPT: Complete Guide from Beginner to Experts | Course Gate	
 Q	news-2fe628f83e:c	/course/master-chatgpt-complete-guide-from-beginner-to-experts/	5.60	200	1	1	course	0		Master ChatGPT: Complete Guide from Beginner to Experts | Course Gate	
 Q	news-32b613c360:c	/course/neurodiversity-support-awareness-autism-adhd-dyslexia/	27.70	200	1	1	course	0		Neurodiversity Support & Awareness (Autism, ADHD & Dyslexia) | Course Gate	
 Q	news-349cb54798:c	/course/teachers-aide-training/	7.85	200	1	1	course	0		Teachers Aide Training | Course Gate	
-Q	news-3aeade938f:c	/course/master-chatgpt-complete-guide-from-beginner-to-experts/	9.60	200	1	1	course	0		Master ChatGPT: Complete Guide from Beginner to Experts | Course Gate	
+Q	news-3dba398731:c	/course/diploma-in-cyber-security/	7.80	200	1	1	course	0		Diploma in Cyber Security | Course Gate	
 Q	news-4be900d8df:c	/course/cyber-security-awareness-training/	19.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate	
 Q	news-4c4ae514ee:c	/course/gdpr-certificate/	11.90	200	1	1	course	0		GDPR Certificate | Course Gate	
-Q	news-506c038daa:c	/course/level-2-adult-social-care-certificate/	19.70	200	1	1	course	0		Level 2 Adult Social Care Certificate | Course Gate	
-Q	news-5b4199d2b2:c	/course/safeguarding-children/	9.90	200	1	1	course	0		Safeguarding Children course | Course Gate	
+Q	news-58dc13e8be:c	/course/diploma-in-cyber-security/	7.80	200	1	1	course	0		Diploma in Cyber Security | Course Gate	
+Q	news-60c0e7ed2f:c	/course/foundations-of-artificial-intelligence-ai/	9.75	200	1	1	course	0		Foundations of Artificial Intelligence (AI) | Course Gate	
 Q	news-66e13ccebd:c	/course/early-years-foundation-stage-eyfs-teaching-diploma-new/	31.60	200	1	1	course	0		Early Years Foundation Stage (EYFS) Teaching Diploma | Course Gate	
 Q	news-6912d196e7:c	/course/diploma-in-cyber-security/	5.80	200	1	1	course	0		Diploma in Cyber Security | Course Gate	
-Q	news-6f050d677f:c	/course/customer-service-manager/	11.85	200	1	1	course	0		Customer Service Manager | Course Gate	
+Q	news-70e02b673f:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate	
 Q	news-7339cecba0:c	/course/equality-diversity-and-inclusion-edi/	19.75	200	1	1	course	0		Equality, Diversity and Inclusion (EDI) | Course Gate	
 Q	news-73562f1d93:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate	
-Q	news-73dd2a7b88:c	/course/mastering-digital-marketing/	11.85	200	1	1	course	0		Mastering Digital Marketing | Course Gate	
-Q	news-76701aad98:c	/course/food-hygiene-and-safety-for-retail-level-2/	11.60	200	1	1	course	0		Food Hygiene and Safety for Retail Level 2 | Course Gate	
-Q	news-807f1edcf6:c	/course/hr-recruitment-consultant-diploma/	26.80	200	1	1	course	0		HR & Recruitment Consultant Diploma | Course Gate	
-Q	news-8622a7ad59:c	/course/cv-writing-masterclass/	7.85	200	1	1	course	0		CV Writing Masterclass | Course Gate	
+Q	news-7bf8937b38:c	/course/master-chatgpt-complete-guide-from-beginner-to-experts/	5.60	200	1	1	course	0		Master ChatGPT: Complete Guide from Beginner to Experts | Course Gate	
+Q	news-827a5694f3:c	/course/early-years-foundation-stage-eyfs-teaching-diploma-new/	21.60	200	1	1	course	0		Early Years Foundation Stage (EYFS) Teaching Diploma | Course Gate	
 Q	news-89e6da27de:c	/course/diploma-in-cyber-security/	5.80	200	1	1	course	0		Diploma in Cyber Security | Course Gate	
-Q	news-98a890d2ed:c	/course/level-2-adult-social-care-certificate/	9.70	200	1	1	course	0		Level 2 Adult Social Care Certificate | Course Gate	
+Q	news-968396b9bc:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate	
 Q	news-990768bdc4:c	/course/safeguarding-children/	11.90	200	1	1	course	0		Safeguarding Children course | Course Gate	
+Q	news-996a2b0ffa:c	/course/diploma-in-cyber-security/	7.80	200	1	1	course	0		Diploma in Cyber Security | Course Gate	
+Q	news-9b1ea4bc9b:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate	
+Q	news-9d5c7c324c:c	/course/mastering-digital-marketing/	9.85	200	1	1	course	0		Mastering Digital Marketing | Course Gate	
+Q	news-b0e7b232a2:c	/course/seo-search-engine-optimisation/	19.80	200	1	1	course	0		SEO - Search Engine Optimisation | Course Gate	
 Q	news-b9857856f7:c	/course/python-for-machine-learning-data-science/	7.70	200	1	1	course	0		Python for Machine Learning & Data Science | Course Gate	
+Q	news-bc8fe79b84:c	/course/gdpr-certificate/	9.90	200	1	1	course	0		GDPR Certificate | Course Gate	
+Q	news-c05b8b953f:c	/course/equality-diversity-and-inclusion-edi/	19.75	200	1	1	course	0		Equality, Diversity and Inclusion (EDI) | Course Gate	
 Q	news-c4eafe5620:c	/course/diploma-in-cloud-computing/	7.80	200	1	1	course	0		Diploma in Cloud Computing | Course Gate	
 Q	news-c6dacd8825:c	/course/foundations-of-artificial-intelligence-ai/	9.75	200	1	1	course	0		Foundations of Artificial Intelligence (AI) | Course Gate	
-Q	news-d10b485e88:c	/course/the-care-certificate-preparation/	9.80	200	1	1	course	0		The Care Certificate Preparation | Course Gate	
+Q	news-cdd5f21f5d:c	/course/gdpr-certificate/	9.90	200	1	1	course	0		GDPR Certificate | Course Gate	
+Q	news-d4790e1f4a:c	/course/master-chatgpt-complete-guide-from-beginner-to-experts/	7.60	200	1	1	course	0		Master ChatGPT: Complete Guide from Beginner to Experts | Course Gate	
 Q	news-dce337885e:c	/course/hr-human-resources-management/	17.80	200	1	1	course	0		(HR) Human Resources Management | Course Gate	
+Q	news-df3579e3b0:c	/course/train-the-trainer/	11.85	200	1	1	course	0		Train the Trainer | Course Gate	
 Q	news-e158046cd0:c	/course/database-basics/	5.90	200	1	1	course	0		Database Basics | Course Gate	
-Q	news-e390ab9a34:c	/course/gdpr-certificate/	7.90	200	1	1	course	0		GDPR Certificate | Course Gate	
 Q	news-e54c613aa5:c	/course/e-commerce-management-course/	5.80	200	1	1	course	0		E-Commerce Management Course | Course Gate	
+Q	news-e56a13b1ab:c	/course/hr-human-resources-management/	17.80	200	1	1	course	0		(HR) Human Resources Management | Course Gate	
 Q	news-e9ee0c86ad:c	/course/safeguarding-children/	19.90	200	1	1	course	0		Safeguarding Children course | Course Gate	
 Q	news-eb4d4ec072:c	/course/seo-masterclass/	9.90	200	1	1	course	0		SEO Masterclass | Course Gate	
+Q	news-eec795efd1:c	/course/mastering-digital-marketing/	7.85	200	1	1	course	0		Mastering Digital Marketing | Course Gate	
+Q	news-f19e92938c:c	/course/cyber-security-awareness-training/	21.80	200	1	1	course	0		Cyber Security Awareness Training | Course Gate	

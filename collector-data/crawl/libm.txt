@@ -24,6 +24,10 @@ N	data-analyst-career:c	6
 N	stroke-signs:c	9
 N	ai-chatbots-children:c	5
 N	ai-marketing:c	13
+N	bsl-course:c	7
+N	dog-grooming-course:c	2
+N	nail-technician-course:c	4
+N	training-evaluation:c	3
 N	idea-adhd-autism-support:c	10
 N	idea-employability-young-people:c	1
 N	idea-ai-agent-oversight:c	1
@@ -31,42 +35,52 @@ N	idea-employment-rights-managers:c	6
 N	idea-safeguarding-information-sharing:c	6
 N	idea-children-ai-safety:c	5
 N	idea-data-protection-reform:c	1
-N	news-04c5efca72:c	11
+N	idea-ai-scam-awareness:c	1
+N	news-0472c5380c:c	1
 N	news-0c9d9d2aa4:c	9
 N	news-0edb062205:c	1
 N	news-153fb1ae79:c	5
-N	news-1599e4f879:c	1
+N	news-28cadc63e3:c	2
 N	news-2c19ee1a83:c	1
 N	news-2eef5e54d0:c	11
 N	news-2fe628f83e:c	8
 N	news-32b613c360:c	12
-N	news-3aeade938f:c	8
+N	news-3dba398731:c	8
 N	news-3ddfa12122:c	1
+N	news-40dd48507e:c	2
 N	news-4be900d8df:c	2
 N	news-4c4ae514ee:c	1
-N	news-506c038daa:c	18
-N	news-5b4199d2b2:c	4
+N	news-58dc13e8be:c	7
 N	news-5c0b14703c:c	1
+N	news-60c0e7ed2f:c	6
 N	news-66e13ccebd:c	4
 N	news-6912d196e7:c	3
-N	news-6f050d677f:c	8
+N	news-6e2189de4b:c	2
 N	news-7339cecba0:c	1
-N	news-73dd2a7b88:c	16
-N	news-76701aad98:c	13
-N	news-807f1edcf6:c	4
-N	news-8622a7ad59:c	1
+N	news-7bf8937b38:c	8
+N	news-827a5694f3:c	4
 N	news-89e6da27de:c	2
-N	news-98a890d2ed:c	11
 N	news-990768bdc4:c	4
+N	news-996a2b0ffa:c	8
+N	news-9d5c7c324c:c	9
+N	news-b0e7b232a2:c	9
 N	news-b9857856f7:c	5
+N	news-bc8fe79b84:c	1
+N	news-c05b8b953f:c	1
+N	news-c49cdafd7d:c	3
 N	news-c4eafe5620:c	1
 N	news-c6dacd8825:c	6
-N	news-d10b485e88:c	17
+N	news-cdd5f21f5d:c	1
+N	news-d4790e1f4a:c	8
 N	news-dce337885e:c	10
-N	news-e390ab9a34:c	1
+N	news-df3579e3b0:c	3
 N	news-e54c613aa5:c	2
+N	news-e56a13b1ab:c	10
 N	news-e9ee0c86ad:c	21
 N	news-eb4d4ec072:c	4
+N	news-eec795efd1:c	9
+N	news-f19e92938c:c	1
+N	news-ff0e1fcae7:c	1
 Q	gdpr-staff:c	/course/kyc-aml-gdpr-training/	21.80	200	1	1	course	0		KYC, AML and GDPR Training Course Online | LIBM	og-differs
 Q	agentic-ai:c	/course/chatgpt-ai-agents-and-smart-ai-tools-for-marketing-business-productivity/	14.50	200	1	1	course	0		AI Agents and Tools for Marketing, Business & Productivity ~ London Institute of Business 	
 Q	agentic-ai:c	/course/artificial-intelligence-in-digital-marketing/	5.75	200	1	1	course	0		Ai - Artificial Intelligence In Digital Marketing ~ London Institute of Business and Manag	
@@ -124,6 +138,17 @@ Q	ai-chatbots-children:c	/course/safeguarding-children-awareness-training/	7.80	
 Q	ai-marketing:c	/course/diploma-in-digital-marketing-social-media-marketing-google-ads-ppc-seo/	17.50	200	1	1	course	0		Diploma in Digital Marketing (Social Media Marketing, Google Ads, PPC, & SEO) ~ London Ins	
 Q	ai-marketing:c	/course/google-digital-marketing-e-commerce/	11.75	200	1	1	course	0		Google Digital Marketing & E-commerce ~ London Institute of Business and Management	
 Q	ai-marketing:c	/course/digital-marketing-diploma-level-4/	11.75	200	1	1	course	0		Digital Marketing Diploma Level 4 ~ London Institute of Business and Management	
+Q	bsl-course:c	/course/british-sign-language-bsl-certification/	33.75	200	1	1	course	0		Level 2 British Sign Language (BSL) Private ~ London Institute of Business and Management	
+Q	bsl-course:c	/course/british-sign-language-bsl-interpreter-training/	33.70	200	1	1	course	0		British Sign Language (BSL ) Interpreter Training ~ London Institute of Business and Manag	
+Q	bsl-course:c	/course/british-sign-language-bsl-level-1-2/	33.65	200	1	1	course	0		British Sign Language (BSL) Level 1 & 2 ~ London Institute of Business and Management	
+Q	dog-grooming-course:c	/course/dog-grooming-diploma/	11.85	200	1	1	course	0		Dog Grooming Diploma ~ London Institute of Business and Management	
+Q	dog-grooming-course:c	/course/setting-up-your-dog-grooming-business/	11.70	200	1	1	course	0		Setting Up Your Dog Grooming Business ~ London Institute of Business and Management	
+Q	nail-technician-course:c	/course/acrylic-nail-extensions-training-course/	11.75	200	1	1	course	0		Acrylic Nail Extensions Training Course ~ London Institute of Business and Management	
+Q	nail-technician-course:c	/course/nail-technician-online-diploma-level-3/	11.70	200	1	1	course	0		Nail Technician Online Diploma Level 3 ~ London Institute of Business and Management	
+Q	nail-technician-course:c	/course/makeup-artist-nail-technician-hairdressing-diploma/	11.70	200	1	1	course	0		Makeup Artist, Nail Technician, Hairdressing Diploma ~ London Institute of Business and Ma	
+Q	training-evaluation:c	/course/train-the-trainer-course/	11.80	200	1	1	course	0		Train The Trainer Course ~ Accredited Certificate	
+Q	training-evaluation:c	/course/train-the-trainer-diploma-level-3/	11.70	200	1	1	course	0		Train the Trainer Diploma Level 3 ~ London Institute of Business and Management	
+Q	training-evaluation:c	/course/organisational-learning-and-development-training/	9.75	200	1	1	course	0		Organisational Learning and Development Training ~ London Institute of Business and Manage	
 Q	idea-adhd-autism-support:c	/course/neurodiversity-support-awareness-autism-adhd-dyslexia/	27.70	200	1	1	course	0		Neurodiversity Support & Awareness: Autism, ADHD & Dyslexia ~ London Institute of Business	
 Q	idea-employability-young-people:c	/course/certificate-in-cv-writing-and-interview-skills/	7.65	200	1	1	course	0		Certificate in CV Writing and Interview Skills ~ London Institute of Business and Manageme	
 Q	idea-ai-agent-oversight:c	/course/chatgpt-ai-agents-and-smart-ai-tools-for-marketing-business-productivity/	9.50	200	1	1	course	0		AI Agents and Tools for Marketing, Business & Productivity ~ London Institute of Business 	
@@ -131,39 +156,49 @@ Q	idea-employment-rights-managers:c	/course/employment-and-labour-law/	11.80	200
 Q	idea-safeguarding-information-sharing:c	/course/safeguarding-children-level-2/	11.80	200	1	1	course	0		Safeguarding Children Level 2 ~ London Institute of Business and Management	
 Q	idea-children-ai-safety:c	/course/child-online-safety-and-safeguarding/	11.75	200	1	1	course	0		Child Online Safety and Safeguarding ~ London Institute of Business and Management	
 Q	idea-data-protection-reform:c	/course/kyc-aml-gdpr-training/	9.80	200	1	1	course	0		KYC, AML and GDPR Training Course Online | LIBM	og-differs
-Q	news-04c5efca72:c	/course/lean-leadership-and-change-management-diploma-level-3/	20.60	200	1	1	course	0		Lean Leadership and Change Management Diploma Level 3 ~ London Institute of Business and M	
+Q	idea-ai-scam-awareness:c	/course/fraud-awareness-and-prevention-training/	9.75	200	1	1	course	0		Fraud Awareness and Prevention Training ~ London Institute of Business and Management	
+Q	news-0472c5380c:c	/course/kyc-aml-gdpr-training/	9.80	200	1	1	course	0		KYC, AML and GDPR Training Course Online | LIBM	og-differs
 Q	news-0c9d9d2aa4:c	/course/search-engine-optimisation-seo-for-business/	19.70	200	1	1	course	0		Search Engine Optimisation (SEO) for Business ~ London Institute of Business and Managemen	
 Q	news-0edb062205:c	/course/kyc-aml-gdpr-training/	11.80	200	1	1	course	0		KYC, AML and GDPR Training Course Online | LIBM	og-differs
 Q	news-153fb1ae79:c	/course/child-online-safety-and-safeguarding/	11.75	200	1	1	course	0		Child Online Safety and Safeguarding ~ London Institute of Business and Management	
-Q	news-1599e4f879:c	/course/school-administration-and-educational-management/	9.75	200	1	1	course	0		School Administration and Educational Management ~ London Institute of Business and Manage	
+Q	news-28cadc63e3:c	/course/cyber-security-incident-handling-response-training/	11.70	200	1	1	course	0		Cyber Security Incident Handling & Response Training ~ London Institute of Business and Ma	
 Q	news-2c19ee1a83:c	/course/certificate-in-cv-writing-and-interview-skills/	15.65	200	1	1	course	0		Certificate in CV Writing and Interview Skills ~ London Institute of Business and Manageme	
 Q	news-2eef5e54d0:c	/course/chatgpt-fundamentals/	9.90	200	1	1	course	0		ChatGPT Fundamentals ~ London Institute of Business and Management	
 Q	news-2fe628f83e:c	/course/chatgpt-ai-agents-and-smart-ai-tools-for-marketing-business-productivity/	15.50	200	1	1	course	0		AI Agents and Tools for Marketing, Business & Productivity ~ London Institute of Business 	
 Q	news-32b613c360:c	/course/neurodiversity-support-awareness-autism-adhd-dyslexia/	27.70	200	1	1	course	0		Neurodiversity Support & Awareness: Autism, ADHD & Dyslexia ~ London Institute of Business	
-Q	news-3aeade938f:c	/course/chatgpt-fundamentals/	9.90	200	1	1	course	0		ChatGPT Fundamentals ~ London Institute of Business and Management	
+Q	news-3dba398731:c	/course/diploma-in-cyber-security/	7.80	200	1	1	course	0		Cyber Security Awareness ~ London Institute of Business and Management	
 Q	news-3ddfa12122:c	/course/cyber-security-incident-handling-response-training/	21.70	200	1	1	course	0		Cyber Security Incident Handling & Response Training ~ London Institute of Business and Ma	
+Q	news-40dd48507e:c	/course/cyber-security-incident-handling-response-training/	11.70	200	1	1	course	0		Cyber Security Incident Handling & Response Training ~ London Institute of Business and Ma	
 Q	news-4be900d8df:c	/course/cyber-security-incident-handling-response-training/	13.70	200	1	1	course	0		Cyber Security Incident Handling & Response Training ~ London Institute of Business and Ma	
 Q	news-4c4ae514ee:c	/course/kyc-aml-gdpr-training/	11.80	200	1	1	course	0		KYC, AML and GDPR Training Course Online | LIBM	og-differs
-Q	news-506c038daa:c	/course/health-and-social-care-certificate-level-3/	17.65	200	1	1	course	0		Health and Social Care Certificate Level 3 ~ London Institute of Business and Management	
-Q	news-5b4199d2b2:c	/course/safeguarding-children-level-2/	9.80	200	1	1	course	0		Safeguarding Children Level 2 ~ London Institute of Business and Management	
+Q	news-58dc13e8be:c	/course/ethical-hacking-penetration-testing-with-kali-linux/	17.65	200	1	1	course	0		Ethical Hacking & Penetration Testing with Kali Linux ~ London Institute of Business and M	
 Q	news-5c0b14703c:c	/course/cyber-security-incident-handling-response-training/	5.70	200	1	1	course	0		Cyber Security Incident Handling & Response Training ~ London Institute of Business and Ma	
+Q	news-60c0e7ed2f:c	/course/artificial-intelligence-in-digital-marketing/	9.75	200	1	1	course	0		Ai - Artificial Intelligence In Digital Marketing ~ London Institute of Business and Manag	
 Q	news-66e13ccebd:c	/course/early-years-foundation-stage-teacher/	19.75	200	1	1	course	0		Early Years Foundation Stage Teacher ~ London Institute of Business and Management	
 Q	news-6912d196e7:c	/course/cryptography-for-beginners/	11.85	200	1	1	course	0		Cryptography for Beginners ~ London Institute of Business and Management	
-Q	news-6f050d677f:c	/course/customer-service-training/	11.85	200	1	1	course	0		Customer Service Training ~ London Institute of Business and Management	
+Q	news-6e2189de4b:c	/course/cyber-security-incident-handling-response-training/	11.70	200	1	1	course	0		Cyber Security Incident Handling & Response Training ~ London Institute of Business and Ma	
 Q	news-7339cecba0:c	/course/equality-diversity-and-inclusion-certificate/	19.75	200	1	1	course	0		Equality, Diversity and Inclusion (EDI) Certificate | LIBM	
-Q	news-73dd2a7b88:c	/course/chatgpt-ai-agents-and-smart-ai-tools-for-marketing-business-productivity/	19.50	200	1	1	course	0		AI Agents and Tools for Marketing, Business & Productivity ~ London Institute of Business 	
-Q	news-76701aad98:c	/course/retail-store-manager/	5.85	200	1	1	course	0		Retail Store Manager ~ London Institute of Business and Management	
-Q	news-807f1edcf6:c	/course/hr-recruitment-consultant-diploma-level-3/	26.70	200	1	1	course	0		HR & Recruitment Consultant Diploma Level 3 ~ London Institute of Business and Management	
-Q	news-8622a7ad59:c	/course/certificate-in-cv-writing-and-interview-skills/	7.65	200	1	1	course	0		Certificate in CV Writing and Interview Skills ~ London Institute of Business and Manageme	
+Q	news-7bf8937b38:c	/course/chatgpt-fundamentals/	5.90	200	1	1	course	0		ChatGPT Fundamentals ~ London Institute of Business and Management	
+Q	news-827a5694f3:c	/course/eyfs-teaching-diploma-level-3/	11.75	200	1	1	course	0		EYFS Teaching Diploma - Level 3 ~ London Institute of Business and Management	
 Q	news-89e6da27de:c	/course/cyber-security-incident-handling-response-training/	15.70	200	1	1	course	0		Cyber Security Incident Handling & Response Training ~ London Institute of Business and Ma	
-Q	news-98a890d2ed:c	/course/adult-nursing-and-social-care-diploma/	9.70	200	1	1	course	0		Adult Nursing and Social Care Diploma ~ London Institute of Business and Management	
 Q	news-990768bdc4:c	/course/safeguarding-children-level-2/	11.80	200	1	1	course	0		Safeguarding Children Level 2 ~ London Institute of Business and Management	
+Q	news-996a2b0ffa:c	/course/diploma-in-cyber-security/	7.80	200	1	1	course	0		Cyber Security Awareness ~ London Institute of Business and Management	
+Q	news-9d5c7c324c:c	/course/ai-for-marketing-business-productivity/	11.75	200	1	1	course	0		AI for Marketing, Business & Productivity ~ London Institute of Business and Management	
+Q	news-b0e7b232a2:c	/course/search-engine-optimisation-seo-for-business/	19.70	200	1	1	course	0		Search Engine Optimisation (SEO) for Business ~ London Institute of Business and Managemen	
 Q	news-b9857856f7:c	/course/machine-learning-for-beginners/	7.80	200	1	1	course	0		Machine Learning for Beginners ~ London Institute of Business and Management	
+Q	news-bc8fe79b84:c	/course/kyc-aml-gdpr-training/	9.80	200	1	1	course	0		KYC, AML and GDPR Training Course Online | LIBM	og-differs
+Q	news-c05b8b953f:c	/course/equality-diversity-and-inclusion-certificate/	19.75	200	1	1	course	0		Equality, Diversity and Inclusion (EDI) Certificate | LIBM	
+Q	news-c49cdafd7d:c	/course/it-support-technician/	9.85	200	1	1	course	0		IT Support Technician ~ London Institute of Business and Management	
 Q	news-c4eafe5620:c	/course/business-continuity-and-crisis-management/	9.75	200	1	1	course	0		Business Continuity and Crisis Management ~ London Institute of Business and Management	
 Q	news-c6dacd8825:c	/course/artificial-intelligence-in-digital-marketing/	9.75	200	1	1	course	0		Ai - Artificial Intelligence In Digital Marketing ~ London Institute of Business and Manag	
-Q	news-d10b485e88:c	/course/health-and-social-care-certificate-level-3/	17.65	200	1	1	course	0		Health and Social Care Certificate Level 3 ~ London Institute of Business and Management	
+Q	news-cdd5f21f5d:c	/course/kyc-aml-gdpr-training/	9.80	200	1	1	course	0		KYC, AML and GDPR Training Course Online | LIBM	og-differs
+Q	news-d4790e1f4a:c	/course/chatgpt-fundamentals/	7.90	200	1	1	course	0		ChatGPT Fundamentals ~ London Institute of Business and Management	
 Q	news-dce337885e:c	/course/hr-human-resources-management/	17.80	200	1	1	course	0		Human Resources (HR) Management Training ~ London Institute of Business and Management	
-Q	news-e390ab9a34:c	/course/kyc-aml-gdpr-training/	7.80	200	1	1	course	0		KYC, AML and GDPR Training Course Online | LIBM	og-differs
+Q	news-df3579e3b0:c	/course/train-the-trainer-course/	11.80	200	1	1	course	0		Train The Trainer Course ~ Accredited Certificate	
 Q	news-e54c613aa5:c	/course/google-digital-marketing-e-commerce/	5.75	200	1	1	course	0		Google Digital Marketing & E-commerce ~ London Institute of Business and Management	
+Q	news-e56a13b1ab:c	/course/hr-human-resources-management/	17.80	200	1	1	course	0		Human Resources (HR) Management Training ~ London Institute of Business and Management	
 Q	news-e9ee0c86ad:c	/course/safeguarding-children-level-2/	19.80	200	1	1	course	0		Safeguarding Children Level 2 ~ London Institute of Business and Management	
 Q	news-eb4d4ec072:c	/course/seo-training/	9.90	200	1	1	course	0		Search Engine Optimisation (SEO) Training ~ London Institute of Business and Management	
+Q	news-eec795efd1:c	/course/ai-for-marketing-business-productivity/	11.75	200	1	1	course	0		AI for Marketing, Business & Productivity ~ London Institute of Business and Management	
+Q	news-f19e92938c:c	/course/fraud-awareness-and-prevention-training/	7.75	200	1	1	course	0		Fraud Awareness and Prevention Training ~ London Institute of Business and Management	
+Q	news-ff0e1fcae7:c	/course/chatgpt-ai-agents-and-smart-ai-tools-for-marketing-business-productivity/	9.50	200	1	1	course	0		AI Agents and Tools for Marketing, Business & Productivity ~ London Institute of Business 	
