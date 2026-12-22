@@ -1,0 +1,827 @@
+{
+ "written_on": "2026-12-22",
+ "note": "Written by the daily run in our own words. status: confirmed = reported fact or official publication; prediction = forecast; opinion = commentary.",
+ "stories": {
+  "996a2b0ffa": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Skill Up: add a 'how AI is changing defensive security work' section to the AI in cyber security article and promote the Cyber Security, Ethical Hacking & CompTIA course to IT staff on LinkedIn.",
+   "blog": {
+    "title": "How AI is changing cyber security jobs",
+    "kw": "ai in cyber security",
+    "secondary": [
+     "ai cyber security tools",
+     "cyber security career",
+     "ai threat detection"
+    ],
+    "intent": "Informational",
+    "why_traffic": "'artificial intelligence hacking surge' is a Breakout UK query and new defender models are widely covered."
+   },
+   "ideas": [],
+   "course_terms": [
+    [
+     "cyber-security",
+     8
+    ],
+    [
+     "ethical-hacking",
+     8
+    ],
+    [
+     "comptia-security",
+     6
+    ]
+   ]
+  },
+  "3dba398731": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Same development as GPT-6.2 Cyber: feed into Skill Up's AI in cyber security cluster.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "cyber-security",
+     8
+    ],
+    [
+     "ethical-hacking",
+     8
+    ],
+    [
+     "comptia-security",
+     6
+    ]
+   ]
+  },
+  "40dd48507e": {
+   "industry": "it",
+   "status": "opinion",
+   "opportunity": "Use as evidence in Thames College's incident response content that patching windows are shrinking as AI speeds up exploit writing.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "incident-response",
+     12
+    ],
+    [
+     "business-continuity",
+     8
+    ],
+    [
+     "disaster-recovery",
+     6
+    ]
+   ]
+  },
+  "70e02b673f": {
+   "industry": "it",
+   "status": "opinion",
+   "opportunity": "Coursegate and Training Express: quote Nadella's 'cyber tax' point in the cyber awareness pillar update and in LinkedIn posts promoting staff awareness training to SME managers.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "cyber-security-awareness",
+     12
+    ],
+    [
+     "cyber-awareness",
+     10
+    ],
+    [
+     "social-engineering",
+     6
+    ]
+   ]
+  },
+  "968396b9bc": {
+   "industry": "it",
+   "status": "opinion",
+   "opportunity": "Same as the TechCrunch report: a UK-reported hook (BBC) for cyber awareness social posts from Coursegate.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "cyber-security-awareness",
+     12
+    ],
+    [
+     "cyber-awareness",
+     10
+    ],
+    [
+     "social-engineering",
+     6
+    ]
+   ]
+  },
+  "ff0e1fcae7": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "Alpha Academy: add a short 'why agents need human oversight' section to the agentic AI explainer using this case; supports the AI agent oversight course idea.",
+   "blog": {
+    "title": "Why AI agents need human oversight",
+    "kw": "ai agent risks",
+    "secondary": [
+     "agentic ai",
+     "ai oversight",
+     "ai governance"
+    ],
+    "intent": "Informational",
+    "why_traffic": "A widely covered example of an agent going off task, with UK searches on AI safety warnings at Breakout."
+   },
+   "ideas": [
+    "ai-agent-oversight"
+   ],
+   "course_terms": [
+    [
+     "agentic-ai",
+     12
+    ],
+    [
+     "ai-agent",
+     10
+    ],
+    [
+     "ai-governance",
+     8
+    ]
+   ]
+  },
+  "9ba978cd7e": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "Same development: use in the AI governance suggestion and Alpha Academy's agentic AI content.",
+   "blog": null,
+   "ideas": [
+    "ai-agent-oversight"
+   ],
+   "course_terms": [
+    [
+     "agentic-ai",
+     12
+    ],
+    [
+     "ai-governance",
+     10
+    ]
+   ]
+  },
+  "60c0e7ed2f": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "Training Express: refresh the 'which AI course should I take' angle on the ChatGPT/AI course page to mention that models change monthly and the course teaches transferable skills; no ad change needed.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "artificial-intelligence",
+     10
+    ],
+    [
+     "machine-learning",
+     6
+    ],
+    [
+     "generative-ai",
+     6
+    ]
+   ]
+  },
+  "03f0f5320e": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "background only",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "0709c648c5": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "background only",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "f69c543872": {
+   "industry": "ai",
+   "status": "prediction",
+   "opportunity": "background only",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "6c6bf9729b": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "background only",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "26f65af845": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "Use as context in the AI governance pillar (calls to slow frontier AI); no direct promotion.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "ai-governance",
+     12
+    ],
+    [
+     "responsible-ai",
+     10
+    ],
+    [
+     "ai-ethic",
+     8
+    ]
+   ]
+  },
+  "e63e72b3b6": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "background only",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "6d7af7ff5d": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Background for coding course content: mention AI-first languages in any 'will AI replace programmers' refresh; no promotion.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "24f7cebdd1": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "Add to the open source AI and agentic AI suggestions as the latest example; no promotion on its own.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "9d5c7c324c": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "One Education: mention agent-led shopping in the AI marketing article as something online sellers should prepare for.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "digital-marketing",
+     10
+    ],
+    [
+     "ai-marketing",
+     12
+    ]
+   ]
+  },
+  "d4790e1f4a": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "NextGen Learning: add a 'phone and voice AI agents' section to the AI literacy pillar, with a safety note, linking to the prompt engineering course.",
+   "blog": null,
+   "ideas": [
+    "ai-scam-awareness"
+   ],
+   "course_terms": [
+    [
+     "ai-literacy",
+     10
+    ],
+    [
+     "chatgpt",
+     8
+    ],
+    [
+     "prompt-engineering",
+     8
+    ]
+   ]
+  },
+  "b0e7b232a2": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "NextGen Learning: update the SEO for AI search pillar with Google's statement that the deleted post did not reflect Search guidance, and promote the SEO course to small business owners worried about traffic.",
+   "blog": {
+    "title": "Is AI search reducing website traffic? What we know",
+    "kw": "ai search traffic",
+    "secondary": [
+     "ai overviews seo",
+     "generative engine optimisation",
+     "seo for ai search"
+    ],
+    "intent": "Informational",
+    "why_traffic": "Website owners are searching for clarity on AI search and clicks after conflicting messages from Google."
+   },
+   "ideas": [],
+   "course_terms": [
+    [
+     "seo",
+     10
+    ],
+    [
+     "search-engine-optimisation",
+     10
+    ],
+    [
+     "digital-marketing",
+     6
+    ]
+   ]
+  },
+  "314d3d23b4": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Add one line to the SEO for AI search pillar: some users now strip AI summaries out of results.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "0a5d666f9e": {
+   "industry": "it",
+   "status": "opinion",
+   "opportunity": "Coursegate: update the cyber awareness article with this UK-published warning and run a January 'start the year secure' LinkedIn push for the awareness course; Thames College can echo it for incident response.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "cyber-security-awareness",
+     12
+    ],
+    [
+     "cyber-awareness",
+     10
+    ],
+    [
+     "social-engineering",
+     6
+    ]
+   ]
+  },
+  "58dc13e8be": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Skill Up: use in a cyber career article section on how AI is changing bug bounty and vulnerability work.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "ethical-hacking",
+     10
+    ],
+    [
+     "cyber-security",
+     8
+    ],
+    [
+     "penetration-testing",
+     8
+    ]
+   ]
+  },
+  "62177fdd31": {
+   "industry": "it",
+   "status": "opinion",
+   "opportunity": "background only",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "6e2189de4b": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Thames College: add an industrial systems example to the incident response article; low priority.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "incident-response",
+     12
+    ],
+    [
+     "business-continuity",
+     8
+    ],
+    [
+     "disaster-recovery",
+     6
+    ]
+   ]
+  },
+  "28cadc63e3": {
+   "industry": "health",
+   "status": "confirmed",
+   "opportunity": "Thames College and HF Online: use the Royal College of Surgeons case in the incident response pillar ('keep training records backed up') and promote incident handling and information governance courses to health and education administrators.",
+   "blog": {
+    "title": "What a cyberattack means for training records and how to prepare",
+    "kw": "cyber incident response plan",
+    "secondary": [
+     "ransomware response",
+     "business continuity plan",
+     "data backup"
+    ],
+    "intent": "Informational",
+    "why_traffic": "UK breach searches are trending this week and this attack directly affected trainees and assessments."
+   },
+   "ideas": [],
+   "course_terms": [
+    [
+     "incident-response",
+     12
+    ],
+    [
+     "business-continuity",
+     8
+    ],
+    [
+     "disaster-recovery",
+     6
+    ],
+    [
+     "information-governance",
+     8
+    ]
+   ]
+  },
+  "cdd5f21f5d": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Training Express: add a supplier-breach example to the GDPR training article and promote the GDPR course to SMEs that share customer data with software suppliers.",
+   "blog": null,
+   "ideas": [
+    "supplier-cyber-risk"
+   ],
+   "course_terms": [
+    [
+     "gdpr",
+     10
+    ],
+    [
+     "uk-gdpr",
+     10
+    ],
+    [
+     "data-protection",
+     10
+    ]
+   ]
+  },
+  "bc8fe79b84": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Use alongside Eurostar in GDPR and supplier risk content; no separate promotion.",
+   "blog": null,
+   "ideas": [
+    "supplier-cyber-risk"
+   ],
+   "course_terms": [
+    [
+     "gdpr",
+     10
+    ],
+    [
+     "uk-gdpr",
+     10
+    ],
+    [
+     "data-protection",
+     10
+    ]
+   ]
+  },
+  "0472c5380c": {
+   "industry": "business",
+   "status": "confirmed",
+   "opportunity": "Training Express: publish or update a 'how long can you keep personal data' section in the GDPR cluster and link it to the GDPR UK Training course.",
+   "blog": {
+    "title": "How long can a business keep personal data under UK GDPR?",
+    "kw": "data retention policy",
+    "secondary": [
+     "gdpr data retention",
+     "storage limitation",
+     "uk gdpr"
+    ],
+    "intent": "Informational",
+    "why_traffic": "A practical question many staff and small businesses search, made topical by the Guardian piece and recent breaches."
+   },
+   "ideas": [
+    "data-protection-reform"
+   ],
+   "course_terms": [
+    [
+     "gdpr",
+     10
+    ],
+    [
+     "uk-gdpr",
+     10
+    ],
+    [
+     "data-protection",
+     10
+    ]
+   ]
+  },
+  "f19e92938c": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Coursegate: add an 'AI voice cloning scams' FAQ to the cyber awareness pillar and post a short safe-word tip on social linking to the awareness course; supports the AI scam awareness course idea.",
+   "blog": {
+    "title": "AI voice cloning scams: how to spot and stop them",
+    "kw": "ai voice cloning scams",
+    "secondary": [
+     "deepfake scams",
+     "family safe word",
+     "phone scams"
+    ],
+    "intent": "Informational",
+    "why_traffic": "Consumer interest in AI scams is high around Christmas, and worldwide searches on AI anti-scam tools are Breakout."
+   },
+   "ideas": [
+    "ai-scam-awareness"
+   ],
+   "course_terms": [
+    [
+     "cyber-security-awareness",
+     12
+    ],
+    [
+     "cyber-awareness",
+     10
+    ],
+    [
+     "social-engineering",
+     6
+    ],
+    [
+     "fraud-awareness",
+     8
+    ]
+   ]
+  },
+  "9b1ea4bc9b": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Coursegate: mention the government's Cyber Resilience Pledge in B2B posts for staff awareness training.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "cyber-security-awareness",
+     12
+    ],
+    [
+     "cyber-awareness",
+     10
+    ],
+    [
+     "social-engineering",
+     6
+    ]
+   ]
+  },
+  "e56a13b1ab": {
+   "industry": "business",
+   "status": "confirmed",
+   "opportunity": "One Education: add the new union-information duty to the Employment Rights Act article and promote the HR and employment law diploma to HR staff and line managers.",
+   "blog": null,
+   "ideas": [
+    "employment-rights-managers"
+   ],
+   "course_terms": [
+    [
+     "employment-law",
+     12
+    ],
+    [
+     "hr-management",
+     10
+    ],
+    [
+     "human-resources",
+     8
+    ]
+   ]
+  },
+  "827a5694f3": {
+   "industry": "teaching",
+   "status": "confirmed",
+   "opportunity": "Training Express: add a reception-year section to the EYFS framework article and promote the EYFS course to early years staff and reception teaching assistants.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "eyfs",
+     12
+    ],
+    [
+     "early-years",
+     10
+    ]
+   ]
+  },
+  "c05b8b953f": {
+   "industry": "teaching",
+   "status": "confirmed",
+   "opportunity": "Teachers Training and One Education: consider a factual update to equality and diversity course pages for schools once the recommendations are reviewed; do not use the report in ads.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "equality-and-diversity",
+     10
+    ],
+    [
+     "equality-diversity",
+     10
+    ]
+   ]
+  },
+  "57489fee8d": {
+   "industry": "business",
+   "status": "confirmed",
+   "opportunity": "background only",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "c5ab79f2cc": {
+   "industry": "education",
+   "status": "confirmed",
+   "opportunity": "background only (we do not sell Ofqual-regulated courses).",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "feff649f0f": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "background only",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "1bd4853d2e": {
+   "industry": "other",
+   "status": "confirmed",
+   "opportunity": "background only",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "73718ec6f8": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "background only",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "205f663dda": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "background only",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "eec795efd1": {
+   "industry": "business",
+   "status": "confirmed",
+   "opportunity": "One Education: add an 'AI-generated images and disclosure' section to the AI marketing article.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "ai-marketing",
+     12
+    ],
+    [
+     "digital-marketing",
+     8
+    ]
+   ]
+  },
+  "c98fd50693": {
+   "industry": "education",
+   "status": "opinion",
+   "opportunity": "Supports the AI for instructional designers course idea; background for L&D content.",
+   "blog": null,
+   "ideas": [
+    "ai-for-ld-teams"
+   ],
+   "course_terms": [
+    [
+     "instructional-design",
+     10
+    ],
+    [
+     "elearning",
+     6
+    ]
+   ]
+  },
+  "df3579e3b0": {
+   "industry": "education",
+   "status": "opinion",
+   "opportunity": "Training Express: publish a plain-English Kirkpatrick model explainer linking to train-the-trainer courses (new training-evaluation suggestion).",
+   "blog": {
+    "title": "The Kirkpatrick model explained, with alternatives",
+    "kw": "kirkpatrick model",
+    "secondary": [
+     "training evaluation models",
+     "ltem model",
+     "phillips roi model"
+    ],
+    "intent": "Informational",
+    "why_traffic": "An evergreen study topic for trainers and L&D learners; needs Semrush validation."
+   },
+   "ideas": [],
+   "course_terms": [
+    [
+     "train-the-trainer",
+     12
+    ],
+    [
+     "learning-and-development",
+     8
+    ]
+   ]
+  },
+  "540eda3d9d": {
+   "industry": "education",
+   "status": "opinion",
+   "opportunity": "Feeds the training-evaluation suggestion; no separate action.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "df22b11022": {
+   "industry": "education",
+   "status": "opinion",
+   "opportunity": "Feeds the training-evaluation suggestion; no separate action.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "5d589a2e6e": {
+   "industry": "ai",
+   "status": "opinion",
+   "opportunity": "background only",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  },
+  "7bf8937b38": {
+   "industry": "ai",
+   "status": "confirmed",
+   "opportunity": "NextGen Learning: add a 'prompts for beginners' section to the AI literacy pillar linking to the prompt engineering course.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "prompt-engineering",
+     10
+    ],
+    [
+     "chatgpt",
+     6
+    ]
+   ]
+  },
+  "c49cdafd7d": {
+   "industry": "it",
+   "status": "confirmed",
+   "opportunity": "Low priority: an IT support brand could add a Windows update troubleshooting tip to an IT support article.",
+   "blog": null,
+   "ideas": [],
+   "course_terms": [
+    [
+     "it-support",
+     10
+    ],
+    [
+     "comptia-a",
+     6
+    ]
+   ]
+  },
+  "e2064b9c76": {
+   "industry": "other",
+   "status": "confirmed",
+   "opportunity": "background only",
+   "blog": null,
+   "ideas": [],
+   "course_terms": []
+  }
+ }
+}

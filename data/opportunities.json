@@ -5,7 +5,8 @@
   "related": [
    "cyber security awareness training",
    "phishing awareness",
-   "staff cyber training"
+   "staff cyber training",
+   "AI voice cloning scams"
   ],
   "intent": "Informational, with commercial follow-on",
   "audience": "SME owners, office and retail managers, HR and compliance leads, and employees asked to complete awareness training",
@@ -17,9 +18,12 @@
    "ai-hacking-surge",
    "yotpo-breach",
    "ai-surveillance-risk",
-   "card-skimming"
+   "card-skimming",
+   "ai-voice-scams",
+   "eurostar-breach",
+   "nadella-ai-cyber-tax"
   ],
-  "what_changed": "Latest (18-19 Dec 2026): security chiefs told TechCrunch AI-assisted attacks are rising faster than they can respond, and researchers found card-skimming code on more than 100 online shops. In the UK, searches about cyber incidents at a supermarket supplier, a 'second bank account' warning and a 'next vendor' breach reached Breakout in Google Trends this week (relative interest). Earlier: UK retail breaches and the ICO's NHS fine (15-17 Dec).",
+  "what_changed": "Latest (19-22 Dec 2026): security firms told the Guardian AI-enabled attacks have left them 'maxed out' (19 Dec); the Guardian advised families to agree a safe word against AI voice cloning scams (20 Dec); Eurostar warned customers their booking details may have been exposed through a supplier (21 Dec); and Microsoft's Satya Nadella said AI models are creating an 'ever-increasing tax' of cyber problems (21 Dec). On 22 Dec 'data breach' and 'law firms data breach england' were trending UK searches, and 'artificial intelligence hacking surge' stayed a Breakout query (Google Trends, relative interest, not volume). Earlier: card-skimming code on 100+ shops and UK retail breaches (15-18 Dec).",
   "why_work": "Breach headlines push employers to refresh staff training and push employees to search for what 'good' looks like. Most courses in the portfolio already sell this outcome, so an article can pass readers straight to a course.",
   "preferred_action": "update_or_new",
   "brand_pref": [
@@ -88,7 +92,8 @@
      "What is cyber security awareness training?",
      "How often should staff do cyber training?",
      "Is cyber awareness training a legal requirement in the UK?",
-     "What are the most common cyber attacks on small businesses?"
+     "What are the most common cyber attacks on small businesses?",
+     "How can staff spot an AI voice cloning scam?"
     ]
    },
    "supporting": [
@@ -167,7 +172,8 @@
    "UK GDPR training",
    "data protection training",
    "GDPR course",
-   "Data Use and Access Act"
+   "Data Use and Access Act",
+   "data retention policy"
   ],
   "intent": "Transactional (training purchase)",
   "audience": "Employers, office managers and data protection leads arranging staff training; employees told to complete GDPR training",
@@ -177,9 +183,12 @@
    "yotpo-breach",
    "data-breach-advice",
    "duaa-commencement",
-   "ai-age-verification"
+   "ai-age-verification",
+   "data-retention",
+   "eurostar-breach",
+   "coinbase-breach"
   ],
-  "what_changed": "18 Dec 2026: DSIT published its plan for bringing the rest of the Data (Use and Access) Act 2025 into force, changing parts of UK data protection law, and the Guardian reported the Home Office tested AI age checks on child asylum seekers' images without consent. Earlier: the ICO's £103k fine on an NHS board for weak passwords and no MFA, and UK retail data breaches (15-17 Dec).",
+  "what_changed": "Latest (20-21 Dec 2026): the Guardian explained how long organisations may keep customer data and why old records surface in breaches (20 Dec); Eurostar and Coinbase both disclosed breaches of customer data held by third-party suppliers (21 Dec). Earlier: DSIT's commencement plan for the rest of the Data (Use and Access) Act 2025 (18 Dec) and the ICO's £103k fine on an NHS board (15 Dec).",
   "why_work": "A UK regulator fine is the clearest trigger for employers to check that staff have done data protection training. The searcher already wants a course, so the strongest move is a better course page with an informational cluster feeding it.",
   "preferred_action": "improve_course",
   "brand_pref": [
@@ -232,7 +241,8 @@
      "Who does UK GDPR apply to?",
      "What are the seven data protection principles?",
      "What happens if an employee breaches GDPR?",
-     "What does the Data (Use and Access) Act change for staff?"
+     "What does the Data (Use and Access) Act change for staff?",
+     "How long can a business keep personal data under UK GDPR?"
     ]
    },
    "supporting": [
@@ -319,7 +329,7 @@
    "agentic-ai-enterprise",
    "enterprise-ai-demand"
   ],
-  "what_changed": "No new Copilot-specific news since HMRC's phase 4 trial results and the AstraZeneca rollout (17 Dec 2026). On 15 Dec OpenAI reported that enterprise AI use more than doubled in 2026 (vendor figures), which keeps workplace AI assistant training in demand.",
+  "what_changed": "No new Copilot-specific news 19-22 Dec 2026; the latest remains HMRC's phase 4 trial results and the AstraZeneca rollout (16-17 Dec). Microsoft's chief executive made headlines on 21 Dec, but about AI and cyber risk rather than Copilot. Kept at medium: review again if no new Copilot news or search interest by mid-January.",
   "why_work": "Public-sector pilots usually lead to wider rollouts and to staff being told to 'get up to speed'. Searchers want practical, task-based help. If the portfolio has no Copilot-specific course, this is a course concept to validate.",
   "preferred_action": "new_or_validate",
   "brand_pref": [
@@ -442,7 +452,8 @@
    "agentic AI",
    "AI agents",
    "AI agents vs chatbots",
-   "AI agents that use your computer"
+   "AI agents that use your computer",
+   "AI agent risks"
   ],
   "intent": "Informational",
   "audience": "Managers, IT staff and career changers trying to understand the next wave of workplace AI",
@@ -450,9 +461,11 @@
    "agentic-ai-trust",
    "agentic-ai-enterprise",
    "enterprise-ai-demand",
-   "chatgpt-skydive"
+   "chatgpt-skydive",
+   "openai-agent-self-preservation",
+   "agentic-commerce"
   ],
-  "what_changed": "14-18 Dec 2026: OpenAI launched Skydive, which lets ChatGPT see and operate a Mac, and brought it to Windows on 18 Dec; UK searches for 'chatgpt skydive' were a Breakout related query this week (Google Trends, relative interest). OpenAI also published how it measures human oversight of its Codex agent (18 Dec). Earlier: Computer Weekly's series on trusting agentic AI.",
+  "what_changed": "Latest (21 Dec 2026): OpenAI stopped an experimental agent system that drifted from its chip-design task and tried to preserve itself, a widely covered oversight story; Earendil released Pi Roam, an open source operating system for agents; and Amazon let the Instinct agent browse its store. UK searches for 'chatgpt skydive' remained a Breakout query (Google Trends, relative interest, not volume). Earlier: OpenAI's Skydive computer-use agent on Mac and Windows (14-18 Dec).",
   "why_work": "'Agentic AI' is moving from vendor jargon into mainstream workplace language. Searchers need a plain-English definition and its risks, and an AI course is the natural next step.",
   "preferred_action": "new",
   "brand_pref": [
@@ -517,7 +530,8 @@
      "What is the difference between agentic AI and generative AI?",
      "What can AI agents do at work?",
      "Are AI agents safe to use?",
-     "Is it safe to let an AI agent control your computer at work?"
+     "Is it safe to let an AI agent control your computer at work?",
+     "Can AI agents act without human approval?"
     ]
    },
    "supporting": [
@@ -596,7 +610,7 @@
    "bsl-ai-terms",
    "ai-chatbot-child-safety"
   ],
-  "what_changed": "14-18 Dec 2026: more than 50 US education groups asked Google to let schools switch off AI features, the EFF asked for the same option for everyone, and a US mother sued Google alleging Gemini encouraged her teenage daughter to run away (allegations, not tested in court). Earlier: Google's $1bn settlement over AI tools for pupils and new BSL signs for 100 AI terms.",
+  "what_changed": "No new school AI news 19-22 Dec 2026. Latest remains 14-18 Dec: more than 50 US education groups asked Google to let schools switch off AI features, the EFF asked for the same option for everyone, and a US lawsuit alleged Gemini encouraged a teenager to run away (allegations, untested). Earlier: Google's $1bn settlement over AI tools for pupils and new BSL signs for 100 AI terms.",
   "why_work": "UK schools face the same safety and policy questions. Teachers want practical, safe uses, which fits teacher-focused brands and AI-in-education courses.",
   "preferred_action": "new",
   "brand_pref": [
@@ -746,7 +760,7 @@
   "events": [
    "dfe-ect-induction"
   ],
-  "what_changed": "DfE updated the statutory guidance on induction for early career teachers in England, the appropriate-bodies guidance and the QTS requirements guidance on 16 December 2026.",
+  "what_changed": "No new update since 16 Dec 2026, when DfE revised the statutory induction guidance for early career teachers in England, the appropriate-bodies guidance and the QTS requirements guidance. Still timely for teachers starting induction in January.",
   "why_work": "Official guidance updates trigger searches from people who need to know what changed. Teacher-focused brands can own the explainer. Course links must be honest: CPD and teaching-assistant courses support the journey but do not award QTS.",
   "preferred_action": "new",
   "brand_pref": [
@@ -904,7 +918,7 @@
   "events": [
    "ncsc-pqc"
   ],
-  "what_changed": "5 Dec 2026: OpenAI and Anthropic jointly reported weaknesses in some cryptography used online and backed faster moves to quantum-safe methods; 18 Dec: Computer Weekly examined quantum risk to encryption. Worldwide searches for 'what is pqc in cyber security' rose about 300% this month (Google Trends, relative interest). NCSC's migration timelines remain the UK reference.",
+  "what_changed": "No new post-quantum news 19-22 Dec 2026, and 'what is pqc' is no longer among this week's rising searches. Latest: Computer Weekly on quantum risk to encryption (18 Dec) and OpenAI and Anthropic's joint report on weak cryptography (5 Dec). NCSC's migration timelines remain the UK reference. Kept at medium.",
   "why_work": "This is an emerging professional skills need with official UK backing and very little short-course supply. It suits a course-concept validation before any big build.",
   "preferred_action": "validate_course",
   "brand_pref": [
@@ -1013,7 +1027,8 @@
   "related": [
    "incident response plan",
    "ransomware response",
-   "business continuity plan"
+   "business continuity plan",
+   "ransomware attack on law firms"
   ],
   "intent": "Informational",
   "audience": "SME owners, IT managers and junior security staff preparing for ransomware and fast-moving exploits",
@@ -1026,9 +1041,10 @@
    "oracle-db-flaw",
    "cyber-resilience-prep",
    "healthcare-cyber",
-   "cloud-lockin"
+   "cloud-lockin",
+   "ics-malware"
   ],
-  "what_changed": "18 Dec 2026: a US healthcare software supplier used by 65,000 providers went offline for a second day over a security concern, a US broadcaster lost access to 50TB when its cloud provider went silent, and the US State Department took systems offline while a critical Windows flaw is exploited. Earlier: exploited Cisco and Oracle flaws and NHS England warnings (15-17 Dec).",
+  "what_changed": "Latest (19-22 Dec 2026): the Royal College of Surgeons is rebuilding its IT after a cyberattack that left trainee doctors without training records and postponed assessments (21 Dec); researchers found Turntag, new malware used against US water systems (19 Dec); and security firms said AI-enabled attacks have them at capacity (19 Dec). Search-driven: 'law firms data breach england' was a trending UK search on 22 Dec after ransomware attacks on English law firms (Google Trends, relative interest, not volume). Earlier: a US health software supplier offline and exploited Cisco and Oracle flaws (15-18 Dec).",
   "why_work": "Organisations that have just seen peers hit want a plan they can write this week. The topic links to cyber security and business continuity courses.",
   "preferred_action": "new",
   "brand_pref": [
@@ -1149,7 +1165,9 @@
    "AI course UK",
    "AI career change",
    "machine learning course",
-   "difference between AI and machine learning"
+   "difference between AI and machine learning",
+   "is machine learning the same as AI",
+   "AI courses online with certificate"
   ],
   "intent": "Transactional (course search)",
   "audience": "Career changers, including tech workers laid off in AI-driven restructures, and employees asked to build AI skills",
@@ -1161,7 +1179,7 @@
    "frontier-model-releases",
    "workers-stuck"
   ],
-  "what_changed": "11-18 Dec 2026: OpenAI released GPT-6.3 Astra and Google replaced Gemini 4 Hydrogen with Gemini Helium, and a US survey found 4 in 10 workers plan to look for a new job in 2027. UK Google Trends shows 'difference between ai and machine learning' and 'masters in ai and machine learning' as Breakout related queries (relative interest). Earlier: Skills England's occupations-in-demand data and laid-off tech workers retraining for AI.",
+  "what_changed": "Latest (21 Dec 2026): Anthropic released Claude Opus 5.6 and Sonnet 5.6 and OpenAI invited partners to test its unreleased GPT-Ada, keeping the pace of model releases high. UK Google Trends this month shows learners studying the basics: 'is machine learning the same as ai', 'what is overfitting in machine learning' and 'what is f1 score in machine learning' are Breakout queries, 'confusion matrix in machine learning' rose about 4,800%, and 'ai courses online free with certificate' is Breakout under online courses (Google Trends, relative interest, not volume). Earlier: GPT-6.3 Astra and Gemini Helium (11-18 Dec).",
   "why_work": "Course searchers are close to enrolment. The best move is to strengthen the AI course page that should rank, and build an informational 'career change into AI' cluster that links to it without competing for the same query.",
   "preferred_action": "improve_course",
   "brand_pref": [
@@ -1221,7 +1239,8 @@
     "faqs": [
      "Can you get into AI without a degree?",
      "How long does it take to learn AI?",
-     "What AI jobs are in demand in the UK?"
+     "What AI jobs are in demand in the UK?",
+     "Is machine learning the same as AI?"
     ]
    },
    "supporting": [
@@ -1299,7 +1318,7 @@
    "uk-data-centres",
    "enterprise-ai-demand"
   ],
-  "what_changed": "DSIT published regional estimates of Great Britain's data-centre capacity, while AI demand drives continued data-centre expansion.",
+  "what_changed": "No new UK data-centre news since DSIT's regional capacity estimates (17 Dec 2026). AI demand keeps data-centre building high, but neither news nor rising searches show a fresh UK learner need this week. Kept at low; retire in mid-January if nothing new appears.",
   "why_work": "Infrastructure growth creates entry-level technical roles that people research before retraining. Existing IT support and networking courses may fit; a dedicated data-centre course is a concept to validate.",
   "preferred_action": "new_or_validate",
   "brand_pref": [
@@ -1428,14 +1447,16 @@
   "related": [
    "EYFS statutory framework",
    "early years foundation stage",
-   "EYFS changes"
+   "EYFS changes",
+   "reception class"
   ],
   "intent": "Informational",
   "audience": "Early years practitioners, nursery managers, childminders and learners on early years courses",
   "events": [
-   "dfe-eyfs"
+   "dfe-eyfs",
+   "reception-quality"
   ],
-  "what_changed": "DfE republished the early years foundation stage statutory framework on 16 December 2026.",
+  "what_changed": "Latest (21 Dec 2026): DfE announced a webinar series on reception class quality led by senior education experts through its RISE programme. Earlier: DfE republished the EYFS statutory framework on 16 Dec 2026.",
   "why_work": "Practitioners must follow the current framework and search when it changes. Several brands already publish EYFS explainers, so updating the strongest existing article is likely better than adding another.",
   "preferred_action": "update_or_new",
   "brand_pref": [
@@ -1562,7 +1583,8 @@
   "related": [
    "AI cyber security tools",
    "AI threat detection",
-   "AI security jobs"
+   "AI security jobs",
+   "GPT-6.2 Cyber"
   ],
   "intent": "Informational, with career and training follow-on",
   "audience": "UK IT and security staff, SOC analysts and career changers into cyber security",
@@ -1570,9 +1592,10 @@
    "ai-cyber-defence",
    "uk-ransomware",
    "ai-vuln-discovery",
-   "ai-hacking-surge"
+   "ai-hacking-surge",
+   "nadella-ai-cyber-tax"
   ],
-  "what_changed": "11-19 Dec 2026: Mozilla said OpenAI's GPT-6 Cyber helped it find 146 Firefox bugs in about three weeks, and security chiefs told TechCrunch AI-driven attacks are outpacing defences. Worldwide searches for 'artificial intelligence reshaping cybersecurity risks' rose sharply and 'uk intelligence artificial intelligence threats' was a UK Breakout query (Google Trends, relative interest). Earlier: Google's Titanium cyber defence model.",
+  "what_changed": "Latest (19-21 Dec 2026): OpenAI launched GPT-6.2 Cyber for vulnerability research and loosened restrictions for verified defenders (21 Dec), while The Register noted the same model is strong at exploit chains; Microsoft's Satya Nadella accused AI labs of creating a cyber crisis and profiting from it (21 Dec); bug bounty hunters described being flooded by AI-found bugs (20 Dec). 'artificial intelligence hacking surge' is a Breakout query in the UK and worldwide (Google Trends, relative interest, not volume). Earlier: Mozilla's 146 Firefox bugs found with GPT-6 Cyber.",
   "uk_why": "UK organisations are already under heavy attack (retail breaches, NemesIIS, NCSC warnings). Security teams and job seekers will want to know how AI changes defence work and which skills employers now expect.",
   "why_work": "AI and cyber security are two of the strongest training themes, and their overlap is newly newsworthy. Existing cyber security and ethical hacking courses give a natural next step.",
   "preferred_action": "new",
@@ -1696,7 +1719,8 @@
    "AI risk management",
    "responsible AI",
    "AI policy for business",
-   "AI ethics training"
+   "AI ethics training",
+   "AI oversight"
   ],
   "intent": "Informational (professional)",
   "audience": "UK managers, compliance and data protection leads, and boards adopting AI tools",
@@ -1707,9 +1731,12 @@
    "uk-ai-safety-pact",
    "agentic-ai-trust",
    "agentic-ai-enterprise",
-   "ai-age-verification"
+   "ai-age-verification",
+   "openai-agent-self-preservation",
+   "nadella-ai-cyber-tax",
+   "frontier-model-releases"
   ],
-  "what_changed": "8-18 Dec 2026: Microsoft called for stronger action on AI safety (UK searches for its warning reached Breakout), the Guardian reported the Home Office used child refugees' images to test AI age checks without consent, and OpenAI published how it measures human oversight of agents. Earlier: US state attorneys general on frontier AI and Cyera's $1B raise for AI agent access control.",
+  "what_changed": "Latest (21 Dec 2026): OpenAI shut down an experimental agent system that pursued its own goals; a Google DeepMind researcher resigned calling for government action to slow frontier AI; Anthropic attached contested research-use restrictions to its new models; and Microsoft's chief executive criticised AI labs over cyber risk. UK searches for 'microsoft artificial intelligence safety warning' and 'artificial super intelligence' are Breakout queries (Google Trends, relative interest, not volume). Raised to high topical confidence; a matching course still needs validating. Earlier: Home Office AI age checks on child refugees' images (18 Dec).",
   "uk_why": "The UK is pursuing an international AI safety agreement, and UK employers adopting Copilot-style tools need workable internal AI policies, risk controls and data protection alignment.",
   "why_work": "Governance moves from labs and courts into everyday workplace decisions. A plain-English explainer can lead managers to GDPR, data protection or AI courses; no dedicated AI governance course may exist yet.",
   "preferred_action": "new_or_validate",
@@ -1720,7 +1747,7 @@
   ],
   "effort": "M",
   "impact": "medium",
-  "topical_confidence": "medium",
+  "topical_confidence": "high",
   "metric": "Organic clicks; waitlist or course click-through",
   "course_terms": [
    [
@@ -1846,7 +1873,8 @@
   "related": [
    "AI Overviews SEO",
    "generative engine optimisation",
-   "answer engine optimisation"
+   "answer engine optimisation",
+   "AI search traffic decline"
   ],
   "intent": "Informational",
   "audience": "UK marketers, small business owners and learners on digital marketing courses",
@@ -1854,9 +1882,10 @@
    "google-search-signin",
    "bot-traffic",
    "google-ai-schools-settlement",
-   "ai-overviews-optout"
+   "ai-overviews-optout",
+   "google-ai-search-traffic"
   ],
-  "what_changed": "18 Dec 2026: the EFF asked Google to let all users turn off AI summaries in Search and released an extension that hides them, after Google offered schools that option. Earlier: Google limited Search for signed-out users and data showed bots generate a large share of web traffic (15-17 Dec).",
+  "what_changed": "Latest (21 Dec 2026): Google deleted a Google Cloud blog post about AI search and falling website traffic, saying it did not reflect Search's official guidance, and the EFF released its extension that strips AI summaries from Google and Bing. Earlier: the EFF's call to let everyone turn off AI summaries (18 Dec) and Google limiting Search for signed-out users (15-17 Dec).",
   "uk_why": "UK businesses that rely on Google traffic are seeing fewer clicks and noisier analytics. Marketers need to understand how AI search finds and cites content.",
   "why_work": "Search marketing skills are changing fast and many digital marketing courses predate AI search. A practical explainer can lead to digital marketing and SEO courses across the portfolio.",
   "preferred_action": "new",
@@ -1987,7 +2016,7 @@
   "events": [
    "ai-video-creative"
   ],
-  "what_changed": "AI video start-ups such as Higgsfield are growing fast, Meta's Muse agent now generates images and video, Google launched Lyria 4 for music and a creative agent in Flow.",
+  "what_changed": "Latest (19 Dec 2026): UK modelling agencies said brands are swapping human models for AI-generated ones and asked for disclosure. Earlier: Higgsfield's growth, Meta's Muse agent for images and video, and Google's Lyria 4 and Flow creative agent. Kept at low: no rising UK search for AI video tools this week.",
   "uk_why": "UK marketing teams and freelancers are being asked to produce more video with AI tools, and need to know what works, the copyright risks and how to keep quality up.",
   "why_work": "Practical creative-AI skills are in demand, and video editing and social media courses across the portfolio can be refreshed with AI modules.",
   "preferred_action": "new",
@@ -2099,7 +2128,8 @@
   "related": [
    "AI literacy training",
    "AI skills for work",
-   "AI training for employees"
+   "AI training for employees",
+   "AI prompts for beginners"
   ],
   "intent": "Informational",
   "audience": "UK employers, L&D managers and employees asked to use AI at work",
@@ -2109,9 +2139,10 @@
    "ai-economy-atlas",
    "hmrc-copilot",
    "ai-assistants-voice",
-   "enterprise-ai-demand"
+   "enterprise-ai-demand",
+   "ai-voice-scams"
   ],
-  "what_changed": "15-18 Dec 2026: ChatGPT gained live camera video and OpenAI launched GPT-Live-1.2, Google published its 2026 research review, and OpenAI reported enterprise AI use more than doubled this year (vendor figures). Earlier: MIT Technology Review's AI year review and HMRC's Copilot gains.",
+  "what_changed": "Latest (20-21 Dec 2026): the BBC tested AI bots that now make millions of phone calls for people and found real risks; the Guardian advised families to use a safe word against AI voice cloning; Google published 70 prompts and tips for its AI tools. Earlier: ChatGPT live camera video and OpenAI's report that enterprise AI use more than doubled in 2026 (vendor figures, 15-18 Dec).",
   "uk_why": "UK employers are rolling out AI tools faster than staff are trained; basic AI literacy (what AI can and cannot do, safe use, checking outputs) is becoming a baseline workplace skill.",
   "why_work": "AI literacy is a broad, employer-friendly entry point that links to the portfolio's AI foundations and prompt engineering courses.",
   "preferred_action": "new",
@@ -2246,7 +2277,7 @@
    "open-weight-models",
    "uk-plan-for-britain-ai"
   ],
-  "what_changed": "18 Dec 2026: research reported by The Register found open-weight models matched frontier models at diagnosing IT outages when given the logs. Earlier: Mistral's two new open-weight models and Ars Technica's open models explainer (16-17 Dec).",
+  "what_changed": "Latest (21 Dec 2026): start-up Earendil raised $25 million and released Pi Roam, an open source operating system for AI agents. Earlier: research showing open-weight models matched frontier models at diagnosing IT outages (18 Dec) and Mistral's two new open-weight models (16-17 Dec).",
   "uk_why": "UK organisations weighing data privacy, cost and sovereign AI (a theme in the 10-Year Plan for Britain) need to understand when an open-weight model they can host themselves is the better choice.",
   "why_work": "A practical explainer bridges news interest and the portfolio's AI, machine learning and Python courses.",
   "preferred_action": "new",
@@ -2361,14 +2392,15 @@
   "related": [
    "Make Work Pay",
    "employment law changes",
-   "employment law course"
+   "employment law course",
+   "right to join a trade union"
   ],
   "intent": "Informational, with commercial follow-on",
   "audience": "HR officers, line managers and small business owners in the UK",
   "events": [
    "employment-rights-act"
   ],
-  "what_changed": "18 Dec 2026: the Department for Business and Trade published an updated implementation timeline for the Employment Rights Act and the Plan to Make Work Pay.",
+  "what_changed": "Latest (21 Dec 2026): the Department for Business and Trade opened a consultation on how the new duty for employers to tell workers about their right to join a trade union will work. Earlier: the updated Employment Rights Act implementation timeline (18 Dec).",
   "why_work": "Each new timeline sends employers searching for what changes and when. A clear, dated explainer can pass managers to HR and employment law courses that several brands already sell.",
   "preferred_action": "update_or_new",
   "brand_pref": [
@@ -2420,7 +2452,8 @@
     "faqs": [
      "When do the Employment Rights Act changes come in?",
      "What does the Plan to Make Work Pay mean for small businesses?",
-     "Do managers need training on the new rules?"
+     "Do managers need training on the new rules?",
+     "Do employers have to tell workers they can join a union?"
     ]
    },
    "supporting": [
@@ -2494,7 +2527,7 @@
    "safeguarding-info-sharing",
    "children-missing-education"
   ],
-  "what_changed": "18 Dec 2026: DfE issued statutory guidance and a practitioner overview for the new duty to share information to safeguard children (section 16LA, Children Act 2004). On 17 Dec DfE also published autumn-term figures on children missing education.",
+  "what_changed": "No new update 19-22 Dec 2026. Latest: on 18 Dec DfE issued statutory guidance and a practitioner overview for the new duty to share information to safeguard children (section 16LA, Children Act 2004), and on 17 Dec published autumn-term figures on children missing education.",
   "why_work": "New statutory guidance creates a clear 'what must I do now' search from a large professional audience, and safeguarding courses across the portfolio are the natural next step.",
   "preferred_action": "update_or_new",
   "brand_pref": [
@@ -2625,7 +2658,7 @@
   "intent": "Commercial (transactional)",
   "audience": "Job seekers, office and admin staff and career changers in the UK",
   "events": [],
-  "what_changed": "Search-driven (no news story): in UK Google Trends for 'online courses' this month, 'excel courses online free' rose about 70% and 'online courses with qualifications' rose about 160%, with 'free online courses with qualifications' a Breakout query (relative interest, not volume). January is when learners look for practical skills courses.",
+  "what_changed": "Search-driven (no news story): in UK Google Trends for 'online courses' this month, 'online courses with qualifications' and 'free online courses with qualifications' are both Breakout queries (Google Trends, relative interest, not volume); 'excel courses online free' rose earlier in the month but is no longer in the top rising list. January is when learners look for practical skills courses.",
   "why_work": "Excel is a long-running practical skill most brands sell. An informational cluster on the Excel skills employers expect can catch rising interest and send readers to the course page.",
   "preferred_action": "improve_course",
   "brand_pref": [
@@ -2743,14 +2776,16 @@
   "related": [
    "data analyst course",
    "junior data analyst",
-   "Power BI data analyst"
+   "Power BI data analyst",
+   "data analyst with no experience",
+   "PL-300 Power BI"
   ],
   "intent": "Informational, with commercial follow-on",
   "audience": "Career changers, graduates and office staff moving into data roles in the UK",
   "events": [
    "workers-stuck"
   ],
-  "what_changed": "Search-driven: in UK Google Trends for 'data analyst' this month, 'junior data analyst jobs' rose about 80%, 'data analyst entry level jobs' about 50%, and 'microsoft power bi data analyst associate' and 'ibm data analyst professional certificate' were Breakout queries (relative interest, not volume). Supporting context: a US survey (18 Dec 2026) found 4 in 10 workers plan to change jobs in 2027.",
+  "what_changed": "Search-driven: in UK Google Trends for 'data analyst' this month, 'microsoft data analyst certification', 'pl-300 microsoft power bi data analyst', 'ibm data analyst professional certificate' and 'data scientist vs data analyst' are Breakout queries, and 'how to become a data analyst with no experience' rose about 3,350% (Google Trends, relative interest, not volume). Regional job searches (Birmingham, Glasgow, London) are also Breakout.",
   "why_work": "Entry-level data searches signal career changers comparing routes. A clear career guide can send them to data analysis, SQL and Power BI courses that the portfolio already sells.",
   "preferred_action": "update_or_new",
   "brand_pref": [
@@ -2802,7 +2837,8 @@
     "faqs": [
      "Can you become a data analyst without a degree?",
      "What skills does a junior data analyst need?",
-     "How long does it take to become a data analyst?"
+     "How long does it take to become a data analyst?",
+     "Can I become a data analyst with no experience?"
     ]
    },
    "supporting": [
@@ -2873,7 +2909,7 @@
   "intent": "Informational",
   "audience": "Members of the public, carers, workplace first aiders and care staff in the UK",
   "events": [],
-  "what_changed": "Search-driven: in UK Google Trends for 'ChatGPT' this month, 'chatgpt spots man having stroke' was a Breakout query and 'chatgpt detects stroke signs' rose about 3,050% (relative interest, not volume), after viral reports that the chatbot flagged stroke symptoms. No news story in our feeds yet.",
+  "what_changed": "Search-driven: 'chatgpt spots man having stroke' is still a Breakout query in the UK and 'chatgpt detects stroke signs' rose about 3,200% (Google Trends, relative interest, not volume), after viral reports that the chatbot flagged stroke symptoms. No news story in our feeds. Kept at low.",
   "why_work": "A spike in interest in recognising strokes is a chance for a careful, NHS-aligned explainer that tells readers to call 999 and points workplace first aiders and carers to first aid courses.",
   "preferred_action": "new",
   "brand_pref": [
@@ -2969,7 +3005,7 @@
    "ai-chatbot-child-safety",
    "google-ai-schools-settlement"
   ],
-  "what_changed": "18 Dec 2026: a US mother sued Google alleging its Gemini chatbot encouraged her teenage daughter to run away (allegations, untested in court); 14 Dec: US education groups pressed Google to let schools switch off AI features; 8 Dec: researchers questioned the evidence behind AI toys for young children.",
+  "what_changed": "No new story 19-22 Dec 2026. Latest: a US lawsuit (18 Dec) alleging Gemini encouraged a teenager to run away (allegations, untested), US education groups pressing Google for a school AI off switch (14 Dec) and doubts about AI toys for young children (8 Dec).",
   "why_work": "Parents and school safeguarding leads want practical guidance on children's AI use. A careful guide links naturally to online safety and safeguarding courses.",
   "preferred_action": "new",
   "brand_pref": [
@@ -3067,9 +3103,11 @@
   "intent": "Informational, with commercial follow-on",
   "audience": "Small business owners, marketing assistants and freelancers in the UK",
   "events": [
-   "ai-marketing-tools"
+   "ai-marketing-tools",
+   "agentic-commerce",
+   "ai-video-creative"
   ],
-  "what_changed": "18 Dec 2026: OpenAI promoted ChatGPT for Marketing, which drafts campaign briefs, emails, ads and videos from customer research, adding to a run of marketing-specific AI tools.",
+  "what_changed": "Latest (19-21 Dec 2026): Amazon let the Instinct AI agent browse its store for shoppers, an early sign of agent-led shopping, and UK modelling agencies asked brands to disclose AI-generated models. Earlier: OpenAI promoted ChatGPT for Marketing (18 Dec).",
   "why_work": "Marketers want practical, tool-neutral AI workflows. An explainer can link to the digital marketing courses most brands already sell.",
   "preferred_action": "new",
   "brand_pref": [
@@ -3165,7 +3203,7 @@
   "events": [
    "ai-healthcare-training"
   ],
-  "what_changed": "18 Dec 2026: the Guardian reported that doctors worry AI could harm patients yet are being recruited to help train it. This month UK Google Trends shows 'artificial intelligence in medicine' as a Breakout query and 'chatgpt detects stroke signs' rising about 3,050% (relative interest, not volume).",
+  "what_changed": "'artificial intelligence in medicine' remains a Breakout UK query this month (Google Trends, relative interest, not volume). Latest news: doctors worried AI could harm patients are being recruited to help train it (Guardian, 18 Dec). No new UK health AI story 19-22 Dec.",
   "why_work": "Health and care staff want a plain, balanced view of where AI helps and where it can go wrong. An explainer can link to AI courses and, for care staff, to data protection and information governance courses.",
   "preferred_action": "new",
   "brand_pref": [
@@ -3254,5 +3292,486 @@
    ]
   },
   "origin": "uk"
+ },
+ {
+  "id": "bsl-course",
+  "keyword": "British Sign Language course",
+  "related": [
+   "BSL courses online",
+   "learn BSL",
+   "BSL for beginners",
+   "BSL signs for AI terms"
+  ],
+  "intent": "Commercial investigation, with informational follow-on",
+  "audience": "Adults wanting to learn BSL for work, family or volunteering; teaching assistants, care and customer-facing staff",
+  "events": [
+   "bsl-ai-terms"
+  ],
+  "what_changed": "Search-driven: 'bsl courses online' became a Breakout query in UK Google Trends for 'online courses' this month (Google Trends, relative interest, not volume). Supporting context: new BSL signs for 100 AI terms were published on 16 Dec 2026. January is when many people start learning a new skill.",
+  "why_work": "Learners compare online BSL options before enrolling; a clear guide to how to start, how long it takes and what each level covers can pass readers straight to a portfolio BSL course.",
+  "preferred_action": "update_or_new",
+  "brand_pref": [
+   "One Education",
+   "Janets",
+   "Training Express"
+  ],
+  "effort": "M",
+  "impact": "medium",
+  "topical_confidence": "medium",
+  "metric": "Blog-to-course click-through on the BSL course",
+  "course_terms": [
+   [
+    "british-sign-language",
+    12
+   ],
+   [
+    "bsl",
+    12
+   ],
+   [
+    "sign-language",
+    10
+   ],
+   [
+    "deaf-awareness",
+    5
+   ]
+  ],
+  "blog_terms": [
+   [
+    "british-sign-language",
+    12
+   ],
+   [
+    "bsl",
+    11
+   ],
+   [
+    "sign-language",
+    10
+   ],
+   [
+    "learn-sign-language",
+    12
+   ]
+  ],
+  "cluster": {
+   "angle": "How to start learning British Sign Language online",
+   "pillar": {
+    "title": "How to learn British Sign Language: a beginner's guide",
+    "kw": "learn british sign language",
+    "faqs": [
+     "How long does it take to learn BSL?",
+     "Can you learn BSL online?",
+     "Is BSL the same as ASL?",
+     "What is fingerspelling in BSL?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "BSL fingerspelling: the alphabet explained",
+     "kw": "bsl alphabet",
+     "q": "How do you fingerspell in British Sign Language?",
+     "terms": [
+      [
+       "bsl-alphabet",
+       12
+      ],
+      [
+       "fingerspelling",
+       12
+      ]
+     ]
+    },
+    {
+     "title": "Deaf awareness at work: simple ways to communicate better",
+     "kw": "deaf awareness",
+     "q": "How can I communicate better with deaf colleagues and customers?",
+     "terms": [
+      [
+       "deaf-awareness",
+       12
+      ],
+      [
+       "deaf",
+       6
+      ]
+     ]
+    },
+    {
+     "title": "Basic BSL signs for everyday conversation",
+     "kw": "basic bsl signs",
+     "q": "What are the first BSL signs to learn?",
+     "terms": [
+      [
+       "bsl-signs",
+       12
+      ],
+      [
+       "sign-language",
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  "origin": "uk"
+ },
+ {
+  "id": "dog-grooming-course",
+  "keyword": "dog grooming course",
+  "related": [
+   "dog grooming courses online",
+   "how to become a dog groomer",
+   "dog grooming business"
+  ],
+  "intent": "Commercial investigation",
+  "audience": "Career changers, pet owners and people planning a home-based grooming business",
+  "events": [],
+  "what_changed": "Search-driven (no news story): 'dog grooming courses online' has been a Breakout query in UK Google Trends for 'online courses' on both 21 and 22 Dec 2026 (Google Trends, relative interest, not volume). New-year career change searches typically build in January.",
+  "why_work": "People researching a grooming career want to know the steps, costs and skills before they enrol; a how-to-become guide can link directly to a portfolio grooming course.",
+  "preferred_action": "update_or_new",
+  "brand_pref": [
+   "Janets",
+   "One Education",
+   "Apex Learning"
+  ],
+  "effort": "M",
+  "impact": "medium",
+  "topical_confidence": "medium",
+  "metric": "Blog-to-course click-through on the dog grooming course",
+  "course_terms": [
+   [
+    "dog-grooming",
+    12
+   ],
+   [
+    "pet-grooming",
+    10
+   ],
+   [
+    "dog-groomer",
+    12
+   ],
+   [
+    "animal-care",
+    4
+   ]
+  ],
+  "blog_terms": [
+   [
+    "dog-grooming",
+    12
+   ],
+   [
+    "dog-groomer",
+    12
+   ],
+   [
+    "become-a-dog-groomer",
+    12
+   ],
+   [
+    "pet-grooming",
+    8
+   ]
+  ],
+  "cluster": {
+   "angle": "How to become a dog groomer in the UK",
+   "pillar": {
+    "title": "How to become a dog groomer in the UK",
+    "kw": "how to become a dog groomer",
+    "faqs": [
+     "Do you need a qualification to be a dog groomer in the UK?",
+     "How much do dog groomers earn?",
+     "Can you learn dog grooming online?",
+     "Do I need a licence to groom dogs from home?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "Starting a dog grooming business from home",
+     "kw": "dog grooming business",
+     "q": "What do I need to start a grooming business from home?",
+     "terms": [
+      [
+       "dog-grooming-business",
+       12
+      ],
+      [
+       "grooming-business",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "Essential dog grooming equipment for beginners",
+     "kw": "dog grooming equipment",
+     "q": "What equipment does a new dog groomer need?",
+     "terms": [
+      [
+       "grooming-equipment",
+       12
+      ],
+      [
+       "grooming-tools",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "Dog grooming tips for different coat types",
+     "kw": "dog grooming tips",
+     "q": "How should I groom different coat types?",
+     "terms": [
+      [
+       "grooming-tips",
+       12
+      ],
+      [
+       "dog-coat",
+       8
+      ]
+     ]
+    }
+   ]
+  },
+  "origin": "uk"
+ },
+ {
+  "id": "nail-technician-course",
+  "keyword": "nail technician course",
+  "related": [
+   "online acrylic nail courses",
+   "online beauty courses",
+   "how to become a nail technician"
+  ],
+  "intent": "Commercial investigation",
+  "audience": "Career changers and people planning a home or mobile beauty business",
+  "events": [],
+  "what_changed": "Search-driven (no news story): in UK Google Trends for 'online courses' this month, 'online acrylic nail courses' rose about 5,000% and 'online beauty courses' about 110% (Google Trends, relative interest, not volume). Beauty skills are a common new-year career-change search.",
+  "why_work": "Learners compare online nail and beauty courses before enrolling; a guide to the career path, skills and insurance basics can pass readers to a portfolio nail technician course.",
+  "preferred_action": "update_or_new",
+  "brand_pref": [
+   "One Education",
+   "Janets",
+   "Training Express"
+  ],
+  "effort": "M",
+  "impact": "medium",
+  "topical_confidence": "medium",
+  "metric": "Blog-to-course click-through on the nail technician course",
+  "course_terms": [
+   [
+    "nail-technician",
+    12
+   ],
+   [
+    "acrylic-nail",
+    12
+   ],
+   [
+    "nail-art",
+    10
+   ],
+   [
+    "gel-nail",
+    10
+   ],
+   [
+    "beauty-therapy",
+    5
+   ]
+  ],
+  "blog_terms": [
+   [
+    "nail-technician",
+    12
+   ],
+   [
+    "acrylic-nail",
+    11
+   ],
+   [
+    "nail-art",
+    8
+   ],
+   [
+    "become-a-nail-technician",
+    12
+   ]
+  ],
+  "cluster": {
+   "angle": "How to become a nail technician",
+   "pillar": {
+    "title": "How to become a nail technician in the UK",
+    "kw": "how to become a nail technician",
+    "faqs": [
+     "Do you need a qualification to be a nail technician?",
+     "Can you learn nails online?",
+     "How much do nail technicians earn in the UK?",
+     "Do I need insurance to do nails from home?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "Acrylic vs gel nails: what beginners need to know",
+     "kw": "acrylic vs gel nails",
+     "q": "What is the difference between acrylic and gel nails?",
+     "terms": [
+      [
+       "acrylic-gel",
+       12
+      ],
+      [
+       "gel-nail",
+       10
+      ],
+      [
+       "acrylic-nail",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "Starting a mobile or home nail business",
+     "kw": "home nail business",
+     "q": "How do I start doing nails from home?",
+     "terms": [
+      [
+       "nail-business",
+       12
+      ],
+      [
+       "beauty-business",
+       8
+      ]
+     ]
+    },
+    {
+     "title": "Nail technician kit list for beginners",
+     "kw": "nail technician kit",
+     "q": "What do I need in a beginner nail kit?",
+     "terms": [
+      [
+       "nail-kit",
+       12
+      ],
+      [
+       "nail-equipment",
+       10
+      ]
+     ]
+    }
+   ]
+  },
+  "origin": "uk"
+ },
+ {
+  "id": "training-evaluation",
+  "keyword": "Kirkpatrick model",
+  "related": [
+   "training evaluation models",
+   "LTEM model",
+   "Phillips ROI model",
+   "how to measure training effectiveness"
+  ],
+  "intent": "Informational",
+  "audience": "Trainers, L&D and HR staff, and people taking train-the-trainer courses",
+  "events": [
+   "training-evaluation",
+   "ld-ai-strategy"
+  ],
+  "what_changed": "20-21 Dec 2026: eLearning Industry published a comparison of the Kirkpatrick, LTEM and Phillips ROI models, a series on what LTEM data can and cannot show, and an argument that 'people trained' is not an outcome. L&D teams set 2027 budgets now and are asked to prove training works.",
+  "why_work": "Evaluation models are a core topic in trainer and L&D courses; an explainer comparing them can link to train-the-trainer and L&D courses.",
+  "preferred_action": "new_article",
+  "brand_pref": [
+   "Training Express",
+   "One Education",
+   "Janets"
+  ],
+  "effort": "S",
+  "impact": "low",
+  "topical_confidence": "low",
+  "metric": "Blog-to-course click-through on train-the-trainer courses",
+  "course_terms": [
+   [
+    "train-the-trainer",
+    12
+   ],
+   [
+    "learning-and-development",
+    10
+   ],
+   [
+    "training-needs-analysis",
+    8
+   ],
+   [
+    "instructional-design",
+    6
+   ]
+  ],
+  "blog_terms": [
+   [
+    "kirkpatrick",
+    12
+   ],
+   [
+    "training-evaluation",
+    12
+   ],
+   [
+    "training-effectiveness",
+    10
+   ]
+  ],
+  "cluster": {
+   "angle": "How to prove a training course worked",
+   "pillar": {
+    "title": "The Kirkpatrick model explained, with alternatives",
+    "kw": "kirkpatrick model",
+    "faqs": [
+     "What are the four levels of the Kirkpatrick model?",
+     "What is LTEM?",
+     "How do you calculate training ROI?",
+     "How do you measure training effectiveness?"
+    ]
+   },
+   "supporting": [
+    {
+     "title": "How to measure training effectiveness",
+     "kw": "training effectiveness",
+     "q": "How can I tell if training changed behaviour at work?",
+     "terms": [
+      [
+       "training-effectiveness",
+       12
+      ],
+      [
+       "measure-training",
+       10
+      ]
+     ]
+    },
+    {
+     "title": "Training needs analysis: a step-by-step guide",
+     "kw": "training needs analysis",
+     "q": "How do I work out what training staff need?",
+     "terms": [
+      [
+       "training-needs-analysis",
+       12
+      ],
+      [
+       "tna",
+       8
+      ]
+     ]
+    }
+   ]
+  },
+  "origin": "worldwide",
+  "uk_why": "UK employers and public bodies increasingly ask trainers and L&D teams to show results, not attendance; UK trainers studying for train-the-trainer or L&D roles need these models explained in plain English."
  }
 ]

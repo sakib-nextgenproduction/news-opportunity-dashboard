@@ -115,7 +115,8 @@
    "story_ids": [
     "81b4bc3eb6",
     "59882704e3",
-    "301d9a7853"
+    "301d9a7853",
+    "c98fd50693"
    ],
    "audience": "L&D teams, instructional designers and trainers",
    "demand": "Not measured yet. Google Trends interest is being collected for the keyword below.",
@@ -144,7 +145,9 @@
     "2fe628f83e",
     "250fe17bbc",
     "7937d54a3b",
-    "926ef7e1e5"
+    "926ef7e1e5",
+    "ff0e1fcae7",
+    "9ba978cd7e"
    ],
    "audience": "Managers, team leaders, risk and compliance staff",
    "demand": "Not measured yet. Google Trends interest is being collected for the keyword below.",
@@ -171,7 +174,8 @@
    "title": "Employment Rights Act: Essentials for Line Managers and HR",
    "reason": "On 18 December 2026 the Department for Business and Trade published an updated timeline for implementing the Employment Rights Act and the Plan to Make Work Pay, so managers need to know what changes and when.",
    "story_ids": [
-    "dce337885e"
+    "dce337885e",
+    "e56a13b1ab"
    ],
    "audience": "Line managers, HR officers and small business owners in the UK",
    "demand": "Not measured yet. Google Trends interest is being collected for the keyword below; no Semrush data.",
@@ -301,6 +305,70 @@
     ]
    ],
    "added": "2026-12-19"
+  },
+  {
+   "id": "ai-scam-awareness",
+   "topic": "AI voice cloning and deepfake scam awareness",
+   "title": "Spotting AI Scams: Voice Cloning, Deepfakes and Fake Requests",
+   "reason": "The Guardian (20 Dec 2026) advised families to agree safe words against AI voice cloning fraud, the BBC (20 Dec) reported AI bots now make millions of phone calls, and worldwide searches about AI anti-scam tools are rising. Staff who approve payments or handle customer calls face the same impersonation risk.",
+   "story_ids": [
+    "f19e92938c",
+    "d4790e1f4a"
+   ],
+   "audience": "Finance and admin staff, customer service teams, care staff supporting older people, and the general public",
+   "demand": "Not measured yet. Google Trends interest is being collected for the keyword below; no search volume checked.",
+   "trend_kw": "AI voice scam",
+   "course_terms": [
+    [
+     "fraud-awareness",
+     10
+    ],
+    [
+     "scam-awareness",
+     12
+    ],
+    [
+     "deepfake",
+     12
+    ],
+    [
+     "social-engineering",
+     8
+    ]
+   ],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "supplier-cyber-risk",
+   "topic": "Third-party and supplier cyber risk",
+   "title": "Supplier Cyber Risk for Small Businesses: Vetting, Contracts and Breach Response",
+   "reason": "Eurostar and Coinbase (21 Dec 2026) both disclosed customer data exposed through third-party suppliers, following other supplier breaches this month. Small UK firms rarely have a process for checking suppliers' security.",
+   "story_ids": [
+    "cdd5f21f5d",
+    "bc8fe79b84"
+   ],
+   "audience": "SME owners, office managers, procurement and data protection leads",
+   "demand": "Not measured yet. Google Trends interest is being collected for the keyword below; no search volume checked.",
+   "trend_kw": "supply chain cyber security",
+   "course_terms": [
+    [
+     "supply-chain-security",
+     12
+    ],
+    [
+     "third-party-risk",
+     12
+    ],
+    [
+     "vendor-risk",
+     10
+    ],
+    [
+     "supplier-management",
+     6
+    ]
+   ],
+   "added": "2026-12-22"
   }
  ]
 }

@@ -24,6 +24,10 @@
  "ai-chatbots-children": "AI chatbots and children",
  "ai-marketing": "AI for marketing",
  "ai-in-healthcare": "AI in healthcare",
+ "bsl-course": "British Sign Language course",
+ "dog-grooming-course": "dog grooming course",
+ "nail-technician-course": "nail technician course",
+ "training-evaluation": "Kirkpatrick model",
  "idea-adhd-autism-support": "ADHD awareness training",
  "idea-ai-for-health-professionals": "AI in healthcare course",
  "idea-employability-young-people": "employability skills course",
@@ -34,5 +38,7 @@
  "idea-safeguarding-information-sharing": "information sharing safeguarding",
  "idea-children-ai-safety": "AI chatbots children",
  "idea-pci-dss-small-business": "PCI DSS",
- "idea-data-protection-reform": "Data Use and Access Act"
+ "idea-data-protection-reform": "Data Use and Access Act",
+ "idea-ai-scam-awareness": "AI voice scam",
+ "idea-supplier-cyber-risk": "supply chain cyber security"
 }
