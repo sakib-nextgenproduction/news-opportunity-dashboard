@@ -1,7 +1,7 @@
-BRAND	www.alphaacademy.org	index:200	courses:2520	posts:447
+BRAND	www.alphaacademy.org	index:200	courses:2517	posts:447
 H	course-sitemap.xml	200	996
 H	course-sitemap2.xml	200	994
-H	course-sitemap3.xml	200	532
+H	course-sitemap3.xml	200	533
 H	post-sitemap.xml	200	448
 N	cyber-awareness:c	4
 N	gdpr-staff:c	7
@@ -77,7 +77,7 @@ N	news-c4eafe5620:c	5
 N	news-c6dacd8825:c	15
 N	news-d10b485e88:c	11
 N	news-dce337885e:c	26
-N	news-e158046cd0:c	12
+N	news-e158046cd0:c	11
 N	news-e390ab9a34:c	7
 N	news-e54c613aa5:c	4
 N	news-e9ee0c86ad:c	12

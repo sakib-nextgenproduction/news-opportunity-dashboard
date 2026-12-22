@@ -1,4 +1,4 @@
-BRAND	www.oneeducation.org.uk	index:200	courses:6089	posts:963
+BRAND	www.oneeducation.org.uk	index:200	courses:6093	posts:963
 H	course-sitemap.xml	200	199
 H	course-sitemap10.xml	200	200
 H	course-sitemap11.xml	200	200
@@ -18,12 +18,12 @@ H	course-sitemap23.xml	200	200
 H	course-sitemap24.xml	200	200
 H	course-sitemap25.xml	200	200
 H	course-sitemap26.xml	200	200
-H	course-sitemap27.xml	200	200
-H	course-sitemap28.xml	200	199
+H	course-sitemap27.xml	200	199
+H	course-sitemap28.xml	200	200
 H	course-sitemap29.xml	200	194
 H	course-sitemap3.xml	200	193
 H	course-sitemap30.xml	200	184
-H	course-sitemap31.xml	200	139
+H	course-sitemap31.xml	200	143
 H	course-sitemap4.xml	200	200
 H	course-sitemap5.xml	200	200
 H	course-sitemap6.xml	200	200

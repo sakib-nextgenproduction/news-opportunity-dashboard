@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-21T06:41:46+00:00",
+ "collected_at": "2026-12-22T06:31:52+00:00",
  "source_runs": [
   {
    "source": "bbc-tech",
@@ -34,7 +34,7 @@
   {
    "source": "gov-dsit",
    "status": "ok",
-   "items_in_window": 10
+   "items_in_window": 11
   },
   {
    "source": "gov-skills-england",
@@ -54,7 +54,7 @@
   {
    "source": "google-ai-blog",
    "status": "ok",
-   "items_in_window": 18
+   "items_in_window": 19
   },
   {
    "source": "techcrunch",
@@ -79,7 +79,7 @@
   {
    "source": "openai-news",
    "status": "ok",
-   "items_in_window": 34
+   "items_in_window": 40
   },
   {
    "source": "microsoft-blog",
@@ -138,6 +138,38 @@
   }
  ],
  "items": [
+  {
+   "src": "bbc-tech",
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
+   "published": "2026-12-22T02:55:57Z",
+   "desc": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "id": "b09918d89a"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+   "published": "2026-12-21T22:46:57Z",
+   "desc": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "id": "ff0e1fcae7"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
+   "published": "2026-12-21T20:46:23Z",
+   "desc": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+   "id": "968396b9bc"
+  },
+  {
+   "src": "bbc-tech",
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+   "published": "2026-12-21T15:54:41Z",
+   "desc": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "id": "205f663dda"
+  },
   {
    "src": "bbc-tech",
    "title": "I asked an AI bot to make my phone calls. Here's what happened",
@@ -212,38 +244,6 @@
   },
   {
    "src": "bbc-tech",
-   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
-   "published": "2026-12-17T14:03:48Z",
-   "desc": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-   "id": "2ee5b77e09"
-  },
-  {
-   "src": "bbc-tech",
-   "title": "England's esports team crowned champions of Europe",
-   "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo",
-   "published": "2026-12-17T13:05:17Z",
-   "desc": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
-   "id": "c4a1d21246"
-  },
-  {
-   "src": "bbc-tech",
-   "title": "A company has been hacked and my data has been stolen - what should I do?",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo",
-   "published": "2026-12-17T10:07:16Z",
-   "desc": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-   "id": "8648e61c65"
-  },
-  {
-   "src": "bbc-tech",
-   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
-   "published": "2026-12-17T03:28:01Z",
-   "desc": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-   "id": "b7862217bd"
-  },
-  {
-   "src": "bbc-tech",
    "title": "Tech Life",
    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0",
    "published": "2026-12-15T21:00:00Z",
@@ -276,11 +276,35 @@
   },
   {
    "src": "guardian-tech",
+   "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+   "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+   "published": "2026-12-21T12:35:50Z",
+   "desc": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked w",
+   "id": "a8f74311d2"
+  },
+  {
+   "src": "guardian-tech",
    "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
    "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
    "published": "2026-12-19T17:00:41Z",
    "desc": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, acc",
    "id": "0a5d666f9e"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "The best year: In 2026, the chance of a post-American internet was finally born | Cory Doctorow",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-best-year-2026-internet-donald-trump-world-american",
+   "published": "2026-12-21T07:00:30Z",
+   "desc": "Donald Trump’s wrecking ball has destroyed the old world order – and opened up the freedoms and possibilities of an internet that works for all of us When the Guardian asked me to pick my best ever ye",
+   "id": "5f80e4b507"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+   "published": "2026-12-20T14:00:07Z",
+   "desc": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the ",
+   "id": "58dc13e8be"
   },
   {
    "src": "guardian-tech",
@@ -308,27 +332,11 @@
   },
   {
    "src": "guardian-tech",
-   "title": "Doctors fear AI could hurt patients, but they’re still training it",
-   "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
-   "published": "2026-12-18T12:51:48Z",
-   "desc": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away f",
-   "id": "6fcaad83a4"
-  },
-  {
-   "src": "guardian-tech",
-   "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-   "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-   "published": "2026-12-18T09:00:02Z",
-   "desc": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology desi",
-   "id": "e390ab9a34"
-  },
-  {
-   "src": "guardian-tech",
-   "title": "HSBC prevents AI agents from accessing customer accounts",
-   "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-   "published": "2026-12-17T13:33:05Z",
-   "desc": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning",
-   "id": "fcb1ec913b"
+   "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+   "published": "2026-12-21T21:56:24Z",
+   "desc": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed a",
+   "id": "0212fc8afd"
   },
   {
    "src": "guardian-tech",
@@ -337,14 +345,6 @@
    "published": "2026-12-21T00:19:42Z",
    "desc": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​",
    "id": "fcedd58368"
-  },
-  {
-   "src": "guardian-tech",
-   "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-   "published": "2026-12-20T14:00:07Z",
-   "desc": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the ",
-   "id": "58dc13e8be"
   },
   {
    "src": "guardian-tech",
@@ -364,6 +364,22 @@
   },
   {
    "src": "guardian-tech",
+   "title": "Why would I deceive you? How the techlash took over screens in 2026",
+   "url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+   "published": "2026-12-21T12:46:00Z",
+   "desc": "Artificial, The Altruists and You Can See Everything took on big tech this year, processing grim headlines and existential threats to humanity Artificial , Luca Guadagnino’s upcoming film on the rise ",
+   "id": "ee211e9cf5"
+  },
+  {
+   "src": "guardian-tech",
+   "title": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
+   "url": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
+   "published": "2026-12-21T07:00:27Z",
+   "desc": "Innovative tech could sell in products from luxury clothes to wearable devices – and chip maker Pragmatic aims to scale up worldwide In an old plastic pipe factory on the outskirts of Durham, a robot ",
+   "id": "1bd4853d2e"
+  },
+  {
+   "src": "guardian-tech",
    "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
    "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
    "published": "2026-12-20T07:00:03Z",
@@ -377,22 +393,6 @@
    "published": "2026-12-19T12:00:38Z",
    "desc": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my pho",
    "id": "df45eb8221"
-  },
-  {
-   "src": "guardian-tech",
-   "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
-   "url": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
-   "published": "2026-12-17T14:00:42Z",
-   "desc": "Video game dupes are nothing new – but they’re surging thanks to AI, and sometimes even hitting the market before the original Get our weekend culture and lifestyle email Nas Nakarus’s video game is t",
-   "id": "dd59bb9586"
-  },
-  {
-   "src": "guardian-tech",
-   "title": "Is the Simba Hybrid Pro mattress worth the hype? I slept on it for five months to find out",
-   "url": "https://www.theguardian.com/thefilter/2025/mar/23/simba-hybrid-pro-mattress-review",
-   "published": "2026-12-17T10:00:08Z",
-   "desc": "Simba’s premium mattress just got an upgrade. Here’s what impressed me – and what could be better • The best mattresses, tested • The best mattresses for side sleepers Two years ago, I put in months o",
-   "id": "34d12a8eed"
   },
   {
    "src": "guardian-tech",
@@ -473,6 +473,126 @@
    "published": "2026-12-11T16:00:47Z",
    "desc": "Franchise head Rod Fergusson reveals what players can expect from the newly announced 2028 BioShock remake and teases the long-awaited fourth game in the series, Bioshock Memento Mori When you need tr",
    "id": "d6f56cb377"
+  },
+  {
+   "src": "register",
+   "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
+   "url": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
+   "published": "2026-12-22T00:02:45Z",
+   "desc": "All of those 'we don't hurt people' claims seem a little suspect",
+   "id": "fd48397f47"
+  },
+  {
+   "src": "register",
+   "title": "Anthropic's AI-first language rattles suspicious programmers",
+   "url": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
+   "published": "2026-12-21T22:07:38Z",
+   "desc": "Rattle aims to cut down on bugs with contracts, but haters gonna hate",
+   "id": "6d7af7ff5d"
+  },
+  {
+   "src": "register",
+   "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+   "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+   "published": "2026-12-21T21:18:51Z",
+   "desc": "The model is the problem and the solution",
+   "id": "40dd48507e"
+  },
+  {
+   "src": "register",
+   "title": "OpenAI dangles experimental models in front of ROI-thirsty enterprises",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
+   "published": "2026-12-21T19:22:25Z",
+   "desc": "Altman and crew claim GPT-Ada delivers big gains for chip design, layout, GPU optimization, robotics and more",
+   "id": "f69c543872"
+  },
+  {
+   "src": "register",
+   "title": "In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search",
+   "url": "https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968",
+   "published": "2026-12-21T17:33:00Z",
+   "desc": "Microsoft's experimental Search can now calculate, convert units, launch VPNs, and more",
+   "id": "2eb0435ee0"
+  },
+  {
+   "src": "register",
+   "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
+   "url": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
+   "published": "2026-12-21T16:31:00Z",
+   "desc": "AI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie ahead",
+   "id": "f4a410b83e"
+  },
+  {
+   "src": "register",
+   "title": "Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs",
+   "url": "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236",
+   "published": "2026-12-21T16:00:00Z",
+   "desc": "SPONSORED FEATURE: The era of all-in-one suites and ‘cloud-first’ mandates is passing. Enterprises are decoupling storage arrays to regain flexibility and cost control, says Nutanix.",
+   "id": "e423c66074"
+  },
+  {
+   "src": "register",
+   "title": "Failed December update install? Microsoft suggests the nuclear option: reinstall Windows",
+   "url": "https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933",
+   "published": "2026-12-21T15:39:00Z",
+   "desc": "The last resort if all else fails to cure your 99% hang. Sounds familiar...",
+   "id": "c49cdafd7d"
+  },
+  {
+   "src": "register",
+   "title": "Royal College of Surgeons scrubs IT systems after cyberattack",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923",
+   "published": "2026-12-21T14:28:00Z",
+   "desc": "Trainee doctors face weeks without access to training records as assessments are postponed",
+   "id": "28cadc63e3"
+  },
+  {
+   "src": "register",
+   "title": "ESA BepiColombo suffers sunshield attachment issues",
+   "url": "https://www.theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887",
+   "published": "2026-12-21T13:35:00Z",
+   "desc": "There's nothing worse than that guest who won't take the hint",
+   "id": "f4c491fd64"
+  },
+  {
+   "src": "register",
+   "title": "Eurostar passengers taken for a ride in pre-Christmas data breach",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
+   "published": "2026-12-21T12:32:00Z",
+   "desc": "Rail operator warns customer and booking details may have been exposed in third-party software compromise",
+   "id": "cdd5f21f5d"
+  },
+  {
+   "src": "register",
+   "title": "It's not the end of the world as we know it, and we don't feel fine",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/21/its-not-the-end-of-the-world-as-we-know-it-and-we-dont-feel-fine/5317810",
+   "published": "2026-12-21T11:31:00Z",
+   "desc": "The Kettle crew looks back at all the apocalypses that didn't happen in 2026",
+   "id": "dc76542806"
+  },
+  {
+   "src": "register",
+   "title": "Santa has a database... But how does it work?",
+   "url": "https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407",
+   "published": "2026-12-21T10:34:00Z",
+   "desc": "El Reg recruits experts to answer every year's thorniest computer challenge: making the naughty-vs-nice list and getting presents under the right trees. For 2 billion children. In 1 day",
+   "id": "c5ff6c80b0"
+  },
+  {
+   "src": "register",
+   "title": "Hey, AI labs. We have something you need and this time you can't steal it",
+   "url": "https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615",
+   "published": "2026-12-21T09:30:00Z",
+   "desc": "Make us an offer. It's payback time",
+   "id": "f144c6489f"
+  },
+  {
+   "src": "register",
+   "title": "Tech support chap built The Great Wall of Floppy Disks to hide his boss",
+   "url": "https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193",
+   "published": "2026-12-21T08:35:00Z",
+   "desc": "Another reader played God with floppies",
+   "id": "0ab87da404"
   },
   {
    "src": "register",
@@ -755,126 +875,6 @@
    "id": "df60d944f6"
   },
   {
-   "src": "register",
-   "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
-   "url": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
-   "published": "2026-12-17T14:20:00Z",
-   "desc": "Redmond's festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked mail",
-   "id": "b0e69f87d5"
-  },
-  {
-   "src": "register",
-   "title": "Google coughs up $1B payout after switching Gemini on for kids",
-   "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
-   "published": "2026-12-17T13:14:00Z",
-   "desc": "FTC says under-13 rollout bypassed parental consent as proposed settlement promises chatbot-free Search option",
-   "id": "68c4363ec0"
-  },
-  {
-   "src": "register",
-   "title": "MySQL database dump left online for anyone to download",
-   "url": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
-   "published": "2026-12-17T12:27:00Z",
-   "desc": "Don't put your .sql backups in the public web root",
-   "id": "8ddd4bedfa"
-  },
-  {
-   "src": "register",
-   "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
-   "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
-   "published": "2026-12-17T11:43:00Z",
-   "desc": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
-   "id": "a4cbce35b1"
-  },
-  {
-   "src": "register",
-   "title": "UK plans £150 BBC fee – even for households that don't watch",
-   "url": "https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241",
-   "published": "2026-12-17T11:13:54Z",
-   "desc": "Proposed media license would replace TV charge from 2028, with £100 tier subject to consultation",
-   "id": "b7bbfc503a"
-  },
-  {
-   "src": "register",
-   "title": "Windows kept orphaned notification icons hanging around to shame badly behaved apps",
-   "url": "https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074",
-   "published": "2026-12-17T10:15:00Z",
-   "desc": "Must have been a lot of red faces in Redmond...",
-   "id": "37b4a0d855"
-  },
-  {
-   "src": "register",
-   "title": "Kids' card details caught up in HyperJar payment processor breach",
-   "url": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
-   "published": "2026-12-17T09:30:00Z",
-   "desc": "Prepaid provider won't name affected partner or say how many customers were exposed",
-   "id": "f3a2d20212"
-  },
-  {
-   "src": "register",
-   "title": "Redis recovering after attackers creamed creds, boosted backups",
-   "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
-   "published": "2026-12-17T03:56:04Z",
-   "desc": "Database outfit confident this didn’t escalate to a supply chain attack",
-   "id": "09d7dbc549"
-  },
-  {
-   "src": "register",
-   "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
-   "url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
-   "published": "2026-12-17T00:29:16Z",
-   "desc": "After cost increases hurt margins, move brings 'a sustainable cloud service infrastructure'",
-   "id": "f6dabda649"
-  },
-  {
-   "src": "register",
-   "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
-   "url": "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
-   "published": "2026-12-16T22:06:52Z",
-   "desc": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
-   "id": "732feeeb32"
-  },
-  {
-   "src": "register",
-   "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
-   "url": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
-   "published": "2026-12-16T21:21:28Z",
-   "desc": "Chipmakers earmark nearly $100B for new fab capacity",
-   "id": "48acfc70cd"
-  },
-  {
-   "src": "register",
-   "title": "Undertext promises to record whether work came from humans or bots",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
-   "published": "2026-12-16T21:03:34Z",
-   "desc": "Instead of detecting AI, we could document human work",
-   "id": "d5903c4e35"
-  },
-  {
-   "src": "register",
-   "title": "Critical Fortinet authentication bypass flaw under attack",
-   "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
-   "published": "2026-12-16T18:26:52Z",
-   "desc": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
-   "id": "41481f36ec"
-  },
-  {
-   "src": "register",
-   "title": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
-   "url": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
-   "published": "2026-12-16T18:08:14Z",
-   "desc": "'Sophisticated criminal syndicate' believed to be behind Grand Theft Auto mission real-life plot to steal tractor-trailer loads of AI hardware",
-   "id": "d49ba5ac55"
-  },
-  {
-   "src": "register",
-   "title": "Democrats want AI datacenters to pay for their power habit",
-   "url": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
-   "published": "2026-12-16T16:45:00Z",
-   "desc": "Sponsors say levy could raise $440B over a decade to support workers and families",
-   "id": "7967917ea3"
-  },
-  {
    "src": "computer-weekly",
    "title": "Quantum computing puts UAE cyber security in focus",
    "url": "https://www.computerweekly.com/news/366655871/Quantum-computing-puts-UAE-cyber-security-in-focus",
@@ -1044,6 +1044,38 @@
   },
   {
    "src": "gov-dfe",
+   "title": "Transparency data: DfE spend control data: July to September 2026",
+   "url": "https://www.gov.uk/government/publications/dfe-spend-control-data-july-to-september-2026",
+   "published": "2026-12-21T14:19:15Z",
+   "desc": "Centrally approved new spending on property, advertising, consultancy, technology and recruitment.",
+   "id": "5df8841f68"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Independent report: Independent review into antisemitism in schools and colleges",
+   "url": "https://www.gov.uk/government/publications/independent-review-into-antisemitism-in-schools-and-colleges",
+   "published": "2026-12-21T13:09:58Z",
+   "desc": "Sir David Bell’s report on the findings from his independent review into antisemitism in schools and colleges in England.",
+   "id": "c05b8b953f"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Guidance: Children looked after return 2026 to 2027: technical specifications",
+   "url": "https://www.gov.uk/government/publications/children-looked-after-return-2026-to-2027-technical-specifications",
+   "published": "2026-12-21T12:35:04Z",
+   "desc": "Data submission specifications for the children looked after (CLA) return for 2026 to 2027.",
+   "id": "ebf4828c66"
+  },
+  {
+   "src": "gov-dfe",
+   "title": "Reception quality webinar series",
+   "url": "https://www.gov.uk/government/case-studies/reception-quality-webinar-series",
+   "published": "2026-12-21T12:03:49Z",
+   "desc": "Series of webinars on RISE reception quality in schools led by senior education sector experts.",
+   "id": "827a5694f3"
+  },
+  {
+   "src": "gov-dfe",
    "title": "Transparency data: MenB vaccination programme: eligible residential further education settings",
    "url": "https://www.gov.uk/government/publications/menb-vaccination-eligible-residential-further-education-settings",
    "published": "2026-12-18T16:33:20Z",
@@ -1171,36 +1203,20 @@
    "id": "ca146e16f2"
   },
   {
-   "src": "gov-dfe",
-   "title": "Guidance: Holiday activities and food programme",
-   "url": "https://www.gov.uk/government/publications/holiday-activities-and-food-programme",
-   "published": "2026-12-17T15:58:29Z",
-   "desc": "Guidance for local authorities that will receive funding to deliver the holiday activities and food programme.",
-   "id": "4fdc02c579"
+   "src": "gov-dsit",
+   "title": "Guidance: Cyber Resilience Pledge - list of signatories",
+   "url": "https://www.gov.uk/government/publications/cyber-resilience-pledge-list-of-signatories",
+   "published": "2026-12-21T12:12:08Z",
+   "desc": "A list of organisations which have signed the Cyber Resilience Pledge.",
+   "id": "9b1ea4bc9b"
   },
   {
-   "src": "gov-dfe",
-   "title": "Official Statistics: Children missing education: Autumn term 2026/27",
-   "url": "https://www.gov.uk/government/statistics/announcements/children-missing-education-autumn-term-202627",
-   "published": "2026-12-17T15:57:27Z",
-   "desc": "Information on the number and characteristics of children missing education (CME) in England.",
-   "id": "5b4199d2b2"
-  },
-  {
-   "src": "gov-dfe",
-   "title": "Official Statistics: Elective home education: Autumn term 2026/27",
-   "url": "https://www.gov.uk/government/statistics/announcements/elective-home-education-autumn-term-202627",
-   "published": "2026-12-17T15:54:17Z",
-   "desc": "Information on the number and characteristics of children in elective home education (EHE) in England.",
-   "id": "9baea4fff2"
-  },
-  {
-   "src": "gov-dfe",
-   "title": "Official Statistics: Pupil attendance in schools",
-   "url": "https://www.gov.uk/government/statistics/announcements/pupil-attendance-in-schools--102",
-   "published": "2026-12-17T15:53:21Z",
-   "desc": "Data on the levels of attendance and overall, authorised and unauthorised absence in state-funded primary, secondary and special schools.",
-   "id": "2ec754520d"
+   "src": "gov-dsit",
+   "title": "Telecommunications Modernisation: Connectivity Timeline",
+   "url": "https://www.gov.uk/guidance/telecommunications-modernisation-connectivity-timeline",
+   "published": "2026-12-21T09:00:41Z",
+   "desc": "This connectivity timeline lists current dates for telecommunications modernisations supplied by network operators.",
+   "id": "feff649f0f"
   },
   {
    "src": "gov-dsit",
@@ -1260,14 +1276,6 @@
   },
   {
    "src": "gov-dsit",
-   "title": "Telecommunications Modernisation: Connectivity Timeline",
-   "url": "https://www.gov.uk/guidance/telecommunications-modernisation-connectivity-timeline",
-   "published": "2026-12-10T16:31:58Z",
-   "desc": "This connectivity timeline lists current dates for telecommunications modernisations supplied by network operators.",
-   "id": "feff649f0f"
-  },
-  {
-   "src": "gov-dsit",
    "title": "Commercial Innovation Hub",
    "url": "https://www.gov.uk/guidance/commercial-innovation-hub",
    "published": "2026-12-10T15:26:43Z",
@@ -1321,6 +1329,30 @@
    "published": "2026-12-09T09:30:00Z",
    "desc": "This report explores the potential of skills passports, working closely with employers, sectors and partners to understand where they can add value and succeed.",
    "id": "6aa1709823"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Regulating engineering and manufacturing V Levels at subject level",
+   "url": "https://www.gov.uk/government/consultations/regulating-engineering-and-manufacturing-v-levels-at-subject-level",
+   "published": "2026-12-21T10:25:45Z",
+   "desc": "We are consulting on the content of our Subject Level Conditions related to V Levels in the engineering and manufacturing sector, to be first taught from September 2028.",
+   "id": "c5ab79f2cc"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Regulating sport and leisure V Levels at subject level",
+   "url": "https://www.gov.uk/government/consultations/regulating-sport-and-leisure-v-levels-at-subject-level",
+   "published": "2026-12-21T09:48:37Z",
+   "desc": "We are consulting on the content of our Subject Level Conditions related to V Levels in the sport and leisure sector, to be first taught from September 2028.",
+   "id": "d8439d85bd"
+  },
+  {
+   "src": "gov-ofqual",
+   "title": "Regulating construction V Levels at subject level",
+   "url": "https://www.gov.uk/government/consultations/regulating-construction-v-levels-at-subject-level",
+   "published": "2026-12-21T09:39:06Z",
+   "desc": "We are consulting on the content of our Subject Level Conditions related to V Levels in the construction sector, to be first taught from September 2028.",
+   "id": "0de5db0906"
   },
   {
    "src": "gov-ofqual",
@@ -1459,28 +1491,12 @@
    "id": "7007db1fb7"
   },
   {
-   "src": "gov-ofqual",
-   "title": "Corporate report: Ofqual Delivery report 2026",
-   "url": "https://www.gov.uk/government/publications/ofqual-delivery-report-2026",
-   "published": "2026-12-10T09:30:11Z",
-   "desc": "This report provides an overview of regulated qualification delivery during the 2025 to 2026 academic year.",
-   "id": "7cdb096eae"
-  },
-  {
-   "src": "gov-ofqual",
-   "title": "Official Statistics: Reviews of marking and moderation for GCSE, AS and A Level: summer 2026 exam series",
-   "url": "https://www.gov.uk/government/statistics/reviews-of-marking-and-moderation-for-gcse-as-and-a-level-summer-2026-exam-series",
-   "published": "2026-12-10T09:30:00Z",
-   "desc": "Statistics on the number of reviews of marking, reviews of moderation and administrative error reviews for GCSEs, AS and A Levels in England.",
-   "id": "c09cfa7c2f"
-  },
-  {
-   "src": "gov-ofqual",
-   "title": "Guidance: Regulation of end-point assessments: status",
-   "url": "https://www.gov.uk/government/publications/regulation-of-end-point-assessments-status",
-   "published": "2026-12-09T16:39:03Z",
-   "desc": "Confirmed apprenticeship end-point assessments (EPAs) for standards regulated by Ofqual.",
-   "id": "a789c2112b"
+   "src": "google-ai-blog",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "published": "2026-12-21T16:00:00Z",
+   "desc": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "id": "7bf8937b38"
   },
   {
    "src": "google-ai-blog",
@@ -1604,14 +1620,6 @@
   },
   {
    "src": "google-ai-blog",
-   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "published": "2026-12-08T17:00:00Z",
-   "desc": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-   "id": "6beea87121"
-  },
-  {
-   "src": "google-ai-blog",
    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
    "published": "2026-12-08T17:00:00Z",
@@ -1620,11 +1628,139 @@
   },
   {
    "src": "google-ai-blog",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "published": "2026-12-08T17:00:00Z",
+   "desc": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+   "id": "6beea87121"
+  },
+  {
+   "src": "google-ai-blog",
    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
    "published": "2026-12-07T18:00:00Z",
    "desc": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
    "id": "be4a6b22ba"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "published": "2026-12-21T21:55:48Z",
+   "desc": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "id": "70e02b673f"
+  },
+  {
+   "src": "techcrunch",
+   "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+   "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+   "published": "2026-12-21T21:46:02Z",
+   "desc": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+   "id": "6ffc80923d"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+   "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+   "published": "2026-12-21T21:41:00Z",
+   "desc": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+   "id": "28eeadd25a"
+  },
+  {
+   "src": "techcrunch",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "published": "2026-12-21T21:35:40Z",
+   "desc": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "id": "3dba398731"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+   "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+   "published": "2026-12-21T21:31:09Z",
+   "desc": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+   "id": "cb715a564b"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "published": "2026-12-21T20:14:47Z",
+   "desc": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "id": "b0e7b232a2"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "published": "2026-12-21T19:30:00Z",
+   "desc": "Pricing will remain the same for both models.",
+   "id": "03f0f5320e"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "published": "2026-12-21T18:13:37Z",
+   "desc": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha",
+   "id": "26f65af845"
+  },
+  {
+   "src": "techcrunch",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "published": "2026-12-21T18:05:35Z",
+   "desc": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+   "id": "0709c648c5"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "published": "2026-12-21T17:42:29Z",
+   "desc": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "id": "8f47520dc9"
+  },
+  {
+   "src": "techcrunch",
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "published": "2026-12-21T17:00:00Z",
+   "desc": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+   "id": "24f7cebdd1"
+  },
+  {
+   "src": "techcrunch",
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "published": "2026-12-21T16:42:11Z",
+   "desc": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become ",
+   "id": "9ba978cd7e"
+  },
+  {
+   "src": "techcrunch",
+   "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+   "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+   "published": "2026-12-21T14:56:40Z",
+   "desc": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+   "id": "c304cf275c"
+  },
+  {
+   "src": "techcrunch",
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "published": "2026-12-21T14:52:36Z",
+   "desc": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+   "id": "9d5c7c324c"
+  },
+  {
+   "src": "techcrunch",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "published": "2026-12-21T14:34:10Z",
+   "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "id": "e83611b2fe"
   },
   {
    "src": "techcrunch",
@@ -1667,204 +1803,188 @@
    "id": "a0b59f8d6d"
   },
   {
-   "src": "techcrunch",
-   "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-   "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-   "published": "2026-12-20T17:05:00Z",
-   "desc": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-   "id": "5e10875c0c"
-  },
-  {
-   "src": "techcrunch",
-   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-   "published": "2026-12-20T16:10:00Z",
-   "desc": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-   "id": "727ee63628"
-  },
-  {
-   "src": "techcrunch",
-   "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-   "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-   "published": "2026-12-19T21:26:42Z",
-   "desc": "NYC passed a separate ban on December 12.",
-   "id": "bf7e826993"
-  },
-  {
-   "src": "techcrunch",
-   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-   "published": "2026-12-19T20:43:28Z",
-   "desc": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-   "id": "ec58ed4a7e"
-  },
-  {
-   "src": "techcrunch",
-   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-   "published": "2026-12-19T20:05:57Z",
-   "desc": "Anthropic said, \"We expect this approach to be unpopular.\"",
-   "id": "a064e79973"
-  },
-  {
-   "src": "techcrunch",
-   "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-   "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-   "published": "2026-12-19T18:00:00Z",
-   "desc": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
-   "id": "ff3b62ea32"
-  },
-  {
-   "src": "techcrunch",
-   "title": "The best gadgets to make traveling easier this holiday season",
-   "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-   "published": "2026-12-19T17:23:18Z",
-   "desc": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
-   "id": "b0ef875cf3"
-  },
-  {
-   "src": "techcrunch",
-   "title": "Cybersecurity leaders are not alright",
-   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-   "published": "2026-12-19T02:45:00Z",
-   "desc": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to ",
-   "id": "4be900d8df"
-  },
-  {
-   "src": "techcrunch",
-   "title": "What Colossal didn’t say about its dire wolves",
-   "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-   "published": "2026-12-19T01:10:18Z",
-   "desc": "The dire wolf story is coming apart.",
-   "id": "6471771f02"
-  },
-  {
-   "src": "techcrunch",
-   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "published": "2026-12-18T23:43:27Z",
-   "desc": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-   "id": "2cdcfbd5f1"
-  },
-  {
-   "src": "techcrunch",
-   "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-   "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-   "published": "2026-12-18T22:30:13Z",
-   "desc": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
-   "id": "45481d8b15"
-  },
-  {
-   "src": "techcrunch",
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "published": "2026-12-18T22:19:44Z",
-   "desc": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-   "id": "0c9d9d2aa4"
-  },
-  {
-   "src": "techcrunch",
-   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "published": "2026-12-18T20:48:26Z",
-   "desc": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode",
-   "id": "d62a01499d"
-  },
-  {
-   "src": "techcrunch",
-   "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-   "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-   "published": "2026-12-18T19:29:10Z",
-   "desc": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-   "id": "ff226f5578"
-  },
-  {
-   "src": "techcrunch",
-   "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-   "published": "2026-12-18T17:04:15Z",
-   "desc": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-   "id": "5c0b14703c"
+   "src": "the-verge",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "published": "2026-12-21T23:05:26Z",
+   "desc": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House v",
+   "id": "73718ec6f8"
   },
   {
    "src": "the-verge",
-   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "published": "2026-12-21T02:03:04Z",
-   "desc": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal mode",
-   "id": "305e0e084d"
+   "title": "Congress approves warrantless surveillance — but swears change is coming",
+   "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+   "published": "2026-12-21T22:37:01Z",
+   "desc": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets t",
+   "id": "b0ea751079"
   },
   {
    "src": "the-verge",
-   "title": "The Verge’s 2026 holiday gift guide",
-   "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-   "published": "2026-12-20T18:00:00Z",
-   "desc": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to ",
-   "id": "89d2a35976"
+   "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+   "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+   "published": "2026-12-21T21:42:20Z",
+   "desc": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has V",
+   "id": "53456defbf"
   },
   {
    "src": "the-verge",
-   "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-   "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-   "published": "2026-12-20T14:00:00Z",
-   "desc": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull aud",
-   "id": "2e082e72b9"
+   "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+   "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+   "published": "2026-12-21T20:50:41Z",
+   "desc": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mi",
+   "id": "1d1443ad36"
   },
   {
    "src": "the-verge",
-   "title": "The US is supercharging car dependency",
-   "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
-   "published": "2026-12-20T13:00:00Z",
-   "desc": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribe",
-   "id": "b676e89ec3"
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "published": "2026-12-21T19:00:00Z",
+   "desc": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about th",
+   "id": "60c0e7ed2f"
   },
   {
    "src": "the-verge",
-   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "published": "2026-12-20T11:59:15Z",
-   "desc": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a gr",
-   "id": "c42d354102"
+   "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+   "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+   "published": "2026-12-21T17:57:29Z",
+   "desc": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’",
+   "id": "859a6ef5ca"
   },
   {
    "src": "the-verge",
-   "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-   "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-   "published": "2026-12-19T18:00:00Z",
-   "desc": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite",
-   "id": "996c5552ab"
+   "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+   "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+   "published": "2026-12-21T17:22:16Z",
+   "desc": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the ",
+   "id": "bc8fe79b84"
   },
   {
    "src": "the-verge",
-   "title": "The Verge’s 2026 holiday gift guide for kids",
-   "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-   "published": "2026-12-19T15:00:00Z",
-   "desc": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a h",
-   "id": "55036d1e03"
+   "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+   "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+   "published": "2026-12-21T15:45:26Z",
+   "desc": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share",
+   "id": "d9f21a865c"
   },
   {
    "src": "the-verge",
-   "title": "The year AI got better, and the backlash got worse",
-   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "published": "2026-12-19T15:00:00Z",
-   "desc": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
-   "id": "62ac0a4ffa"
+   "title": "The AirPods Max 2 are still down to their lowest price",
+   "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+   "published": "2026-12-21T15:42:24Z",
+   "desc": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are",
+   "id": "2186b3e372"
   },
   {
    "src": "the-verge",
-   "title": "Of course AI can’t make GTA VI",
-   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-   "published": "2026-12-19T14:00:00Z",
-   "desc": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the",
-   "id": "e6d959b1ae"
+   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "published": "2026-12-21T15:00:00Z",
+   "desc": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the ",
+   "id": "6f66ab28bc"
   },
   {
-   "src": "the-verge",
-   "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-   "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-   "published": "2026-12-19T14:00:00Z",
-   "desc": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings'",
-   "id": "38918de659"
+   "src": "ars-technica",
+   "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+   "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+   "published": "2026-12-22T03:49:39Z",
+   "desc": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+   "id": "7a602a63a8"
+  },
+  {
+   "src": "ars-technica",
+   "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+   "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+   "published": "2026-12-21T22:11:56Z",
+   "desc": "A clever workaround strips AI summaries while preserving useful search tools.",
+   "id": "314d3d23b4"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+   "published": "2026-12-21T21:44:38Z",
+   "desc": "Developers are turning free data export into shareable cards.",
+   "id": "937f66906c"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+   "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+   "published": "2026-12-21T21:31:05Z",
+   "desc": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+   "id": "bf08b5b531"
+  },
+  {
+   "src": "ars-technica",
+   "title": "When AI can outthink us, what still makes humans special?",
+   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+   "published": "2026-12-21T21:08:03Z",
+   "desc": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+   "id": "9dc6c01753"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Robots build solar farms as US solar power growth faces labor shortage",
+   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+   "published": "2026-12-21T20:29:59Z",
+   "desc": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+   "id": "e2064b9c76"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+   "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+   "published": "2026-12-21T19:11:18Z",
+   "desc": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+   "id": "3c2f37ceab"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+   "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+   "published": "2026-12-21T19:08:04Z",
+   "desc": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
+   "id": "3387293c62"
+  },
+  {
+   "src": "ars-technica",
+   "title": "We may have spotted a cluster of the Universe's first stars",
+   "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+   "published": "2026-12-21T16:54:31Z",
+   "desc": "The earliest stars were built with little beyond hydrogen and helium.",
+   "id": "bf6d19fc88"
+  },
+  {
+   "src": "ars-technica",
+   "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+   "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+   "published": "2026-12-21T16:00:33Z",
+   "desc": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
+   "id": "ee06852925"
+  },
+  {
+   "src": "ars-technica",
+   "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+   "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
+   "published": "2026-12-21T15:19:10Z",
+   "desc": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
+   "id": "e12893b31b"
+  },
+  {
+   "src": "ars-technica",
+   "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+   "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+   "published": "2026-12-21T14:41:07Z",
+   "desc": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
+   "id": "0f46d47e2b"
+  },
+  {
+   "src": "ars-technica",
+   "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+   "published": "2026-12-21T12:00:51Z",
+   "desc": "Big AI questions loom for 2027 after Americans beat back data centers.",
+   "id": "12ce2ce351"
   },
   {
    "src": "ars-technica",
@@ -1879,7 +1999,7 @@
    "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
    "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
    "published": "2026-12-19T21:46:30Z",
-   "desc": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+   "desc": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides' arc.",
    "id": "4f524aab29"
   },
   {
@@ -1923,108 +2043,28 @@
    "id": "1292f17b6f"
   },
   {
-   "src": "ars-technica",
-   "title": "State Department takes systems offline amid cybersecurity investigation",
-   "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-   "published": "2026-12-18T20:48:59Z",
-   "desc": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-   "id": "89e6da27de"
+   "src": "mit-tech-review",
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "published": "2026-12-21T19:26:41Z",
+   "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific con",
+   "id": "5d589a2e6e"
   },
   {
-   "src": "ars-technica",
-   "title": "Foxfire is the key to this wooden necklace's green glow",
-   "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-   "published": "2026-12-18T19:40:03Z",
-   "desc": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-   "id": "bd91b46a2a"
+   "src": "mit-tech-review",
+   "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+   "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+   "published": "2026-12-21T13:10:00Z",
+   "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race ",
+   "id": "2fdaa79060"
   },
   {
-   "src": "ars-technica",
-   "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-   "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-   "published": "2026-12-18T18:41:54Z",
-   "desc": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
-   "id": "9e2add8012"
-  },
-  {
-   "src": "ars-technica",
-   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-   "published": "2026-12-18T17:59:32Z",
-   "desc": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-   "id": "964c096dc9"
-  },
-  {
-   "src": "ars-technica",
-   "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-   "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-   "published": "2026-12-18T17:45:32Z",
-   "desc": "Help raise a charity haul that's already near $9,000 in just a few days.",
-   "id": "e38a815c5b"
-  },
-  {
-   "src": "ars-technica",
-   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-   "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-   "published": "2026-12-18T17:23:52Z",
-   "desc": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-   "id": "e54c613aa5"
-  },
-  {
-   "src": "ars-technica",
-   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-   "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-   "published": "2026-12-18T17:00:22Z",
-   "desc": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-   "id": "4d8bcf20ed"
-  },
-  {
-   "src": "ars-technica",
-   "title": "Edible \"battery noodles\" used to power implants",
-   "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
-   "published": "2026-12-18T17:00:17Z",
-   "desc": "A biodegradable battery noodle can link up with devices in the digestive tract.",
-   "id": "894f0f650e"
-  },
-  {
-   "src": "ars-technica",
-   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-   "published": "2026-12-18T16:33:45Z",
-   "desc": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-   "id": "a733323c21"
-  },
-  {
-   "src": "ars-technica",
-   "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-   "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-   "published": "2026-12-18T15:47:52Z",
-   "desc": "Is one-handed use obsolete?",
-   "id": "b2a5a9355f"
-  },
-  {
-   "src": "ars-technica",
-   "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-   "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-   "published": "2026-12-18T12:00:01Z",
-   "desc": "\"Could there be a spot that could do that without putting the population at risk?\"",
-   "id": "41ba6ab6a9"
-  },
-  {
-   "src": "ars-technica",
-   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-   "published": "2026-12-17T21:45:45Z",
-   "desc": "OpenAI canceled plans to unveil the gadget this year.",
-   "id": "b5db69034a"
-  },
-  {
-   "src": "ars-technica",
-   "title": "Celebrate the holidays with this nanoscale Christmas tree",
-   "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-   "published": "2026-12-17T20:51:14Z",
-   "desc": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
-   "id": "1d68d58916"
+   "src": "mit-tech-review",
+   "title": "The six worst technologies of 2026",
+   "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+   "published": "2026-12-21T10:00:00Z",
+   "desc": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to",
+   "id": "089674a874"
   },
   {
    "src": "mit-tech-review",
@@ -2083,28 +2123,44 @@
    "id": "ae85e8ca46"
   },
   {
-   "src": "mit-tech-review",
-   "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-   "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-   "published": "2026-12-16T14:10:00Z",
-   "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The i",
-   "id": "a37920c922"
+   "src": "openai-news",
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "published": "2026-12-21T14:00:00Z",
+   "desc": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "id": "6c6bf9729b"
   },
   {
-   "src": "mit-tech-review",
-   "title": "Bots have taken over the internet. The data confirms it",
-   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "published": "2026-12-16T14:00:00Z",
-   "desc": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the lat",
-   "id": "c2431685fe"
+   "src": "openai-news",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "published": "2026-12-21T06:00:00Z",
+   "desc": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "id": "161319e6b5"
   },
   {
-   "src": "mit-tech-review",
-   "title": "Modernizing enterprise infrastructure for AI",
-   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-   "published": "2026-12-16T13:30:00Z",
-   "desc": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders ar",
-   "id": "e5d3209b73"
+   "src": "openai-news",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "published": "2026-12-21T05:44:00Z",
+   "desc": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "id": "f63c4d8b71"
+  },
+  {
+   "src": "openai-news",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "published": "2026-12-21T00:00:00Z",
+   "desc": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "id": "1c9692f315"
+  },
+  {
+   "src": "openai-news",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "published": "2026-12-21T00:00:00Z",
+   "desc": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "id": "996a2b0ffa"
   },
   {
    "src": "openai-news",
@@ -2132,11 +2188,11 @@
   },
   {
    "src": "openai-news",
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
    "published": "2026-12-18T00:00:00Z",
-   "desc": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-   "id": "82e2ef08ec"
+   "desc": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "id": "d89c0cd582"
   },
   {
    "src": "openai-news",
@@ -2148,19 +2204,19 @@
   },
   {
    "src": "openai-news",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "published": "2026-12-18T00:00:00Z",
+   "desc": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "id": "82e2ef08ec"
+  },
+  {
+   "src": "openai-news",
    "title": "Market beyond your means",
    "url": "https://openai.com/index/market-beyond-your-means",
    "published": "2026-12-18T00:00:00Z",
    "desc": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "id": "73dd2a7b88"
-  },
-  {
-   "src": "openai-news",
-   "title": "From better models to faster inference with Etched",
-   "url": "https://openai.com/index/faster-inference-with-etched",
-   "published": "2026-12-18T00:00:00Z",
-   "desc": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-   "id": "d89c0cd582"
   },
   {
    "src": "openai-news",
@@ -2196,19 +2252,19 @@
   },
   {
    "src": "openai-news",
-   "title": "Dynamic Weird Machine Programming",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "published": "2026-12-15T18:00:00Z",
-   "desc": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-   "id": "4474ad40f1"
-  },
-  {
-   "src": "openai-news",
    "title": "The judgement bubble",
    "url": "https://openai.com/index/the-judgement-bubble",
    "published": "2026-12-15T18:00:00Z",
    "desc": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
    "id": "3234257a61"
+  },
+  {
+   "src": "openai-news",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "published": "2026-12-15T18:00:00Z",
+   "desc": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "id": "4474ad40f1"
   },
   {
    "src": "openai-news",
@@ -2268,19 +2324,19 @@
   },
   {
    "src": "openai-news",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "published": "2026-12-14T00:00:00Z",
-   "desc": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-   "id": "e7d1442e16"
-  },
-  {
-   "src": "openai-news",
    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
    "published": "2026-12-14T00:00:00Z",
    "desc": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
    "id": "9c6dcac455"
+  },
+  {
+   "src": "openai-news",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "published": "2026-12-14T00:00:00Z",
+   "desc": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "id": "e7d1442e16"
   },
   {
    "src": "openai-news",
@@ -2329,6 +2385,14 @@
    "published": "2026-12-10T08:00:00Z",
    "desc": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
    "id": "f21ee4ef23"
+  },
+  {
+   "src": "openai-news",
+   "title": "Firmware Vulnerability Research With Codex",
+   "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+   "published": "2026-12-10T00:00:00Z",
+   "desc": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+   "id": "2217be69bc"
   },
   {
    "src": "openai-news",
@@ -2396,6 +2460,14 @@
   },
   {
    "src": "edsurge",
+   "title": "I Never Sent Students to the Office. Now, I Am the Office.",
+   "url": "https://www.edsurge.com/news/i-never-sent-students-to-the-office-now-i-am-the-office",
+   "published": "2026-12-21T00:00:00Z",
+   "desc": "Assistant principals can provide crucial connection, not just correction, for students with disruptive behavior.",
+   "id": "7f8c9d3e9f"
+  },
+  {
+   "src": "edsurge",
    "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
    "url": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
    "published": "2026-12-18T00:00:00Z",
@@ -2420,19 +2492,19 @@
   },
   {
    "src": "edsurge",
-   "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
-   "url": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
-   "published": "2026-12-16T00:00:00Z",
-   "desc": "The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC over its handling of AI features on ...",
-   "id": "0c6767dd72"
-  },
-  {
-   "src": "edsurge",
    "title": "New Research Reveals What It Really Takes to Reach Students and Families",
    "url": "https://www.edsurge.com/news/new-research-reveals-what-it-really-takes-to-reach-students-and-families",
    "published": "2026-12-16T00:00:00Z",
    "desc": "Two conversations about the latest education research and the difference between sending something and making a real connection.",
    "id": "797ac0d540"
+  },
+  {
+   "src": "edsurge",
+   "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
+   "url": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
+   "published": "2026-12-16T00:00:00Z",
+   "desc": "The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC over its handling of AI features on ...",
+   "id": "0c6767dd72"
   },
   {
    "src": "edsurge",
@@ -2444,19 +2516,19 @@
   },
   {
    "src": "edsurge",
-   "title": "Pressure Mounts on Google to Allow Schools to Opt Out of AI Features",
-   "url": "https://www.edsurge.com/news/pressure-mounts-on-google-to-allow-schools-to-opt-out-of-ai-features",
-   "published": "2026-12-14T00:00:00Z",
-   "desc": "Over 50 educational organizations send a letter urging action, and a senator calls for a congressional inquiry.",
-   "id": "027f36bb11"
-  },
-  {
-   "src": "edsurge",
    "title": "Parents Who Distrust AI in Classrooms Have a Point. Here’s the Bar Edtech Should Clear.",
    "url": "https://www.edsurge.com/news/parents-who-distrust-ai-in-classrooms-have-a-point-heres-the-bar-edtech-should-clear",
    "published": "2026-12-14T00:00:00Z",
    "desc": "Vendors should have to prove their AI products improve learning, protect student data and leave teachers in charge.",
    "id": "2767120c0c"
+  },
+  {
+   "src": "edsurge",
+   "title": "Pressure Mounts on Google to Allow Schools to Opt Out of AI Features",
+   "url": "https://www.edsurge.com/news/pressure-mounts-on-google-to-allow-schools-to-opt-out-of-ai-features",
+   "published": "2026-12-14T00:00:00Z",
+   "desc": "Over 50 educational organizations send a letter urging action, and a senator calls for a congressional inquiry.",
+   "id": "027f36bb11"
   },
   {
    "src": "edsurge",
@@ -2476,19 +2548,19 @@
   },
   {
    "src": "edsurge",
-   "title": "What Happens When Teachers Stop Trying to Look the Part?",
-   "url": "https://www.edsurge.com/news/what-happens-when-teachers-stop-trying-to-look-the-part",
-   "published": "2026-12-09T00:00:00Z",
-   "desc": "Two teachers, a decade apart in their careers, on dropping the polished version of themselves in the classroom — and what their students gain when they do.",
-   "id": "a26af65108"
-  },
-  {
-   "src": "edsurge",
    "title": "How AI Can Help Students Improve Their Own Thinking",
    "url": "https://www.edsurge.com/news/how-ai-can-help-students-to-improve-their-own-thinking",
    "published": "2026-12-09T00:00:00Z",
    "desc": "As AI use grows, it will be increasingly important that students stop believing AI knows best and learn to question the answers in front of them.",
    "id": "7edac1e036"
+  },
+  {
+   "src": "edsurge",
+   "title": "What Happens When Teachers Stop Trying to Look the Part?",
+   "url": "https://www.edsurge.com/news/what-happens-when-teachers-stop-trying-to-look-the-part",
+   "published": "2026-12-09T00:00:00Z",
+   "desc": "Two teachers, a decade apart in their careers, on dropping the polished version of themselves in the classroom — and what their students gain when they do.",
+   "id": "a26af65108"
   },
   {
    "src": "edsurge",
@@ -2499,12 +2571,36 @@
    "id": "a00dfcd835"
   },
   {
-   "src": "edsurge",
-   "title": "Sponsored: Beyond the Panel: Why Your Interactive Display’s Processing Power Matters More Than You Think",
-   "url": "https://www.edsurge.com/news/beyond-the-panel-why-your-interactive-displays-processing-power-matters-more-than-you-think",
-   "published": "2026-12-07T00:00:00Z",
-   "desc": "Sponsored by Intel. How modular OPS technology turns front-of-room displays into standardized, upgradable classroom hubs — simplifying IT management and extending hardware ...",
-   "id": "e7d0bfdd6f"
+   "src": "elearning-industry",
+   "title": "Training Evaluation Models Compared: Kirkpatrick, LTEM, And Phillips ROI",
+   "url": "https://elearningindustry.com/training-evaluation-models",
+   "published": "2026-12-21T20:00:07Z",
+   "desc": "Compare training evaluation models including Kirkpatrick, LTEM, and Phillips ROI. Learn their strengths, limitations, and when L&D teams should use each. This post was first published on eLearning Ind",
+   "id": "df3579e3b0"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "People Trained Is Not A Result: Linking Training To Outcomes",
+   "url": "https://elearningindustry.com/people-trained-is-not-a-result-linking-training-to-outcomes",
+   "published": "2026-12-21T18:00:29Z",
+   "desc": "In many logframes, training is counted as \"people trained\" and nothing more. Here is how to write the link between your training and the outcome your project is funded to deliver, before anyone builds",
+   "id": "df22b11022"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "eLI Proudly Presents: The eLearning Unscripted Podcast Explores How Emerging Professionals Build Real Judgment In The AI Era With Tiffany Vojnovski And Annie Hodson",
+   "url": "https://elearningindustry.com/eli-proudly-presents-the-elearning-unscripted-podcast-explores-how-emerging-professionals-build-real-judgment-in-the-ai-era-with-tiffany-vojnovski-and-annie-hodson",
+   "published": "2026-12-21T16:00:34Z",
+   "desc": "Tune in to the third episode of eLearning Unscripted with SweetRush learning leaders Tiffany Vojnovski and Annie Hodson, to discover how AI is reshaping entry-level work, why traditional onboarding is",
+   "id": "74e1e9ef01"
+  },
+  {
+   "src": "elearning-industry",
+   "title": "LTEM Through an Actionable Data Lens: What Tiers 1 to 3 Can and Cannot Tell You",
+   "url": "https://elearningindustry.com/ltem-through-an-actionable-data-lens-what-tiers-1-to-3-can-and-cannot-tell-you",
+   "published": "2026-12-21T14:00:49Z",
+   "desc": "Learning data is useful well before the final evaluation. This series looks at the Learning-Transfer Evaluation Model (LTEM) through a data lens: what data each tier produces, which questions it can a",
+   "id": "540eda3d9d"
   },
   {
    "src": "elearning-industry",
@@ -2673,38 +2769,6 @@
    "published": "2026-12-13T10:00:56Z",
    "desc": "Most online course design assumes a learner who already has the job. Career changers break that assumption three ways — and the drop-off looks like a content problem when it isn't. This post was first",
    "id": "3ae648ae78"
-  },
-  {
-   "src": "elearning-industry",
-   "title": "How To Measure Whether AI Roleplay Training Builds Real Skills",
-   "url": "https://elearningindustry.com/how-to-measure-whether-ai-roleplay-training-builds-real-skills",
-   "published": "2026-12-12T10:00:26Z",
-   "desc": "Completion rates show attendance, not skill. Learn a four-layer model to measure AI roleplay training: behavior scores, readiness thresholds, on-the-job transfer, and business impact, plus a starter s",
-   "id": "301d9a7853"
-  },
-  {
-   "src": "elearning-industry",
-   "title": "Do U.S. Employees Feel Protected At Work? [eBook Launch]",
-   "url": "https://elearningindustry.com/do-u-s-employees-feel-protected-at-work-ebook-launch",
-   "published": "2026-12-11T20:00:00Z",
-   "desc": "Do employees feel genuinely protected at work, and what role does compliance training play in preventing workplace misconduct? This research report by TalentLMS uncovers hidden gaps in workplace safet",
-   "id": "da10336bb7"
-  },
-  {
-   "src": "elearning-industry",
-   "title": "The Power Of Customer Training: Evaluating Return On Investment (ROI)",
-   "url": "https://elearningindustry.com/the-power-of-customer-training-evaluating-return-on-investment-roi",
-   "published": "2026-12-11T14:00:02Z",
-   "desc": "Discover how to measure customer training ROI, connect learning initiatives to business outcomes, and improve product adoption, customer retention, and revenue growth. This post was first published on",
-   "id": "a6d79b308a"
-  },
-  {
-   "src": "elearning-industry",
-   "title": "Building Mobile Learning Apps Without a Dev Team: A Practical Guide for L&D",
-   "url": "https://elearningindustry.com/building-mobile-learning-apps-without-a-dev-team-a-practical-guide-for-ld",
-   "published": "2026-12-11T12:00:14Z",
-   "desc": "Discover how L&D teams can build mobile learning apps for frontline workers without developers using no-code platforms, automation, and cross-platform tools. This post was first published on eLearning",
-   "id": "a4a84442a0"
   },
   {
    "src": "class-central",
@@ -2884,6 +2948,14 @@
   },
   {
    "src": "gov-dwp",
+   "title": "Guidance: Housing Benefit adjudication circulars 2026",
+   "url": "https://www.gov.uk/government/publications/housing-benefit-adjudication-circulars-2026",
+   "published": "2026-12-21T11:59:09Z",
+   "desc": "Adjudication circulars provide updates to the Housing Benefit guidance manual for local authority staff.",
+   "id": "215df9ce69"
+  },
+  {
+   "src": "gov-dwp",
    "title": "Guidance: Disability Confident service providers",
    "url": "https://www.gov.uk/government/publications/disability-confident-service-providers",
    "published": "2026-12-18T14:26:03Z",
@@ -2980,14 +3052,6 @@
   },
   {
    "src": "gov-dwp",
-   "title": "Guidance: Housing Benefit adjudication circulars 2026",
-   "url": "https://www.gov.uk/government/publications/housing-benefit-adjudication-circulars-2026",
-   "published": "2026-12-16T15:30:48Z",
-   "desc": "Adjudication circulars provide updates to the Housing Benefit guidance manual for local authority staff.",
-   "id": "215df9ce69"
-  },
-  {
-   "src": "gov-dwp",
    "title": "Form: DWP information leaflets: how to order them",
    "url": "https://www.gov.uk/government/publications/dwp-information-leaflets-how-to-order-them",
    "published": "2026-12-16T15:09:51Z",
@@ -3044,11 +3108,35 @@
   },
   {
    "src": "hr-dive",
-   "title": "Americans’ support for single-payer healthcare hits record high: Gallup",
-   "url": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/",
-   "published": "2026-12-18T19:58:00Z",
-   "desc": "For the first time in 16 years of Gallup’s surveys, most Americans want a public healthcare system. But support remains mostly among Democrats and independents, more of whom now favor single payer.",
-   "id": "357679df6a"
+   "title": "Creative perks — and cash — go a long way for workers",
+   "url": "https://www.hrdive.com/news/creative-perks-and-cash-go-a-long-way-for-workers/886211/",
+   "published": "2026-12-21T20:47:00Z",
+   "desc": "Employees continuously say they are struggling, and employers can help.",
+   "id": "d5294e590e"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Trump’s EEOC picks meet mixed end as Senate adjourns",
+   "url": "https://www.hrdive.com/news/trump-eeoc-picks-meet-mixed-end-as-senate-adjourns/886498/",
+   "published": "2026-12-21T20:47:00Z",
+   "desc": "The upper chamber did not confirm Matthew Zandi in a move praised by civil rights groups, but general counsel nominee Catherine Eschbach will begin a four-year term.",
+   "id": "7350beb18c"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Texas judge rules OSHA walkaround rule unlawful",
+   "url": "https://www.hrdive.com/news/texas-judge-rules-osha-walkaround-rule-unlawful/886421/",
+   "published": "2026-12-21T16:52:00Z",
+   "desc": "A U.S. district court handed the U.S. Chamber of Commerce and employer groups a win by eliminating the rule that allowed third-party representatives to join in on job site inspections.",
+   "id": "54b99e1200"
+  },
+  {
+   "src": "hr-dive",
+   "title": "Pilots challenge airline’s $80K penalty aimed at recouping training costs",
+   "url": "https://www.hrdive.com/news/airline-penalty-aimed-at-recouping-training-costs-unlawful-pilots-allege/886428/",
+   "published": "2026-12-21T16:52:00Z",
+   "desc": "The class-action lawsuit claimed that the policy effectively punished pilots who attempted to leave the company and seek other employment.",
+   "id": "d72d11f8e7"
   },
   {
    "src": "hr-dive",
@@ -3060,11 +3148,11 @@
   },
   {
    "src": "hr-dive",
-   "title": "Employers’ mandatory union meetings are back on the table, NLRB says",
-   "url": "https://www.hrdive.com/news/employers-mandatory-union-meetings-back-on-the-table-nlrb/886340/",
-   "published": "2026-12-18T19:57:00Z",
-   "desc": "The decision represents one of the first major efforts to undo the Biden administration’s labor-friendly agenda at the board.",
-   "id": "327f0f67c3"
+   "title": "Americans’ support for single-payer healthcare hits record high: Gallup",
+   "url": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/",
+   "published": "2026-12-18T19:58:00Z",
+   "desc": "For the first time in 16 years of Gallup’s surveys, most Americans want a public healthcare system. But support remains mostly among Democrats and independents, more of whom now favor single payer.",
+   "id": "357679df6a"
   },
   {
    "src": "hr-dive",
@@ -3076,19 +3164,11 @@
   },
   {
    "src": "hr-dive",
-   "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
-   "url": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/",
-   "published": "2026-12-17T20:55:00Z",
-   "desc": "The FAIR Leave Act passed the Senate this week, and now the expanded Family and Medical Leave Act parameters await the president’s approval.",
-   "id": "937512c2aa"
-  },
-  {
-   "src": "hr-dive",
-   "title": "Employees worry leaders will give AI the credit for their work, survey finds",
-   "url": "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/",
-   "published": "2026-12-17T20:55:00Z",
-   "desc": "If employees don’t know how their skills will be valued, organizations may not be ready for what’s next, a Perceptyx leader said.",
-   "id": "04c5efca72"
+   "title": "Employers’ mandatory union meetings are back on the table, NLRB says",
+   "url": "https://www.hrdive.com/news/employers-mandatory-union-meetings-back-on-the-table-nlrb/886340/",
+   "published": "2026-12-18T19:57:00Z",
+   "desc": "The decision represents one of the first major efforts to undo the Biden administration’s labor-friendly agenda at the board.",
+   "id": "327f0f67c3"
   },
   {
    "src": "hr-dive",
@@ -3100,27 +3180,11 @@
   },
   {
    "src": "hr-dive",
-   "title": "What is slowing time-to-hire?",
-   "url": "https://www.hrdive.com/news/what-is-slowing-time-to-hire/886186/",
-   "published": "2026-12-17T20:54:00Z",
-   "desc": "Moving from interview to offer is taking 26% longer now than it did ten years ago, per a new Glassdoor study.",
-   "id": "807f1edcf6"
-  },
-  {
-   "src": "hr-dive",
-   "title": "Is the holiday bonus disappearing?",
-   "url": "https://www.hrdive.com/news/is-the-holiday-bonus-disappearing/886140/",
-   "published": "2026-12-17T17:09:00Z",
-   "desc": "Glassdoor reviews “often juxtapose holiday bonus cuts against record profits or productivity,” the company said, pointing to ongoing workforce tension.",
-   "id": "ce7b8b646f"
-  },
-  {
-   "src": "hr-dive",
-   "title": "Less than a third of employers say they’re prioritizing pay changes",
-   "url": "https://www.hrdive.com/news/few-employers-prioritizing-compensation-changes/886058/",
-   "published": "2026-12-16T19:55:00Z",
-   "desc": "“Economic uncertainty and the need to remain competitive will put compensation dollars to the test during year-end pay review,” a workforce rewards solutions leader said.",
-   "id": "0c7f9ac5f0"
+   "title": "Employees worry leaders will give AI the credit for their work, survey finds",
+   "url": "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/",
+   "published": "2026-12-17T20:55:00Z",
+   "desc": "If employees don’t know how their skills will be valued, organizations may not be ready for what’s next, a Perceptyx leader said.",
+   "id": "04c5efca72"
   },
   {
    "src": "gov-cqc",
@@ -3129,6 +3193,14 @@
    "published": "2026-12-15T12:57:12Z",
    "desc": "Care Quality Commission (CQC) annual report and accounts for the 2025 to 2026 financial year.",
    "id": "d10b485e88"
+  },
+  {
+   "src": "gov-nhse",
+   "title": "Accredited official statistics: Summary Hospital-level Mortality Indicator (SHMI) - Deaths associated with hospitalisation, England, September 2025 - August 2026",
+   "url": "https://www.gov.uk/government/statistics/announcements/summary-hospital-level-mortality-indicator-shmi-deaths-associated-with-hospitalisation-england-september-2025-august-2026",
+   "published": "2026-12-21T11:47:53Z",
+   "desc": "Indicator reporting mortality at hospital trust level across the NHS. This indicator is produced on a monthly basis and gives an indication for each non-specialist acute hospital trust in England whet",
+   "id": "9fb0560a83"
   },
   {
    "src": "gov-nhse",
@@ -3283,12 +3355,52 @@
    "id": "70a856ec76"
   },
   {
-   "src": "gov-nhse",
-   "title": "Accredited official statistics: Smoking, Drinking and Drug Use among Young People in England, 2025",
-   "url": "https://www.gov.uk/government/statistics/smoking-drinking-and-drug-use-among-young-people-in-england-2025",
-   "published": "2026-12-10T09:30:05Z",
-   "desc": "The survey report presents information on the percentage of pupils who have ever smoked, tried alcohol or taken drugs and on their regular use.",
-   "id": "e2d879d8b7"
+   "src": "gov-dbt",
+   "title": "Decision: UK-Turkey committee decisions",
+   "url": "https://www.gov.uk/government/publications/uk-turkey-committee-decisions",
+   "published": "2026-12-21T16:51:43Z",
+   "desc": "Decision documents from the UK-Turkey Trade Agreement Joint Committee.",
+   "id": "1f1e8c0720"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Horizon Shortfall Scheme (HSS): fixed sum offer permission to appeal process",
+   "url": "https://www.gov.uk/government/publications/horizon-shortfall-scheme-hss-fixed-sum-offer-permission-to-appeal-process",
+   "published": "2026-12-21T15:37:39Z",
+   "desc": "Guidance for HSS claimants considering making an application to the fixed sum offer (FSO) permission to appeal process.",
+   "id": "57489fee8d"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: HSS fixed sum offer permission to appeal process: tariff of reasonable legal costs",
+   "url": "https://www.gov.uk/government/publications/hss-fixed-sum-offer-permission-to-appeal-process-tariff-of-reasonable-legal-costs",
+   "published": "2026-12-21T15:36:37Z",
+   "desc": "This guidance sets out the legal costs we will cover for the Horizon Shortfall Scheme (HSS) fixed sum offer permission to appeal process.",
+   "id": "ad2afd4498"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Guidance: Horizon Shortfall Scheme Appeals (HSSA): tariff of reasonable legal costs",
+   "url": "https://www.gov.uk/government/publications/horizon-shortfall-scheme-appeals-hssa-tariff-of-reasonable-legal-costs",
+   "published": "2026-12-21T15:35:54Z",
+   "desc": "This guidance sets out the legal costs we will cover for Horizon Shortfall Scheme Appeals (HSSA) applicants.",
+   "id": "46f3d5133b"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Make Work Pay: duty to inform workers of right to join a union",
+   "url": "https://www.gov.uk/government/consultations/make-work-pay-duty-to-inform-workers-of-right-to-join-a-union",
+   "published": "2026-12-21T14:55:56Z",
+   "desc": "There’s a new duty on employers to inform workers of their right to join a trade union. This consultation is about how it should work in practice.",
+   "id": "e56a13b1ab"
+  },
+  {
+   "src": "gov-dbt",
+   "title": "Official Statistics: Trade and investment factsheets (partner names beginning with P to R)",
+   "url": "https://www.gov.uk/government/statistics/trade-and-investment-factsheets-partner-names-beginning-with-p-to-r",
+   "published": "2026-12-21T09:30:05Z",
+   "desc": "A snapshot of the UK’s trade and investment positions with individual trading and investment partners overseas, for partners whose name begins with P, Q or R.",
+   "id": "d1abfdba5c"
   },
   {
    "src": "gov-dbt",
@@ -3401,54 +3513,6 @@
    "published": "2026-12-18T10:00:11Z",
    "desc": "Licence allowing the export or transfer of goods, software or technology for the Joint Strike Fighter (F-35 Lightning II) (JSF) programme.",
    "id": "5fc5f1af6c"
-  },
-  {
-   "src": "gov-dbt",
-   "title": "Guidance: Open general export licence (military goods: A400M collaborative programme)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-goods-a400m-collaborative-programme",
-   "published": "2026-12-18T10:00:11Z",
-   "desc": "Licence allowing the export or transfer of goods, software or technology for the A400M collaborative programme.",
-   "id": "016eefbaac"
-  },
-  {
-   "src": "gov-dbt",
-   "title": "Guidance: Open general export licence (information security items)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-information-security-items",
-   "published": "2026-12-18T10:00:10Z",
-   "desc": "Licence allowing the export of information security items.",
-   "id": "ea38096197"
-  },
-  {
-   "src": "gov-dbt",
-   "title": "Guidance: Open general export licence (export of dual-use items to EU member states)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-of-dual-use-items-to-eu-member-states",
-   "published": "2026-12-18T10:00:10Z",
-   "desc": "Licence for the export of of dual-use items to EU member states.",
-   "id": "3c8f8f4bcf"
-  },
-  {
-   "src": "gov-dbt",
-   "title": "Guidance: Open general export licence (PCBs and components for dual-use items)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-pcbs-and-components-for-dual-use-items",
-   "published": "2026-12-18T10:00:10Z",
-   "desc": "Licence allowing the export or transfer of printed circuit boards (PCBs) and components for dual-use goods.",
-   "id": "d200e4ad64"
-  },
-  {
-   "src": "gov-dbt",
-   "title": "Guidance: Open general export licence PCBs and components for military goods",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-pcbs-and-components-for-military-goods",
-   "published": "2026-12-18T10:00:10Z",
-   "desc": "Licence allowing the export or transfer of printed circuit boards (PCBs) and components for military goods.",
-   "id": "f85cf501b5"
-  },
-  {
-   "src": "gov-dbt",
-   "title": "Guidance: Open general export licence (military components)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-components",
-   "published": "2026-12-18T10:00:10Z",
-   "desc": "Licence for the export of military components intended for use as parts of equipment previously supplied under licence.",
-   "id": "47cff9387d"
   }
  ]
 }

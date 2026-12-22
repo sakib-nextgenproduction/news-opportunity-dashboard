@@ -2680,5 +2680,398 @@
   "source_image": "https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7228a6c5aeb5b684c0d8f1fd809db55f",
   "w": 640,
   "h": 336
+ },
+ "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/": {
+  "page": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/7a602a63a818.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.bbc.co.uk/news/articles/c6y88941pj2vo": {
+  "page": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/b09918d89a4d.webp",
+  "source_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089": {
+  "page": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": {
+  "page": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o": {
+  "page": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/ff0e1fcae7d9.webp",
+  "source_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed": {
+  "page": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/b0ea751079b3.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/": {
+  "page": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058": {
+  "page": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips": {
+  "page": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/": {
+  "page": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/": {
+  "page": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/6ffc80923da9.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5360.jpeg?resize=1200,900",
+  "w": 640,
+  "h": 480
+ },
+ "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/": {
+  "page": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1": {
+  "page": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/53456defbf44.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/": {
+  "page": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/": {
+  "page": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/": {
+  "page": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/cb715a564bc6.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/05/slate-auto-suv.jpg?resize=1200,800",
+  "w": 640,
+  "h": 427
+ },
+ "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/": {
+  "page": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/bf08b5b53168.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047": {
+  "page": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/": {
+  "page": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended": {
+  "page": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/1d1443ad36a5.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://www.hrdive.com/news/creative-perks-and-cash-go-a-long-way-for-workers/886211/": {
+  "page": "https://www.hrdive.com/news/creative-perks-and-cash-go-a-long-way-for-workers/886211/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "article HTTP 403"
+ },
+ "https://www.hrdive.com/news/trump-eeoc-picks-meet-mixed-end-as-senate-adjourns/886498/": {
+  "page": "https://www.hrdive.com/news/trump-eeoc-picks-meet-mixed-end-as-senate-adjourns/886498/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "article HTTP 403"
+ },
+ "https://www.bbc.co.uk/news/articles/cwm22n3r0575o": {
+  "page": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/968396b9bcc4.webp",
+  "source_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/": {
+  "page": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/e2064b9c76cf.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/": {
+  "page": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/b0e7b232a28f.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
+  "w": 640,
+  "h": 372
+ },
+ "https://elearningindustry.com/training-evaluation-models": {
+  "page": "https://elearningindustry.com/training-evaluation-models",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/df3579e3b0b5.webp",
+  "source_image": "https://cdn.elearningindustry.com/wp-content/uploads/2026/12/Training-Evaluation-Models-Compared.jpg",
+  "w": 640,
+  "h": 361
+ },
+ "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/": {
+  "page": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/03f0f5320e88.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+  "w": 640,
+  "h": 426
+ },
+ "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/": {
+  "page": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/5d589a2e6ed1.webp",
+  "source_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
+  "w": 640,
+  "h": 320
+ },
+ "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017": {
+  "page": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/": {
+  "page": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/": {
+  "page": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/3387293c62be.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-1152x648.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": {
+  "page": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/60c0e7ed2f24.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": {
+  "page": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/26f65af84593.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
+  "w": 640,
+  "h": 377
+ },
+ "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": {
+  "page": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://elearningindustry.com/people-trained-is-not-a-result-linking-training-to-outcomes": {
+  "page": "https://elearningindustry.com/people-trained-is-not-a-result-linking-training-to-outcomes",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/df22b110222a.webp",
+  "source_image": "https://cdn.elearningindustry.com/wp-content/uploads/2026/12/Linking-Training-To-Outcomes.png",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale": {
+  "page": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/859a6ef5ca0c.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": {
+  "page": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/8f47520dc9a1.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
+  "w": 640,
+  "h": 321
+ },
+ "https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968": {
+  "page": "https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix": {
+  "page": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/bc8fe79b8420.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/": {
+  "page": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/": {
+  "page": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/bf6d19fc8869.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.hrdive.com/news/texas-judge-rules-osha-walkaround-rule-unlawful/886421/": {
+  "page": "https://www.hrdive.com/news/texas-judge-rules-osha-walkaround-rule-unlawful/886421/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "article HTTP 403"
+ },
+ "https://www.hrdive.com/news/airline-penalty-aimed-at-recouping-training-costs-unlawful-pilots-allege/886428/": {
+  "page": "https://www.hrdive.com/news/airline-penalty-aimed-at-recouping-training-costs-unlawful-pilots-allege/886428/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "article HTTP 403"
+ },
+ "https://www.gov.uk/government/publications/uk-turkey-committee-decisions": {
+  "page": "https://www.gov.uk/government/publications/uk-turkey-committee-decisions",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/": {
+  "page": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/9ba978cd7e71.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
+  "w": 640,
+  "h": 427
+ },
+ "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945": {
+  "page": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://elearningindustry.com/eli-proudly-presents-the-elearning-unscripted-podcast-explores-how-emerging-professionals-build-real-judgment-in-the-ai-era-with-tiffany-vojnovski-and-annie-hodson": {
+  "page": "https://elearningindustry.com/eli-proudly-presents-the-elearning-unscripted-podcast-explores-how-emerging-professionals-build-real-judgment-in-the-ai-era-with-tiffany-vojnovski-and-annie-hodson",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/74e1e9ef019a.webp",
+  "source_image": "https://cdn.elearningindustry.com/wp-content/uploads/2026/12/shutterstock_2733045661.jpg",
+  "w": 640,
+  "h": 470
+ },
+ "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/": {
+  "page": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/ee0685292528.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/MAS21034-1152x648.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236": {
+  "page": "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": {
+  "page": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo": {
+  "page": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "image shows a person's face; not reused"
+ },
+ "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate": {
+  "page": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/d9f21a865c4b.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&strip=all&crop=0,10.752375412061,100,78.495249175877",
+  "w": 640,
+  "h": 333
+ },
+ "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale": {
+  "page": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/2186b3e372e9.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933": {
+  "page": "https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "robots.txt disallows the article page"
+ },
+ "https://www.gov.uk/government/publications/horizon-shortfall-scheme-hss-fixed-sum-offer-permission-to-appeal-process": {
+  "page": "https://www.gov.uk/government/publications/horizon-shortfall-scheme-hss-fixed-sum-offer-permission-to-appeal-process",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.gov.uk/government/publications/hss-fixed-sum-offer-permission-to-appeal-process-tariff-of-reasonable-legal-costs": {
+  "page": "https://www.gov.uk/government/publications/hss-fixed-sum-offer-permission-to-appeal-process-tariff-of-reasonable-legal-costs",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://www.gov.uk/government/publications/horizon-shortfall-scheme-appeals-hssa-tariff-of-reasonable-legal-costs": {
+  "page": "https://www.gov.uk/government/publications/horizon-shortfall-scheme-appeals-hssa-tariff-of-reasonable-legal-costs",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "error": "publisher default image, not article-specific"
+ },
+ "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/": {
+  "page": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/e12893b31bb3.webp",
+  "source_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMR-Dreadnought-1-1152x648.jpg",
+  "w": 640,
+  "h": 360
+ },
+ "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic": {
+  "page": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/6f66ab28bc63.webp",
+  "source_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "w": 640,
+  "h": 333
+ },
+ "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/": {
+  "page": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+  "checked": "2026-12-22T06:31:52+00:00",
+  "file": "media/news/c304cf275ca6.webp",
+  "source_image": "https://techcrunch.com/wp-content/uploads/2026/12/att-building-549322663.jpg?resize=1200,799",
+  "w": 640,
+  "h": 426
  }
 }
